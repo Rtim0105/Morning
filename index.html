@@ -30,13 +30,14 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 #prev{left:0}#next{right:0}.one .turn{display:none}
 #turnup{display:none;position:absolute;inset:0;margin:auto;height:2em;text-align:center;font:900 26px/2 var(--hei);color:var(--paper)}
 @media(max-height:480px) and (orientation:landscape){#stage,.turn{display:none!important}#turnup{display:block}}
-/* 硬挺紙張 */
-.leaf{position:absolute;top:0;transform-style:preserve-3d;z-index:5;pointer-events:none}
-.st{position:absolute;top:0;height:100%;transform-origin:0 50%;transform-style:preserve-3d;will-change:transform}
-.fc{position:absolute;inset:0 calc(-1px*var(--o,0)) 0 0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--paper)}
-.fc.bk{transform:rotateY(180deg)}
-.fc u{position:absolute;inset:0;background:linear-gradient(90deg,#1a0f08,#1a0f0800);opacity:0;will-change:opacity}.fc u+u{background:linear-gradient(270deg,#1a0f08,#1a0f0800)}
-.cast{position:absolute;top:0;bottom:0;z-index:4;opacity:0;pointer-events:none}
+/* 翻頁：每頁一個裁切框，影子各自一層 */
+.bx{position:absolute;top:0;overflow:hidden;will-change:transform;contain:strict}
+.bx>.pg{will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.verso{background-color:#dccfb2!important}
+.sh{position:absolute;top:0;bottom:0;left:0;z-index:5;pointer-events:none;will-change:transform,opacity}
+.roll{background:linear-gradient(90deg,#2b180a00,#2b180a0f 40%,#2b180a3d 66%,#fff6e04d 84%,#fff6e026 91%,#2b180a4d 98%,#2b180a73)}
+.under{z-index:3;background:linear-gradient(90deg,#1a0f0899,#1a0f0840 30%,#1a0f0812 65%,#1a0f0800)}
+.ahead{z-index:3;background:linear-gradient(270deg,#1a0f0866,#1a0f0826 35%,#1a0f0800)}
 /* 書頁共用。--q 是版面單位，由程式依頁面大小算 */
 .pg{position:absolute;top:0;overflow:hidden;background-color:var(--paper);background-size:560px}
 .pg::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 calc(16*var(--q)) #7a531c38}
@@ -73,15 +74,15 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 /* 封面 */
 .cover .in{display:block;padding:0}
 .cover .in>*{position:absolute}
-.mast{font-family:var(--sign);font-weight:400;line-height:.92;letter-spacing:-.01em;font-size:calc(47*var(--q));left:calc(4.4*var(--q));top:calc(9.4*var(--q));-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
+.mast{font-family:var(--sign);font-weight:400;line-height:.92;letter-spacing:-.01em;font-size:calc(var(--m)*var(--q));left:calc(4.4*var(--q));top:calc(9.4*var(--q));-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
 .mast b{display:block;font-weight:400;color:var(--red)}
 .top{left:calc(6*var(--q));top:calc(3*var(--q));font:800 max(14px,2.9*var(--q))/1.5 var(--hei);color:var(--blue);letter-spacing:.06em}
 .date{right:calc(-3*var(--q));top:calc(-3*var(--q));width:calc(33*var(--q));height:calc(47*var(--q));transform:rotate(2deg)}
 .date>div{padding:calc(8*var(--q)) calc(5*var(--q)) 0 calc(5.4*var(--q));font-family:var(--sign);line-height:1}
 .date em{font-style:normal;display:block;font-size:calc(6.4*var(--q))}.date strong{display:block;font-weight:400;font-size:calc(21*var(--q));line-height:.98}
 .date span{display:block;border-top:3px solid var(--ink);color:var(--ink);margin-top:calc(1*var(--q));padding-top:calc(1.4*var(--q));font-size:calc(5*var(--q))}
-.back{left:calc(20*var(--q));right:calc(-4*var(--q));top:46%;bottom:20%;transform:rotate(-3deg)}
-.hero{left:calc(15*var(--q));right:calc(1*var(--q));top:41%;bottom:22%}
+.back{left:calc(20*var(--q));right:calc(-4*var(--q));top:calc((var(--m)*1.84 + 5)*var(--q));bottom:20%;transform:rotate(-3deg)}
+.hero{left:calc(15*var(--q));right:calc(1*var(--q));top:calc((var(--m)*1.84 - 3)*var(--q));bottom:22%}
 .say{left:calc(-3*var(--q));bottom:calc(5*var(--q));transform:rotate(-2.5deg)}
 .say>div{padding:calc(5*var(--q)) calc(6*var(--q)) calc(5*var(--q)) calc(9*var(--q))}
 .say .h,.say .h.m{mask:none;-webkit-mask:none}
@@ -127,7 +128,23 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .v5 .hd{display:flex;align-items:center;gap:.8em;margin:calc(2*var(--q)) 0 calc(2.4*var(--q))}.v5 .hd::after{content:"";flex:1;border-top:2px solid var(--ink)}.v5 .tag{color:var(--red)}
 /* 封底 */
 .end .in{display:block;padding:0}.end .in>*{position:absolute}.end .sun{inset:0;--a:4deg}
-.end .cut{inset:22% 18% 14%}.end .tag{background:none!important;color:inherit!important;left:0;right:0;top:calc(9*var(--q));text-align:center;font-size:calc(17*var(--q))}
+.end .cut{inset:20% 18% 24%}
+.save{left:50%;translate:-50% 0;bottom:calc(9*var(--q));background:var(--ink);color:var(--paper);font:400 max(22px,5*var(--q))/1.2 var(--sign);letter-spacing:.06em;padding:.55em 1.1em .6em;white-space:nowrap;text-decoration:none}
+.save:hover{background:var(--blue)}.wide .save{left:75%}.end .tag{background:none!important;color:inherit!important;left:0;right:0;top:calc(9*var(--q));text-align:center;font-size:calc(17*var(--q))}
+/* PDF 與列印 */
+#sheet{position:absolute;left:-9999px;top:0;width:794px}
+#sheet .pg{position:relative;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+#sheet .pg::after{background:none!important}
+#sheet .foot{left:calc(7*var(--q))!important;right:calc(7*var(--q))!important;justify-content:flex-end;flex-direction:row!important}
+#sheet .save{display:none}#sheet .cut,#sheet .scrap{filter:none}#sheet .h,#sheet .mast{-webkit-mask:none;mask:none}
+@page{size:A4 portrait;margin:0}
+@media print{
+html,.live,.live body{height:auto;overflow:visible;background:none}
+#desk,#src{display:none!important}
+#sheet{position:static;width:auto}
+#sheet .pg{break-after:page;break-inside:avoid}#sheet .pg:last-child{break-after:auto}
+#sheet *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
 </style>
 </head>
 <body>
@@ -328,7 +345,7 @@ const make = (one, W, H, q) => {
     if (v === 'v5') add('v5', `<div class="art">${scrap(c)}${cuts(a, id, m)}<div class="h" role="heading" aria-level="2" style="--f:${Math.min(13, (H / q - 62) / most(h)).toFixed(2)}">${h.innerHTML}</div></div><div class="hd">${tag}</div>${bd}`, name);
   }));
   P[at] = { cls: 'toc', k: '', html: `<div class="hd"><div class="h" style="--f:19">目錄</div><div class="art">${cuts({ dataset: { art: secs.length ? ($('article', secs[0])?.dataset.art || '').split(' ')[0] : '' }, querySelector: () => null }, 'lead', 1)}</div></div><ol>${toc.map(([a, b, c]) => `<li${a ? ' class="n"' : ''}><button data-to="${c}"><b>${a}</b><span>${b}</span><span>${c}</span></button></li>`).join('')}</ol>` };
-  const bye = `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>`;
+  const bye = `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>${self !== top ? '<a class="save" href="https://rtim0105.github.io/Morning/" target="_blank" rel="noopener">到網站存成 PDF</a>' : '<button class="save" data-pdf>存成 PDF</button>'}`;
   one || P.length % 2 ? add('end v4 ' + tint(m), bye) : both('end v4 ' + tint(m), bye);
   return P;
 };
@@ -339,7 +356,7 @@ const arrow = d => `<svg viewBox="0 0 56 56" fill="none" stroke="currentColor" s
 desk.innerHTML = `<div id="stage"></div><button class="turn" id="prev" aria-label="上一頁">${arrow('M33 16L21 28 33 40')}</button><button class="turn" id="next" aria-label="下一頁">${arrow('M23 16L35 28 23 40')}</button><p id="turnup">請把手機轉成直向閱讀</p>`;
 root.classList.add('live'); document.body.append(desk);
 const stage = $('#stage');
-let W, H, N, one, els = [], at = 0;          // at：手機是第幾頁，電腦是第幾個跨頁
+let W, H, N, one, els = [], box = [], blank, shade = [], at = 0;          // at：手機是第幾頁，電腦是第幾個跨頁
 const last = () => one ? N - 1 : N / 2 - 1;
 const spreadOf = i => one ? i : i >> 1;
 
@@ -347,17 +364,25 @@ const build = page => {
   const vw = innerWidth, vh = innerHeight;
   one = vw < 900 || vw < vh; root.classList.toggle('one', one);
   W = one ? vw : vw / 2; H = vh; const q = Math.min(W / 100, H / (one ? 165 : 138));
-  stage.style.setProperty('--q', q.toFixed(3) + 'px');
-  stage.style.perspective = Math.round(W * (one ? 4.6 : 4.4)) + 'px';
+  stage.style.setProperty('--q', q.toFixed(3) + 'px'); stage.style.setProperty('--m', Math.min(47, H / q * .245).toFixed(1));
   const pages = make(one, W, H, q); N = pages.length;
-  stage.replaceChildren();
+  stage.replaceChildren(); box = [];
   els = pages.map((p, i) => {
     const d = document.createElement('div'), foot = !/cover|end/.test(p.cls);
-    d.className = `pg paper ${p.cls} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:${one || !(i % 2) ? 0 : W}px`;
+    d.className = `pg paper ${p.cls} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:0`;
+    const bx = document.createElement('div'); bx.className = 'bx'; bx.style.cssText = `width:${W}px;height:${H}px;left:${one || !(i % 2) ? 0 : W}px`; box.push(bx);
     d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><button data-to="${one ? 2 : 3}">目錄</button><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
-    stage.append(d); return d;
+    bx.append(d); stage.append(bx); return d;
   });
-  // 內容太長就縮小到剛好放得下
+  // 手機翻頁時看到的紙背，以及三道影子：摺線的弧面、底下那頁的陰影、紙邊前緣的陰影
+  blank = document.createElement('div'); blank.className = 'bx'; blank.style.cssText = `width:${W}px;height:${H}px;left:0;z-index:4;visibility:hidden`; blank.innerHTML = `<div class="pg paper verso" style="width:${W}px;height:${H}px;left:0"></div>`;
+  shade = ['roll', 'under', 'ahead'].map((n, k) => { const e = document.createElement('div'); e.className = 'sh ' + n; e.style.cssText = `width:${W * [.34, .2, .17][k]}px;visibility:hidden`; return e });
+  stage.append(blank, ...shade);
+  fitAll(stage, q);
+  at = Math.min(last(), spreadOf(page)); rest();
+};
+// 內容太長就縮小到剛好放得下
+const fitAll = (stage, q) => {
   $$('.pg:not(.cover):not(.end) .in', stage).forEach(e => {
     const r = e.getBoundingClientRect(), end = r.bottom - parseFloat(getComputedStyle(e).paddingBottom) + 6 + q * 1.3; let z = 1;
     const over = () => [...e.children].some(c => c.getBoundingClientRect().bottom > end) || $$('.h,p,ol', e).some(c => c.getBoundingClientRect().right > r.right + 1);
@@ -365,71 +390,93 @@ const build = page => {
   });
   // 直排標題：高度不夠就縮小，不讓字被切掉
   $$('.v5 .h', stage).forEach(h => { let f = parseFloat(h.style.getPropertyValue('--f')); while (f > 5 && h.offsetHeight > h.parentNode.clientHeight - 2) h.style.setProperty('--f', (f -= .3).toFixed(2)) });
-  at = Math.min(last(), spreadOf(page)); rest();
 };
 // 靜止時前後頁先畫好放在底下，翻的時候不會閃
 const rest = () => {
-  els.forEach((d, i) => { const s = spreadOf(i); d.style.visibility = Math.abs(s - at) <= 1 ? 'visible' : 'hidden'; d.style.zIndex = s === at ? 2 : 1; d.inert = s !== at });
+  box.forEach((d, i) => { const s = spreadOf(i), n = Math.abs(s - at); d.style.visibility = n <= 1 ? 'visible' : 'hidden'; d.style.zIndex = s === at ? 3 : 1; d.inert = s !== at });
   $('#prev').disabled = at === 0; $('#next').disabled = at === last();
 };
 
-/* ---------- 翻頁：硬挺的紙，繞著書脊轉，只有一點點弧度 ---------- */
-const K = 6, BEND = 20; let leaf = null, raf = 0;
-const OV = 2, face = (i, k, back) => { const f = document.createElement('div'), sw = W / K, o = k < K - 1 ? OV : 0, off = back ? W - (k + 1) * sw - o : k * sw; f.style.setProperty('--o', o); f.className = 'fc' + (back ? ' bk' : ''); if (els[i]) { const c = els[i].cloneNode(true); c.style.cssText = `width:${W}px;height:${H}px;left:${-off}px;visibility:visible`; f.append(c) } f.append(document.createElement('u'), document.createElement('u')); return f };
+/* ---------- 翻頁：紙從邊緣捲過去。頁面不複製、不重畫，只移動位置，所以不會閃 ---------- */
+// 摺線在 f（從書脊量起）。每一頁都住在一個會裁切的框裡：框移到摺線，裡面的頁反向移動
+let mv = null, raf = 0, wait = 0;
+const X = (e, x) => e.style.transform = `translate3d(${x.toFixed(2)}px,0,0)`;
+const still = i => { X(box[i], 0); X(els[i], 0) };
 const begin = to => {
-  settle(); if (to < 0 || to > last() || to === at) return false;
+  if (to < 0 || to > last() || to === at) return false;
   const dir = to > at ? 1 : -1, a = Math.min(at, to), b = Math.max(at, to);
-  const front = one ? a : 2 * a + 1, back = one ? -1 : 2 * b, sw = W / K, el = document.createElement('div');
-  el.className = 'leaf'; el.style.cssText = `left:${one ? 0 : W}px;width:${W}px;height:${H}px`;
-  let host = el; const st = [];
-  for (let k = 0; k < K; k++) { const d = document.createElement('div'); d.className = 'st'; d.style.cssText = `left:${k ? sw : 0}px;width:${sw}px`; d.append(face(front, k, false), face(back, k, true)); host.append(d); host = d; st.push(d) }
-  const cast = [0, 1].map(q => { const c = document.createElement('div'); c.className = 'cast'; c.style.cssText = `left:${one ? 0 : q ? W : 0}px;width:${W}px;background:linear-gradient(${q ? 90 : 270}deg,#1a0f08,#1a0f0866 45%,transparent)`; return c });
-  els.forEach((d, i) => { const s = one ? i === b : i === 2 * a || i === 2 * b + 1; d.style.visibility = s ? 'visible' : 'hidden'; d.style.zIndex = 1 });
-  stage.append(...(one ? [cast[1]] : cast), el);
-  leaf = { to, dir, a, b, st, shade: st.map(d => [...d.querySelectorAll(':scope>.fc>u')]), el, cast, p: dir > 0 ? 0 : 1 };
-  turn(leaf.p); return true;
+  const base = one ? [b] : [2 * a, 2 * b + 1], front = one ? a : 2 * a + 1, back = one ? null : 2 * b;
+  box.forEach((d, i) => { const on = base.includes(i) || i === front || i === back; d.style.visibility = on ? 'visible' : 'hidden'; d.style.zIndex = i === back ? 4 : i === front ? 2 : on ? 1 : 0 });
+  mv = { to, dir, a, b, front, fb: one ? blank : box[back], fp: one ? blank.firstChild : els[back], p: dir > 0 ? 0 : 1, v: 0 };
+  if (one) blank.style.visibility = 'visible';
+  shade.forEach(s => s.style.visibility = 'visible');
+  turn(mv.p); return true;
 };
 const turn = p => {
-  const L = leaf; L.p = p; const A = p * (one ? 104 : 180), arc = Math.sin(Math.PI * cap(p)) * BEND * L.dir * (one ? .8 : 1);
-  let sum = A - arc / 2;
-  L.st.forEach((d, k) => { const r = k ? arc / (K - 1) : A - arc / 2; if (k) sum += r; d.style.transform = `rotateY(${-r}deg)`; const h = arc / (K - 1) / 2, lit = a => Math.sin(a * Math.PI / 180) ** 2, x = lit(sum - (k ? h : 0)), y = lit(sum + (k < K - 1 ? h : 0)), [fa, fb, ba, bb] = L.shade[k]; fa.style.opacity = .34 * x; fb.style.opacity = .34 * y; ba.style.opacity = .26 * y; bb.style.opacity = .26 * x });
-  const c = Math.cos(A * Math.PI / 180); L.cast[1].style.opacity = c > 0 ? .5 * c * cap(p * 9) + .06 : .10 * (1 - p); L.cast[0].style.opacity = c < 0 ? .42 * -c * cap((1 - p) * 9) : 0;
+  const m = mv; m.p = p; const f = W * (1 - p), o = one ? 0 : W, up = Math.sin(Math.PI * cap(p));
+  X(box[m.front], f - W); X(els[m.front], W - f);                       // 還沒翻過去的部分
+  X(m.fb, one ? f - W : f); X(m.fp, f);                                 // 翻起來的背面
+  const [roll, under, ahead] = shade, w = W * .34;
+  X(roll, o + f - w); X(under, o + f); X(ahead, o + 2 * f - W - w * .5);
+  roll.style.opacity = cap(up * 2.2); under.style.opacity = cap(up * 1.6); ahead.style.opacity = up * .9;
 };
-const settle = () => { if (!leaf) return; cancelAnimationFrame(raf); const L = leaf; leaf = null; if (L.go !== false) at = L.to; L.el.remove(); L.cast.forEach(c => c.remove()); rest() };
-const glide = (ok, ms, ease) => {
-  const L = leaf, s = L.p, e = (L.dir > 0) === ok ? 1 : 0; L.go = ok; let t0;
-  const step = t => { if (leaf !== L) return; t0 ??= t; const q = cap((t - t0) / ms); turn(s + (e - s) * ease(q)); q < 1 ? raf = requestAnimationFrame(step) : settle() };
+const settle = () => {
+  if (!mv) return; cancelAnimationFrame(raf); const m = mv; mv = null; if (m.go !== false) at = m.to;
+  still(m.front); if (one) blank.style.visibility = 'hidden'; else still(2 * m.b);
+  shade.forEach(s => s.style.visibility = 'hidden'); rest();
+};
+// 彈簧收尾：接續手指放開時的速度，不會頓一下
+const glide = (ok, v = 0, k = 95) => {
+  const m = mv, goal = (m.dir > 0) === ok ? 1 : 0, c = 2 * Math.sqrt(k); m.go = ok; m.v = v; m.k = k; let t0;
+  const step = t => {
+    if (mv !== m) return; let dt = Math.min(.034, t0 ? (t - t0) / 1000 : .016), p = m.p; t0 = t;
+    for (let n = 0; n < 4; n++) { const h = dt / 4; m.v += (-(m.k) * (p - goal) - 2 * Math.sqrt(m.k) * m.v) * h; p += m.v * h }
+    if (Math.abs(p - goal) < .003 || (goal ? p >= 1 : p <= 0)) { turn(goal); raf = requestAnimationFrame(() => { if (mv !== m) return; settle(); if (wait) { const d = wait; wait = 0; flip(at + d) } }); return }
+    turn(p); raf = requestAnimationFrame(step);
+  };
   raf = requestAnimationFrame(step);
 };
-const soft = x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2, out = x => 1 - (1 - x) ** 3;
-const flip = to => { if (calm) { settle(); if (to >= 0 && to <= last()) { at = to; rest() } return } if (begin(to)) glide(true, one ? 620 : 860, one ? out : soft) };
-const next = () => { settle(); flip(at + 1) }, prev = () => { settle(); flip(at - 1) };
+const flip = to => { if (to < 0 || to > last() || to === at) return; if (calm) { at = to; rest(); return } if (begin(to)) glide(true, 0, one ? 120 : 88) };
+const go = d => { if (mv) { wait = d; mv.k = 260; return } flip(at + d) };   // 翻到一半又按：先加速翻完，再接下一頁
+const next = () => go(1), prev = () => go(-1);
 
 /* ---------- 手勢：畫面任何地方都能滑 ---------- */
 let g = null, hush = false;
 desk.addEventListener('pointerdown', e => { if (!e.isPrimary || e.button > 0) return; hush = false; g = { id: e.pointerId, x: e.clientX, y: e.clientY, lx: e.clientX, lt: e.timeStamp, v: 0, d: 0 } });
 addEventListener('pointermove', e => {
   if (!g || e.pointerId !== g.id) return; const dx = e.clientX - g.x;
-  if (!g.d) { if (Math.abs(dx) < 8 || Math.abs(dx) < Math.abs(e.clientY - g.y)) return; hush = true; g.d = dx < 0 ? 1 : -1; if (calm) return; settle(); g.on = begin(at + g.d); g.x = e.clientX }
-  const dt = Math.max(1, e.timeStamp - g.lt); g.v = g.v * .5 + (e.clientX - g.lx) / dt * .5; g.lx = e.clientX; g.lt = e.timeStamp;
-  if (g.on && leaf) { const q = cap((g.x - e.clientX) * g.d / (W * (one ? .92 : 1.7))); turn(g.d > 0 ? q : 1 - q) }
+  if (!g.d) { if (Math.abs(dx) < 7 || Math.abs(dx) < Math.abs(e.clientY - g.y)) return; hush = true; g.d = dx < 0 ? 1 : -1; if (calm) return; wait = 0; settle(); g.on = begin(at + g.d); g.x = e.clientX }
+  const dt = Math.max(1, e.timeStamp - g.lt); g.v = g.v * .6 + (e.clientX - g.lx) / dt * .4; g.lx = e.clientX; g.lt = e.timeStamp; g.span = W * (one ? 1.25 : 2);
+  if (g.on && mv && !g.q) g.q = requestAnimationFrame(() => { if (!g) return; g.q = 0; if (!mv) return; const q = cap((g.x - g.lx) * g.d / g.span); turn(g.d > 0 ? q : 1 - q) });
 });
 const drop = e => {
-  if (!g || e.pointerId !== g.id) return; const q = g; g = null;
+  if (!g || e.pointerId !== g.id) return; const q = g; g = null; cancelAnimationFrame(q.q);
   if (!q.d) { if (e.type === 'pointerup' && !e.target.closest?.('a,button')) { const f = e.clientX / innerWidth; if (f > .7) next(); else if (f < .3) prev() } return }
   if (calm) return q.d > 0 ? next() : prev();
-  if (!q.on || !leaf) return; const done = q.d > 0 ? leaf.p : 1 - leaf.p, push = -q.v * q.d, ok = e.type === 'pointerup' && (push > .25 || (done > .22 && push > -.25));
-  const rest = ok ? 1 - done : done; glide(ok, Math.max(200, Math.min(one ? 460 : 640, 720 * rest / (1 + Math.max(0, Math.abs(q.v) - .5) * .5))), out);
+  if (!q.on || !mv) return; if (e.timeStamp - q.lt > 90) q.v = 0;
+  const done = cap((q.x - q.lx) * q.d / q.span), push = -q.v * q.d, ok = e.type === 'pointerup' && (push > .25 || (done > .2 && push > -.25));
+  glide(ok, Math.max(-6, Math.min(6, -q.v * 1000 / q.span)), one ? 210 : 150);
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
-desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const b = e.target.closest('[data-to]'); if (b) flip(spreadOf(+b.dataset.to - 1)) }, true);
+desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } if (e.target.closest('[data-pdf]')) { settle(); prep(); print(); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
 desk.addEventListener('dragstart', e => e.preventDefault());
 $('#prev').onclick = prev; $('#next').onclick = next;
 addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'PageDown') next(); if (e.key === 'ArrowLeft' || e.key === 'PageUp') prev() });
+/* ---------- 存成 PDF：另外排一份 A4 直式的手冊，只在列印時出現 ---------- */
+const title = document.title; let sheet = null;
+const prep = () => {
+  sheet?.remove(); sheet = document.createElement('div'); sheet.id = 'sheet';
+  const w = 794, h = 1120, q = Math.min(w / 100, h / 158); sheet.style.setProperty('--q', q.toFixed(3) + 'px'); sheet.style.setProperty('--m', (h / q * .245).toFixed(1));
+  sheet.innerHTML = make(true, w, h, q).map((p, i) => `<div class="pg paper ${p.cls}" style="width:${w}px;height:${h}px"><div class="in">${p.html}</div>${/cover|end/.test(p.cls) ? '' : `<div class="foot"><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>`}</div>`).join('');
+  document.body.append(sheet); fitAll(sheet, q);
+  document.title = `今日早場 ${day.split(' ')[0]}`;
+};
+addEventListener('beforeprint', () => { if (!sheet) prep() });
+addEventListener('afterprint', () => { document.title = title; sheet?.remove(); sheet = null });
 const pageNow = () => one ? at : at * 2;
 let rt, lw = innerWidth, lh = innerHeight; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (innerWidth === lw && Math.abs(innerHeight - lh) < (lw < 900 ? 120 : 20)) return; settle(); lw = innerWidth; lh = innerHeight; build(pageNow()) }, 220) });
 build(0); document.fonts?.ready.then(() => { settle(); build(pageNow()) });
-window.mag = { flip, begin, turn, settle, jump: i => { settle(); at = spreadOf(i); rest() }, get at() { return at }, get n() { return N }, last };
+window.mag = { prep, flip, begin, turn, settle, glide, jump: i => { settle(); at = spreadOf(i); rest() }, get at() { return at }, get busy() { return !!mv }, get n() { return N }, last };
 }
 </script>
 </body>
