@@ -4,86 +4,80 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>今日早場</title>
-<meta name="claude:search" content="每天早上更新的繁體中文新聞早報，用夜空裡的漂浮島地圖呈現 AI、電影、動漫、電玩與失智症新聞。點上方地圖可以飛到想看的主題，每則附原文連結。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;700&display=swap">
+<meta name="claude:search" content="每天早上更新的繁體中文新聞早報，用晨光裡的漂浮島繪本呈現 AI、電影、動漫、電玩與失智症新聞。點上方選單可以飛到想看的主題，每則附原文連結。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap">
+<!-- 只借 Klee One 的「為」字，補正台灣字形 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&text=%E7%82%BA&display=swap">
 <style>
-:root{color-scheme:dark;--g:20px;--nav:62px;--gold:#dcc684;--ink:#0c2226;--text:#eef2de;--leaf:#d5ebb0}
+:root{color-scheme:light;--g:24px;--nav:52px;--ink:#173a52;--soft:#34566b}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:#10292e;color:var(--text);font:17px/1.85 "Noto Sans TC","Microsoft JhengHei",sans-serif;line-break:strict;overflow-x:clip}
+body{margin:0;background:#cdeaf3;color:var(--ink);font:19px/1.85 "Klee One","LXGW WenKai TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-break:strict;overflow-x:clip}
 h1,h2,h3,p{margin:0}
-h1,h2,h3{font-family:"Huninn","Noto Sans TC","Microsoft JhengHei",sans-serif;font-weight:400;text-wrap:balance}
+h1,h2,h3{font-weight:700;text-wrap:balance}
 p{text-wrap:pretty}
 svg{display:block}
 a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .defs{position:absolute;width:0;height:0;overflow:hidden}
-/* 夜空：往下捲會慢慢接近天亮 */
-#sky{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(#0d2530,#17403f 70%,#1f4d45)}
-#sky::after{content:"";position:absolute;inset:0;background:linear-gradient(#1d3b52,#4f6a62 55%,#d9a765);opacity:var(--dawn,0)}
-#sky i{position:absolute;inset:0 0 -600px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='600'%3E%3Cg fill='%23f4f6d8'%3E%3Cpath d='M60 80l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM340 210l4 12 12 4-12 4-4 12-4-12-12-4 12-4zM150 430l3 8 8 3-8 3-3 8-3-8-8-3 8-3z'/%3E%3Cg opacity='.6'%3E%3Ccircle cx='210' cy='50' r='1.4'/%3E%3Ccircle cx='390' cy='90' r='1.2'/%3E%3Ccircle cx='110' cy='190' r='1.6'/%3E%3Ccircle cx='250' cy='290' r='1.2'/%3E%3Ccircle cx='30' cy='330' r='1.4'/%3E%3Ccircle cx='380' cy='400' r='1.7'/%3E%3Ccircle cx='280' cy='500' r='1.3'/%3E%3Ccircle cx='70' cy='550' r='1.3'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
-/* 地圖選單 */
-#nav{position:sticky;top:0;z-index:5;width:100%;display:flex;height:var(--nav);padding:0 max(6px,calc(50vw - 380px));background:linear-gradient(#0b1f24f7,#0f2a2ef2);border-bottom:1px solid #dcc68488;box-shadow:0 4px 0 #0b1f24,0 5px 0 #dcc68455}
-#nav::before{content:"";position:absolute;left:0;right:0;top:19px;border-top:2px dashed #dcc68466}
-#nav a{position:relative;flex:1;padding-top:31px;text-align:center;text-decoration:none;font-size:14px;line-height:24px;white-space:nowrap;color:#eef2decc}
-#nav a::before{content:"";position:absolute;left:50%;top:12px;width:15px;height:15px;margin-left:-7.5px;transform:rotate(45deg);background:#12323a;border:2px solid var(--gold);transition:background .5s,transform .5s}
-#nav a[aria-current]{color:#fff;font-weight:700}
-#nav a[aria-current]::before{background:var(--c,var(--gold));transform:rotate(45deg) scale(1.35)}
-a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* 主題選單 */
+#nav{position:sticky;top:0;z-index:5;display:flex;height:var(--nav);padding:0 max(6px,calc(50vw - 380px));background:#cdeaf3}
+#nav a{flex:1;text-align:center;text-decoration:none;font-size:16px;line-height:var(--nav);white-space:nowrap}
+#nav a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:4px;text-underline-offset:8px}
 /* 頭條大場景 */
 section{position:relative;scroll-margin-top:var(--nav)}
-#lead{--c:#dcc684;padding-bottom:50px}
-#lead .art{position:relative;height:min(118vw,64svh);overflow:hidden}
+#lead{--c:#f2795b;padding-bottom:52px}
+#lead .art{position:relative;height:min(116vw,56svh);overflow:hidden}
 #lead .art>svg{width:100%;height:100%}
-#lead .art{-webkit-mask-image:linear-gradient(#000 66%,transparent);mask-image:linear-gradient(#000 66%,transparent)}
-#lead .art .leaves{position:absolute;inset:auto auto 0 0;width:100%;height:100%}
-.bar{position:absolute;z-index:2;top:14px;left:var(--g);right:var(--g);display:flex;justify-content:space-between;align-items:center;gap:10px}
-.bar b,.bar span{border:9px solid transparent;border-image:var(--f2) 12 fill/9px;padding:0 8px;line-height:24px}
-.bar b{font:400 20px/24px "Huninn","Noto Sans TC",sans-serif;color:var(--leaf)}
-.bar span{font-size:14px}
-h1,h2{color:#f6f6dc;paint-order:stroke fill;-webkit-text-stroke:10px #0c2226;text-shadow:0 5px 0 #0c2226;font-weight:700}
-h1{position:relative;z-index:1;margin:-74px var(--g) 26px;text-align:center;font-size:clamp(46px,13.2vw,92px);line-height:1.2}
-h2{font-size:clamp(38px,10.6vw,62px);line-height:1.24}
-h3{font-size:25px;line-height:1.4;color:var(--c);margin-bottom:10px}
-/* 金邊面板 */
-:root{--f1:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M26 5H94L115 26V94L94 115H26L5 94V26Z' fill='%230c2428' fill-opacity='.97' stroke='%23dcc684' stroke-width='2'/%3E%3Cpath d='M29 12H91L108 29V91L91 108H29L12 91V29Z' fill='none' stroke='%23dcc684' stroke-opacity='.4'/%3E%3Cg fill='%2312323a' stroke='%23dcc684' stroke-width='2'%3E%3Cpath d='M15 6l9 9-9 9-9-9zM105 6l9 9-9 9-9-9zM15 96l9 9-9 9-9-9zM105 96l9 9-9 9-9-9z'/%3E%3C/g%3E%3C/svg%3E");--f2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath d='M12 2H36L46 12V36L36 46H12L2 36V12Z' fill='%23123238' stroke='%23dcc684' stroke-width='2.4'/%3E%3C/svg%3E")}
-.panel{position:relative;border:34px solid transparent;border-image:var(--f1) 40 fill/40px;margin:0 6px;padding:8px 0 4px}
-.topic{position:absolute;z-index:1;left:50%;top:-52px;transform:translateX(-50%);border:12px solid transparent;border-image:var(--f2) 12 fill/12px;padding:0 16px;font:400 19px/22px "Huninn","Noto Sans TC",sans-serif;color:var(--c);white-space:nowrap}
-.note{margin-top:14px;padding-left:15px;border-left:3px solid var(--c);color:#dfe8cf;font-size:16px;line-height:1.75}
-.src{margin-top:16px;font-size:14px;line-height:1.7;color:#cddac4}
-.src a{display:inline-block;margin:6px 6px 0 0;border:12px solid transparent;border-image:var(--f2) 12 fill/12px;padding:0 10px;line-height:22px;font-size:15px;font-weight:700;color:var(--gold);text-decoration:none;transition:filter .3s,transform .3s}
-.src a:hover{filter:brightness(1.35)}
-.src a:active{transform:translateY(2px)}
-article+article{margin-top:32px;padding-top:36px;background:linear-gradient(90deg,transparent,#dcc68499 20% 80%,transparent) 0 0/100% 1px no-repeat;position:relative}
-article+article::before{content:"";position:absolute;left:50%;top:-6px;width:11px;height:11px;margin-left:-5.5px;transform:rotate(45deg);background:var(--c);box-shadow:0 0 0 4px #0c2428}
-/* 漂浮島：--grass 草地、--rock 岩石、--c 標題與點綴 */
-.isle{padding:46px 0 34px;overflow-x:clip}
-.isle .art{position:relative;width:min(112vw,620px);margin:0 0 0 50%;translate:-50%;cursor:pointer;touch-action:pan-y}
+#lead .art .leaves{position:absolute;inset:0}
+.bar{position:absolute;z-index:2;top:12px;left:var(--g);right:var(--g);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bar b{font-size:25px;line-height:1.4}
+.bar span{font-size:16px}
+h1{margin:24px var(--g) 16px;font-size:clamp(46px,13vw,76px);line-height:1.22}
+h2{font-size:clamp(40px,11.2vw,60px);line-height:1.24}
+h3{font-size:27px;line-height:1.4;margin-bottom:10px}
+.panel{margin:0 var(--g)}
+.note{margin-top:12px;color:var(--soft);font-size:17px;line-height:1.75}
+.src{margin-top:14px;font-size:16px;line-height:1.7;color:var(--soft)}
+.src a{display:inline-block;margin-right:20px;font-size:18px;line-height:44px;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:3px;text-underline-offset:7px}
+.src a:hover{text-decoration-thickness:6px}
+article+article{margin-top:30px;padding-top:34px;border-top:2px dashed color-mix(in srgb,var(--c) 60%,transparent)}
+/* 每座島一片晨間色：--sky 底色、--grass 草地、--rock 岩石、--c 點綴 */
+.isle{padding:52px 0 48px;overflow-x:clip;background:var(--sky)}
+.isle .art{position:relative;width:min(108vw,600px);margin:0 0 0 50%;translate:-50%;cursor:pointer;touch-action:pan-y}
 .isle .art svg{width:100%;height:auto;overflow:visible}
 .isle .art .fly{position:absolute;inset:0;pointer-events:none}
-.isle h2{position:relative;text-align:center;margin:-46px var(--g) 50px}
-#ai{--c:#93e6d6;--grass:#5fb9a6;--rock:#2c5560}
-#film{--c:#f3cd7e;--grass:#b9a14c;--rock:#5b4a36}
-#anime{--c:#ffb9cf;--grass:#c47f9f;--rock:#5a3a56}
-#game{--c:#bfe684;--grass:#7bb356;--rock:#3d5440}
-#care{--c:#ffc592;--grass:#d08f52;--rock:#6a4335}
+.isle h2{margin:10px var(--g) 18px}
+.topic{position:absolute;z-index:1;left:var(--g);top:28px;font-size:22px;line-height:1.5;font-weight:700}
+#ai{--sky:#fff3c4;--c:#2fa58c;--grass:#6cc3a8;--rock:#7d9a9b}
+#film{--sky:#ffdcc2;--c:#e0702f;--grass:#d8bf62;--rock:#a98465}
+#anime{--sky:#ffe1ea;--c:#e0608a;--grass:#e59ab6;--rock:#a5809f}
+#game{--sky:#dff0c4;--c:#5a9f3c;--grass:#8cc665;--rock:#7f9a7c}
+#care{--sky:#ffe6a8;--c:#d9742c;--grass:#e8ad66;--rock:#b08262}
+.fly path[stroke-dasharray]{stroke:var(--c)}
 .bob{animation:bob 7s ease-in-out infinite alternate}
 .drift{animation:drift 16s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(10px)}}
 @keyframes drift{from{transform:translateX(-14px)}to{transform:translateX(18px)}}
 .spark{position:absolute;width:12px;height:12px;margin:-6px;background:var(--c);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);pointer-events:none}
-.wait{opacity:0;translate:0 44px}
-.panel,.isle h2{transition:opacity .9s,translate 1.1s cubic-bezier(.16,1,.3,1)}
-/* 頁尾：天亮 */
-footer{position:relative;margin-top:30px}
+.wait{opacity:0}
+.panel,.isle h2{transition:opacity .9s}
+/* 頁尾：日出 */
+footer{background:#cdeaf3}
 footer svg{width:100%;height:auto;min-height:240px}
-footer p{background:#0c2226;padding:6px var(--g) 40px;text-align:center;font-size:14px}
+footer p{background:#6cb88a;padding:6px var(--g) 40px;text-align:center;font-size:16px}
 @media(min-width:900px){
-#lead .art{height:max(84svh,54vw)}
-#lead h1{margin-top:-170px}
-#lead .panel{width:720px;margin:0 auto}
-.isle{overflow:visible;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:44px;width:min(1180px,94vw);margin:auto;padding:90px 0 50px}
+#lead{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr auto auto 1fr;column-gap:56px;padding:0 max(3vw,calc(50vw - 640px)) 0 0;min-height:calc(100svh - var(--nav))}
+#lead .bar{left:32px;right:max(3vw,calc(50vw - 640px))}
+#lead .art{grid-column:1;grid-row:1/5;height:auto;min-height:640px}
+#lead .art>svg{position:absolute;inset:0}
+#lead h1{grid-column:2;grid-row:2;margin:72px 0 20px;font-size:clamp(50px,5.4vw,76px)}
+#lead .panel{grid-column:2;grid-row:3;margin:0 0 40px}
+.isle{--m:max(3vw,calc(50vw - 590px));overflow:visible;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;column-gap:64px;padding:104px var(--m) 80px}
 .isle .art{grid-column:1;grid-row:1/3;align-self:start;position:sticky;top:calc(var(--nav) + 6vh);width:100%;margin:0;translate:none}
-.isle h2{grid-column:2;margin:0 0 54px}
+.isle h2{grid-column:2;margin:0 0 24px}
 .isle .panel{grid-column:2;margin:0}
+.topic{top:56px;left:calc(50% + 32px)}
+.isle.flip .topic{left:var(--m)}
 .isle.flip .art{grid-column:2}
 .isle.flip h2,.isle.flip .panel{grid-column:1}
 }
@@ -91,8 +85,7 @@ footer p{background:#0c2226;padding:6px var(--g) 40px;text-align:center;font-siz
 </style>
 </head>
 <body>
-<div id="sky" aria-hidden="true"><i></i></div>
-<nav id="nav" aria-label="主題地圖"></nav>
+<nav id="nav" aria-label="主題選單"></nav>
 
 <!-- 固定零件：島、植物、送報小芽。每天原樣保留 -->
 <svg class="defs" aria-hidden="true">
@@ -104,7 +97,7 @@ footer p{background:#0c2226;padding:6px var(--g) 40px;text-align:center;font-siz
 <g id="cloud"><path d="M8 62Q-6 36 24 32 30 4 62 12 84-10 112 12 146 2 152 32 184 34 172 62Z"/></g>
 <!-- 島：地面中心約 (300,335)，地面範圍 x 80 至 520 -->
 <g id="isle">
-<g class="drift" fill="#a9d3c4" opacity=".2"><use href="#cloud" x="-20" y="392"/><use href="#cloud" x="428" y="436"/></g>
+<g class="drift" fill="#fff" opacity=".75"><use href="#cloud" x="-20" y="392"/><use href="#cloud" x="428" y="436"/></g>
 <g fill="var(--rock)"><path d="M62 470l22-14 20 18-12 28-22-6zM512 392l26-12 14 24-20 24-22-14zM444 540l16-10 12 16-12 18-16-8z"/></g>
 <path fill="var(--rock)" d="M66 336Q80 398 146 424L176 492 214 474 262 552 300 578 330 520 368 530 414 462 446 456Q520 400 534 336Z"/>
 <path fill="#fff" opacity=".1" d="M66 336Q80 398 146 424L176 492 196 420 160 352ZM214 474L262 552 268 440 240 392ZM330 520L368 530 372 440 346 400Z"/>
@@ -136,12 +129,12 @@ footer p{background:#0c2226;padding:6px var(--g) 40px;text-align:center;font-siz
 <!-- 頭條大場景：插畫與文字每天重做 -->
 <section id="lead">
 <div class="bar"><b>今日早場</b><span>12月23日 星期三</span></div>
-<div class="art"><svg viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="月光下的森林婚禮，兩個圓滾滾的小機器人站在花拱門前，旁邊擱著沒做完的晶片和工具">
-<defs><linearGradient id="d-sky" x2="0" y2="1"><stop stop-color="#12344a"/><stop offset=".5" stop-color="#2f7a78"/><stop offset=".72" stop-color="#a8cf94"/></linearGradient><linearGradient id="d-hill" x2="0" y2="1"><stop stop-color="#5fa577"/><stop offset="1" stop-color="#17434a"/></linearGradient></defs>
+<div class="art"><svg viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="晨光下的草地婚禮，兩個圓滾滾的小機器人站在花拱門前，旁邊擱著沒做完的晶片和工具">
+<defs><linearGradient id="d-sky" x2="0" y2="1"><stop stop-color="#8fd0e8"/><stop offset=".5" stop-color="#cdeaf3"/><stop offset=".72" stop-color="#ffe3a8"/></linearGradient><linearGradient id="d-hill" x2="0" y2="1"><stop stop-color="#7cc08a"/><stop offset="1" stop-color="#5aa87c"/></linearGradient></defs>
 <rect width="1000" height="1000" fill="url(#d-sky)"/>
-<circle cx="500" cy="380" r="330" fill="url(#glow)"/><circle cx="500" cy="370" r="196" fill="#fbf3cd"/><g fill="#e9dfae"><circle cx="420" cy="300" r="26"/><circle cx="590" cy="270" r="18"/><circle cx="566" cy="330" r="12"/></g>
-<g fill="#7fc0a8" opacity=".75"><use href="#cloud" transform="translate(20 380) scale(2)"/><use href="#cloud" transform="translate(690 340) scale(2.1)"/></g>
-<path fill="#3f8a80" d="M0 560Q130 430 290 540 420 470 560 540 760 420 1000 550V1000H0Z"/>
+<circle cx="500" cy="380" r="330" fill="url(#glow)"/><circle cx="500" cy="370" r="196" fill="#ffd96b"/>
+<g fill="#fff"><use href="#cloud" transform="translate(20 380) scale(2)"/><use href="#cloud" transform="translate(690 340) scale(2.1)"/></g>
+<path fill="#8fcfae" d="M0 560Q130 430 290 540 420 470 560 540 760 420 1000 550V1000H0Z"/>
 <path fill="url(#d-hill)" d="M0 660Q240 560 500 610T1000 640V1000H0Z"/>
 <path fill="#efe6c0" d="M440 640H560L690 1000H310Z"/><path fill="#c9b98a" opacity=".6" d="M526 640H560L690 1000H610Z"/>
 <path fill="none" stroke="#fff8e4" stroke-width="30" d="M340 690V460Q340 296 500 296T660 460V690"/><path fill="none" stroke="#c9cfae" stroke-width="9" d="M352 690V462Q352 308 500 308"/>
@@ -299,7 +292,7 @@ footer p{background:#0c2226;padding:6px var(--g) 40px;text-align:center;font-siz
 </section>
 
 <footer>
-<svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="400" cy="250" r="230" fill="url(#glow)"/><circle cx="400" cy="250" r="92" fill="#ffe6a3"/><path fill="#2f625a" d="M0 236Q120 170 240 226T480 214 800 220V300H0Z"/><path fill="#0c2226" d="M0 270Q200 226 400 262T800 252V300H0Z"/><use href="#courier" transform="translate(400 150) scale(1.05)"/></svg>
+<svg viewBox="0 0 800 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="400" cy="250" r="230" fill="url(#glow)"/><circle cx="400" cy="250" r="92" fill="#ffd96b"/><path fill="#9fd6b0" d="M0 236Q120 170 240 226T480 214 800 220V300H0Z"/><path fill="#6cb88a" d="M0 270Q200 226 400 262T800 252V300H0Z"/><use href="#courier" transform="translate(400 150) scale(1.05)"/></svg>
 <p>內容由 Claude 摘要整理，插畫為原創，<br>不是電影或遊戲的官方圖片。<br>日期和數字以原文為準。</p>
 </footer>
 
@@ -308,7 +301,7 @@ footer p{background:#0c2226;padding:6px var(--g) 40px;text-align:center;font-siz
 {
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,NS='http://www.w3.org/2000/svg',$$=(s,e=document)=>[...e.querySelectorAll(s)];
 const cap=x=>x<0?0:x>1?1:x,ease=x=>1-(1-x)**3;
-const nav=document.getElementById('nav'),sky=document.getElementById('sky'),stars=sky.firstElementChild,secs=$$('section');
+const nav=document.getElementById('nav'),secs=$$('section');
 // 每座島配一條飛行路線，小芽沿著路線送報；左右輪流
 const scenes=secs.map((sec,i)=>{
 const art=sec.querySelector('.art'),flip=i%2===0;if(i)sec.classList.toggle('flip',flip);
@@ -324,8 +317,7 @@ let tilt=Math.atan2(q.y-r.y,(q.x-r.x)*o.dir)*57.3;tilt=Math.max(-24,Math.min(24,
 const hover=calm?0:Math.sin(t/900+o.i)*5;
 o.who.setAttribute('transform',`translate(${q.x} ${q.y+hover}) scale(${s*o.dir} ${s}) rotate(${tilt})`)};
 let now=-1;
-const mark=()=>{const vh=innerHeight,max=document.documentElement.scrollHeight-vh,y=max>0?cap(scrollY/max):0;
-sky.style.setProperty('--dawn',cap((y-.72)/.28)*.9);if(!calm)stars.style.transform=`translateY(${-y*560}px)`;
+const mark=()=>{const vh=innerHeight;
 let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<vh*.5)k=i});
 if(k!==now){now=k;scenes.forEach((o,i)=>i===k?o.a.setAttribute('aria-current','true'):o.a.removeAttribute('aria-current'))}};
 if(calm){scenes.forEach(o=>place(o,1,0));addEventListener('scroll',mark,{passive:true});mark()}
