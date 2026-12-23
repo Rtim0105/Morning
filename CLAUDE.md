@@ -40,7 +40,7 @@ d=$(TZ=Asia/Taipei date +%F); case $(( $(date -u -d "$d" +%s) / 86400 % 4 )) in 
 ## 只改原稿
 
 - 只能改 `index.html` 裡 `<main id="src">` 到 `</main>` 這一段。樣式、圖庫和程式全部原樣保留，包括 `<html>` 的 `data-look="isles"`（只是版型檢查用的標記）。
-- 不要讀整個 `index.html`，圖庫資料很長。用 `sed -n '/<main id="src">/,/<\/main>/p' index.html` 只讀原稿。
+- 不要讀整個 `index.html`，裡面有很長的紙張材質資料。用 `sed -n '/<main id="src">/,/<\/main>/p' index.html` 只讀原稿。
 - 分頁、目錄、頁碼、配色和版型順序都由程式依日期自動產生。
 
 結構：
@@ -50,9 +50,13 @@ d=$(TZ=Asia/Taipei date +%F); case $(( $(date -u -d "$d" +%s) / 86400 % 4 )) in 
 - 標題分兩行，用 `<br>` 斷行。`h1`、`h2` 每行最多 6 個字，`h3` 每行最多 9 個字。
 - `.src` 先寫日期和媒體，再接 `<br>`，最後只放一個「閱讀原文」連結，內容以那一篇原文為準。
 
-配圖：頭條的 `section` 和每個 `article` 都寫 `data-art`，依新聞內容挑一或兩個圖名，用空格分開，同一天盡量不重複。
+配圖：圖庫有 100 張固定的剪貼圖，放在 `art/`，不要打開圖檔，也不用讀 `art.js`。
 
-ring 晶片婚戒、chip 晶片、key 鑰匙、lock 鎖、magnifier 放大鏡、megaphone 大聲公、phone 電話、gavel 法槌、ballot 投票箱、coins 錢幣、hourglass 沙漏、signpost 路標、reel 電影膠卷、clapper 場記板、lens 鏡頭、tv 電視、zoetrope 西洋鏡、joystick 搖桿、windmill 風車、cups 茶杯、flower 牽牛花
+1. 寫完稿後執行 `node art.js`，它只列出最近七天沒用過的圖。
+2. 頭條的 `section` 和每個 `article` 都寫 `data-art`，依新聞內容挑一或兩個英文圖名，用空格分開，同一天不重複。可以跨分類挑，貼近新聞內容最重要。
+3. 執行 `node art.js check` 檢查。真的沒有更合適的，才用七天內用過的圖。
+
+用過的紀錄由 `make_pdf.js` 自動寫進 `pdf/used.json`，不用自己記。
 
 都不適合時，可以在 `article` 裡放一張自己畫的 `<svg class="art">`，只用黑、米白、磚紅、芥末黃，造型簡單有力。不畫真人的臉，不描繪受版權保護的角色或標誌。
 
@@ -60,8 +64,8 @@ ring 晶片婚戒、chip 晶片、key 鑰匙、lock 鎖、magnifier 放大鏡、
 
 1. 改完原稿，在儲存庫執行 `node make_pdf.js`，產生 `pdf/月日.pdf`，並刪掉前一天的，儲存庫裡只留當天這一份。它會檢查頁數，失敗就先修好。
 2. 從封面翻到最後一頁截圖，手機 375px 和電腦 1280px 各一次。確認文字沒有超出頁面、配圖和新聞相符、日期星期正確、週末沒有失智症內容。
-3. 執行 `git add index.html pdf`，把原稿、當天的 PDF 和舊 PDF 的刪除一起 commit、push 到 main。不要動其他檔案。
-4. 用同一個 `index.html` 更新 claude.ai 備份。用 publish_files 直接傳檔案，不要把整個檔案讀出來貼上。
+3. 執行 `git add index.html pdf`，把原稿、當天的 PDF、用圖紀錄和舊 PDF 的刪除一起 commit、push 到 main。不要動其他檔案。
+4. 用同一個 `index.html` 更新 claude.ai 備份。用 publish_files 只傳 index.html，不要把整個檔案讀出來貼上。備份裡已經有 `art/` 的圖，會自動保留，不要用 replace 模式。
 5. 確認主要網站的內容和剛推送的相同，並確認 `pdf/月日.pdf` 可以下載。
 
 ## 設計定案，不要自行更動
