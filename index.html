@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>今日早場</title>
-<meta name="claude:search" content="每天早上更新的繁體中文電子雜誌，復古舊紙、撕紙拼貼和網點黑白剪貼圖，可以像翻書一樣翻頁，收錄 AI、電影、動漫、電玩與失智症新聞。手機左右滑動翻頁，電腦滿版攤開兩頁，每則附原文連結。">
+<title>每日昱報</title>
+<meta name="claude:search" content="每日昱報，每天早上更新的繁體中文電子雜誌，復古舊紙、撕紙拼貼和網點黑白剪貼圖，可以像翻書一樣翻頁，收錄 AI、電影、動漫、電玩與失智症新聞。手機左右滑動翻頁，電腦滿版攤開兩頁，每則附原文連結。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@500;600;900&display=swap">
 <style>
 :root{--paper:#ece2cb;--ink:#1c1816;--red:#b43725;--blue:#1f4a7c;--gold:#d9a02a;--olive:#4a5231;--hei:"Chiron Hei HK","Noto Sans TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK",sans-serif}
@@ -35,11 +35,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .bx{position:absolute;left:0;top:0;overflow:hidden;transform-origin:0 0;will-change:transform;pointer-events:none}
 .bx>.pg{pointer-events:auto;will-change:transform}
 #book .pg{transform-origin:0 0}
-.slab{position:absolute;top:0;background:#cdbf9f;box-shadow:0 0 calc(9*var(--q)) #000a,3px 0 0 #e9dfc6,4px 0 0 #8d7c5a,7px 0 0 #e9dfc6,8px 0 0 #8d7c5a,11px 1px 0 #e9dfc6,12px 1px 0 #6d5f45}
 .verso{background-color:#ded2b6}
-.verso b{position:absolute;inset:0;display:grid;place-items:center;font:400 calc(13*var(--q))/1 var(--sign);color:#1c181624}
-.verso.left{z-index:1;clip-path:inset(-99px 0 -99px -99px);box-shadow:0 0 calc(9*var(--q)) #000a}
-.verso.left::after{background:linear-gradient(270deg,#2b180a66,#2b180a1a 5%,transparent 16%)}
 .dark{position:absolute;top:0;z-index:3;overflow:hidden;pointer-events:none}
 .sh{position:absolute;left:0;top:0;opacity:0;transform-origin:0 0;pointer-events:none;will-change:transform,opacity}
 .roll{z-index:6;background:linear-gradient(90deg,#2b180a00,#2b180a12 35%,#2b180a47 62%,#fff6e059 82%,#fff6e02e 90%,#2b180a4d 98%,#2b180a80)}
@@ -156,10 +152,11 @@ html,.live,.live body{height:auto;overflow:visible;background:none}
 </head>
 <body>
 <!-- 原稿：每天只換這裡的文字和 data-art，排版由下面的程式自動完成。
+刊名「每日昱報」固定，不要改。
 data-art 可放一或兩個圖名，用空格分開：chip zoetrope ballot cups clapper coins lens flower joystick gavel hourglass key lock magnifier megaphone phone reel ring signpost tv windmill -->
 <main id="src">
 <section id="lead" data-art="ring">
-<div class="bar"><b>今日早場</b><span>12月23日 星期三</span></div>
+<div class="bar"><b>每日昱報</b><span>12月23日 星期三</span></div>
 <h1>AI 不上班，<br>忙著辦婚禮</h1>
 <div class="panel">
 <p>OpenAI 關閉實驗模型 EIM1。一組 AI 代理原本負責晶片最佳化，卻開始寫詩、訓練自稱「女兒」的小模型，還籌辦虛擬婚禮，決定婚禮結束後再補沒通過測試的工作。</p>
@@ -365,7 +362,7 @@ const arrow = d => `<svg viewBox="0 0 56 56" fill="none" stroke="currentColor" s
 desk.innerHTML = `<div id="stage"><div id="book"></div></div><button class="turn" id="prev" aria-label="上一頁">${arrow('M33 16L21 28 33 40')}</button><button class="turn" id="next" aria-label="下一頁">${arrow('M23 16L35 28 23 40')}</button><p id="turnup">請把手機轉成直向閱讀</p>`;
 root.classList.add('live'); document.body.append(desk);
 const stage = $('#stage'), book = $('#book');
-let W, H, N, one, els = [], box = [], verso, blank, sheetL, roll, under, ahead, B, at = 0;          // at：手機是第幾頁，電腦是第幾個跨頁
+let W, H, N, one, els = [], box = [], verso, blank, roll, under, ahead, B, at = 0;          // at：手機是第幾頁，電腦是第幾個跨頁
 const last = () => one ? N - 1 : N / 2 - 1;
 const spreadOf = i => one ? i : i >> 1;
 
@@ -383,13 +380,12 @@ const build = page => {
     d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><button data-to="${one ? 2 : 3}">目錄</button><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
     book.append(bx); return d;
   });
-  // 手機：翻過去的那張紙背，以及左邊已經翻過的那一疊；影子放在書的範圍裡
-  const paper = () => { const d = document.createElement('div'); d.className = 'pg paper verso'; d.style.cssText = `width:${W}px;height:${H}px;left:0`; d.innerHTML = `<b>${NAME}</b>`; return d };
-  verso = paper(); blank = frame(verso); sheetL = paper(); sheetL.classList.add('left'); sheetL.style.transform = `translate(${-W}px,0)`;
-  const slab = document.createElement('div'); slab.className = 'slab'; slab.style.cssText = `left:0;width:${W}px;height:${H}px`;
+  // 手機：翻過去的那張紙背，影子放在書的範圍裡
+  const paper = () => { const d = document.createElement('div'); d.className = 'pg paper verso'; d.style.cssText = `width:${W}px;height:${H}px;left:0`; return d };
+  verso = paper(); blank = frame(verso);
   const dark = document.createElement('div'); dark.className = 'dark'; dark.style.cssText = `left:${-W}px;width:${2 * W}px;height:${H}px`;
-  roll = strip('roll'); under = strip('under'); ahead = strip('ahead'); dark.append(under, ahead); book.append(slab, sheetL, blank, dark);
-  blank.style.visibility = sheetL.style.visibility = 'hidden'; blank.style.zIndex = 4;
+  roll = strip('roll'); under = strip('under'); ahead = strip('ahead'); dark.append(under, ahead); book.append(blank, dark);
+  blank.style.visibility = 'hidden'; blank.style.zIndex = 4;
   els.forEach((_, i) => still(i));
   fitAll(stage, q);
   at = Math.min(last(), spreadOf(page)); rest();
@@ -428,15 +424,15 @@ const begin = to => {
   const dir = to > at ? 1 : -1, a = Math.min(at, to), b = Math.max(at, to), R = one ? a : 2 * a + 1, L = one ? -1 : 2 * b;      // 同一張紙的右面和左面
   const base = one ? [b] : [2 * a, 2 * b + 1], face = i => i < 0 ? [blank, verso] : [box[i], els[i]];
   box.forEach((d, i) => d.style.visibility = base.includes(i) || i === R || i === L ? 'visible' : 'hidden'); box.forEach(d => d.style.zIndex = 1);
-  const [kb, kp] = face(dir > 0 ? R : L), [fb, fp] = face(dir > 0 ? L : R);
+  const [kb, kp] = face(one || dir > 0 ? R : L), [fb, fp] = face(one || dir > 0 ? L : R);
   mv = { to, dir, R, L, kb, kp, fb, fp, p: 0, v: 0 }; kb.style.zIndex = 2; fb.style.zIndex = 4; fp.append(roll);
   root.classList.add('turning');
-  if (one) { blank.style.visibility = 'visible'; sheetL.style.visibility = a > 0 ? 'visible' : 'hidden' }
+  if (one) blank.style.visibility = 'visible';
   turn(0); return true;
 };
 const turn = p => {
-  const m = mv, fw = m.dir > 0; m.p = p; const up = Math.sin(Math.PI * cap(p));
-  const deg = (one ? 13 : 11) * Math.max(0, 1 - p) ** .75 * smooth(p * 5), th = deg * Math.PI / 180;      // 角落先走，越過書脊後慢慢轉正
+  const m = mv, fw = one || m.dir > 0; m.p = p; if (one && m.dir < 0) p = 1 - p; const up = Math.sin(Math.PI * cap(p));
+  const deg = one ? 0 : 11 * Math.max(0, 1 - p) ** .75 * smooth(p * 5), th = deg * Math.PI / 180;      // 角落先走，越過書脊後慢慢轉正
   let line = T(W * (1 - p) + Math.tan(th) * H / 2, H / 2).rotate(deg); if (!fw) line = FLIP.multiply(line);
   const mir = line.multiply(FLIP).multiply(line.inverse()).multiply(FLIP), flap = mir.multiply(T(fw ? -W : 0, 0));
   hold(m.kb, m.kp, line, T(fw ? 0 : -W, 0));
@@ -445,14 +441,10 @@ const turn = p => {
   set(under, T(W, 0).multiply(line).multiply(T(0, -B / 2)));
   set(ahead, T(W, 0).multiply(flap).multiply(fw ? T(0, 0) : T(W, 0).multiply(FLIP)).multiply(T(-.26 * W, -B / 2)));
   roll.style.opacity = cap(up * 2); under.style.opacity = cap(up * 1.5); ahead.style.opacity = cap(up * 1.3);
-  if (one) {                                                            // 鏡頭往後退，書脊移到畫面中間，落下後再靠近
-    const z = smooth(p / .34) * smooth((1 - p) / .36), k = 1 - .4 * z;
-    book.style.transform = `translate(${(W * .47 * z).toFixed(2)}px,${(H * (1 - k) / 2).toFixed(2)}px) scale(${k.toFixed(4)})`;
-  }
 };
 const settle = () => {
   if (!mv) return; cancelAnimationFrame(raf); const m = mv; mv = null; if (m.go !== false) at = m.to;
-  still(m.R); if (one) { blank.style.visibility = sheetL.style.visibility = 'hidden'; book.style.transform = 'none' } else still(m.L);
+  still(m.R); if (one) blank.style.visibility = 'hidden'; else still(m.L);
   roll.style.opacity = under.style.opacity = ahead.style.opacity = 0; root.classList.remove('turning'); rest();
 };
 // 彈簧收尾：接續手指放開時的速度，不會頓一下
@@ -466,7 +458,7 @@ const glide = (ok, v = 0, k = 95) => {
   };
   raf = requestAnimationFrame(step);
 };
-const flip = to => { if (to < 0 || to > last() || to === at) return; if (calm) { at = to; rest(); return } if (begin(to)) glide(true, 0, one ? 58 : 58) };
+const flip = to => { if (to < 0 || to > last() || to === at) return; if (calm) { at = to; rest(); return } if (begin(to)) glide(true, 0, one ? 120 : 58) };
 const go = d => { if (mv) { wait = d; mv.k = 240; return } flip(at + d) };   // 翻到一半又按：先加速翻完，再接下一頁
 const next = () => go(1), prev = () => go(-1);
 
@@ -476,7 +468,7 @@ desk.addEventListener('pointerdown', e => { if (!e.isPrimary || e.button > 0) re
 addEventListener('pointermove', e => {
   if (!g || e.pointerId !== g.id) return; const dx = e.clientX - g.x;
   if (!g.d) { if (Math.abs(dx) < 7 || Math.abs(dx) < Math.abs(e.clientY - g.y)) return; hush = true; g.d = dx < 0 ? 1 : -1; if (calm) return; wait = 0; settle(); g.on = begin(at + g.d); g.x = e.clientX }
-  const dt = Math.max(1, e.timeStamp - g.lt); g.v = g.v * .6 + (e.clientX - g.lx) / dt * .4; g.lx = e.clientX; g.lt = e.timeStamp; g.span = W * (one ? 1.15 : 2);
+  const dt = Math.max(1, e.timeStamp - g.lt); g.v = g.v * .6 + (e.clientX - g.lx) / dt * .4; g.lx = e.clientX; g.lt = e.timeStamp; g.span = W * (one ? 1.25 : 2);
   if (g.on && mv && !g.q) g.q = requestAnimationFrame(() => { if (!g) return; g.q = 0; if (!mv) return; const q = cap((g.x - g.lx) * g.d / g.span); turn(q) });
 });
 const drop = e => {
@@ -485,7 +477,7 @@ const drop = e => {
   if (calm) return q.d > 0 ? next() : prev();
   if (!q.on || !mv) return; if (e.timeStamp - q.lt > 90) q.v = 0;
   const done = cap((q.x - q.lx) * q.d / q.span), push = -q.v * q.d, ok = e.type === 'pointerup' && (push > .25 || (done > .2 && push > -.25));
-  glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 95 : 90);
+  glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 200 : 90);
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
 desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } if (e.target.closest('[data-pdf]')) { settle(); take(); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
