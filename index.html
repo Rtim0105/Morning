@@ -81,7 +81,7 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 /* 封面 */
 .cover .in{display:block;padding:0}
 .cover .in>*{position:absolute}
-.mast{font-family:var(--sign);font-weight:400;line-height:.92;letter-spacing:-.01em;font-size:calc(var(--m)*var(--q));left:calc(4.4*var(--q));top:calc(9.4*var(--q));-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
+.mast{font-family:var(--sign);font-weight:400;line-height:.92;letter-spacing:-.01em;white-space:nowrap;font-size:calc(var(--m)*var(--n,1)*var(--q));left:calc(4.4*var(--q));top:calc(9.4*var(--q));-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
 .mast b{display:block;font-weight:400;color:var(--red)}
 .top{left:calc(6*var(--q));top:calc(3*var(--q));font:800 max(14px,2.9*var(--q))/1.5 var(--hei);color:var(--blue);letter-spacing:.06em}
 .date{right:calc(-3*var(--q));top:calc(-3*var(--q));width:calc(33*var(--q));height:calc(47*var(--q));transform:rotate(2deg)}
@@ -95,7 +95,7 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .say .h,.say .h.m{mask:none;-webkit-mask:none}
 .menu{right:calc(5*var(--q));bottom:calc(5.4*var(--q));font:800 max(15px,3.4*var(--q))/1.55 var(--hei);list-style:none;margin:0;padding:0}
 .menu li::before{content:"★";color:var(--red);font-size:.72em;margin-right:.5em;vertical-align:.1em}
-.wide .mast{font-size:calc(60*var(--q));top:calc(10.4*var(--q));left:calc(5*var(--q))}
+.wide .mast{font-size:calc(60*var(--n,1)*var(--q));top:calc(10.4*var(--q));left:calc(5*var(--q))}
 .wide .date{right:calc(-2*var(--q));width:calc(40*var(--q));height:calc(52*var(--q))}.wide .date>div{padding-left:calc(8*var(--q))}
 .wide .back{left:47%;right:9%;top:16%;bottom:14%}.wide .hero{left:42%;right:12%;top:8%;bottom:10%}
 .wide .say{left:auto;right:calc(6*var(--q));bottom:calc(9*var(--q))}.wide .say>div{padding-left:calc(6*var(--q))}
@@ -141,7 +141,7 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 /* PDF 與列印 */
 #sheet{position:absolute;left:-9999px;top:0;width:794px}
 #sheet .pg{position:relative;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-#sheet .pg::after{background:none!important}
+#sheet .pg::after{display:none}
 #sheet .foot{left:calc(7*var(--q))!important;right:calc(7*var(--q))!important;justify-content:flex-end;flex-direction:row!important}
 #sheet .save{display:none}#sheet .cut,#sheet .scrap{filter:none}#sheet .h,#sheet .mast{-webkit-mask:none;mask:none}
 @page{size:A4 portrait;margin:0}
@@ -297,6 +297,8 @@ const cap = x => x < 0 ? 0 : x > 1 ? 1 : x;
 const day = $('.bar span', src).textContent.trim();
 let sd = [...day].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
 const turnDay = +(day.match(/月(\d+)日/) || [, sd])[1], daySeed = sd, rnd = () => { sd = (sd + 0x6D2B79F5) >>> 0; let t = Math.imul(sd ^ sd >>> 15, 1 | sd); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 };
+const NAME = $('.bar b', src).textContent.trim(), nm = [...NAME], cutAt = nm.includes(' ') ? nm.indexOf(' ') : nm.length < 3 ? nm.length : Math.ceil(nm.length / 2);
+const mast = () => { const a = nm.slice(0, cutAt).join(''), b = nm.slice(cutAt).join(''), n = Math.max(2, wide(a), wide(b)); return `<div class="mast" style="--n:${(2 / n).toFixed(3)}">${a}${b ? `<b>${b}</b>` : ''}</div>` };
 const INK = ['red', 'blue', 'gold', 'olive'];
 // 撕紙邊：沿四邊取點，每點隨機往內縮幾 px
 const torn = (lo, hi) => {
@@ -332,7 +334,7 @@ const make = (one, W, H, q) => {
   const [, mo, da, we] = day.match(/(\d+)月(\d+)日\s*(\S*)/) || [, '', '', day];
   const names = secs.map(s => $('.topic', s).textContent), c1 = tint(0), c2 = tint(1) === 'red' ? tint(3) : tint(1);
   // 封面
-  const cover = `<div class="top">${names.length} 個主題，${$$('article', src).length + 1} 則新聞</div><div class="mast">今日<b>早場</b></div>${scrap(c1 === 'blue' ? 'gold' : c1, '', 'back')}<div class="dots" style="--dc:#1c181655;right:calc(2*var(--q));top:44%;width:calc(34*var(--q));height:calc(34*var(--q))"></div><div class="hero">${cuts(lead, 'lead', 0, 5)}</div>${scrap('red', `<em>${mo}月</em><strong>${da}</strong><span>${we}</span>`, 'date')}${scrap('blue', H_(h1, one ? 9 : 13, '', one ? 56 : 90), 'say')}<ul class="menu">${names.map(n => `<li>${n}</li>`).join('')}</ul>`;
+  const cover = `<div class="top">${names.length} 個主題，${$$('article', src).length + 1} 則新聞</div>${mast()}${scrap(c1 === 'blue' ? 'gold' : c1, '', 'back')}<div class="dots" style="--dc:#1c181655;right:calc(2*var(--q));top:44%;width:calc(34*var(--q));height:calc(34*var(--q))"></div><div class="hero">${cuts(lead, 'lead', 0, 5)}</div>${scrap('red', `<em>${mo}月</em><strong>${da}</strong><span>${we}</span>`, 'date')}${scrap('blue', H_(h1, one ? 9 : 13, '', one ? 56 : 90), 'say')}<ul class="menu">${names.map(n => `<li>${n}</li>`).join('')}</ul>`;
   one ? add('cover', cover) : both('cover', cover);
   const at = P.length; P.push(null);
   // 頭條
@@ -352,7 +354,7 @@ const make = (one, W, H, q) => {
     if (v === 'v5') add('v5', `<div class="art">${scrap(c)}${cuts(a, id, m)}<div class="h" role="heading" aria-level="2" style="--f:${Math.min(13, (H / q - 62) / most(h)).toFixed(2)}">${h.innerHTML}</div></div><div class="hd">${tag}</div>${bd}`, name);
   }));
   P[at] = { cls: 'toc', k: '', html: `<div class="hd"><div class="h" style="--f:19">目錄</div><div class="art">${cuts({ dataset: { art: secs.length ? ($('article', secs[0])?.dataset.art || '').split(' ')[0] : '' }, querySelector: () => null }, 'lead', 1)}</div></div><ol>${toc.map(([a, b, c]) => `<li${a ? ' class="n"' : ''}><button data-to="${c}"><b>${a}</b><span>${b}</span><span>${c}</span></button></li>`).join('')}</ol>` };
-  const bye = `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>${self !== top ? '<a class="save" href="https://rtim0105.github.io/Morning/" target="_blank" rel="noopener">到網站存成 PDF</a>' : '<button class="save" data-pdf>存成 PDF</button>'}`;
+  const bye = `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>${self !== top ? '<a class="save" href="https://rtim0105.github.io/Morning/" target="_blank" rel="noopener">把這一期帶走</a>' : '<button class="save" data-pdf>把這一期帶走</button>'}`;
   one || P.length % 2 ? add('end v4 ' + tint(m), bye) : both('end v4 ' + tint(m), bye);
   return P;
 };
@@ -382,7 +384,7 @@ const build = page => {
     book.append(bx); return d;
   });
   // 手機：翻過去的那張紙背，以及左邊已經翻過的那一疊；影子放在書的範圍裡
-  const paper = () => { const d = document.createElement('div'); d.className = 'pg paper verso'; d.style.cssText = `width:${W}px;height:${H}px;left:0`; d.innerHTML = '<b>今日早場</b>'; return d };
+  const paper = () => { const d = document.createElement('div'); d.className = 'pg paper verso'; d.style.cssText = `width:${W}px;height:${H}px;left:0`; d.innerHTML = `<b>${NAME}</b>`; return d };
   verso = paper(); blank = frame(verso); sheetL = paper(); sheetL.classList.add('left'); sheetL.style.transform = `translate(${-W}px,0)`;
   const slab = document.createElement('div'); slab.className = 'slab'; slab.style.cssText = `left:0;width:${W}px;height:${H}px`;
   const dark = document.createElement('div'); dark.className = 'dark'; dark.style.cssText = `left:${-W}px;width:${2 * W}px;height:${H}px`;
@@ -486,25 +488,43 @@ const drop = e => {
   glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 95 : 90);
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
-desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } if (e.target.closest('[data-pdf]')) { settle(); prep(); print(); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
+desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } if (e.target.closest('[data-pdf]')) { settle(); take(); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
 desk.addEventListener('dragstart', e => e.preventDefault());
 $('#prev').onclick = prev; $('#next').onclick = next;
 addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'PageDown') next(); if (e.key === 'ArrowLeft' || e.key === 'PageUp') prev() });
 /* ---------- 存成 PDF：另外排一份 A4 直式的手冊，只在列印時出現 ---------- */
-const title = document.title; let sheet = null;
-const prep = () => {
+const title = document.title, [, mo2, da2] = (day.match(/(\d+)月(\d+)日/) || [0, '0', '0']).map(x => String(x).padStart(2, '0')); let sheet = null;
+const file = `pdf/${mo2}${da2}.pdf`; let ready = false;
+if (/^http/.test(location.protocol) && self === top) fetch(file, { method: 'HEAD', cache: 'no-cache' }).then(x => ready = x.ok).catch(() => {});
+const take = () => { if (!ready) { prep(); print(); return } const a = document.createElement('a'); a.href = file; a.download = `${NAME} ${day.split(' ')[0]}.pdf`; document.body.append(a); a.click(); a.remove() };
+const prep = (h = 1010) => {
   sheet?.remove(); sheet = document.createElement('div'); sheet.id = 'sheet';
-  const w = 794, h = 1120, q = Math.min(w / 100, h / 158); sheet.style.setProperty('--q', q.toFixed(3) + 'px'); sheet.style.setProperty('--m', (h / q * .245).toFixed(1));
+  const w = 794, q = Math.min(w / 100, h / 158); sheet.style.setProperty('--q', q.toFixed(3) + 'px'); sheet.style.setProperty('--m', (h / q * .245).toFixed(1));
   sheet.innerHTML = make(true, w, h, q).map((p, i) => `<div class="pg paper ${p.cls}" style="width:${w}px;height:${h}px"><div class="in">${p.html}</div>${/cover|end/.test(p.cls) ? '' : `<div class="foot"><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>`}</div>`).join('');
   document.body.append(sheet); fitAll(sheet, q);
-  document.title = `今日早場 ${day.split(' ')[0]}`;
+  document.title = `${NAME} ${day.split(' ')[0]}`;
+};
+const tint = async () => {
+  const el = $('.paper', sheet), url = getComputedStyle(el).backgroundImage.slice(5, -2), im = new Image(); im.src = url; await im.decode(); const memo = {};
+  for (const e of $$('.paper', sheet)) {
+    const c = getComputedStyle(e); if (c.backgroundBlendMode !== 'multiply') { e.style.backgroundColor = 'transparent'; continue }
+    const k = c.backgroundColor; if (!memo[k]) { const v = document.createElement('canvas'); v.width = v.height = 420; const g = v.getContext('2d'); g.drawImage(im, 0, 0, 420, 420); g.globalCompositeOperation = 'multiply'; g.fillStyle = k; g.fillRect(0, 0, 420, 420); memo[k] = `url(${v.toDataURL('image/jpeg', .72)})` }
+    e.style.backgroundImage = memo[k]; e.style.backgroundBlendMode = 'normal';
+  }
+  // 剪貼圖只有墨色到紙色，減成 10 階，PDF 會小很多
+  const done = {};
+  for (const e of $$('.cut', sheet)) {
+    const u = getComputedStyle(e).backgroundImage.slice(5, -2);
+    if (!done[u]) { const i = new Image(); i.src = u; await i.decode(); const v = document.createElement('canvas'); v.width = i.width; v.height = i.height; const g = v.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, v.width, v.height), p = d.data; for (let n = 0; n < p.length; n += 4) { const t = Math.round(cap((p[n] - 28) / 212) * 9) / 9; p[n] = 28 + 212 * t; p[n + 1] = 24 + 207 * t; p[n + 2] = 22 + 189 * t; if (p[n + 3] < 8) p[n] = p[n + 1] = p[n + 2] = 0 } g.putImageData(d, 0, 0); done[u] = `url(${v.toDataURL()})` }
+    e.style.backgroundImage = done[u];
+  }
 };
 addEventListener('beforeprint', () => { if (!sheet) prep() });
 addEventListener('afterprint', () => { document.title = title; sheet?.remove(); sheet = null });
 const pageNow = () => one ? at : at * 2;
 let rt, lw = innerWidth, lh = innerHeight; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (innerWidth === lw && Math.abs(innerHeight - lh) < (lw < 900 ? 120 : 20)) return; settle(); lw = innerWidth; lh = innerHeight; build(pageNow()) }, 220) });
 build(0); document.fonts?.ready.then(() => { settle(); build(pageNow()) });
-window.mag = { prep, flip, begin, turn, settle, glide, jump: i => { settle(); at = spreadOf(i); rest() }, get at() { return at }, get busy() { return !!mv }, get n() { return N }, last };
+window.mag = { prep, tint, file, flip, begin, turn, settle, glide, jump: i => { settle(); at = spreadOf(i); rest() }, get at() { return at }, get busy() { return !!mv }, get n() { return N }, last };
 }
 </script>
 </body>
