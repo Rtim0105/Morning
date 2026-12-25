@@ -11,4 +11,4 @@ all.forEach((x, i) => {
 const dup = all.map(x => x.slug).filter((n, i, a) => a.indexOf(n) !== i); no(dup.length, '重複：' + dup.join('、'));
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date()), left = all.length - 1 - Math.round((Date.parse(today) - Date.parse('2026-12-25')) / 864e5);
 if (bad.length) { console.error(bad.join('\n')); process.exitCode = 1 } else console.log(`格式正確，共 ${all.length} 張：${all.map(x => `${x.album}（${x.artist}）`).join('、')}`);
-console.log(left < 5 ? `存量剩 ${Math.max(0, left)} 天，今天要補 30 張` : `存量還有 ${left} 天，今天不用補`);
+console.log(left < 90 ? `存量剩 ${Math.max(0, left)} 天，今天要補 30 張` : `存量還有 ${left} 天，今天不用補`);
