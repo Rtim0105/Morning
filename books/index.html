@@ -99,7 +99,8 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .tabs>*+*{margin-left:-2px}.tabs>*{display:flex;align-items:center;height:40px;padding:0 .5em;font:800 max(14px,2.7*var(--q))/1 var(--hei);text-decoration:none;color:#f6eedb}
 .tabs>b{background:#f6eedb;color:#1b1f1c}.tabs>a{box-shadow:inset 0 0 0 2px #f6eedb}.tabs>a:hover{background:#e0a336;color:#1b1f1c}
 .kin{display:flex;margin-top:calc(1.6*var(--q));background:var(--ink);color:var(--paper);font-family:var(--hei);font-weight:800}.kin a{flex:1;text-align:center;line-height:44px;text-decoration:none;white-space:nowrap}.kin a:hover{background:var(--red)}
-.sm a{display:inline-block;line-height:44px;text-underline-offset:5px}
+#sheet .tabs,#sheet .top{display:none}#sheet .line>div{padding-bottom:0}
+#book .sm{font:600 max(14px,2.6*var(--q))/1.6 var(--hei);margin-top:.8em;opacity:.8}
 .cover .mast{margin-top:max(0px,48px - 8*var(--q))}
 .top{right:calc(5*var(--q));top:calc(1*var(--q));display:flex;flex-direction:column;align-items:flex-end;line-height:16px!important;font:800 max(14px,2.9*var(--q))/1.5 var(--hei)}
 .glow{background:radial-gradient(closest-side,#ffe7a3e6,#ffd87a80 45%,#ffd87a00);width:calc(120*var(--q));height:calc(84*var(--q))}
@@ -138,15 +139,6 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .b .warn{font:600 .88em/1.6 var(--hei);background:#1b1f1c;color:#f6eedb;padding:.5em .8em;margin-top:calc(.6*var(--q))}
 .b .src{display:flex;flex-wrap:wrap;gap:0 1.2em;margin-top:auto;padding-top:calc(2*var(--q))}.b .src a{color:var(--k);font-size:.98em;line-height:44px}
 .fine{font-size:.94em}
-/* 封底 */
-.end{background-color:#2a6150;background-blend-mode:multiply;color:#f6eedb}.end .in{display:block;padding:0}.end .in>*{position:absolute}
-.end .bye{left:calc(7*var(--q));top:calc(9*var(--q));font:400 calc(17*var(--q))/1.15 var(--sign)}
-.end .eg{background:url(art/eyeglasses.webp) 50% 50%/contain no-repeat;left:14%;right:14%;top:calc(46*var(--q));bottom:calc(8*var(--q) + 200px);transform:rotate(-7deg)}
-.end .sm{left:calc(7*var(--q));right:calc(7*var(--q));bottom:calc(8*var(--q));font:600 max(16px,3.4*var(--q))/1.7 var(--hei)}
-.end .save{left:calc(7*var(--q));right:calc(7*var(--q));bottom:calc(8*var(--q) + 128px);height:max(56px,15*var(--q));background:#e0a336;color:#1b1f1c;font:400 calc(8*var(--q))/1 var(--sign);letter-spacing:.1em}.end.wide .save{left:calc(50% + 10*var(--q));bottom:calc(12*var(--q));right:calc(12*var(--q))}.end.wide .eg{left:46%;right:6%;top:calc(10*var(--q));bottom:calc(36*var(--q))}.end .save:hover{background:#f6eedb}
-#sheet .tabs,#sheet .top{display:none}#sheet .line>div{padding-bottom:0}
-.end .save{z-index:2}.end.wide .sm{right:52%}
-#sheet .end .eg{bottom:calc(40*var(--q))}
 html:not(.one) .in{font-size:calc(clamp(17px,3.5*var(--q),27px)*var(--z,1))}
 
 /* 存成 PDF：A4 直式，只在列印時出現 */
@@ -154,7 +146,7 @@ html:not(.one) .in{font-size:calc(clamp(17px,3.5*var(--q),27px)*var(--z,1))}
 #sheet .pg{position:relative;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 #sheet .pg::after{display:none}
 #sheet .foot{left:calc(7*var(--q))!important;right:calc(7*var(--q))!important;justify-content:flex-end;flex-direction:row!important}
-#sheet .save{display:none}#sheet .cut,#sheet .scrap{filter:none}#sheet .h,#sheet .mast{-webkit-mask:none;mask:none}
+#sheet .cut,#sheet .scrap{filter:none}#sheet .h,#sheet .mast{-webkit-mask:none;mask:none}
 @page{size:A4 portrait;margin:0}
 @media print{
 html,.live,.live body{height:auto;overflow:visible;background:none}
@@ -345,15 +337,13 @@ const make = (one, W, H, q) => {
   let last = ''; const li = arts.map((a, i) => { const c = a.dataset.cat, n = c !== last; last = c; return `<li${n ? ' class="n"' : ''}><button data-to="${at + i * 2}"><b class="t-${TINT[c]}">${n ? c : ''}</b><span>${lines($('h2', a)).join('')}</span><span>${at + i * 2}</span></button></li>` }).join('');
   add('toc', `<div class="h" role="heading" aria-level="2" style="--f:18">目錄</div><ol>${li}</ol>`);
   const nt = $('#note', src).cloneNode(true), nh = $('h2', nt); nh.remove(); const nh3 = $('h3', nt), firstP = nh3 ? nh3.outerHTML + nh3.nextElementSibling.outerHTML : ''; if (nh3) { nh3.nextElementSibling.remove(); nh3.remove() }
-  add('note1', `${H_(nh, 13)}<div class="rule"></div><div>${nt.innerHTML}</div><div class="art"></div><div>${firstP}</div>`, '');
+  add('note1', `${H_(nh, 13)}<div class="rule"></div><div>${nt.innerHTML}</div><div class="art"></div><div>${firstP}</div><p class="sm">書封與書籍資料連到金石堂，電子書可以到讀墨搜尋書名。</p>`, '');
   arts.forEach(a => {
     const c = a.dataset.cat, t = TINT[c], g = s => $(s, a), box = (n, h, f = '') => h ? `<div class="s ${f}"><h3>${n}</h3>${h}</div>` : '';
     add('a ' + t, `<p class="tag">${c}</p><div class="shelf">${bookCover(a)}</div>${H_(g('h2'), 12, aw, 'm')}<p class="by">${g('.by').innerHTML}</p><p class="hook">${g('.hook').innerHTML}</p>`, c);
     add('b', `${box('在講什麼', g('.about').innerHTML)}${box('大家怎麼說', g('.say').innerHTML)}${box('適合誰', `<p>${g('.fit').innerHTML}</p>`)}${g('.warn') ? `<p class="warn">先提醒：${g('.warn').innerHTML}</p>` : ''}<p class="src">${g('.src').innerHTML}</p>`, lines(g('h2')).join(''));
     P[P.length - 1].st = `--k:var(--${{ red: 'red', blue: 'blue', gold: 'olive' }[t]})`;
   });
-  const bye = `<p class="bye">下週五，<br>再換十本</p><div class="eg"></div>${inApp ? '' : '<button class="save" data-pdf>借回家看</button>'}<p class="sm">書封與書籍資料連到金石堂，<br>電子書可以到讀墨搜尋書名。<br>${goto('', '昱報首頁')}</p>`;
-  one || P.length % 2 ? add('end', bye) : both('end', bye);
   return P;
 };
 
@@ -481,7 +471,7 @@ const drop = e => {
   glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 200 : 90);
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
-desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const pk = e.target.closest('[data-pdf]'); if (pk) { settle(); pk.classList.contains('pf') ? bag(pk, '打包中', '好了', '再試') : bag(pk, '包書中⋯', '借走了'); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
+desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const pk = e.target.closest('[data-pdf]'); if (pk) { settle(); bag(pk, '打包中', '好了', '再試'); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
 desk.addEventListener('dragstart', e => e.preventDefault());
 $('#prev').onclick = prev; $('#next').onclick = next;
 addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'PageDown') next(); if (e.key === 'ArrowLeft' || e.key === 'PageUp') prev() });
@@ -489,7 +479,7 @@ addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'Page
 const title = document.title; let sheet = null;
 // 頁面會重畫，所以按下去才接上按鈕
 const bag = (b, busy, done, fail) => { if (!window.PackBtn) return take(); if (!b.onclick) { PackBtn(b, busy, done, take, fail); b.onclick() } };
-// 「借回家看」：在讀者的裝置上排成 A4 直接下載，不用事先做檔案
+// 「打包」：在讀者的裝置上排成 A4 直接下載，不用事先做檔案
 const take = async () => {
   if (!window.Pack) { prep(); print(); return }
   const CR = '#f6eedb', INK = '#1c1816', T = e => e ? e.textContent.trim() : '', col = { 熱門: '#b43725', 推理: '#22405c', 感動: '#76803f' }, lead = $('#lead', src), h1 = $('h1', lead).innerHTML.split(/<br\s*\/?>/), note = $('#note', src);
