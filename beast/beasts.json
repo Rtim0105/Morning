@@ -502,5 +502,497 @@
     "url": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo"
    }
   ]
+ },
+ {
+  "slug": "shoebill",
+  "title": [
+   "戴著木鞋的臉",
+   "可以一直不動"
+  ],
+  "name": "鯨頭鸛",
+  "latin": "Balaeniceps rex",
+  "art": "shoebill",
+  "photo": {
+   "src": "photos/shoebill.jpg",
+   "by": "Bob Owen",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg",
+   "focus": 60
+  },
+  "lead": "跟小學生一樣高的灰色大鳥，嘴巴像一隻荷蘭木鞋，站在那裡盯著你看。",
+  "cm": 120,
+  "tall": true,
+  "size": "高 110 公分以上，最高可到 152 公分",
+  "home": "非洲東部的大沼澤",
+  "eat": "肺魚、鯰魚等大魚",
+  "odd": "名字叫鸛，血緣卻和鵜鶘比較近。",
+  "why": "牠靠站著不動來抓魚。沼澤的水氧氣少，魚得常常游上來換氣，牠就等這一刻，張開大嘴衝下去。腳趾特別長，可以踩在水草上。",
+  "more": [
+   "拍翅很慢，一分鐘大約 150 下。",
+   "平常很安靜，在巢邊會喀喀喀地敲嘴巴。",
+   "天氣太熱時，會用大嘴裝水替蛋降溫。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Shoebill",
+    "url": "https://en.wikipedia.org/wiki/Shoebill"
+   }
+  ]
+ },
+ {
+  "slug": "sunfish",
+  "title": [
+   "只有頭的魚",
+   "卻重達兩噸"
+  ],
+  "name": "翻車魨",
+  "latin": "Mola mola",
+  "art": "sunfish",
+  "photo": {
+   "src": "photos/sunfish.jpg",
+   "by": "美國國家海洋暨大氣總署",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg",
+   "focus": 85
+  },
+  "lead": "像一顆大頭裝上兩片鰭，身體後面好像被切掉，躺在海面上晒太陽。",
+  "cm": 180,
+  "size": "平均長 1.8 公尺，最長紀錄 3.3 公尺",
+  "home": "全世界溫暖的海域",
+  "eat": "小魚、甲殼類、魷魚，也吃水母",
+  "odd": "牠沒有尾巴，後面那圈花邊是背鰭和臀鰭長過去的。",
+  "why": "真正的尾巴在演化中不見了，背鰭和臀鰭延伸過去，變成一圈圓圓的假尾巴。牠把這一圈當成舵來轉彎。",
+  "more": [
+   "躺在水面，可以讓海鳥幫忙吃掉身上的寄生蟲。",
+   "身上可能住著 40 多種寄生蟲。",
+   "德文叫牠「會游泳的頭」。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Ocean sunfish",
+    "url": "https://en.wikipedia.org/wiki/Ocean_sunfish"
+   }
+  ]
+ },
+ {
+  "slug": "bilby",
+  "title": [
+   "兔子耳朵",
+   "袋子開在後面"
+  ],
+  "name": "兔耳袋狸",
+  "latin": "Macrotis lagotis",
+  "art": "bilby",
+  "photo": {
+   "src": "photos/bilby.jpg",
+   "by": "Dcoetzee",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Bilby_at_Sydney_Wildlife_World.jpg",
+   "focus": 70
+  },
+  "lead": "長長的兔子耳朵，尖尖的鼻子，黑白分明的尾巴。牠是有袋動物，跟袋鼠比較近。",
+  "cm": 45,
+  "size": "大小像一隻兔子",
+  "home": "澳洲西北部和中部的沙漠",
+  "eat": "昆蟲、種子、球莖和真菌",
+  "odd": "育兒袋的開口朝後面，挖洞時才不會灌進沙子。",
+  "why": "牠整天都在挖土，要是袋口朝前，寶寶會被沙子埋起來。洞穴還會繞著圈往下挖，天敵比較難鑽進去。",
+  "more": [
+   "牠不用喝水，從食物裡就能得到水分。",
+   "一隻大約有十幾個洞，輪流住。",
+   "近親小兔耳袋狸，已經在 1950 年代滅絕。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Greater bilby",
+    "url": "https://en.wikipedia.org/wiki/Greater_bilby"
+   }
+  ]
+ },
+ {
+  "slug": "barreleye",
+  "title": [
+   "腦袋是透明的",
+   "綠眼睛在裡面"
+  ],
+  "name": "管眼魚",
+  "latin": "Macropinna microstoma",
+  "art": "barreleye",
+  "photo": {
+   "src": "photos/barreleye.jpg",
+   "by": "作者不詳",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Barreleye-fish_GoK.jpg",
+   "note": "撈上來的標本，活著時頭部才是透明的"
+  },
+  "lead": "頭像一個裝了水的透明罩子，裡面有兩顆綠色的眼睛，直直往上看。",
+  "cm": 15,
+  "size": "大約 15 公分",
+  "home": "北太平洋，600 到 1,000 公尺深的海裡",
+  "eat": "小型浮游動物、管水母抓到的東西",
+  "odd": "眼睛可以在透明的頭裡面轉動，往上看或往前看。",
+  "why": "綠色的水晶體可能幫牠過濾陽光，看出上方發光的動物。牠會去偷管水母抓到的食物，透明罩子可以擋住觸手的刺。",
+  "more": [
+   "臉上像眼睛的兩個小洞，其實是鼻孔。",
+   "1939 年就有紀錄，2004 年才拍到活的。",
+   "2008 年，科學家才發現牠的眼睛會轉。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Macropinna",
+    "url": "https://en.wikipedia.org/wiki/Macropinna"
+   }
+  ]
+ },
+ {
+  "slug": "spoonbill-sandpiper",
+  "title": [
+   "一出生就",
+   "含著湯匙"
+  ],
+  "name": "琵嘴鷸",
+  "latin": "Calidris pygmaea",
+  "art": "spoonbill-sandpiper",
+  "photo": {
+   "src": "photos/spoonbill-sandpiper.jpg",
+   "by": "JJ Harrison",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eurynorhynchus_pygmeus_2_-_Pak_Thale.jpg",
+   "note": "非繁殖期的羽色比較灰"
+  },
+  "lead": "跟麻雀差不多大的小水鳥，嘴巴前端扁扁圓圓，像一支小湯匙。",
+  "cm": 15,
+  "tall": true,
+  "size": "嘴長 2 公分左右，尖端寬 1 公分多",
+  "home": "俄羅斯遠東繁殖，冬天到東南亞",
+  "eat": "泥灘裡的小動物、昆蟲",
+  "odd": "全世界成鳥只剩幾百隻。",
+  "why": "牠邊走邊把湯匙嘴左右擺動，在濕泥裡找吃的。遷徙路上的泥灘被填掉很多，又常被獵鳥網抓到，數量掉得很快。",
+  "more": [
+   "2016 年估計，全球只有 240 到 456 隻成鳥。",
+   "保育人員把蛋帶回去孵，讓牠多一次機會。",
+   "繁殖時，頭和胸會變成紅褐色。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Spoon-billed sandpiper",
+    "url": "https://en.wikipedia.org/wiki/Spoon-billed_sandpiper"
+   }
+  ]
+ },
+ {
+  "slug": "gharial",
+  "title": [
+   "細長嘴巴",
+   "頂著一個壺"
+  ],
+  "name": "恆河鱷",
+  "latin": "Gavialis gangeticus",
+  "art": "gharial",
+  "photo": {
+   "src": "photos/gharial.jpg",
+   "by": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_male.jpg",
+   "focus": 70
+  },
+  "lead": "嘴巴又細又長，像一把鉗子。公的鼻子上還有一個圓圓的疙瘩。",
+  "cm": 350,
+  "size": "母的約 2.6 公尺起，公的 3 公尺以上",
+  "home": "印度和尼泊爾的河流",
+  "eat": "幾乎只吃魚",
+  "odd": "鼻子上的疙瘩，當地人說像一種陶壺，牠也因此得名。",
+  "why": "細嘴在水裡阻力小，可以很快往旁邊一甩夾住魚，110 顆互相交錯的尖牙讓魚滑不掉。公的十一歲多才開始長出壺來。",
+  "more": [
+   "現在只剩原本分布範圍的 2%。",
+   "2019 年估計，全世界最多只剩 900 隻左右。",
+   "除了晒太陽和生蛋，幾乎不上岸。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Gharial",
+    "url": "https://en.wikipedia.org/wiki/Gharial"
+   }
+  ]
+ },
+ {
+  "slug": "narwhal",
+  "title": [
+   "海裡的獨角獸",
+   "長的是牙齒"
+  ],
+  "name": "獨角鯨",
+  "latin": "Monodon monoceros",
+  "art": "narwhal",
+  "photo": {
+   "src": "photos/narwhal.jpg",
+   "by": "Gazprom Neft 新聞處",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Нарвал_в_российской_Арктике.jpg",
+   "focus": 22
+  },
+  "lead": "灰白斑點的鯨魚，頭上伸出一根螺旋長槍，大多時候只有公的才有。",
+  "cm": 500,
+  "size": "角最少有 1.5 公尺長",
+  "home": "北極海域",
+  "eat": "比目魚、鱈魚、魷魚和蝦",
+  "odd": "那根角是左邊的犬齒，直接穿過嘴唇長出來。",
+  "why": "公的兩三歲時，左上方的牙齒會穿出嘴唇，一輩子都在長。科學家大多認為，這是用來展現地位的，就像公鹿的角。",
+  "more": [
+   "可以潛到 2,370 公尺深，是潛得很深的鯨魚。",
+   "偶爾會長出兩根角。",
+   "1990 年左右發現過牠和白鯨生的混血。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Narwhal",
+    "url": "https://en.wikipedia.org/wiki/Narwhal"
+   }
+  ]
+ },
+ {
+  "slug": "mantis-shrimp",
+  "title": [
+   "出拳快到",
+   "水會冒泡"
+  ],
+  "name": "雀尾螳螂蝦",
+  "latin": "Odontodactylus scyllarus",
+  "art": "mantis-shrimp",
+  "photo": {
+   "src": "photos/mantis-shrimp.jpg",
+   "by": "Cédric Péneau",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_Réunion.jpg"
+  },
+  "lead": "孔雀一樣的綠色、橘色和豹紋，躲在珊瑚礁的洞裡，眼睛一直轉。",
+  "cm": 15,
+  "size": "3 到 18 公分",
+  "home": "印度洋到太平洋的珊瑚礁",
+  "eat": "螃蟹、螺和貝類",
+  "odd": "一拳的速度超過時速 80 公里，可以打破水族箱。",
+  "why": "錘子般的前腳像彈簧一樣彈出去，快到水裡冒出氣泡，等於多打一下。錘面非常硬，敲很多次也不會裂。",
+  "more": [
+   "眼睛有 12 種感光細胞，還能分辨偏振光。",
+   "住在自己挖的 U 形洞裡。",
+   "養在水族箱裡，會把別的動物吃掉。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Odontodactylus scyllarus",
+    "url": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+   }
+  ]
+ },
+ {
+  "slug": "numbat",
+  "title": [
+   "白天出門",
+   "一天兩萬隻"
+  ],
+  "name": "袋食蟻獸",
+  "latin": "Myrmecobius fasciatus",
+  "art": "numbat",
+  "photo": {
+   "src": "photos/numbat.jpg",
+   "by": "JJ Harrison",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Numbat,_Dryandra_Woodland,_Western_Australia.jpg",
+   "focus": 80
+  },
+  "lead": "屁股上有一排白條紋，尾巴蓬得像瓶刷，黑線從眼睛穿過去。",
+  "cm": 40,
+  "size": "連尾巴 35 公分以上",
+  "home": "澳洲西南部的尤加利樹林",
+  "eat": "白蟻",
+  "odd": "牠有 50 顆小牙齒，幾乎都用不到。",
+  "why": "白蟻很軟，用又黏又長的舌頭一捲就吞下去。牠的爪子挖不開硬硬的蟻丘，所以配合白蟻的作息，白天才出來找。",
+  "more": [
+   "成年袋食蟻獸，一天可以吃兩萬隻白蟻。",
+   "西澳州的代表動物。",
+   "每年 11 月第一個星期六，是牠的節日。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Numbat",
+    "url": "https://en.wikipedia.org/wiki/Numbat"
+   }
+  ]
+ },
+ {
+  "slug": "lumpsucker",
+  "title": [
+   "圓滾滾的魚",
+   "肚子有吸盤"
+  ],
+  "name": "圓鰭魚",
+  "latin": "Cyclopterus lumpus",
+  "art": "lumpsucker",
+  "photo": {
+   "src": "photos/lumpsucker.jpg",
+   "by": "Vsevolod Rudyi",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cyclopterus_lumpus_474325291.jpg"
+  },
+  "lead": "像一顆長滿疙瘩的氣球，小小的鰭拚命拍，累了就吸在石頭上。",
+  "cm": 40,
+  "size": "公的約 30 公分，母的可到 50 公分",
+  "home": "北大西洋和北極海",
+  "eat": "水母類、魚卵和小型甲殼類",
+  "odd": "腹鰭變成吸盤，可以把自己黏在石頭上。",
+  "why": "海邊浪很大，牠游得又慢，乾脆吸住不動。媽媽把卵產在爸爸選好的石縫，之後就由爸爸留下來守。",
+  "more": [
+   "媽媽一次產下 5 萬到 22 萬顆卵。",
+   "繁殖期的公魚會變成橘紅色。",
+   "小魚在特殊光線下會發出綠光。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Cyclopterus",
+    "url": "https://en.wikipedia.org/wiki/Cyclopterus"
+   }
+  ]
+ },
+ {
+  "slug": "cassowary",
+  "title": [
+   "頭上戴頭盔",
+   "腳上藏匕首"
+  ],
+  "name": "南方食火雞",
+  "latin": "Casuarius casuarius",
+  "art": "cassowary",
+  "photo": {
+   "src": "photos/cassowary.jpg",
+   "by": "Summerdrought",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+   "focus": 25
+  },
+  "lead": "比人還高的黑鳥，藍色的脖子掛著兩塊紅肉垂，頭上頂著一片硬硬的盔。",
+  "cm": 170,
+  "tall": true,
+  "size": "可到 85 公斤，全世界最重的鳥之一",
+  "home": "澳洲東北部、新幾內亞的雨林",
+  "eat": "掉在地上的水果和種子",
+  "odd": "內側腳趾的爪子，最長有 12 公分。",
+  "why": "牠不會飛，靠粗壯的腿在雨林裡跑，時速可以到 50 公里。爪子用來自保，所以看到牠要保持距離。",
+  "more": [
+   "能吃一些對別的動物有毒的果子。",
+   "蛋和小鳥全由爸爸照顧。",
+   "2026 年發現，牠的盔在紫外線下會發光。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Southern cassowary",
+    "url": "https://en.wikipedia.org/wiki/Southern_cassowary"
+   }
+  ]
+ },
+ {
+  "slug": "flying-lizard",
+  "title": [
+   "肋骨張開",
+   "就能滑翔"
+  ],
+  "name": "普通飛蜥",
+  "latin": "Draco volans",
+  "art": "flying-lizard",
+  "photo": {
+   "src": "photos/flying-lizard.jpg",
+   "by": "H. Zell",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Draco_volans_01.JPG",
+   "note": "博物館標本，翅膀張開的樣子",
+   "focus": 0
+  },
+  "lead": "貼在樹幹上的小蜥蜴，一跳出去，身體兩側忽然打開一對花花的翅膀。",
+  "cm": 22,
+  "size": "連尾巴最長 22 公分",
+  "home": "東南亞的樹林",
+  "eat": "螞蟻，偶爾吃白蟻",
+  "odd": "翅膀的骨架，是牠特別長的肋骨。",
+  "why": "兩側的皮膜由拉長的肋骨撐開，平常收起來貼著身體，要換一棵樹時就張開來滑過去。牠不會拍翅，比較像一架小滑翔翼。",
+  "more": [
+   "公的會打開翅膀和喉嚨的皮膜，吸引母的注意。",
+   "平常不下來，母的生蛋才到地上挖洞。",
+   "吃螞蟻時站著不動，等牠們自己走過來。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Draco volans",
+    "url": "https://en.wikipedia.org/wiki/Draco_volans"
+   }
+  ]
+ },
+ {
+  "slug": "batfish",
+  "title": [
+   "擦了口紅",
+   "用鰭走路"
+  ],
+  "name": "紅唇蝙蝠魚",
+  "latin": "Ogcocephalus darwini",
+  "art": "batfish",
+  "photo": {
+   "src": "photos/batfish.jpg",
+   "by": "Georgina Jones",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ogcocephalus_darwini_426721656.jpg",
+   "focus": 70
+  },
+  "lead": "扁扁的三角形身體，四支腳似的鰭撐在海底，嘴唇紅得像剛擦口紅。",
+  "cm": 40,
+  "size": "最長 40 公分",
+  "home": "加拉巴哥群島附近的海底",
+  "eat": "小魚、蝦、蟹和螺",
+  "odd": "牠不太會游泳，用鰭在海底一步一步走。",
+  "why": "胸鰭、腹鰭和臀鰭都變得像腳。長大後，背鰭變成一根突起，科學家推測是用來吸引獵物靠近的。",
+  "more": [
+   "紅嘴唇可能是為了讓同類認得彼此。",
+   "身體會變色，融進沙子和石頭裡。",
+   "從 3 公尺到大約 120 公尺深，都找得到牠。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Red-lipped batfish",
+    "url": "https://en.wikipedia.org/wiki/Red-lipped_batfish"
+   }
+  ]
+ },
+ {
+  "slug": "emperor-tamarin",
+  "title": [
+   "五百公克的",
+   "大鬍子皇帝"
+  ],
+  "name": "皇狨猴",
+  "latin": "Saguinus imperator",
+  "art": "emperor-tamarin",
+  "photo": {
+   "src": "photos/emperor-tamarin.jpg",
+   "by": "Kevin Barret",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Black-chinned_emperor_tamarin_(S._i._imperator).jpg"
+  },
+  "lead": "比松鼠大一點的小猴子，留著兩撇垂到肩膀外的白鬍子，表情非常嚴肅。",
+  "cm": 25,
+  "tall": true,
+  "size": "身體 23 公分左右，尾巴 35 公分以上",
+  "home": "亞馬遜雨林西南部",
+  "eat": "水果、花蜜、昆蟲",
+  "odd": "據說名字來自德國皇帝威廉二世的鬍子。",
+  "why": "牠們一家人一起生活，通常只有一隻母猴生小孩，而且常常是雙胞胎。爸爸最常背著兩個小的，讓媽媽去找東西吃。",
+  "more": [
+   "會和別種狨猴一起行動、一起找食物。",
+   "牠們待在比較高的樹冠，另一種待在下層。",
+   "手指有爪子，只有大腳趾是指甲。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Emperor tamarin",
+    "url": "https://en.wikipedia.org/wiki/Emperor_tamarin"
+   }
+  ]
  }
 ]
