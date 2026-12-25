@@ -1,0 +1,506 @@
+[
+ {
+  "slug": "leaf-sheep",
+  "title": [
+   "吃進葉綠體，",
+   "留著慢慢用"
+  ],
+  "name": "小綿羊海蛞蝓",
+  "latin": "Costasiella kuroshimae",
+  "art": "leaf-sheep",
+  "photo": {
+   "src": "photos/leaf-sheep.jpg",
+   "by": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Costasiella_kuroshimae),_Anilao,_Filipinas,_2023-08-23,_DD_113.jpg"
+  },
+  "lead": "長得像一隻背著多肉植物的小羊，其實是海裡的海蛞蝓，比一粒米大一點點。",
+  "cm": 0.8,
+  "size": "5 到 10 毫米",
+  "home": "日本、菲律賓和印尼的溫暖海域",
+  "eat": "一類絨毛狀的綠藻",
+  "odd": "牠是動物，身體裡卻有會行光合作用的葉綠體。",
+  "why": "牠吃藻類的時候，會把裡面的葉綠體留下來，收進背上那些像葉子的突起裡，短時間內還能繼續行光合作用。葉綠體也像存糧，讓牠很久沒吃東西也撐得住。",
+  "more": [
+   "1993 年在沖繩的黑島附近被發現，學名就是從黑島來的。",
+   "頭上兩根像羊耳朵的東西是觸角，用來感覺周圍。",
+   "背上的「葉子」裡有消化腺，也幫忙呼吸和防身。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Costasiella kuroshimae",
+    "url": "https://en.wikipedia.org/wiki/Costasiella_kuroshimae"
+   }
+  ]
+ },
+ {
+  "slug": "potoo",
+  "title": [
+   "閉著眼睛，",
+   "還是看得到你"
+  ],
+  "name": "林鴟",
+  "latin": "Nyctibius griseus",
+  "art": "potoo",
+  "photo": {
+   "src": "photos/potoo.jpg",
+   "by": "Gastaldon",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Urutau_na_cidade_03.jpg",
+   "focus": 80
+  },
+  "lead": "白天站在樹樁上一動也不動，看起來就是一截斷掉的樹枝。晚上才睜開大眼睛抓蟲。",
+  "cm": 40,
+  "size": "34 到 38 公分",
+  "home": "中美洲和南美洲的疏林與草原",
+  "eat": "飛蛾、白蟻、蚱蜢等昆蟲",
+  "odd": "牠的眼皮上有縫，閉著眼睛也能偷看外面。",
+  "why": "牠的上眼皮有兩三道小缺口，永遠不會合起來。遇到危險時，牠把嘴朝天、閉上眼睛裝成樹枝，同時從縫裡盯著對方。",
+  "more": [
+   "選樹樁時，會挑跟自己身體差不多粗的，才裝得像。",
+   "牠不築巢，直接把一顆蛋下在樹枝的凹洞裡，爸媽輪流孵。",
+   "有時候人都摸到牠了，牠還是繼續裝不動。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Common potoo",
+    "url": "https://en.wikipedia.org/wiki/Common_potoo"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "white-bat",
+  "title": [
+   "一片大葉子，",
+   "折成一頂帳篷"
+  ],
+  "name": "洪都拉斯白蝙蝠",
+  "latin": "Ectophylla alba",
+  "art": "white-bat",
+  "photo": {
+   "src": "photos/white-bat.jpg",
+   "by": "Leyo",
+   "license": "CC BY-SA 2.5 CH",
+   "page": "https://commons.wikimedia.org/wiki/File:Ectophylla_alba_Costa_Rica.jpg"
+  },
+  "lead": "全身雪白，耳朵和鼻子是黃橘色，體重只有 5、6 公克，幾隻擠在葉子底下睡覺。",
+  "cm": 13,
+  "size": "3.7 到 4.7 公分",
+  "home": "中美洲的潮濕森林",
+  "eat": "幾乎只吃一種榕果",
+  "odd": "牠會咬斷葉脈，把大葉子折成帳篷來住。",
+  "why": "牠挑蠍尾蕉這類大葉子，把中間兩側的葉脈咬斷，葉子就會垂下來變成屋頂，可以擋雨，也能躲天敵。搭一頂要好幾隻忙上幾個星期。",
+  "more": [
+   "陽光穿過葉子，把白毛染成淡綠色，只要不動就很難發現。",
+   "牠們在森林裡有好幾頂帳篷，會換著住。",
+   "耳朵和鼻子的黃色來自食物裡的類胡蘿蔔素。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Honduran white bat",
+    "url": "https://en.wikipedia.org/wiki/Honduran_white_bat"
+   }
+  ]
+ },
+ {
+  "slug": "saiga",
+  "title": [
+   "從兩萬隻，",
+   "回到三百多萬"
+  ],
+  "name": "高鼻羚羊",
+  "latin": "Saiga tatarica",
+  "art": "saiga",
+  "photo": {
+   "src": "photos/saiga.jpg",
+   "by": "Andrey Giljov",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",
+   "focus": 25
+  },
+  "lead": "鼻子又大又垂，兩個鼻孔朝下，像從科幻片走出來的羊。冰河時期牠曾經跟長毛象住在同一片草原。",
+  "cm": 105,
+  "size": "身長 1 到 1.4 公尺",
+  "home": "哈薩克、俄羅斯和蒙古的草原",
+  "eat": "各種草，有些對其他動物有毒",
+  "odd": "哈薩克的族群一度只剩兩萬多隻，後來又長回三百多萬隻。",
+  "why": "2003 年哈薩克只剩大約 2 萬 1 千隻，2015 年又因為細菌感染死了十幾萬隻。加強取締盜獵、設立保護區之後，2025 年春天的調查估計已經有 390 萬隻成體。",
+  "more": [
+   "冬天的毛比夏天長很多，顏色也變淡。",
+   "只有公的有角，角是半透明的蠟色。",
+   "牠們會成群長途遷徙，也會游泳過河。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Saiga antelope",
+    "url": "https://en.wikipedia.org/wiki/Saiga_antelope"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "hoatzin",
+  "title": [
+   "會飛的牛，",
+   "聞起來也像"
+  ],
+  "name": "麝雉",
+  "latin": "Opisthocomus hoazin",
+  "art": "hoatzin",
+  "photo": {
+   "src": "photos/hoatzin.jpg",
+   "by": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg"
+  },
+  "lead": "藍臉、紅眼睛，頭上一撮龐克頭。住在水邊的樹上，愛吃葉子，不太會飛。",
+  "cm": 60,
+  "size": "大約 65 公分",
+  "home": "亞馬遜和奧利諾科河流域的沼澤與河岸林",
+  "eat": "八成是葉子，加上一點花和果",
+  "odd": "牠像牛一樣，靠細菌發酵把葉子消化掉。",
+  "why": "牠的嗉囊特別大，裡面的細菌會分解葉子，產生的甲烷靠打嗝排出去。身上因此有一股像牛糞的味道，當地人叫牠臭鳥。",
+  "more": [
+   "雛鳥的翅膀上有兩根爪子，可以抓著樹枝爬。",
+   "遇到天敵時，雛鳥會跳進水裡游走，再用爪子爬回巢。",
+   "一餐最久要 45 個小時才會通過身體。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Hoatzin",
+    "url": "https://en.wikipedia.org/wiki/Hoatzin"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "tenrec",
+  "title": [
+   "背上的刺，",
+   "是一把樂器"
+  ],
+  "name": "低地斑紋馬島蝟",
+  "latin": "Hemicentetes semispinosus",
+  "art": "tenrec",
+  "photo": {
+   "src": "photos/tenrec.jpg",
+   "by": "Frank Vassen",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lowland_Streaked_Tenrec,_Mantadia,_Madagascar.jpg",
+   "focus": 15
+  },
+  "lead": "黑黃條紋配一身刺，像刺蝟跟蜜蜂的混血兒。牠其實跟刺蝟不同家族，只住在馬達加斯加。",
+  "cm": 14,
+  "size": "大約 14 公分",
+  "home": "馬達加斯加北部和東部的雨林",
+  "eat": "主要是蚯蚓",
+  "odd": "牠會摩擦背上的刺來發出聲音，跟蟋蟀的做法一樣。",
+  "why": "牠背中間有一小撮特別的硬刺，底下的肌肉一抖，刺尖互相摩擦就會發出高頻的聲音。牠是目前已知唯一這樣發聲的哺乳類，而且頻率高到人耳聽不見。",
+  "more": [
+   "可能用來聯絡媽媽和孩子，也可能是警告天敵。",
+   "會用前腳跺地，推測是為了讓蚯蚓動起來。",
+   "出生大約 35 天就能生育。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Lowland streaked tenrec",
+    "url": "https://en.wikipedia.org/wiki/Lowland_streaked_tenrec"
+   }
+  ]
+ },
+ {
+  "slug": "sea-angel",
+  "title": [
+   "海裡的天使，",
+   "吃飯很不客氣"
+  ],
+  "name": "裸海蝶",
+  "latin": "Clione limacina",
+  "art": "sea-angel",
+  "photo": {
+   "src": "photos/sea-angel.jpg",
+   "by": "Kevin Raskoff，NOAA",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Clione_limacina_by_NOAA.jpg"
+  },
+  "lead": "半透明的身體拍著兩片小翅膀，在冰冷的海裡慢慢飛，又叫海天使。牠是沒有殼的海螺親戚。",
+  "cm": 7,
+  "size": "最大可到 8.5 公分",
+  "home": "北極海和北大西洋的冷水裡",
+  "eat": "幾乎只吃一種有殼的浮游小螺",
+  "odd": "平常像天使，吃飯時頭會打開，伸出觸手抓獵物。",
+  "why": "牠的嘴邊藏著三對觸手，會抓住小螺的殼轉到開口對著自己，再用鉤子把肉整個拉出來吞掉。",
+  "more": [
+   "小螺有很長一段時間不出現，牠可以撐一年不吃東西。",
+   "餓太久身體會縮小，實驗裡從 22 毫米縮到 12 毫米。",
+   "靠體內感覺重力的小器官，讓自己保持直立。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Clione limacina",
+    "url": "https://en.wikipedia.org/wiki/Clione_limacina"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "kakapo",
+  "title": [
+   "胖到不會飛，",
+   "半夜唱情歌"
+  ],
+  "name": "鴞鸚鵡",
+  "latin": "Strigops habroptilus",
+  "art": "kakapo",
+  "photo": {
+   "src": "photos/kakapo.jpg",
+   "by": "紐西蘭保育部",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg"
+  },
+  "lead": "全世界最重的鸚鵡，臉長得像貓頭鷹。不會飛，但是很會走路，也會爬樹。",
+  "cm": 60,
+  "size": "最長 64 公分，最重 4 公斤",
+  "home": "紐西蘭沒有天敵的小島和圍籬保護區",
+  "eat": "只吃植物，最愛芮木淚柏的果實",
+  "odd": "公鳥會挖一個碗狀的坑，坐在裡面唱情歌。",
+  "why": "牠坐進坑裡把胸口的氣囊鼓起來，每一兩秒發出一聲低沉的「咚」，幾百公尺外都聽得見。一個晚上可以唱八小時，連唱兩三個月。",
+  "more": [
+   "目前只剩三百多隻，每一隻都有名字。",
+   "受到驚嚇會定住不動，靠羽毛的花紋躲起來。",
+   "翅膀用來保持平衡，從樹上下來時摔得比較優雅。"
+  ],
+  "sources": [
+   {
+    "name": "紐西蘭保育部，鴞鸚鵡",
+    "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/"
+   },
+   {
+    "name": "紐西蘭保育部，鴞鸚鵡的行為",
+    "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/behaviour/"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "okapi",
+  "title": [
+   "屁股像斑馬，",
+   "親戚是長頸鹿"
+  ],
+  "name": "歐卡皮鹿",
+  "latin": "Okapia johnstoni",
+  "art": "okapi",
+  "photo": {
+   "src": "photos/okapi.jpg",
+   "by": "Daniel Jolivet",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+   "focus": 33
+  },
+  "lead": "腿上有黑白條紋，大家以為是斑馬，其實是長頸鹿現存唯一的近親。",
+  "cm": 200,
+  "size": "身長 2.5 公尺，肩高 1.5 公尺",
+  "home": "剛果民主共和國東北部的雨林",
+  "eat": "一百多種植物的葉子、嫩芽和果實",
+  "odd": "牠的舌頭長 46 公分，可以拿來清自己的耳朵和眼睛。",
+  "why": "這條黑舌頭平常用來捲樹葉，也負責洗臉。長頸鹿的舌頭也是黑的，但歐卡皮鹿的更長。",
+  "more": [
+   "1901 年才有正式學名，之前歐洲人叫牠非洲獨角獸。",
+   "走路時同一側的前後腳一起動，跟長頸鹿一樣。",
+   "剛出生的寶寶一兩個月不大便，推測是為了不被天敵聞到。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Okapi",
+    "url": "https://en.wikipedia.org/wiki/Okapi"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "leafy-seadragon",
+  "title": [
+   "看起來是海草，",
+   "其實是魚"
+  ],
+  "name": "葉海龍",
+  "latin": "Phycodurus eques",
+  "art": "leafy-seadragon",
+  "photo": {
+   "src": "photos/leafy-seadragon.jpg",
+   "by": "James Rosindell",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_on_Kangaroo_Island.jpg",
+   "focus": 22
+  },
+  "lead": "海馬的親戚，全身長滿像葉子的皮膚。漂在海草旁邊，很難看出牠是一條魚。",
+  "cm": 22,
+  "size": "20 到 24 公分",
+  "home": "澳洲南部的海岸",
+  "eat": "小型甲殼類、浮游生物和小魚",
+  "odd": "身上的葉子不會幫牠游泳，純粹是偽裝。",
+  "why": "真正在划水的是脖子兩側和背上的小鰭，幾乎透明，動得又輕，所以看起來就像一片海草自己在漂。",
+  "more": [
+   "由爸爸帶孩子。媽媽把大約 250 顆粉紅色的蛋放在爸爸的尾巴上。",
+   "會離家幾百公尺，再回到原來的地方。",
+   "跟海馬不一樣，尾巴不能捲東西。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Leafy seadragon",
+    "url": "https://en.wikipedia.org/wiki/Leafy_seadragon"
+   }
+  ]
+ },
+ {
+  "slug": "aye-aye",
+  "title": [
+   "敲敲樹幹，",
+   "聽裡面有沒有蟲"
+  ],
+  "name": "指猴",
+  "latin": "Daubentonia madagascariensis",
+  "art": "aye-aye",
+  "photo": {
+   "src": "photos/aye-aye.jpg",
+   "by": "nomis-simon",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wild_aye_aye.jpg"
+  },
+  "lead": "大耳朵、大眼睛，還有一根特別細長的中指。牠是狐猴的一種，也是最大的夜行性靈長類。",
+  "cm": 38,
+  "size": "身長大約 38 公分，尾巴更長",
+  "home": "馬達加斯加",
+  "eat": "樹幹裡的幼蟲",
+  "odd": "牠用手指敲樹幹，靠回音找出蟲在哪裡。",
+  "why": "聽到裡面是空的，就用一直會長的門牙咬出一個洞，再把細長的中指伸進去，把蟲勾出來。這份工作在別的地方是啄木鳥在做。",
+  "more": [
+   "門牙跟老鼠一樣會一直長。",
+   "會這樣找蟲的哺乳類，另外只有澳洲和新幾內亞的幾種有袋動物。",
+   "目前是瀕危物種。"
+  ],
+  "sources": [
+   {
+    "name": "杜克大學狐猴中心，指猴",
+    "url": "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye"
+   },
+   {
+    "name": "維基百科（英文），Aye-aye",
+    "url": "https://en.wikipedia.org/wiki/Aye-aye"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "sengi",
+  "title": [
+   "鼻子像大象，",
+   "身體分兩種色"
+  ],
+  "name": "黑褐象鼩",
+  "latin": "Rhynchocyon petersi",
+  "art": "sengi",
+  "photo": {
+   "src": "photos/sengi.jpg",
+   "by": "Joey Makalintal",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhynchocyon_petersi_from_side_cropped_mirror.png",
+   "focus": 3
+  },
+  "lead": "前半身紅褐色，後半身黑色，配一根會動的長鼻子。",
+  "cm": 28,
+  "size": "大約 28 公分，450 到 700 公克",
+  "home": "肯亞和坦尚尼亞的森林",
+  "eat": "甲蟲、白蟻、蜈蚣",
+  "odd": "牠用長鼻子把蟲從土裡挖出來，再用舌頭舔起來吃。",
+  "why": "長鼻子伸進土裡翻找，一碰到甲蟲、白蟻或蜈蚣，就伸出舌頭把牠們舔走。吃東西的方式很像縮小版的食蟻獸。",
+  "more": [
+   "一公一母成對生活，一起守著一塊一公頃左右的地盤。",
+   "用乾落葉在樹腳下鋪窩睡覺。",
+   "象鼩目前知道的有 17 種，都住在非洲。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Black and rufous sengi",
+    "url": "https://en.wikipedia.org/wiki/Black_and_rufous_sengi"
+   }
+  ]
+ },
+ {
+  "slug": "maned-wolf",
+  "title": [
+   "踩著高蹺，",
+   "走在草原上"
+  ],
+  "name": "鬃狼",
+  "latin": "Chrysocyon brachyurus",
+  "art": "maned-wolf",
+  "photo": {
+   "src": "photos/maned-wolf.jpg",
+   "by": "Jonathan Wilkins",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lobo_Guará_andando.jpg",
+   "focus": 100
+  },
+  "lead": "長得像狐狸，名字叫狼，其實兩個都不是。全身紅毛，配四條黑色長腿。",
+  "cm": 120,
+  "size": "肩高 90 公分，大約 23 公斤",
+  "home": "南美洲中部和東部的草原",
+  "eat": "一半是蔬果，另一半是小動物",
+  "odd": "牠一半的食物是蔬菜和水果，最愛一種叫狼果的漿果。",
+  "why": "狼果長得像小番茄。牠吃了到處走，種子也跟著被帶到別的地方，等於幫忙播種。",
+  "more": [
+   "長腿讓牠在高草裡看得更遠。",
+   "牠不會嚎叫，發出的是很大聲的吼吠。",
+   "尿的味道很重，很多人覺得像臭鼬。"
+  ],
+  "sources": [
+   {
+    "name": "史密森尼國家動物園，鬃狼",
+    "url": "https://nationalzoo.si.edu/animals/maned-wolf"
+   },
+   {
+    "name": "維基百科（英文），Maned wolf",
+    "url": "https://en.wikipedia.org/wiki/Maned_wolf"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "fairy-armadillo",
+  "title": [
+   "粉紅色盔甲，",
+   "在沙子裡游泳"
+  ],
+  "name": "粉紅仙女犰狳",
+  "latin": "Chlamyphorus truncatus",
+  "art": "fairy-armadillo",
+  "photo": {
+   "src": "photos/fairy-armadillo.jpg",
+   "by": "Cliff",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pink_Fairy_Armadillo_(Chlamyphorus_truncatus).jpg",
+   "note": "照片裡的可能是標本"
+  },
+  "lead": "世界上最小的犰狳，比手掌還小。背上一片粉紅色的殼，底下是白色絨毛。",
+  "cm": 10,
+  "size": "9 到 11.5 公分，大約 120 公克",
+  "home": "阿根廷中部的沙地和灌木草原",
+  "eat": "螞蟻和幼蟲為主",
+  "odd": "牠的殼薄到看得見底下的血管，顏色也跟著透出來。",
+  "why": "殼只靠背中間一條薄膜連在身上，又軟又有彈性。血管離表面很近，可能有助於調節體溫。",
+  "more": [
+   "外號叫「沙中泳者」，幾秒就能把自己埋起來。",
+   "屁股是平的，挖洞時用來把後面的沙子壓實。",
+   "很怕壓力，被抓走常常活不過幾天，所以很少人看過。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Pink fairy armadillo",
+    "url": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo"
+   }
+  ]
+ }
+]

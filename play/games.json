@@ -1,0 +1,511 @@
+[
+ {
+  "slug": "core-keeper",
+  "title": [
+   "掉進地底，",
+   "點一盞燈開始"
+  ],
+  "name": "Core Keeper",
+  "zh": "",
+  "art": "lantern",
+  "kind": "生存建造",
+  "year": 2024,
+  "maker": "Pugstorm",
+  "people": "1 到 8 人",
+  "view": "2D 俯視",
+  "lead": "在一片漆黑的地底醒來，挖礦、點燈、種田，把山洞變成自己的家。",
+  "good": [
+   "挖開牆壁不知道後面有什麼，會一直想再挖一格。",
+   "可以種田、釣魚、煮飯，不想打架的日子也有事做。",
+   "基地能慢慢自動化，礦石自己送回家。"
+  ],
+  "hour": "先撿木頭做鎬子，圍一個小房間，放上床和火把。接著往外挖，找到第一批銅礦。",
+  "note": [
+   "頭目多半要自己去找才會打，可以準備好再去。",
+   "地底很暗，火把要多帶。"
+  ],
+  "mood": "想安靜挖東西的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1621690/"
+   },
+   {
+    "name": "維基百科（英文），Core Keeper",
+    "url": "https://en.wikipedia.org/wiki/Core_Keeper"
+   }
+  ]
+ },
+ {
+  "slug": "roots-of-pacha",
+  "title": [
+   "石器時代，",
+   "從一顆種子開始"
+  ],
+  "name": "Roots of Pacha",
+  "zh": "",
+  "art": "torch",
+  "kind": "種田經營",
+  "year": 2023,
+  "maker": "Soda Den",
+  "people": "1 到 4 人",
+  "view": "2D 俯視",
+  "lead": "把種田遊戲搬到石器時代。你和族人一起發現怎麼種菜、養動物，讓村子長大。",
+  "good": [
+   "新作物和新工具都是「想到的點子」，發現的感覺很好。",
+   "野生動物要慢慢馴服，最後變成夥伴。",
+   "沒有錢這種東西，東西拿去幫助族人。"
+  ],
+  "hour": "認識部落的人，在野外撿到第一批種子，種下去，再去河邊試著釣魚。",
+  "note": [
+   "步調慢，喜歡刺激的人可能覺得平淡。",
+   "角色很多，一開始名字會記不住。"
+  ],
+  "mood": "想種田、想摸動物的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1245560/"
+   },
+   {
+    "name": "維基百科（英文），Roots of Pacha",
+    "url": "https://en.wikipedia.org/wiki/Roots_of_Pacha"
+   }
+  ]
+ },
+ {
+  "slug": "necesse",
+  "title": [
+   "一座小島，",
+   "慢慢長成村莊"
+  ],
+  "name": "Necesse",
+  "zh": "奈斯啟示錄",
+  "art": "signpost",
+  "kind": "生存建造",
+  "year": 2025,
+  "maker": "Fair Games ApS",
+  "people": "可單人，可連線",
+  "view": "2D 俯視",
+  "lead": "從一座小島開始蓋村子，招來村民幫忙種田煮飯，自己再出海去別的島探險。",
+  "good": [
+   "村民會自己工作，你還是親自操作主角，不會變成旁觀者。",
+   "島一座接一座，想探險隨時出發。",
+   "裝備很多，打法可以自己配。"
+  ],
+  "hour": "砍樹蓋房子，做一把武器，找到第一個願意搬來的村民。",
+  "note": [
+   "後面的頭目會越來越難。",
+   "村民的工作設定要花一點時間弄懂。"
+  ],
+  "mood": "想蓋村子又想冒險",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1169040/"
+   }
+  ]
+ },
+ {
+  "slug": "strange-horticulture",
+  "title": [
+   "植物店開門，",
+   "客人都怪怪的"
+  ],
+  "name": "Strange Horticulture",
+  "zh": "",
+  "art": "magnifier",
+  "kind": "解謎",
+  "year": 2022,
+  "maker": "Bad Viking",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "你接手一間植物店，客人描述症狀或需求，你翻書找出是哪一株，也慢慢捲進小鎮的祕密。",
+  "good": [
+   "靠觀察葉子和花的形狀來推理，很像真的在認植物。",
+   "店裡有一隻可以摸的黑貓。",
+   "選擇不同，結局也不同。"
+  ],
+  "hour": "打開植物圖鑑，替第一位客人找到對的那一株，貼上標籤。",
+  "note": [
+   "文字多，適合慢慢看。",
+   "氣氛有點陰暗，但不會突然嚇人。"
+  ],
+  "mood": "下雨天，想慢慢推理",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1574580/"
+   },
+   {
+    "name": "維基百科（英文），Strange Horticulture",
+    "url": "https://en.wikipedia.org/wiki/Strange_Horticulture"
+   }
+  ]
+ },
+ {
+  "slug": "winter-burrow",
+  "title": [
+   "小老鼠回家，",
+   "修好老樹洞"
+  ],
+  "name": "Winter Burrow",
+  "zh": "",
+  "art": "house",
+  "kind": "生存建造",
+  "year": 2025,
+  "maker": "Pine Creek Games",
+  "people": "1 人",
+  "view": "2D 手繪俯視",
+  "lead": "一隻小老鼠回到小時候的樹洞，外面是大雪，牠要撿柴、織毛衣、烤派，把家修好。",
+  "good": [
+   "外面很冷，回到家點起火的那一刻特別療癒。",
+   "織毛衣、烤派都是生存的一部分。",
+   "森林裡的鄰居會慢慢出現。"
+  ],
+  "hour": "撿樹枝生火，做第一件工具，趁還沒凍僵趕快回洞裡。",
+  "note": [
+   "在外面會冷，要留意時間。",
+   "內容比大型生存遊戲少，適合想玩小品的人。"
+  ],
+  "mood": "天氣冷，想窩在被子裡",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/3008740/"
+   }
+  ]
+ },
+ {
+  "slug": "factorio",
+  "title": [
+   "再蓋一條線，",
+   "天就亮了"
+  ],
+  "name": "Factorio",
+  "zh": "",
+  "art": "gears",
+  "kind": "生存建造",
+  "year": 2020,
+  "maker": "Wube Software",
+  "people": "可單人，可連線",
+  "view": "2D 俯視",
+  "lead": "飛船墜毀在外星，你從手動挖礦開始，一步一步蓋出全自動工廠，最後發射火箭。",
+  "good": [
+   "每解決一個卡住的地方，就想再改進下一個。",
+   "畫面都是自己蓋出來的，很有成就感。",
+   "有免費試玩版，可以先試。"
+  ],
+  "hour": "挖鐵和煤，放第一台採礦機，拉第一條輸送帶，看東西自己動起來。",
+  "note": [
+   "需要一點規劃，後期會很複雜。",
+   "怕被外星蟲攻擊，可以在設定裡關掉。",
+   "很容易忘記時間，記得設鬧鐘。"
+  ],
+  "mood": "腦袋很清醒的週末",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/427520/"
+   },
+   {
+    "name": "維基百科（英文），Factorio",
+    "url": "https://en.wikipedia.org/wiki/Factorio"
+   }
+  ]
+ },
+ {
+  "slug": "spiritfarer",
+  "title": [
+   "開一艘船，",
+   "好好說再見"
+  ],
+  "name": "Spiritfarer",
+  "zh": "",
+  "art": "anchor",
+  "kind": "溫馨經營",
+  "year": 2020,
+  "maker": "Thunder Lotus",
+  "people": "1 到 2 人",
+  "view": "2D 橫向",
+  "lead": "你帶著一隻貓開渡船，照顧搭船的靈魂，煮他們愛吃的、蓋他們的房間，最後送他們離開。",
+  "good": [
+   "在船上蓋房子、種菜、織布，船會越長越高。",
+   "每位乘客都有自己的故事和口味。",
+   "動畫和配樂都很細膩。"
+  ],
+  "hour": "接下渡船，蓋第一間廚房，替第一位乘客煮一頓飯。",
+  "note": [
+   "主題是死亡和告別，心情低落的時候先緩一緩。",
+   "跑來跑去收材料的時間比較長。"
+  ],
+  "mood": "想哭一下也沒關係的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/972660/"
+   },
+   {
+    "name": "維基百科（英文），Spiritfarer",
+    "url": "https://en.wikipedia.org/wiki/Spiritfarer"
+   }
+  ]
+ },
+ {
+  "slug": "terraria",
+  "title": [
+   "往下挖，",
+   "下面還有一個世界"
+  ],
+  "name": "Terraria",
+  "zh": "",
+  "art": "sword",
+  "kind": "生存建造",
+  "year": 2011,
+  "maker": "Re-Logic",
+  "people": "可單人，可連線",
+  "view": "2D 橫向",
+  "lead": "一把鎬子、一個 2D 世界，往下挖、往上蓋，沒有規定的目標，想做什麼就做什麼。",
+  "good": [
+   "東西多到玩很久還有新發現。",
+   "蓋房子很自由，每種方塊都能拿來裝飾。",
+   "幫 NPC 蓋房間，他們就會搬進來。"
+  ],
+  "hour": "天黑前蓋好一間木屋，做火把，隔天往地底挖第一條通道。",
+  "note": [
+   "遊戲不太會教，剛開始可以邊玩邊查。",
+   "晚上怪物多，先待在家裡。",
+   "打頭目時畫面動得比較快。"
+  ],
+  "mood": "想玩一款可以玩很久的",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/105600/"
+   },
+   {
+    "name": "維基百科（英文），Terraria",
+    "url": "https://en.wikipedia.org/wiki/Terraria"
+   }
+  ]
+ },
+ {
+  "slug": "the-survivalists",
+  "title": [
+   "荒島求生，",
+   "猴子來幫忙"
+  ],
+  "name": "The Survivalists",
+  "zh": "",
+  "art": "boat",
+  "kind": "生存建造",
+  "year": 2020,
+  "maker": "Team17",
+  "people": "1 到 4 人",
+  "view": "2D 俯視",
+  "lead": "流落荒島，從撿石頭開始活下去。最特別的是可以訓練猴子，讓牠們幫你做工。",
+  "good": [
+   "教猴子砍樹、搬東西、一起打架，畫面很可愛。",
+   "做木筏就能去別的島。",
+   "跟朋友一起玩更有趣。"
+  ],
+  "hour": "撿材料做斧頭和營火，搭好床，認識第一隻猴子。",
+  "note": [
+   "一個人玩，後面會有點重複。",
+   "猴子的指令要花時間摸索。"
+  ],
+  "mood": "想輕鬆玩，或找朋友一起",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/897450/"
+   }
+  ]
+ },
+ {
+  "slug": "moonlighter",
+  "title": [
+   "白天開店，",
+   "晚上進地城"
+  ],
+  "name": "Moonlighter",
+  "zh": "",
+  "art": "coins",
+  "kind": "動作經營",
+  "year": 2018,
+  "maker": "Digital Sun",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "你是一個小店老闆，晚上偷偷進地城冒險，白天把撿到的東西擺出來賣。",
+  "good": [
+   "定價看客人的表情，猜對價格很有趣。",
+   "賺的錢拿來擴建店面，也讓整個小鎮變熱鬧。",
+   "一趟地城不長，玩一下就能停。"
+  ],
+  "hour": "進地城撿第一批東西，回來擺上架，看客人是笑還是皺眉頭。",
+  "note": [
+   "戰鬥要練，可以調低難度。",
+   "背包有限，要想好帶什麼回家。"
+  ],
+  "mood": "下班後玩一兩趟",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/606150/"
+   },
+   {
+    "name": "維基百科（英文），Moonlighter",
+    "url": "https://en.wikipedia.org/wiki/Moonlighter_(video_game)"
+   }
+  ]
+ },
+ {
+  "slug": "kingdom-two-crowns",
+  "title": [
+   "騎著馬，",
+   "撒金幣蓋王國"
+  ],
+  "name": "Kingdom Two Crowns",
+  "zh": "",
+  "art": "crown",
+  "kind": "生存建造",
+  "year": 2018,
+  "maker": "Thomas van den Berg、Coatsink",
+  "people": "1 到 2 人",
+  "view": "2D 橫向",
+  "lead": "你是國王或女王，騎馬左右巡邏，把金幣丟給人民，他們就會蓋牆、打獵、種田。",
+  "good": [
+   "操作只有走路和丟金幣，規則很簡單。",
+   "像素風景和水面倒影很美。",
+   "可以兩個人一起治理。"
+  ],
+  "hour": "撒幾枚金幣招來第一批人民，讓他們變成弓箭手和工人，天黑前回到營地。",
+  "note": [
+   "晚上會有怪物來搶皇冠，要先蓋牆。",
+   "遊戲不會明講規則，要自己試。",
+   "節奏偏慢。"
+  ],
+  "mood": "想看漂亮風景又想守城",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/701160/"
+   },
+   {
+    "name": "維基百科（英文），Kingdom Two Crowns",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_Two_Crowns"
+   }
+  ]
+ },
+ {
+  "slug": "unpacking",
+  "title": [
+   "拆一箱行李，",
+   "讀懂一個人"
+  ],
+  "name": "Unpacking",
+  "zh": "",
+  "art": "gift",
+  "kind": "療癒解謎",
+  "year": 2021,
+  "maker": "Witch Beam",
+  "people": "1 人",
+  "view": "2D 固定斜角",
+  "lead": "把紙箱裡的東西一件一件拿出來，擺到新家的位置上。搬了幾次家，就看完一個人的故事。",
+  "good": [
+   "沒有對白，靠物品就能猜出她的人生。",
+   "放每樣東西的聲音都不一樣。",
+   "得過兩座英國影藝學院遊戲獎。"
+  ],
+  "hour": "拆開第一間臥室的箱子，把書、娃娃和文具放到喜歡的位置。",
+  "note": [
+   "篇幅不長，適合一兩個晚上玩完。",
+   "有些東西一定要放對地方才能過關，也可以在設定裡關掉。"
+  ],
+  "mood": "想整理東西，又懶得動自己房間",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1135690/"
+   },
+   {
+    "name": "維基百科（英文），Unpacking",
+    "url": "https://en.wikipedia.org/wiki/Unpacking_(video_game)"
+   }
+  ]
+ },
+ {
+  "slug": "dome-keeper",
+  "title": [
+   "往下挖礦，",
+   "趕在怪物來之前"
+  ],
+  "name": "Dome Keeper",
+  "zh": "穹頂守護者",
+  "art": "crystal",
+  "kind": "生存建造",
+  "year": 2022,
+  "maker": "Bippinbits",
+  "people": "可單人，可多人",
+  "view": "2D 橫向",
+  "lead": "你守著一座玻璃圓頂，趁空檔往下挖礦，怪物來了再趕回去防守。",
+  "good": [
+   "再挖一塊還是現在回去，每次都很掙扎。",
+   "一局時間不長，輸了就重新來。",
+   "升級路線很多，每局都不太一樣。"
+  ],
+  "hour": "往下挖，把鐵拖回圓頂，升級鑽頭，聽到警報就往上跑。",
+  "note": [
+   "有時間壓力，比其他幾款緊張。",
+   "想放鬆可以選簡單難度。"
+  ],
+  "mood": "只有半小時，想玩一局",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1637320/"
+   },
+   {
+    "name": "維基百科（英文），Dome Keeper",
+    "url": "https://en.wikipedia.org/wiki/Dome_Keeper"
+   }
+  ]
+ },
+ {
+  "slug": "cult-of-the-lamb",
+  "title": [
+   "可愛的小羊，",
+   "開了一間教"
+  ],
+  "name": "Cult of the Lamb",
+  "zh": "進擊羔羊傳說",
+  "art": "bell",
+  "kind": "生存建造",
+  "year": 2022,
+  "maker": "Massive Monster",
+  "people": "1 到 2 人",
+  "view": "2D 斜角俯視",
+  "lead": "你是一隻小羊，要蓋營地、照顧信徒，再出門打地城。畫風可愛，內容有點黑暗。",
+  "good": [
+   "煮飯、種田、蓋宿舍，信徒都有自己的個性。",
+   "地城一趟不長，跟經營輪流玩剛剛好。",
+   "可以幫信徒換造型。"
+  ],
+  "hour": "救下第一個信徒，蓋好營火和床，煮一鍋飯給大家吃。",
+  "note": [
+   "有獻祭和血的畫面，不喜歡就跳過這一款。",
+   "信徒餓了、髒了都要處理，後面會有點忙。"
+  ],
+  "mood": "想要可愛又帶點壞心眼",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1313140/"
+   },
+   {
+    "name": "維基百科（英文），Cult of the Lamb",
+    "url": "https://en.wikipedia.org/wiki/Cult_of_the_Lamb"
+   }
+  ]
+ }
+]

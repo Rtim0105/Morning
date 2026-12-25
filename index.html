@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="昱報">
 <meta property="og:title" content="昱報">
-<meta property="og:description" content="每天一份新聞、一道謎題、一道菜和一張專輯，每週五再推薦十本書。">
+<meta property="og:description" content="新聞、專輯、料理、解謎、怪生物和遊戲，每天換新，每週五再推薦十本書。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/">
 <meta property="og:image" content="https://rtim0105.github.io/Morning/share.png">
 <meta property="og:image:width" content="1200">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<meta name="description" content="號外、一題、開飯和唱盤每天換新，週讀每週五換新。">
+<meta name="description" content="每天換新的個人期刊，週讀每週五換新。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
 <style>
 :root{--hei:"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif;--cream:#f0e8d6;--ink:#1c1816;--red:#b43725}
@@ -28,12 +28,13 @@ a{color:inherit;text-decoration:none}:focus-visible{outline:4px solid #f0b433;ou
 .awn{position:relative;z-index:2;flex:none;height:clamp(44px,10vh,110px);filter:drop-shadow(0 5px 0 #0d1f3355)}
 .awn i{position:absolute;inset:0;--w:clamp(37.5px,min(12.5vw,9vh),96px);background:repeating-linear-gradient(90deg,var(--red) 0 var(--w),var(--cream) var(--w) calc(2*var(--w)));-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--w)/2 + 1px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--w)/2 - .5px),#0000 calc(var(--w)/2)) 0 100%/var(--w) calc(var(--w)/2) repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--w)/2 + 1px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--w)/2 - .5px),#0000 calc(var(--w)/2)) 0 100%/var(--w) calc(var(--w)/2) repeat-x}
 .awn::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:7px;background:var(--ink)}
-main{width:min(1700px,100%);margin:0 auto;flex:1}
-/* 直的螢幕：刊名佔第一格，跟刊物一起排兩欄。橫的螢幕：第一本放大，其他排兩排 */
-main{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:clamp(10px,2vh,26px) clamp(14px,4vw,30px);padding:clamp(10px,2vh,26px) clamp(16px,4.5vw,40px) clamp(14px,2.4vh,30px)}
+main{width:min(1700px,100%);margin:0 auto;flex:1;min-height:0}
+/* 書架：一頁放 6 格，第一頁是刊名加 5 本，專欄變多就多一頁，左右翻，不往下捲 */
+#rack{height:100%;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#rack::-webkit-scrollbar{display:none}
+.shelf{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:clamp(10px,2vh,26px) clamp(14px,4vw,30px);padding:clamp(10px,2vh,26px) clamp(16px,4.5vw,40px) clamp(8px,1.4vh,20px)}
+.shelf.n1,.shelf.n2{grid-template-columns:1fr}.shelf:not(.first) .mag:last-child:nth-child(odd){grid-column:1/-1}
 h1{margin:0;align-self:center;font:400 min(28vw,19vh)/.92 var(--sign);letter-spacing:-.02em;white-space:nowrap;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
-#rack{display:contents}
-.mag{position:relative;display:flex}.mag:last-child:nth-child(even){grid-column:1/-1}
+.mag{position:relative;display:flex}.first .mag:last-child:nth-child(odd){grid-column:1/-1}
 .cv{position:relative;flex:1;container-type:size;overflow:hidden;background-color:var(--t);background-blend-mode:multiply;background-size:420px;color:var(--k);box-shadow:5px 5px 0 #0d1f3380;transform-origin:50% 100%;transition:transform .28s cubic-bezier(.2,.8,.3,1)}
 .mag:hover .cv,.mag:focus-visible .cv{transform:translateY(-5px) rotate(-1.2deg)}
 .cv b{position:absolute;left:5cqw;top:3.5cqh;z-index:1;font:400 min(calc(84cqw/var(--n)),calc(50cqh/var(--l)),34cqh)/.95 var(--sign);white-space:nowrap;letter-spacing:-.02em}.cv b span{display:block}
@@ -41,10 +42,16 @@ h1{margin:0;align-self:center;font:400 min(28vw,19vh)/.92 var(--sign);letter-spa
 .cv q{quotes:none;position:absolute;left:0;right:0;bottom:0;height:min(27cqh,34cqw);display:flex;align-items:center;padding:0 5cqw;background:var(--s);color:var(--sk);font:900 min(calc(88cqw/max(var(--w,9),9)),9.4cqh)/1.25 var(--ming)}
 @container(min-aspect-ratio:13/10){.cv b{font-size:min(calc(56cqw/var(--n)),calc(56cqh/var(--l)),44cqh)}.cv img{width:46cqw;height:62cqh;bottom:24cqh}.cv q{height:30cqh;font-size:min(calc(80cqw/max(var(--w,9),9)),10.5cqh)}}
 .pin{position:absolute;z-index:2;right:-7px;top:-6px;background:#f0b433;color:var(--ink);font:900 14px/1 var(--hei);padding:7px 9px;transform:rotate(5deg);box-shadow:2px 3px 0 #0d1f3366}
+/* 翻頁列 */
+.turns{flex:none;display:flex;align-items:center;justify-content:space-between;width:min(1700px,100%);margin:0 auto;padding:0 clamp(10px,3.6vw,34px) 6px;font:800 16px/1 var(--hei)}
+.turns button{font:inherit;color:inherit;background:none;border:0;height:44px;padding:0 8px;cursor:pointer;min-width:8.5em;text-align:left}.turns button:last-child{text-align:right}.turns button[disabled]{visibility:hidden}.turns button:hover{color:#f0b433}
+.turns i{display:flex;gap:10px}.turns i b{width:12px;height:12px;box-shadow:inset 0 0 0 2px var(--cream)}.turns i b.on{background:var(--cream)}
 @media(min-aspect-ratio:1/1){
-main{grid-template-columns:auto 1.45fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));align-content:center;max-height:900px;margin-block:auto;gap:clamp(12px,3vh,30px) clamp(16px,2.2vw,34px)}
+.shelf{align-content:center}
+.shelf.first{grid-template-columns:auto 1.45fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(12px,3vh,30px) clamp(16px,2.2vw,34px)}
 h1{grid-row:span 2;font-size:min(16vw,38vh,250px);width:1.02em;white-space:normal;overflow-wrap:anywhere}
-.mag:first-child{grid-row:span 2}.mag:last-child:nth-child(even){grid-column:auto}
+.first h1+.mag{grid-row:span 2}.first .mag:last-child:nth-child(odd){grid-column:auto}
+.shelf:not(.first){grid-template-columns:repeat(3,1fr);gap:clamp(12px,3vh,30px) clamp(16px,2.2vw,34px)}.shelf.n1:not(.first){grid-template-columns:1fr}.shelf.n2:not(.first),.shelf.n4:not(.first){grid-template-columns:1fr 1fr}.shelf:not(.first) .mag:last-child:nth-child(odd){grid-column:auto}
 }
 @media(prefers-reduced-motion:reduce){.cv{transition:none}}
 </style>
@@ -55,8 +62,9 @@ h1{grid-row:span 2;font-size:min(16vw,38vh,250px);width:1.02em;white-space:norma
 </head>
 <body class="paper">
 <div class="awn" aria-hidden="true"><i></i></div>
-<main><h1>昱報</h1><div id="rack"></div></main>
-<noscript><p style="padding:0 18px"><a href="daily/">號外</a>　<a href="music/">唱盤</a>　<a href="books/">週讀</a>　<a href="food/">開飯</a>　<a href="puzzle/">一題</a></p></noscript>
+<main><div id="rack" tabindex="-1"></div></main>
+<nav class="turns" aria-label="書架" hidden><button id="pv">上一架</button><i aria-hidden="true"></i><button id="nx">下一架</button></nav>
+<noscript><p style="padding:0 18px"><a href="daily/">號外</a>　<a href="music/">唱盤</a>　<a href="books/">週讀</a>　<a href="food/">開飯</a>　<a href="puzzle/">一題</a>　<a href="beast/">異獸</a>　<a href="play/">開機</a></p></noscript>
 <script src="columns.js"></script>
 <script>
 {
@@ -65,7 +73,19 @@ const rack = document.getElementById('rack'), SKIN = ['#b43725', '#e0a336', '#1c
 const esc = t => t.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const seen = (k, v) => { try { if (v) localStorage.setItem('seen-' + k, v); return localStorage.getItem('seen-' + k) } catch { return null } };
 const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(Math.ceil(n.length / 2))] : [n];
-rack.innerHTML = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` }).join('');
+const mags = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` });
+// 第一架放刊名和 5 本，後面每架 6 本
+const shelves = [mags.slice(0, 5)]; for (let k = 5; k < mags.length; k += 6) shelves.push(mags.slice(k, k + 6));
+rack.innerHTML = shelves.map((m, k) => `<section class="shelf ${k ? '' : 'first'} n${m.length}">${k ? '' : '<h1>昱報</h1>'}${m.join('')}</section>`).join('');
+{
+  const bar = document.querySelector('.turns'), dots = bar.querySelector('i'), pv = document.getElementById('pv'), nx = document.getElementById('nx'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let at = 0;
+  bar.hidden = shelves.length < 2; dots.innerHTML = shelves.map(() => '<b></b>').join('');
+  const mark = () => { [...dots.children].forEach((d, k) => d.classList.toggle('on', k === at)); nx.textContent = at < shelves.length - 1 ? `下一架還有 ${shelves[at + 1].length} 本` : ''; pv.disabled = !at; nx.disabled = at === shelves.length - 1; [...rack.children].forEach((x, k) => x.inert = k !== at); try { sessionStorage.setItem('shelf', at) } catch {} };
+  const to = (k, now) => { at = Math.max(0, Math.min(shelves.length - 1, k)); rack.scrollTo({ left: at * rack.clientWidth, behavior: now || calm ? 'instant' : 'smooth' }); mark() };
+  let t; rack.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(() => { const k = Math.round(rack.scrollLeft / rack.clientWidth); if (k !== at) { at = k; mark() } }, 90) });
+  pv.onclick = () => to(at - 1); nx.onclick = () => to(at + 1); addEventListener('keydown', e => { if (e.key === 'ArrowRight') to(at + 1); if (e.key === 'ArrowLeft') to(at - 1) }); addEventListener('resize', () => to(at, true));
+  let k = 0; try { k = +sessionStorage.getItem('shelf') || 0 } catch {} to(k, true);
+}
 const load = async c => {
   if (c.today) { const t = c.today(); return t }
   if (c.feed) { const all = await (await fetch(c.feed, { cache: 'no-cache' })).json(); if (c.pick) return c.pick(all); const t = all[0]; return { title: t.title, date: t.date, art: `${c.dir}/art/${t.art}.svg` } }

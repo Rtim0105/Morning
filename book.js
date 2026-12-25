@@ -136,6 +136,6 @@ return {
 // 封面：刊名、日期、兩行標題和一張圖
 window.Cover = (dir, name) => {
   const e = document.createElement('div'); e.className = 'cv';
-  e.innerHTML = `<nav class="tabs" aria-label="專欄"><a href="../">昱報</a>${COLUMNS.map(c => c.dir === dir ? `<b aria-current="page">${c.name}</b>` : `<a href="../${c.dir}/">${c.name}</a>`).join('')}</nav><h1 class="mast">${name}</h1><div class="art"></div><div class="band"><p class="day"></p><p class="hl"></p></div>`;
+  e.innerHTML = `${Tabs(dir)}<h1 class="mast">${name}</h1><div class="art"></div><div class="band"><p class="day"></p><p class="hl"></p></div>`;
   return { el: e, set(day, title, img) { e.querySelector('.day').textContent = day; e.querySelector('.hl').textContent = title.join('\n'); e.querySelector('.art').innerHTML = `<img class="pic" src="${img}" alt="">` } };
 };
