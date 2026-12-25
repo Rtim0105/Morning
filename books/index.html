@@ -83,12 +83,12 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .cover{background-color:#2a6150;background-blend-mode:multiply;color:#f6eedb}
 .mast{font:400 calc(var(--m)*var(--q))/.88 var(--sign);left:calc(5*var(--q));top:calc(9*var(--q));white-space:nowrap;letter-spacing:-.02em;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
 .tabs{left:calc(5*var(--q));top:calc(1*var(--q));z-index:4;display:flex}
-.tabs>*+*{margin-left:-2px}.tabs>*{display:flex;align-items:center;height:40px;padding:0 .72em;font:800 max(15px,2.7*var(--q))/1 var(--hei);text-decoration:none;color:#f6eedb}
+.tabs>*+*{margin-left:-2px}.tabs>*{display:flex;align-items:center;height:40px;padding:0 .5em;font:800 max(14px,2.7*var(--q))/1 var(--hei);text-decoration:none;color:#f6eedb}
 .tabs>b{background:#f6eedb;color:#1b1f1c}.tabs>a{box-shadow:inset 0 0 0 2px #f6eedb}.tabs>a:hover{background:#e0a336;color:#1b1f1c}
-.kin{display:flex;justify-content:space-between;align-items:center;min-height:44px;margin-top:calc(1.6*var(--q));padding:.3em .8em;background:var(--ink);color:var(--paper);font-family:var(--hei);font-weight:800;text-decoration:none}
+.kin{display:flex;margin-top:calc(1.6*var(--q));background:var(--ink);color:var(--paper);font-family:var(--hei);font-weight:800}.kin a{flex:1;text-align:center;line-height:44px;text-decoration:none;white-space:nowrap}.kin a:hover{background:var(--red)}
 .sm a{display:inline-block;line-height:44px;text-underline-offset:5px}
 .cover .mast{margin-top:max(0px,48px - 8*var(--q))}
-.top{right:calc(5*var(--q));top:calc(1*var(--q));display:flex;flex-direction:column;align-items:flex-end;line-height:20px!important;font:800 max(14px,2.9*var(--q))/1.5 var(--hei)}
+.top{right:calc(5*var(--q));top:calc(1*var(--q));display:flex;flex-direction:column;align-items:flex-end;line-height:16px!important;font:800 max(14px,2.9*var(--q))/1.5 var(--hei)}
 .glow{background:radial-gradient(closest-side,#ffe7a3e6,#ffd87a80 45%,#ffd87a00);width:calc(120*var(--q));height:calc(84*var(--q))}
 .lamp{background:url(art/lamp.webp) 50% 100%/contain no-repeat;filter:drop-shadow(calc(.7*var(--q)) calc(.9*var(--q)) 0 #0d1f1899)}
 .pile{background:url(art/books.webp) 50% 100%/contain no-repeat;filter:drop-shadow(calc(.7*var(--q)) calc(.9*var(--q)) 0 #0d1f1899)}
@@ -299,15 +299,15 @@ const bookCover = (a, plain) => {
   return `<div class="bk" role="img" aria-label="${t}"><div class="tc" style="--t:${Math.min(15, 98 / Math.max(...L.map(wide))).toFixed(1)}"><b>${L.join('<br>')}</b><span>${by}<br>文字版書封</span></div>${a.dataset.cover ? `<img alt="${t}書封" src="${a.dataset.cover}" onload="this.parentNode.classList.add('pic')">` : ''}</div>`;
 };
 // 切換標籤和其他專欄的連結，清單在上一層的 columns.js
-const inApp = self !== top, HERE = 'books', COLS = window.COLUMNS || [{ dir: 'daily', name: '每日昱報', when: '每天早上換新' }, { dir: 'books', name: '週讀', when: '每週五換新' }];
+const inApp = self !== top, HERE = 'books', COLS = window.COLUMNS || [{ dir: 'daily', name: '每日昱報' }, { dir: 'puzzle', name: '一題' }, { dir: 'food', name: '開飯' }, { dir: 'books', name: '週讀' }];
 const goto = (dir, t, c = '') => `<a${c && ` class="${c}"`} href="${inApp ? 'https://rtim0105.github.io/Morning/' + (dir && dir + '/') + '" target="_blank" rel="noopener' : '../' + (dir && dir + '/')}">${t}</a>`;
 const tabs = () => `<nav class="tabs" aria-label="專欄">${goto('', '報攤')}${COLS.map(c => c.dir === HERE ? `<b aria-current="page">${c.name}</b>` : goto(c.dir, c.name)).join('')}</nav>`;
-const kins = () => COLS.filter(c => c.dir !== HERE).map(c => goto(c.dir, `<span>${c.name}</span><span>${c.when}</span>`, 'kin')).join('');
+const kins = () => `<nav class="kin" aria-label="其他專欄">${COLS.filter(c => c.dir !== HERE).map(c => goto(c.dir, c.name)).join('')}</nav>`;
 const make = (one, W, H, q) => {
   sd = daySeed; const lead = $('#lead', src), h1 = $('h1', lead), arts = $$('article', src), P = [], aw = W / q - 14;
   const add = (cls, html, k = '') => P.push({ cls, html, k }), both = (cls, html) => { add(cls + ' wide', html); add(cls + ' wide', html) };
   const H_ = (h, max, room = aw, cls = '') => `<div class="h ${cls}" role="heading" aria-level="2" style="--f:${Math.min(max, room / most(h)).toFixed(2)}">${h.innerHTML}</div>`;
-  const cover = `${tabs()}<div class="top"><span>${lead.dataset.no}</span><span>${day}</span></div><div class="mast">${NAME}</div><div class="glow"></div><div class="pile"></div><div class="lamp"></div>${scrap('gold', one ? H_(h1, 11, 82, 'm') : `<div class="h m" role="heading" aria-level="1" style="--f:12">${lines(h1).join('')}</div>`, 'line')}`;
+  const cover = `${tabs()}<div class="top"><span>${lead.dataset.no}</span>${day.split(' ').map(x => `<span>${x}</span>`).join('')}</div><div class="mast">${NAME}</div><div class="glow"></div><div class="pile"></div><div class="lamp"></div>${scrap('gold', one ? H_(h1, 11, 82, 'm') : `<div class="h m" role="heading" aria-level="1" style="--f:12">${lines(h1).join('')}</div>`, 'line')}`;
   one ? add('cover', cover) : both('cover', cover);
   const at = one ? 4 : 5;
   let last = ''; const li = arts.map((a, i) => { const c = a.dataset.cat, n = c !== last; last = c; return `<li${n ? ' class="n"' : ''}><button data-to="${at + i * 2}"><b class="t-${TINT[c]}">${n ? c : ''}</b><span>${lines($('h2', a)).join('')}</span><span>${at + i * 2}</span></button></li>` }).join('');

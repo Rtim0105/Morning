@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>開飯</title>
+<meta name="description" content="每天一道家裡做得出來的料理，附份量換算、步驟和計時。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="../page.css">
+<style>
+:root{--bg:#b43725;--on:#f6eedb}
+.lead{font-size:19px;max-width:36em;margin-bottom:22px}
+.fact{display:grid;grid-template-columns:repeat(3,1fr);border-block:3px solid;margin-bottom:30px}.fact div{padding:10px 0 10px 14px;border-left:2px solid}.fact div:first-child{border:0;padding-left:0}.fact b{display:block;font:400 clamp(25px,7.2vw,34px)/1.25 var(--sign);white-space:nowrap}.fact span{font-size:16px}
+h2{font:400 38px/1.15 var(--sign);letter-spacing:.03em;margin-bottom:12px}
+.sv{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}.sv h2{margin:0}.step{display:flex;align-items:center;box-shadow:inset 0 0 0 2px var(--ink)}.step button{width:46px;height:46px;font:900 26px/1 var(--hei)}.step button:hover{background:var(--ink);color:var(--cream)}.step output{min-width:4em;text-align:center;font-weight:900}
+.ing label{display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:center;min-height:50px;padding:6px 0;border-top:1px solid #1c181640;line-height:1.4;cursor:pointer}.ing li:first-child label{border-top:2px solid}.ing input{appearance:none;width:26px;height:26px;margin:0;border:2px solid var(--ink);background:#fffaf0}.ing input:checked{background:linear-gradient(45deg,#0000 43%,var(--ink) 43% 57%,#0000 57%),linear-gradient(-45deg,#0000 43%,var(--ink) 43% 57%,#0000 57%),#fffaf0}.ing input:checked~*{opacity:.45;text-decoration:line-through}.ing b{font-weight:900;text-align:right}.ing small{display:block;font-size:15px}
+.do{counter-reset:s}.do li{counter-increment:s;position:relative;padding:14px 0 16px 62px;border-top:2px solid;font-size:19px}.do li::before{content:counter(s);position:absolute;left:0;top:4px;font:400 54px/1.1 var(--sign);color:var(--red)}
+.tm{display:inline-flex;align-items:center;margin-top:10px;min-width:9em;justify-content:center}.tm.on{background:var(--red)}.tm.end{background:#f0b433;color:var(--ink)}
+.note{margin-top:30px;background:var(--ink);color:var(--cream);padding:20px}.note h2{color:#f0b433}.note li+li{margin-top:8px}
+.src{margin-top:24px;font-size:16px}.src a{display:inline-block;line-height:44px;font-weight:800;color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px;margin-right:1.2em}
+.old{margin-top:34px;border-top:3px solid;padding-top:20px}.old button{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;min-height:50px;align-items:center;text-align:left;border-top:1px solid #1c181640;font-weight:800;line-height:1.4}.old button span:last-child{font-weight:500;font-size:16px}.old button:hover{color:var(--red)}
+@media(min-width:820px){.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:60px}}
+@media(max-width:819px){.cols>div+div{margin-top:38px}}
+</style>
+</head>
+<body class="paper">
+<nav class="tabs" id="tabs" aria-label="專欄"></nav>
+<header class="top"><img class="pic" id="pic" alt=""><h1 class="mast">開飯</h1><p class="day" id="day"></p><p class="hl" id="hl"></p></header>
+<main class="sheet paper" id="app"><p>正在翻食譜⋯</p></main>
+<script src="../columns.js"></script>
+<script>
+{
+// 料理都放在 recipes.json，最新的排第一。這一頁不用改
+const $ = id => document.getElementById(id), app = $('app'), esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+$('tabs').innerHTML = '<a href="../">報攤</a>' + COLUMNS.map(c => c.dir === 'food' ? `<b aria-current="page">${c.name}</b>` : `<a href="../${c.dir}/">${c.name}</a>`).join('');
+const FR = { 25: '¼', 33: '⅓', 50: '½', 67: '⅔', 75: '¾' };
+const amt = (n, u) => { if (n == null) return u; if (/^(克|毫升|公克)$/.test(u)) { n = n >= 50 ? Math.round(n / 5) * 5 : Math.round(n); return `${n} ${u}` } let w = Math.floor(n), k = Math.round((n - w) * 100), best = [0, 25, 33, 50, 67, 75, 100].reduce((a, b) => Math.abs(b - k) < Math.abs(a - k) ? b : a); if (best === 100) { w++; best = 0 } if (!w && !best) best = 25; return `${w || ''}${best ? (w ? ' ' : '') + FR[best] : ''} ${u}` };
+let bell; const ring = () => { try { bell ||= new AudioContext(); for (let i = 0; i < 3; i++) { const o = bell.createOscillator(), g = bell.createGain(), t = bell.currentTime + i * .45; o.frequency.value = 880; g.gain.setValueAtTime(.25, t); g.gain.exponentialRampToValueAtTime(.001, t + .4); o.connect(g).connect(bell.destination); o.start(t); o.stop(t + .4) } } catch {} };
+const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+let all = [], clocks = [];
+const show = d => {
+  clocks.forEach(clearInterval); clocks = []; const i = Math.max(0, all.findIndex(x => x.date === d)), x = all[i]; let n = x.serves;
+  $('day').textContent = TODAY.label(x.date) + (i ? '的菜' : ''); $('hl').textContent = x.title.join('\n'); $('pic').src = `art/${x.art}.svg`;
+  app.innerHTML = `<p class="lead">${esc(x.lead)}</p><div class="fact"><div><b>${esc(x.minutes)}</b><span>分鐘</span></div><div><b>${esc(x.level)}</b><span>難度</span></div><div><b>${esc(x.tool)}</b><span>用什麼煮</span></div></div>
+<div class="cols"><div><div class="sv"><h2>材料</h2><div class="step"><button aria-label="少一人份" id="less">−</button><output id="sv"></output><button aria-label="多一人份" id="plus">＋</button></div></div><ul class="ing" id="ing">${x.items.map((t, k) => `<li><label><input type="checkbox" id="i${k}"><span>${esc(t.name)}${t.swap ? `<small>${esc(t.swap)}</small>` : ''}</span><b></b></label></li>`).join('')}</ul></div>
+<div><h2>做法</h2><ol class="do">${x.steps.map(s => `<li>${esc(s.text)}${s.minutes ? `<br><button class="btn tm" data-s="${s.minutes * 60}">計時 ${s.minutes} 分鐘</button>` : ''}</li>`).join('')}</ol></div></div>
+<section class="note"><h2>小提醒</h2><ul>${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>
+<p class="src">份量和做法參考：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>
+${all.length > 1 ? `<section class="old"><h2>之前的菜</h2>${all.map((o, k) => k === i ? '' : `<button data-d="${o.date}"><span>${esc(o.title.join(''))}</span><span>${esc(TODAY.label(o.date))}</span></button>`).join('')}</section>` : ''}`;
+  const fill = () => { $('sv').textContent = `${n} 人份`; [...$('ing').querySelectorAll('b')].forEach((b, k) => { const t = x.items[k]; b.textContent = amt(t.n == null ? null : t.n * n / x.serves, t.unit) }) };
+  $('less').onclick = () => { if (n > 1) { n--; fill() } }; $('plus').onclick = () => { if (n < 8) { n++; fill() } }; fill();
+  app.querySelectorAll('.tm').forEach(b => b.onclick = () => { const total = +b.dataset.s; if (b._t) { clearInterval(b._t); b._t = 0; b.className = 'btn tm'; b.textContent = `計時 ${total / 60} 分鐘`; return } try { bell ||= new AudioContext(); bell.resume() } catch {} const end = Date.now() + total * 1000, tick = () => { const s = Math.ceil((end - Date.now()) / 1000); if (s <= 0) { clearInterval(b._t); b._t = 0; b.className = 'btn tm end'; b.textContent = '時間到'; ring() } else b.textContent = `還有 ${mmss(s)}` }; b.className = 'btn tm on'; b._t = setInterval(tick, 250); clocks.push(b._t); tick() });
+  app.querySelectorAll('.old button').forEach(b => b.onclick = () => { location.hash = b.dataset.d });
+};
+addEventListener('hashchange', () => { show(location.hash.slice(1)); scrollTo(0, 0) });
+fetch('recipes.json', { cache: 'no-cache' }).then(r => r.json()).then(j => { all = j; show(location.hash.slice(1)) }).catch(() => { app.innerHTML = '<p>食譜沒有載入成功，請重新整理一次。</p>' });
+}
+</script>
+</body>
+</html>

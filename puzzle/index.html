@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一題</title>
+<meta name="description" content="每天一道解謎，練習一種思考方式。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="../page.css">
+<style>
+:root{--bg:#e0a336;--on:#1c1816}
+.story{font-size:19px}.story b{font-weight:900}
+.board{margin:22px 0}
+.bar2{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.msg{min-height:1.75em;margin-top:14px;font-weight:800}.msg.no{color:var(--red)}
+.tip{margin-top:12px;padding:12px 16px;border:2px dashed var(--ink)}.tip p+p{margin-top:6px}
+.win{margin-top:24px;background:var(--ink);color:var(--cream);padding:22px 20px}.win h2{font:400 44px/1.1 var(--sign);margin-bottom:10px;color:#f0b433}.win h3{font:900 19px/1.4 var(--hei);margin:18px 0 4px}.win ol{list-style:decimal;padding-left:1.4em}
+.more{margin-top:34px;padding-top:20px;border-top:3px solid;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between}
+.two{display:grid;gap:26px}@media(min-width:820px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:48px}.board{margin-top:0}}
+/* 密碼鎖 */
+.clue li{display:flex;align-items:center;gap:14px;padding:9px 0;border-top:1px solid #1c181640;line-height:1.45}.clue li:first-child{border-top:2px solid}
+.dg{display:flex;gap:4px;flex:none}.dg i{font:900 22px/38px var(--hei);width:34px;text-align:center;background:#fffaf0;box-shadow:inset 0 0 0 2px var(--ink)}
+.dials{display:flex;gap:10px;justify-content:center;background:var(--ink);padding:16px}.dials div{display:grid;justify-items:center;color:var(--cream)}.dials output{font:400 76px/1.05 var(--sign);width:70px;text-align:center;background:var(--sheet);color:var(--ink)}.dials button{width:70px;height:46px}.dials button:hover{color:#f0b433}.dials svg{width:26px;display:block;margin:auto}
+/* 說話的人、嫌犯 */
+.say li{display:grid;grid-template-columns:3.4em 1fr;gap:12px;align-items:start;padding:8px 0}.say b{font:900 18px/1.4 var(--hei);padding-top:9px}.say span{background:#fffaf0;box-shadow:inset 0 0 0 2px var(--ink);padding:9px 14px;line-height:1.5}
+.who{display:flex;flex-wrap:wrap;gap:10px}.who button:nth-last-child(4):first-child,.who button:nth-last-child(4):first-child~button{flex-basis:40%}.who button{flex:1 1 88px;min-height:54px;font-weight:900;font-size:19px;box-shadow:inset 0 0 0 2px var(--ink)}.who button:hover{background:#0001}.who button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.who .x{opacity:.4;text-decoration:line-through}
+.ask{font:900 20px/1.5 var(--hei);margin:0 0 10px}
+/* 關燈 */
+.bld{max-width:420px;margin:auto;background:var(--blue);padding:16px 16px 0;border-top:14px solid var(--ink)}.win5{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding-bottom:16px}.win5 button{aspect-ratio:.86;background:#132a40;box-shadow:inset 0 0 0 3px #0b1a2a;position:relative;transition:background .15s}.win5 button::after{content:"";position:absolute;inset:3px;background:linear-gradient(#0b1a2a 0 0) 50%/3px 100% no-repeat,linear-gradient(#0b1a2a 0 0) 50%/100% 3px no-repeat}.win5 .on{background:#ffd76a;box-shadow:inset 0 0 0 3px #0b1a2a,0 0 14px #ffd76a99}.win5 .hint{outline:4px solid #f6eedb;outline-offset:2px}.cnt{text-align:center;font-weight:800;margin-top:12px}
+/* 推理表 */
+.cl{counter-reset:c}.cl li{padding:8px 0;border-top:1px solid #1c181640;line-height:1.55;cursor:pointer}.cl li:first-child{border-top:2px solid}.cl li.done{opacity:.4;text-decoration:line-through}
+.tb{width:100%;border-collapse:collapse;table-layout:fixed;margin-bottom:18px}.tb th{font:800 15px/1.25 var(--hei);padding:6px 2px;vertical-align:bottom}.tb tbody th{text-align:left;font-size:17px;vertical-align:middle}.tb td{border:2px solid var(--ink);padding:0;background:#fffaf0}.tb td button{display:block;width:100%;height:46px;font:900 24px/1 var(--hei)}.tb .o{background:#f0b433}.tb .x{color:#1c181688}
+/* 倒水 */
+.jugs{display:flex;justify-content:center;align-items:flex-end;gap:16px;min-height:270px}.jug{display:grid;justify-items:center;gap:8px;flex:1;max-width:120px}.jug .g{display:block;width:100%;border:5px solid var(--ink);border-top:0;position:relative;background:#fffaf0;overflow:hidden}.jug .g i{position:absolute;left:0;right:0;bottom:0;background:#a8531f;transition:height .35s cubic-bezier(.3,.8,.4,1)}.jug .g i::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:#d98a3d}.jug .n{position:absolute;inset:0;display:grid;place-items:center;font:400 52px/1 var(--sign);z-index:1;color:var(--ink);-webkit-text-stroke:7px #fffaf0;paint-order:stroke fill}.jug small{font:800 16px/1.3 var(--hei)}.jug[aria-pressed=true] .g{outline:5px solid var(--red);outline-offset:3px}
+</style>
+</head>
+<body class="paper">
+<nav class="tabs" id="tabs" aria-label="專欄"></nav>
+<header class="top"><img class="pic" id="pic" alt=""><h1 class="mast">一題</h1><p class="day" id="day"></p><p class="hl" id="hl"></p></header>
+<main class="sheet paper" id="app"></main>
+<script src="../columns.js"></script>
+<script src="engine.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id), P = PUZZLE, app = $('app'), NUM = P.NUM;
+$('tabs').innerHTML = '<a href="../">報攤</a>' + COLUMNS.map(c => c.dir === 'puzzle' ? `<b aria-current="page">${c.name}</b>` : `<a href="../${c.dir}/">${c.name}</a>`).join('');
+const TRAIN = {
+  lock: ['消去法', '先找「全錯」的線索，它一次刪掉最多可能。剩下的數字再拿去跟其他線索比對。生活裡也一樣，先確定什麼一定不行，選擇就會變少。'],
+  liar: ['假設法', '沒有線索可以直接下手時，先假設某個人是答案，往下推，看會不會自相矛盾。矛盾了就換下一個。重點是把每個假設都走完，不靠直覺先選人。'],
+  lights: ['看整體，不看一格', '每按一下都會影響隔壁，只顧眼前亮著的那一格常常愈關愈亮。試試從最上面一排開始，用下一排去關上一排。'],
+  crime: ['交叉比對', '一條線索單獨看沒什麼用，兩條放在一起才有答案。把已知的寫下來，畫表格，就不用全部記在腦子裡。'],
+  jugs: ['從結果倒推', '先問：最後一步倒完要剛好，前一步手上該有多少？知道要湊出哪個數字，中間的路就短很多。']
+};
+const mem = (k, v) => { try { if (v !== undefined) localStorage.setItem('q-' + k, JSON.stringify(v)); return JSON.parse(localStorage.getItem('q-' + k)) } catch { return null } };
+const prev = d => new Date(Date.parse(d + 'T00:00:00Z') - 864e5).toISOString().slice(0, 10);
+const streak = () => { const s = mem('done') || []; let d = TODAY.iso, n = 0; if (!s.includes(d)) d = prev(d); while (s.includes(d)) { n++; d = prev(d) } return n };
+const digits = s => `<span class="dg">${[...s].map(d => `<i>${d}</i>`).join('')}</span>`;
+let z, today, tipN, over;
+
+const frame = (story, left, right) => { app.innerHTML = `<div class="two"><div><p class="story">${story}</p><div id="left" style="margin-top:18px">${left}</div></div><div><div class="board">${right}</div><div class="bar2" id="acts"></div><p class="msg" id="msg" role="status"></p><div id="tip" class="tip" hidden></div></div></div><div id="win"></div><div class="more"><span id="run"></span><button class="btn" id="again"></button></div>`; foot() };
+const foot = () => { const n = streak(); $('run').textContent = today ? (n ? `已經連續解了 ${n} 天` : '今天這題還沒解開') : '這是隨機抽的練習題'; $('again').textContent = '再抽一題'; $('again').onclick = () => start(false); if (!today) { const b = document.createElement('button'); b.className = 'btn lite'; b.textContent = '回今天的題目'; b.onclick = () => start(true); $('again').before(b) } };
+const say = (t, no) => { $('msg').textContent = t; $('msg').className = 'msg' + (no ? ' no' : '') };
+const acts = (...list) => { const box = $('acts'); box.replaceChildren(...list.map(([t, f, lite]) => { const b = document.createElement('button'); b.className = 'btn' + (lite ? ' lite' : ''); b.textContent = t; b.onclick = f; return b })) };
+const tips = list => () => { if (over) return; const p = document.createElement('p'); if (tipN < list.length) { const t = list[tipN++]; p.textContent = typeof t === 'function' ? t() : t; $('tip').hidden = false; $('tip').append(p) } else say('提示都給完了，再試試看。') };
+const win = (ok, how) => {
+  if (over) return; over = true; say(''); $('tip').hidden = true; $('acts').replaceChildren();
+  if (ok && today) { const s = mem('done') || []; if (!s.includes(TODAY.iso)) mem('done', [...s, TODAY.iso].slice(-400)) }
+  const [n, t] = TRAIN[z.kind]; $('win').innerHTML = `<section class="win"><h2>${ok ? '解開了' : '答案在這裡'}</h2>${how}<h3>這題練的是：${n}</h3><p>${t}</p></section>`;
+  if (today) $('run').textContent = ok ? `已經連續解了 ${streak()} 天` : '明天還有新的一題'; $('win').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+};
+const giveUp = how => { let sure = 0; return e => { if (!sure++) { e.target.textContent = '確定要看？'; return } win(false, how()) } };
+
+const GAME = {
+  lock() {
+    const v = Array(z.n).fill(0), arrow = d => `<svg viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="4"><path d="${d}"/></svg>`;
+    const tell = (h, m) => !h && !m ? '全部都不在密碼裡' : [h && `${NUM[h]}個數字對，位置也對`, m && `${NUM[m]}個數字對，但位置錯`].filter(Boolean).join('；');
+    frame(`有人把鎖的密碼忘了，只留下幾次試錯的紀錄。密碼是 <b>${z.n} 個不重複的數字</b>，可以是 0 開頭。`, `<ul class="clue">${z.clues.map(([g, h, m]) => `<li>${digits(g)}<span>${tell(h, m)}</span></li>`).join('')}</ul>`, `<div class="dials">${v.map((_, i) => `<div><button data-i="${i}" data-d="1" aria-label="第 ${i + 1} 位加一">${arrow('M3 11L12 3 21 11')}</button><output id="d${i}">0</output><button data-i="${i}" data-d="-1" aria-label="第 ${i + 1} 位減一">${arrow('M3 3L12 11 21 3')}</button></div>`).join('')}</div>`);
+    app.querySelector('.dials').onclick = e => { const b = e.target.closest('button'); if (!b || over) return; const i = +b.dataset.i; v[i] = (v[i] + +b.dataset.d + 10) % 10; $('d' + i).textContent = v[i]; say('') };
+    const how = () => `<p>密碼是 ${z.answer}。</p><h3>一條一條看下來</h3><ol>${z.clues.map(([g, h, m], i) => `<li>${g}：${tell(h, m)}。${z.path[i] === 1 ? '只剩一組。' : `還剩 ${z.path[i]} 組可能。`}</li>`).join('')}</ol>`;
+    const zero = z.clues.find(c => !c[1] && !c[2]), used = new Set(z.clues.flatMap(c => [...c[0]])), out = [...used].filter(d => !z.answer.includes(d));
+    acts(['開鎖', () => { const g = v.join(''); if (new Set(g).size < z.n) return say('密碼的數字不會重複。', 1); if (g === z.answer) return win(true, how()); const bad = z.clues.findIndex(([c, h, m]) => { const f = P.feed(c, g); return f[0] !== h || f[1] !== m }); say(`打不開。這組和第 ${bad + 1} 條線索對不起來。`, 1) }], ['提示', tips([zero ? `先看 ${zero[0]}，這幾個數字全部可以刪掉。` : `${out[0]} 不在密碼裡。`, `密碼裡有 ${z.answer[z.n - 1]}。`, `第一位是 ${z.answer[0]}。`]), 1], ['看答案', giveUp(how), 1]);
+  },
+  liar() {
+    const picks = () => z.who.map((w, i) => `<button data-i="${i}" aria-pressed="false">${w}</button>`).join('');
+    frame(`${z.treat}被吃掉了，是其中一個人吃的。五個人各說了一句話，<b>剛好有${NUM[z.n]}句是真的</b>。`, `<ul class="say">${z.say.map((s, i) => `<li><b>${z.who[i]}</b><span>${s}</span></li>`).join('')}</ul>`, `<p class="ask">是誰吃的？</p><div class="who" id="who">${picks()}</div>`);
+    let c = -1; $('who').onclick = e => { const b = e.target.closest('button'); if (!b || over) return; c = +b.dataset.i; [...$('who').children].forEach((x, i) => x.setAttribute('aria-pressed', i === c)); say('') };
+    const n = i => z.T[i].filter(Boolean).length, how = () => `<p>是${z.who[z.answer]}吃的。</p><h3>每個人都假設一次</h3><ol>${z.who.map((w, i) => `<li>如果是${w}吃的，會有 ${n(i)} 句真話${i === z.answer ? '，剛好符合。' : '，不合。'}</li>`).join('')}</ol>`;
+    const wrong = z.who.map((_, i) => i).filter(i => i !== z.answer);
+    acts(['就是他', () => { if (c < 0) return say('先選一個人。', 1); if (c === z.answer) return win(true, how()); $('who').children[c].classList.add('x'); say(`如果是${z.who[c]}吃的，會有 ${n(c)} 句真話，和題目不合。`, 1) }], ['提示', tips([`先假設是${z.who[wrong[0]]}吃的，一句一句判斷真假，數數看有幾句真話。`, `不是${z.who[wrong[1]]}吃的。`, `如果答案正確，${z.who[z.T[z.answer].indexOf(true)]}說的是真話。`]), 1], ['看答案', giveUp(how), 1]);
+  },
+  lights() {
+    let st = z.state, n = 0;
+    frame('按一扇窗，它和<b>上下左右</b>的窗會一起開關。把整棟樓的燈都關掉。', `<p>最少 ${z.par} 下就能全部關掉。多按幾下也沒關係，關得完就算解開。</p>`, `<div class="bld"><div class="win5" id="w">${[...Array(25)].map((_, i) => `<button data-i="${i}"></button>`).join('')}</div></div><p class="cnt" id="cnt"></p>`);
+    const w = $('w'), draw = () => { [...w.children].forEach((b, i) => { const on = st >> i & 1; b.className = on ? 'on' : ''; b.setAttribute('aria-label', `第 ${(i / 5 | 0) + 1} 排第 ${i % 5 + 1} 扇，${on ? '亮' : '暗'}`) }); $('cnt').textContent = `按了 ${n} 下` };
+    w.onclick = e => { const b = e.target.closest('button'); if (!b || over) return; st = P.press(st, +b.dataset.i); n++; draw(); say(''); if (!st) win(true, `<p>你用了 ${n} 下，最少是 ${z.par} 下。${n === z.par ? '一下都沒浪費。' : ''}</p>`) };
+    draw();
+    const how = () => `<p>從一開始的樣子，照順序按這幾扇窗（先後不影響結果）：</p><ol>${P.solveLights(z.state).map(i => `<li>第 ${(i / 5 | 0) + 1} 排，第 ${i % 5 + 1} 扇</li>`).join('')}</ol>`;
+    acts(['重來', () => { st = z.state; n = 0; draw(); say('') }], ['提示', () => { const s = P.solveLights(st); draw(); w.children[s[0]].classList.add('hint'); say(`框起來的這扇要按。從現在算起，最少還要 ${s.length} 下。`) }, 1], ['看答案', giveUp(how), 1]);
+  },
+  crime() {
+    const tb = (k, cols) => `<table class="tb"><thead><tr><th></th>${cols.map(c => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${z.who.map((w, a) => `<tr><th scope="row">${w}</th>${cols.map((c, x) => `<td><button data-k="${k}" data-a="${a}" data-x="${x}" aria-label="${w}，${c}"></button></td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    frame(`${z.what}。${z.mark}，所以拿走它的，就是<b>帶著${z.item[z.world[1][z.answer]]}的人</b>。四個人待在不同的地方，也各帶了一樣不同的東西。`, `<ol class="cl" id="cl">${z.clues.map(c => `<li>${c}</li>`).join('')}</ol><p style="font-size:16px;margin-top:8px">用過的線索可以點一下劃掉。</p>`, `<p style="font-size:16px;margin-bottom:8px">點格子做記號：一下是 ✕，兩下是 ○。</p>${tb(0, z.place)}${tb(1, z.item)}<p class="ask">是誰拿走的？</p><div class="who" id="who">${z.who.map((w, i) => `<button data-i="${i}" aria-pressed="false">${w}</button>`).join('')}</div>`);
+    $('cl').onclick = e => e.target.closest('li')?.classList.toggle('done');
+    const G = [0, 1].map(() => z.who.map(() => Array(4).fill(0))), bs = [...app.querySelectorAll('.tb button')];
+    const draw = () => bs.forEach(b => { const { k, a, x } = b.dataset, g = G[k], v = g[a][x], auto = !v && (g[a].includes(2) || g.some(r => r[x] === 2)); b.textContent = v === 2 ? '○' : v || auto ? '✕' : ''; b.parentNode.className = v === 2 ? 'o' : 'x' });
+    bs.forEach(b => b.onclick = () => { if (over) return; const { k, a, x } = b.dataset; G[k][a][x] = (G[k][a][x] + 1) % 3; draw() });
+    let c = -1; $('who').onclick = e => { const b = e.target.closest('button'); if (!b || over) return; c = +b.dataset.i; [...$('who').children].forEach((x, i) => x.setAttribute('aria-pressed', i === c)); say('') };
+    const how = () => `<p>是${z.who[z.answer]}。</p><h3>當時每個人在哪裡</h3><ol>${z.who.map((w, a) => `<li>${w}在${z.place[z.world[0][a]]}，帶著${z.item[z.world[1][a]]}。</li>`).join('')}</ol>`;
+    const o = [0, 1, 2, 3].filter(a => a !== z.answer);
+    acts(['就是他', () => { if (c < 0) return say('先選一個人。', 1); if (c === z.answer) return win(true, how()); $('who').children[c].classList.add('x'); say(`${z.who[c]}帶的是別的東西，再比對一次。`, 1) }], ['提示', tips([`${z.who[o[0]]}在${z.place[z.world[0][o[0]]]}。`, `${z.who[o[1]]}帶著${z.item[z.world[1][o[1]]]}。`, `不是${z.who[o[2]]}拿的。`]), 1], ['看答案', giveUp(how), 1]);
+  },
+  jugs() {
+    let s = [...z.start], n = 0, from = -1, log = []; const N = ['大壺', '中壺', '小壺'];
+    frame(`大壺裡有 ${z.cap[0]} 杯紅茶，另外兩個是空的。壺上沒有刻度，倒的時候只能<b>倒到對方滿，或自己空</b>。讓其中一個壺剛好有 <b>${z.goal} 杯</b>。`, `<p>先點要倒出去的壺，再點要倒進去的壺。最少 ${z.par} 步。</p>`, `<div class="jugs" id="j">${z.cap.map((c, i) => `<button class="jug" data-i="${i}" aria-pressed="false"><span class="g" style="height:${70 + c / z.cap[0] * 165}px"><i></i><span class="n"></span></span><small>${N[i]}<br>裝 ${c} 杯</small></button>`).join('')}</div><p class="cnt" id="cnt"></p>`);
+    const j = $('j'), draw = () => { [...j.children].forEach((b, i) => { b.querySelector('i').style.height = s[i] / z.cap[i] * 100 + '%'; b.querySelector('.n').textContent = s[i]; b.setAttribute('aria-pressed', i === from) }); $('cnt').textContent = `倒了 ${n} 次` };
+    const path = p => p.map(([a, b, t]) => `<li>${N[a]}倒進${N[b]}，變成 ${t.join('、')}</li>`).join('');
+    j.onclick = e => { const b = e.target.closest('.jug'); if (!b || over) return; const i = +b.dataset.i; if (from < 0) { if (!s[i]) return say('這個壺是空的。', 1); from = i } else { if (i !== from) { if (s[i] === z.cap[i]) { say('這個壺已經滿了。', 1); from = -1; return draw() } log.push(s); s = P.pour(z.cap, s, from, i); n++ } from = -1 } say(''); draw(); if (s.includes(z.goal)) win(true, `<p>你倒了 ${n} 次，最少是 ${z.par} 次。${n === z.par ? '一步都沒多走。' : ''}</p>${n > z.par ? `<h3>最短的走法（大、中、小）</h3><ol>${path(P.route(z.cap, z.start, z.goal))}</ol>` : ''}`) };
+    draw();
+    acts(['上一步', () => { if (log.length) { s = log.pop(); n--; from = -1; draw(); say('') } }], ['重來', () => { s = [...z.start]; n = 0; from = -1; log = []; draw(); say('') }, 1], ['提示', () => { const p = P.route(z.cap, s, z.goal); say(`下一步把${N[p[0][0]]}倒進${N[p[0][1]]}。從現在算起，最少還要 ${p.length} 步。`) }, 1], ['看答案', giveUp(() => `<h3>最短的走法（大、中、小）</h3><ol>${path(P.route(z.cap, z.start, z.goal))}</ol>`), 1]);
+  }
+};
+let last = '';
+const start = (t, scroll = true) => {
+  today = t; tipN = 0; over = false;
+  let w = TODAY.WEEK[TODAY.dow(TODAY.iso)], seed = TODAY.iso;
+  if (!t) { do w = TODAY.WEEK[Math.floor(Math.random() * 7)]; while (w.kind === last); seed = 'x' + Math.random() }
+  last = w.kind; z = P.make(w.kind, seed);
+  $('day').textContent = t ? TODAY.label(TODAY.iso) : '再抽一題'; $('hl').textContent = w.title.join('\n'); $('pic').src = `../daily/art/${w.art}.webp`;
+  GAME[z.kind](); if (t && (mem('done') || []).includes(TODAY.iso)) $('run').textContent = `今天已經解開了，連續 ${streak()} 天`; if (scroll) scrollTo({ top: 0 });
+};
+// 網址後面加 #lock3、#lock4、#liar、#lights、#crime、#jugs 可以直接看某一種題目
+const want = location.hash.slice(1), at = TODAY.WEEK.findIndex(w => w.kind === want);
+if (at >= 0) { const real = TODAY.WEEK[at]; today = false; tipN = 0; over = false; z = P.make(real.kind, 'demo'); last = real.kind; $('day').textContent = '練習題'; $('hl').textContent = real.title.join('\n'); $('pic').src = `../daily/art/${real.art}.webp`; GAME[z.kind]() } else start(true, false);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && at < 0 && today) { const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date()); if (p !== TODAY.iso) location.reload() } });
+}
+</script>
+</body>
+</html>

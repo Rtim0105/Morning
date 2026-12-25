@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>報攤</title>
-<meta name="description" content="一座放著自己刊物的報攤。每日昱報每天早上換新，週讀每週五換新。">
+<meta name="description" content="一座放著自己刊物的報攤。每日昱報、一題和開飯每天換新，週讀每週五換新。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
 <style>
 :root{--hei:"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif;--cream:#f0e8d6;--ink:#1c1816;--red:#b43725}
@@ -25,11 +25,11 @@ h1{font:400 clamp(104px,42vw,250px)/.95 var(--sign);margin:clamp(18px,3.4vh,40px
 .mag:hover .cv,.mag:focus-visible .cv{transform:translateY(-10px) rotate(-1.4deg)}
 .cv b{position:absolute;left:6cqw;top:6cqw;z-index:1;font:400 calc(86cqw/var(--n))/.95 var(--sign);white-space:pre;letter-spacing:-.02em}
 .cv img{position:absolute;z-index:2;right:3cqw;bottom:31cqw;width:80cqw;height:66cqw;object-fit:contain;object-position:100% 100%;filter:drop-shadow(1cqw 1.4cqw 0 #0005)}
-.cv q{quotes:none;position:absolute;left:0;right:0;bottom:0;padding:5cqw 6cqw 6cqw;background:var(--s);color:var(--sk);font:900 9.6cqw/1.28 var(--ming)}
+.cv q{quotes:none;position:absolute;left:0;right:0;bottom:0;padding:5cqw 6cqw 6cqw;background:var(--s);color:var(--sk);font:900 calc(86cqw/max(var(--w,9),9))/1.28 var(--ming)}
 .pin{position:absolute;z-index:2;right:-7px;top:-9px;background:#f0b433;color:var(--ink);font:900 15px/1 var(--hei);padding:9px 11px;transform:rotate(5deg);box-shadow:2px 3px 0 #0d1f3366}
 .bd{display:block;position:relative;margin:0 -18px;padding:12px 18px 0;border-top:12px solid #12243a}
 .bd strong{display:block;font:900 21px/1.35 var(--hei)}.bd span{display:block;font-size:16px;line-height:1.55}
-@media(min-width:820px){main{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px;align-items:center;padding:0 40px}h1{font-size:clamp(170px,19vw,250px);margin:0}#rack{grid-template-columns:repeat(auto-fit,minmax(210px,270px));gap:44px 40px;padding:44px 0}.bd{margin:0 -20px;padding:14px 20px 0}}
+@media(min-width:820px){main{width:min(1360px,100%);display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,9.6fr);gap:44px;align-items:center;padding:0 40px}h1{font-size:clamp(130px,15.5vw,215px);margin:0;overflow-wrap:anywhere}#rack{grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:44px 30px;padding:44px 0}.bd{margin:0 -15px;padding:14px 15px 0}}
 @media(prefers-reduced-motion:reduce){.cv{transition:none}}
 </style>
 <style>
@@ -40,7 +40,7 @@ h1{font:400 clamp(104px,42vw,250px)/.95 var(--sign);margin:clamp(18px,3.4vh,40px
 <body class="paper">
 <div class="awn" aria-hidden="true"><i></i></div>
 <main><h1>報攤</h1><div id="rack"></div></main>
-<noscript><p style="padding:0 18px"><a href="daily/">每日昱報</a>　<a href="books/">週讀</a></p></noscript>
+<noscript><p style="padding:0 18px"><a href="daily/">每日昱報</a>　<a href="puzzle/">一題</a>　<a href="food/">開飯</a>　<a href="books/">週讀</a></p></noscript>
 <script src="columns.js"></script>
 <script>
 {
@@ -49,16 +49,22 @@ const rack = document.getElementById('rack'), SKIN = ['#b43725', '#e0a336', '#1c
 const esc = t => t.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const seen = (k, v) => { try { if (v) localStorage.setItem('seen-' + k, v); return localStorage.getItem('seen-' + k) } catch { return null } };
 const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(Math.ceil(n.length / 2))] : [n];
-rack.innerHTML = COLUMNS.map((c, i) => { const L = split(c.name), s = SKIN[i % SKIN.length]; return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${s === '#e0a336' ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))}">${L.map(esc).join('\n')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span><span class="bd"><strong>${esc(c.name)}</strong><span class="dt"></span><span>${esc(c.when)}</span></span></a>` }).join('');
-for (const c of COLUMNS) (async () => {
-  const el = rack.querySelector(`[data-dir="${c.dir}"]`), doc = new DOMParser().parseFromString(await (await fetch(c.dir + '/', { cache: 'no-cache' })).text(), 'text/html');
-  const lead = doc.getElementById('lead'), h = lead.querySelector('h1'), bar = lead.querySelector('.bar span') || lead.querySelector('.bar'), date = bar.textContent.trim();
+rack.innerHTML = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))}">${L.map(esc).join('\n')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span><span class="bd"><strong>${esc(c.name)}</strong><span class="dt"></span><span>${esc(c.when)}</span></span></a>` }).join('');
+const load = async c => {
+  if (c.today) { const t = c.today(); return { ...t, date: TODAY.label(t.date) } }
+  if (c.feed) { const t = (await (await fetch(c.feed, { cache: 'no-cache' })).json())[0]; return { title: t.title, date: TODAY.label(t.date), art: `${c.dir}/art/${t.art}.svg` } }
+  const doc = new DOMParser().parseFromString(await (await fetch(c.dir + '/', { cache: 'no-cache' })).text(), 'text/html'), lead = doc.getElementById('lead'), h = lead.querySelector('h1');
   h.querySelectorAll('br').forEach(x => x.replaceWith('\n'));
-  const cv = el.querySelector('.cv'), q = document.createElement('q'); q.style.whiteSpace = 'pre-line'; q.textContent = h.textContent.trim().replace(/\s*\n\s*/g, '\n'); cv.append(q);
-  const art = (lead.dataset.art || '').split(/\s+/)[0]; if (/^[a-z]+$/.test(art)) { const m = cv.querySelector('img') || cv.appendChild(new Image()); m.alt = ''; m.src = `${c.dir}/art/${art}.webp` }
-  el.querySelector('.dt').textContent = date;
-  if (seen(c.dir) !== date) { const p = document.createElement('span'); p.className = 'pin'; p.textContent = '新刊'; el.prepend(p) }
-  el.addEventListener('click', () => seen(c.dir, date));
+  const a = (lead.dataset.art || '').split(/\s+/)[0];
+  return { title: h.textContent.split('\n').map(x => x.trim()).filter(Boolean), date: (lead.querySelector('.bar span') || lead.querySelector('.bar')).textContent.trim(), art: /^[a-z]+$/.test(a) ? `${c.dir}/art/${a}.webp` : '' };
+};
+for (const c of COLUMNS) (async () => {
+  const el = rack.querySelector(`[data-dir="${c.dir}"]`), t = await load(c), cv = el.querySelector('.cv'), q = document.createElement('q');
+  q.style.whiteSpace = 'pre-line'; q.textContent = t.title.join('\n'); q.style.setProperty('--w', Math.max(7, ...t.title.map(x => x.length))); cv.append(q);
+  if (t.art) { const m = cv.querySelector('img') || cv.appendChild(new Image()); m.alt = ''; m.src = t.art }
+  el.querySelector('.dt').textContent = t.date;
+  if (seen(c.dir) !== t.date) { const p = document.createElement('span'); p.className = 'pin'; p.textContent = '新刊'; el.prepend(p) }
+  el.addEventListener('click', () => seen(c.dir, t.date));
 })().catch(() => {});
 }
 </script>
