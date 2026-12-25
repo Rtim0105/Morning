@@ -1,0 +1,303 @@
+[
+ {
+  "slug": "just-as-i-am",
+  "album": "Just As I Am",
+  "artist": "Bill Withers",
+  "year": "1971",
+  "genre": "靈魂樂",
+  "lang": "英語",
+  "art": "briefcase",
+  "color": "#a8641a",
+  "title": [
+   "帶著便當盒，",
+   "走進錄音室"
+  ],
+  "lead": "一個在工廠上班的人，做出第一張專輯，裡面就有〈Ain't No Sunshine〉。聲音很樸素，像有人坐在你對面說話。",
+  "about": [
+   "這是 Bill Withers 的第一張專輯。在這之前，他在好幾家公司當過組裝工人，下班後到俱樂部唱歌，自己出錢錄試聽帶到處投。",
+   "製作人是 Booker T. Jones，也彈吉他和鍵盤。整張聽起來介於靈魂樂和民謠之間，編制不大，重點都留給人聲。除了自己寫的歌，他也重唱了披頭四的〈Let It Be〉。"
+  ],
+  "facts": [
+   "封面上他手裡提的是便當盒，照片據說就在他當時上班的工廠旁邊拍的，那份工作是安裝飛機上的馬桶。",
+   "〈Ain't No Sunshine〉中間有一句重複了 26 次。他本來想補上歌詞，其他樂手勸他留著，他就照辦了。",
+   "歌紅了以後，他還是不肯辭掉工廠的工作，因為他覺得音樂這一行太不穩定。"
+  ],
+  "start": [
+   {
+    "name": "Ain't No Sunshine",
+    "why": "只有兩分鐘出頭，先從這首開始"
+   },
+   {
+    "name": "Grandma's Hands",
+    "why": "寫他的外婆，也是當年的單曲"
+   },
+   {
+    "name": "Harlem",
+    "why": "專輯第一首，節奏一路往上推"
+   }
+  ],
+  "spotify": "https://open.spotify.com/album/6N8uPmDqbgXD3ztkCCfxoo",
+  "sources": [
+   {
+    "name": "維基百科：Just as I Am",
+    "url": "https://en.wikipedia.org/wiki/Just_as_I_Am_(Bill_Withers_album)"
+   },
+   {
+    "name": "維基百科：Bill Withers",
+    "url": "https://en.wikipedia.org/wiki/Bill_Withers"
+   }
+  ]
+ },
+ {
+  "slug": "scenery",
+  "album": "Scenery",
+  "artist": "福居良",
+  "year": "1976",
+  "genre": "爵士樂",
+  "lang": "日本",
+  "art": "vinyl",
+  "color": "#2a6150",
+  "title": [
+   "二十二歲，",
+   "才開始學鋼琴"
+  ],
+  "lead": "札幌鋼琴家福居良的第一張專輯，鋼琴、貝斯、鼓三個人的現場感，乾淨又有力。整張沒有人唱歌，很適合晚上放。",
+  "about": [
+   "福居良是北海道人，22 歲才開始自學鋼琴，六年後就錄了這張。樂評常拿他和 McCoy Tyner、Bill Evans 相比。",
+   "專輯在札幌的山葉音樂廳錄製。同名曲〈Scenery〉是他自己寫的，其他都是翻彈別人的曲子。"
+  ],
+  "facts": [
+   "它紅得很晚。過了幾十年，外國樂迷在網路上重新發現它，才被當成日本爵士的代表作之一，黑膠也重新發行。",
+   "他和太太在札幌開了一間爵士俱樂部，叫 Slowboat，他固定在店裡彈琴。",
+   "學琴時他常覺得自己沒進步，很灰心。結果第一張專輯就成了最多人記得的作品。"
+  ],
+  "start": [
+   {
+    "name": "Early Summer",
+    "why": "最多樂評稱讚的一首"
+   },
+   {
+    "name": "Scenery",
+    "why": "他自己寫的同名曲"
+   },
+   {
+    "name": "Autumn Leaves",
+    "why": "很多人聽過的老曲子"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Scenery",
+    "url": "https://en.wikipedia.org/wiki/Scenery_(Ryo_Fukui_album)"
+   },
+   {
+    "name": "維基百科：福居良",
+    "url": "https://en.wikipedia.org/wiki/Ryo_Fukui"
+   },
+   {
+    "name": "The Mancunion 專輯回顧",
+    "url": "https://mancunion.com/?p=30913"
+   },
+   {
+    "name": "Pen 雜誌",
+    "url": "https://pen-online.com/culture/ryo-fukui-japanese-jazz-legend-rediscovered"
+   }
+  ]
+ },
+ {
+  "slug": "live-at-the-regal",
+  "album": "Live at the Regal",
+  "artist": "B.B. King",
+  "year": "1965",
+  "genre": "藍調",
+  "lang": "英語",
+  "art": "mic",
+  "color": "#b43725",
+  "title": [
+   "台下的尖叫，",
+   "也是樂器"
+  ],
+  "lead": "B.B. King 在芝加哥 Regal 劇院的現場。吉他唱一句，人唱一句，觀眾再回一句，沒聽過藍調的人也很容易進去。",
+  "about": [
+   "1964 年 11 月 21 日錄音，隔年發行。它是最早的藍調現場專輯之一，常被列為史上最好的藍調唱片。",
+   "主持人一喊完，他就連著唱好幾首招牌歌。他的吉他特色是滑音，把三角洲藍調和節奏藍調混在一起。整張 35 分鐘左右，一次聽完最過癮。"
+  ],
+  "facts": [
+   "當晚風琴手的琴壞了，B.B. King 叫他去彈鋼琴。他說不會，B.B. King 就要他坐在那裡假裝會彈。",
+   "Eric Clapton、Carlos Santana、John Mayer 和 Mark Knopfler 上台前，都放過這張來暖身。",
+   "2005 年，美國國會圖書館把它選進國家錄音名錄，永久保存。"
+  ],
+  "start": [
+   {
+    "name": "Every Day I Have the Blues",
+    "why": "開場曲，一上來就很快"
+   },
+   {
+    "name": "How Blue Can You Get",
+    "why": "聽觀眾怎麼跟他一來一往"
+   },
+   {
+    "name": "Sweet Little Angel",
+    "why": "滑音最好認的一首"
+   }
+  ],
+  "spotify": "https://open.spotify.com/album/7njGz7ZeDXL6cH3VnflcQ2",
+  "sources": [
+   {
+    "name": "維基百科：Live at the Regal",
+    "url": "https://en.wikipedia.org/wiki/Live_at_the_Regal"
+   },
+   {
+    "name": "美國國會圖書館",
+    "url": "https://www.loc.gov/item/prn-06-083/"
+   }
+  ]
+ },
+ {
+  "slug": "kazemachi-roman",
+  "album": "風街ろまん",
+  "artist": "はっぴいえんど",
+  "year": "1971",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "radio",
+  "color": "#22405c",
+  "title": [
+   "把消失的東京，",
+   "寫成一張唱片"
+  ],
+  "lead": "細野晴臣、大瀧詠一、松本隆、鈴木茂四個人的樂團。民謠搖滾配上日文歌詞，走路的時候聽剛剛好。",
+  "about": [
+   "1964 年東京奧運之後，城市整個變了樣。這張專輯想畫出那之前的東京，歌詞來自鼓手松本隆對青山、澀谷和麻布的記憶。A 面叫「風」，B 面叫「街」。",
+   "在他們之前，日本的搖滾幾乎都用英文唱，大家還吵過日文到底能不能唱搖滾。這張和他們的首張專輯，就是最有力的答案。"
+  ],
+  "facts": [
+   "〈風をあつめて〉的靈感，是松本隆在澀谷一間咖啡店的廁所牆上，看到有人抄了一句詩。",
+   "2003 年的電影《愛情，不用翻譯》用了〈風をあつめて〉，原聲帶裡也聽得到。",
+   "有幾首歌的作者寫「多羅尾伴內」，那其實是日本推理片裡的虛構偵探。",
+   "《滾石》日本版 2007 年選日本搖滾百大專輯，這張是第一名。"
+  ],
+  "start": [
+   {
+    "name": "風をあつめて",
+    "why": "最有名的一首，細野晴臣主唱"
+   },
+   {
+    "name": "夏なんです",
+    "why": "慢悠悠的夏天午後"
+   },
+   {
+    "name": "はいからはくち",
+    "why": "比較吵，開頭有段英文自我介紹"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Kazemachi Roman",
+    "url": "https://en.wikipedia.org/wiki/Kazemachi_Roman"
+   },
+   {
+    "name": "維基百科：Happy End",
+    "url": "https://en.wikipedia.org/wiki/Happy_End_(band)"
+   }
+  ]
+ },
+ {
+  "slug": "for-emma-forever-ago",
+  "album": "For Emma, Forever Ago",
+  "artist": "Bon Iver",
+  "year": "2007",
+  "genre": "獨立音樂",
+  "lang": "英語",
+  "art": "house",
+  "color": "#5b7f95",
+  "title": [
+   "一個人，",
+   "一間木屋過冬"
+  ],
+  "lead": "失戀、樂團解散又生病，Justin Vernon 躲進爸爸的狩獵小屋過冬，出來時多了一張專輯。很安靜，適合一個人聽。",
+  "about": [
+   "2006 年底，他開車到威斯康辛州的木屋，本來只想休息，沒有打算寫歌。待了三個月左右，用幾把吉他、麥克風和一台舊電腦，樂器幾乎全部自己來。",
+   "歌聲一層一層疊起來，是這張最好認的地方。他先哼旋律，再反覆聽錄音，把自己「聽起來像」的字寫下來，歌詞就這樣長出來。"
+  ],
+  "facts": [
+   "Bon Iver 來自法文的「好冬天」，只是少拼了一個 h。這句話是他從影集《Northern Exposure》學來的。",
+   "有一晚，一隻熊聞到他燉的東西，直接走進木屋。",
+   "他的舊筆電壞掉，幾十首沒做完的歌全沒了，他就把電腦埋進雪裡。",
+   "第一批只做了 500 張，他當時也不知道會有誰想聽。"
+  ],
+  "start": [
+   {
+    "name": "Skinny Love",
+    "why": "最多人認識的一首"
+   },
+   {
+    "name": "Flume",
+    "why": "專輯第一首，先聽人聲怎麼疊"
+   },
+   {
+    "name": "re: Stacks",
+    "why": "最後一首，只剩吉他和人聲"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：For Emma, Forever Ago",
+    "url": "https://en.wikipedia.org/wiki/For_Emma,_Forever_Ago"
+   },
+   {
+    "name": "維基百科：Bon Iver",
+    "url": "https://en.wikipedia.org/wiki/Bon_Iver"
+   }
+  ]
+ },
+ {
+  "slug": "sunshower",
+  "album": "SUNSHOWER",
+  "artist": "大貫妙子",
+  "year": "1977",
+  "genre": "靈魂樂",
+  "lang": "日語",
+  "art": "umbrella",
+  "color": "#dc7a3c",
+  "title": [
+   "當年賣不動，",
+   "後來全世界在找"
+  ],
+  "lead": "大貫妙子的第二張個人專輯，全由坂本龍一編曲。City Pop 的經典，裡面有很重的靈魂樂和爵士味道。",
+  "about": [
+   "她原本和山下達郎同在 Sugar Babe 樂團，團散了以後開始單飛。做這張時唱片公司不太看好，經紀公司也收掉了，她索性照自己喜歡的做。",
+   "樂手陣容很驚人，坂本龍一彈鍵盤，細野晴臣彈貝斯，山下達郎唱和聲。那時候 YMO 還沒成立。"
+  ],
+  "facts": [
+   "製作人在東京看了一場演唱會，被美國樂團 Stuff 迷住，當場就跟鼓手 Chris Parker 談好來錄音。",
+   "Chris Parker 只能在日本待 26 天，所以編曲得在他進錄音室前全部寫好。",
+   "發行時賣得很差，過了很久才慢慢被當成名盤，後來一再重新發行。",
+   "她自己最喜歡的是〈都会〉，寫她對城市又愛又覺得寂寞的心情。"
+  ],
+  "start": [
+   {
+    "name": "都会",
+    "why": "她自己最喜歡的一首"
+   },
+   {
+    "name": "Summer Connection",
+    "why": "專輯第一首，馬上進入夏天"
+   },
+   {
+    "name": "くすりをたくさん",
+    "why": "旋律輕快，和聲裡聽得到山下達郎"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Sunshower",
+    "url": "https://en.wikipedia.org/wiki/Sunshower_(Taeko_Ohnuki_album)"
+   },
+   {
+    "name": "Red Bull Music Academy 專訪",
+    "url": "https://daily.redbullmusicacademy.com/2017/12/taeko-onuki-interview"
+   }
+  ]
+ }
+]

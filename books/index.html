@@ -326,7 +326,7 @@ const make = (one, W, H, q) => {
   sd = daySeed; const lead = $('#lead', src), h1 = $('h1', lead), arts = $$('article', src), P = [], aw = W / q - 14;
   const add = (cls, html, k = '') => P.push({ cls, html, k }), both = (cls, html) => { add(cls + ' wide', html); add(cls + ' wide', html) };
   const H_ = (h, max, room = aw, cls = '') => `<div class="h ${cls}" role="heading" aria-level="2" style="--f:${Math.min(max, room / most(h)).toFixed(2)}">${h.innerHTML}</div>`;
-  const cover = `${tabs()}<div class="top"><span>${lead.dataset.no}</span>${day.split(' ').map(x => `<span>${x}</span>`).join('')}</div><div class="mast">${NAME}</div><div class="glow"></div><div class="pile"></div><div class="lamp"></div>${scrap('gold', one ? H_(h1, 11, 82, 'm') : `<div class="h m" role="heading" aria-level="1" style="--f:12">${lines(h1).join('')}</div>`, 'line')}`;
+  const cover = `${tabs()}<div class="top"><span>${lead.dataset.no}</span></div><div class="mast">${NAME}</div><div class="glow"></div><div class="pile"></div><div class="lamp"></div>${scrap('gold', one ? H_(h1, 11, 82, 'm') : `<div class="h m" role="heading" aria-level="1" style="--f:12">${lines(h1).join('')}</div>`, 'line')}`;
   one ? add('cover', cover) : both('cover', cover);
   const at = one ? 4 : 5;
   let last = ''; const li = arts.map((a, i) => { const c = a.dataset.cat, n = c !== last; last = c; return `<li${n ? ' class="n"' : ''}><button data-to="${at + i * 2}"><b class="t-${TINT[c]}">${n ? c : ''}</b><span>${lines($('h2', a)).join('')}</span><span>${at + i * 2}</span></button></li>` }).join('');

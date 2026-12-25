@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>報攤</title>
-<meta name="description" content="一座放著自己刊物的報攤。每日昱報、一題和開飯每天換新，週讀每週五換新。">
+<meta name="description" content="一座放著自己刊物的報攤。每日昱報、一題、開飯和唱盤每天換新，週讀每週五換新。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
 <style>
 :root{--hei:"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif;--cream:#f0e8d6;--ink:#1c1816;--red:#b43725}
@@ -17,27 +17,24 @@ a{color:inherit;text-decoration:none}:focus-visible{outline:4px solid #f0b433;ou
 .awn{position:relative;z-index:2;flex:none;height:clamp(44px,10vh,110px);filter:drop-shadow(0 5px 0 #0d1f3355)}
 .awn i{position:absolute;inset:0;--w:clamp(37.5px,min(12.5vw,9vh),96px);background:repeating-linear-gradient(90deg,var(--red) 0 var(--w),var(--cream) var(--w) calc(2*var(--w)));-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--w)/2 + 1px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--w)/2 - .5px),#0000 calc(var(--w)/2)) 0 100%/var(--w) calc(var(--w)/2) repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--w)/2 + 1px) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--w)/2 - .5px),#0000 calc(var(--w)/2)) 0 100%/var(--w) calc(var(--w)/2) repeat-x}
 .awn::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:7px;background:var(--ink)}
-main{width:min(1700px,100%);margin:0 auto;padding:clamp(6px,1.6vh,20px) 18px clamp(8px,1.8vh,20px);flex:1;display:flex;flex-direction:column;gap:clamp(10px,2.2vh,26px)}
-h1{flex:none;font:400 min(15vh,36vw)/.92 var(--sign);margin:0;letter-spacing:-.02em;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
-/* 架子：直的螢幕排兩欄，橫的螢幕排一列 */
-#rack{flex:1;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:clamp(8px,1.8vh,24px) 18px}
-.mag{display:flex;flex-direction:column;position:relative}
+main{width:min(1700px,100%);margin:0 auto;flex:1}
+/* 直的螢幕：刊名佔第一格，跟刊物一起排兩欄。橫的螢幕：第一本放大，其他排兩排 */
+main{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);gap:clamp(10px,2vh,26px) clamp(14px,4vw,30px);padding:clamp(10px,2vh,26px) clamp(16px,4.5vw,40px) clamp(14px,2.4vh,30px)}
+h1{margin:0;align-self:center;font:400 min(28vw,19vh)/.92 var(--sign);letter-spacing:-.02em;white-space:nowrap;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
+#rack{display:contents}
+.mag{position:relative;display:flex}.mag:last-child:nth-child(even){grid-column:1/-1}
 .cv{position:relative;flex:1;container-type:size;overflow:hidden;background-color:var(--t);background-blend-mode:multiply;background-size:420px;color:var(--k);box-shadow:5px 5px 0 #0d1f3380;transform-origin:50% 100%;transition:transform .28s cubic-bezier(.2,.8,.3,1)}
 .mag:hover .cv,.mag:focus-visible .cv{transform:translateY(-5px) rotate(-1.2deg)}
-.cv b{position:absolute;left:5cqw;top:3.5cqh;z-index:1;font:400 min(calc(84cqw/var(--n)),calc(50cqh/var(--l)),34cqh)/.95 var(--sign);white-space:pre;letter-spacing:-.02em}
+.cv b{position:absolute;left:5cqw;top:3.5cqh;z-index:1;font:400 min(calc(84cqw/var(--n)),calc(50cqh/var(--l)),34cqh)/.95 var(--sign);white-space:nowrap;letter-spacing:-.02em}.cv b span{display:block}
 .cv img{position:absolute;z-index:2;right:4cqw;bottom:min(24cqh,29cqw);width:72cqw;height:min(43cqh,64cqw);object-fit:contain;object-position:100% 100%;filter:drop-shadow(2px 3px 0 #0005)}
 .cv q{quotes:none;position:absolute;left:0;right:0;bottom:0;height:min(27cqh,34cqw);display:flex;align-items:center;padding:0 5cqw;background:var(--s);color:var(--sk);font:900 min(calc(88cqw/max(var(--w,9),9)),9.4cqh)/1.25 var(--ming)}
+@container(min-aspect-ratio:13/10){.cv b{font-size:min(calc(56cqw/var(--n)),calc(56cqh/var(--l)),44cqh)}.cv img{width:46cqw;height:62cqh;bottom:24cqh}.cv q{height:30cqh;font-size:min(calc(80cqw/max(var(--w,9),9)),10.5cqh)}}
 .pin{position:absolute;z-index:2;right:-7px;top:-6px;background:#f0b433;color:var(--ink);font:900 14px/1 var(--hei);padding:7px 9px;transform:rotate(5deg);box-shadow:2px 3px 0 #0d1f3366}
-.bd{flex:none;display:block;position:relative;margin:0 -18px;padding:5px 18px 0;border-top:8px solid #12243a;white-space:nowrap}
-.bd strong,.bd .wh{display:none}.bd .dt{display:block;font-weight:700;font-size:15px}
 @media(min-aspect-ratio:1/1){
-main{flex-direction:row;align-items:center;gap:clamp(20px,3.4vw,56px);padding-inline:clamp(18px,3vw,44px)}
-h1{font-size:min(17vw,40vh,250px);width:1.02em;overflow-wrap:anywhere}
-#rack{height:100%;grid-template-columns:repeat(var(--n),minmax(0,1fr));align-items:center;gap:clamp(16px,2.4vw,34px)}
-.mag{height:100%;max-height:calc(((100vw - min(17vw,40vh,250px)) / var(--n)) * 1.62);max-height:min(600px,calc(((100vw - min(17vw,40vh,250px)) / var(--n)) * 1.62))}
-.bd{margin:0 -17px;padding-inline:17px}
+main{grid-template-columns:auto 1.45fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));align-content:center;max-height:900px;margin-block:auto;gap:clamp(12px,3vh,30px) clamp(16px,2.2vw,34px)}
+h1{grid-row:span 2;font-size:min(16vw,38vh,250px);width:1.02em;white-space:normal;overflow-wrap:anywhere}
+.mag:first-child{grid-row:span 2}.mag:last-child:nth-child(even){grid-column:auto}
 }
-@media(min-aspect-ratio:1/1) and (min-height:600px){.bd strong{display:block;font:900 21px/1.4 var(--hei)}.bd .wh{display:block}.bd .dt{font-weight:500;font-size:16px}.bd{padding-top:12px;border-width:12px}}
 @media(prefers-reduced-motion:reduce){.cv{transition:none}}
 </style>
 <style>
@@ -48,20 +45,19 @@ h1{font-size:min(17vw,40vh,250px);width:1.02em;overflow-wrap:anywhere}
 <body class="paper">
 <div class="awn" aria-hidden="true"><i></i></div>
 <main><h1>報攤</h1><div id="rack"></div></main>
-<noscript><p style="padding:0 18px"><a href="daily/">每日昱報</a>　<a href="puzzle/">一題</a>　<a href="food/">開飯</a>　<a href="books/">週讀</a></p></noscript>
+<noscript><p style="padding:0 18px"><a href="daily/">每日昱報</a>　<a href="puzzle/">一題</a>　<a href="food/">開飯</a>　<a href="music/">唱盤</a>　<a href="books/">週讀</a></p></noscript>
 <script src="columns.js"></script>
 <script>
 {
-// 每本封面都從該專欄的當期原稿讀日期、標題和主圖，專欄更新，這裡就跟著換
+// 每本封面都從該專欄的當期原稿讀標題和主圖，專欄更新，這裡就跟著換
 const rack = document.getElementById('rack'), SKIN = ['#b43725', '#e0a336', '#1c1816', '#1f4a7c'];
 const esc = t => t.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const seen = (k, v) => { try { if (v) localStorage.setItem('seen-' + k, v); return localStorage.getItem('seen-' + k) } catch { return null } };
 const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(Math.ceil(n.length / 2))] : [n];
-rack.innerHTML = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(esc).join('\n')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span><span class="bd"><strong>${esc(c.name)}</strong><span class="dt"></span><span class="wh">${esc(c.when)}</span></span></a>` }).join('');
-rack.style.setProperty('--n', COLUMNS.length); rack.style.setProperty('--cols', COLUMNS.length > 4 ? 3 : 2);
+rack.innerHTML = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` }).join('');
 const load = async c => {
-  if (c.today) { const t = c.today(); return { ...t, date: TODAY.label(t.date) } }
-  if (c.feed) { const t = (await (await fetch(c.feed, { cache: 'no-cache' })).json())[0]; return { title: t.title, date: TODAY.label(t.date), art: `${c.dir}/art/${t.art}.svg` } }
+  if (c.today) { const t = c.today(); return t }
+  if (c.feed) { const all = await (await fetch(c.feed, { cache: 'no-cache' })).json(); if (c.pick) return c.pick(all); const t = all[0]; return { title: t.title, date: t.date, art: `${c.dir}/art/${t.art}.svg` } }
   const doc = new DOMParser().parseFromString(await (await fetch(c.dir + '/', { cache: 'no-cache' })).text(), 'text/html'), lead = doc.getElementById('lead'), h = lead.querySelector('h1');
   h.querySelectorAll('br').forEach(x => x.replaceWith('\n'));
   const a = (lead.dataset.art || '').split(/\s+/)[0];
@@ -71,7 +67,6 @@ for (const c of COLUMNS) (async () => {
   const el = rack.querySelector(`[data-dir="${c.dir}"]`), t = await load(c), cv = el.querySelector('.cv'), q = document.createElement('q');
   q.style.whiteSpace = 'pre-line'; q.textContent = t.title.join('\n'); q.style.setProperty('--w', Math.max(7, ...t.title.map(x => x.length))); cv.append(q);
   if (t.art) { const m = cv.querySelector('img') || cv.appendChild(new Image()); m.alt = ''; m.src = t.art }
-  el.querySelector('.dt').textContent = t.date;
   if (seen(c.dir) !== t.date) { const p = document.createElement('span'); p.className = 'pin'; p.textContent = '新刊'; el.prepend(p) }
   el.addEventListener('click', () => seen(c.dir, t.date));
 })().catch(() => {});
