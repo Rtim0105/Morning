@@ -333,7 +333,7 @@ const bookCover = (a, plain) => {
 const inApp = self !== top, HERE = 'books', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'music', name: '唱盤' }, { dir: 'books', name: '週讀' }, { dir: 'food', name: '開飯' }, { dir: 'puzzle', name: '一題' }];
 const goto = (dir, t, c = '') => `<a${c && ` class="${c}"`} href="${inApp ? 'https://rtim0105.github.io/Morning/' + (dir && dir + '/') + '" target="_blank" rel="noopener' : '../' + (dir && dir + '/')}">${t}</a>`;
 const tabs = () => Tabs(HERE);
-const kins = () => `<nav class="kin" aria-label="其他專欄">${goto('', '回昱報')}<button data-menu>看其他專欄</button></nav>`;
+const kins = () => `<nav class="kin" aria-label="其他專欄">${goto('', '昱報')}<button data-menu>看其他專欄</button></nav>`;
 const make = (one, W, H, q) => {
   sd = daySeed; const lead = $('#lead', src), h1 = $('h1', lead), arts = $$('article', src), P = [], aw = W / q - 14;
   const add = (cls, html, k = '') => P.push({ cls, html, k }), both = (cls, html) => { add(cls + ' wide', html); add(cls + ' wide', html) };
@@ -351,7 +351,7 @@ const make = (one, W, H, q) => {
     add('b', `${box('在講什麼', g('.about').innerHTML)}${box('大家怎麼說', g('.say').innerHTML)}${box('適合誰', `<p>${g('.fit').innerHTML}</p>`)}${g('.warn') ? `<p class="warn">先提醒：${g('.warn').innerHTML}</p>` : ''}<p class="src">${g('.src').innerHTML}</p>`, lines(g('h2')).join(''));
     P[P.length - 1].st = `--k:var(--${{ red: 'red', blue: 'blue', gold: 'olive' }[t]})`;
   });
-  const bye = `<p class="bye">下週五，<br>再換十本</p><div class="eg"></div>${inApp ? '' : '<button class="save" data-pdf>借回家看</button>'}<p class="sm">書封與書籍資料連到金石堂，<br>電子書可以到讀墨搜尋書名。<br>${goto('', '回昱報首頁')}</p>`;
+  const bye = `<p class="bye">下週五，<br>再換十本</p><div class="eg"></div>${inApp ? '' : '<button class="save" data-pdf>借回家看</button>'}<p class="sm">書封與書籍資料連到金石堂，<br>電子書可以到讀墨搜尋書名。<br>${goto('', '昱報首頁')}</p>`;
   one || P.length % 2 ? add('end', bye) : both('end', bye);
   return P;
 };
@@ -377,7 +377,7 @@ const build = page => {
     const d = document.createElement('div'), foot = !/cover|end/.test(p.cls);
     d.className = `pg paper ${p.cls} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:0;${p.st || ''}`;
     const bx = frame(d); box.push(bx);
-    d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><nav>${goto('', '回昱報', 'hm')}<button data-to="${one ? 2 : 3}">目錄</button></nav><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
+    d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><nav>${goto('', '昱報', 'hm')}<button data-to="${one ? 2 : 3}">目錄</button></nav><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
     book.append(bx); return d;
   });
   // 手機：翻過去的那張紙背，影子放在書的範圍裡

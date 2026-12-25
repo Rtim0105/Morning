@@ -436,7 +436,7 @@ const cuts = (el, id, i, tilt = 7) => {
 const inApp = self !== top, HERE = 'daily', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'music', name: '唱盤' }, { dir: 'books', name: '週讀' }, { dir: 'food', name: '開飯' }, { dir: 'puzzle', name: '一題' }];
 const goto = (dir, t, c = '') => `<a${c && ` class="${c}"`} href="${inApp ? 'https://rtim0105.github.io/Morning/' + (dir && dir + '/') + '" target="_blank" rel="noopener' : '../' + (dir && dir + '/')}">${t}</a>`;
 const tabs = () => Tabs(HERE);
-const kins = () => `<nav class="kin" aria-label="其他專欄">${goto('', '回昱報')}<button data-menu>看其他專欄</button></nav>`;
+const kins = () => `<nav class="kin" aria-label="其他專欄">${goto('', '昱報')}<button data-menu>看其他專欄</button></nav>`;
 const make = (one, W, H, q) => {
   sd = daySeed; const lead = $('#lead', src), h1 = $('h1', lead), secs = $$('section', src).slice(1), P = [], toc = [], aw = W / q - 14;
   const add = (cls, html, k = '') => P.push({ cls, html, k }), both = (cls, html) => { add(cls + ' wide', html); add(cls + ' wide', html) };
@@ -465,7 +465,7 @@ const make = (one, W, H, q) => {
     if (v === 'v5') add('v5', `<div class="art">${scrap(c)}${cuts(a, id, m)}<div class="h" role="heading" aria-level="2" style="--f:${Math.min(13, (H / q - 62) / most(h)).toFixed(2)}">${h.innerHTML}</div></div><div class="hd">${tag}</div>${bd}`, name);
   }));
   P[at] = { cls: 'toc', k: '', html: `<div class="hd"><div class="h" style="--f:19">目錄</div><div class="art">${cuts({ dataset: { art: secs.length ? ($('article', secs[0])?.dataset.art || '').split(' ')[0] : '' }, querySelector: () => null }, 'lead', 1)}</div></div><ol>${toc.map(([a, b, c]) => `<li${a ? ' class="n"' : ''}><button data-to="${c}"><b>${a}</b><span>${b}</span><span>${c}</span></button></li>`).join('')}</ol>${kins()}` };
-  const bye = `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>${self !== top ? '<a class="save" href="https://rtim0105.github.io/Morning/daily/" target="_blank" rel="noopener">把這一期帶走</a>' : '<button class="save" data-pdf>把這一期帶走</button>'}${goto('', '回昱報首頁', 'pal')}`;
+  const bye = `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>${self !== top ? '<a class="save" href="https://rtim0105.github.io/Morning/daily/" target="_blank" rel="noopener">把這一期帶走</a>' : '<button class="save" data-pdf>把這一期帶走</button>'}${goto('', '昱報首頁', 'pal')}`;
   one || P.length % 2 ? add('end v4 ' + tint(m), bye) : both('end v4 ' + tint(m), bye);
   return P;
 };
@@ -491,7 +491,7 @@ const build = page => {
     const d = document.createElement('div'), foot = !/cover|end/.test(p.cls);
     d.className = `pg paper ${p.cls} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:0`;
     const bx = frame(d); box.push(bx);
-    d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><nav>${goto('', '回昱報', 'hm')}<button data-to="${one ? 2 : 3}">目錄</button></nav><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
+    d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><nav>${goto('', '昱報', 'hm')}<button data-to="${one ? 2 : 3}">目錄</button></nav><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
     book.append(bx); return d;
   });
   // 手機：翻過去的那張紙背，影子放在書的範圍裡
