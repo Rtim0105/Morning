@@ -100,8 +100,7 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .tabs>b{background:var(--ink);color:var(--paper)}.tabs>a{box-shadow:inset 0 0 0 2px var(--ink)}.tabs>a:hover{background:var(--red);color:var(--paper)}
 @media(max-width:400px){.tabs>*{padding:0 .34em}}
 .kin{display:flex;margin-top:calc(1.6*var(--q));background:var(--ink);color:var(--paper);font-family:var(--hei);font-weight:800}.kin a{flex:1;text-align:center;line-height:44px;text-decoration:none;white-space:nowrap}.kin a:hover{background:var(--red)}
-.pal{left:50%;translate:-50% 0;bottom:calc(9*var(--q) + max(58px,12*var(--q)));color:inherit;font:800 max(17px,3.6*var(--q))/44px var(--hei);text-underline-offset:5px;white-space:nowrap}.wide .pal{left:75%}
-#sheet .tabs,#sheet .kin,#sheet .pal{display:none}
+#sheet .tabs,#sheet .kin{display:none}
 .date{right:calc(-3*var(--q));top:calc(-3*var(--q));width:calc(33*var(--q));height:calc(47*var(--q));transform:rotate(2deg)}
 .date>div{padding:calc(8*var(--q)) calc(5*var(--q)) 0 calc(5.4*var(--q));font-family:var(--sign);line-height:1}
 .date em{font-style:normal;display:block;font-size:calc(6.4*var(--q))}.date strong{display:block;font-weight:400;font-size:calc(21*var(--q));line-height:.98}
@@ -154,14 +153,13 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 /* 封底 */
 .end .in{display:block;padding:0}.end .in>*{position:absolute}.end .sun{inset:0;--a:4deg}
 .end .cut{inset:20% 18% 24%}
-.save{left:50%;translate:-50% 0;bottom:calc(9*var(--q));background:var(--ink);color:var(--paper);font:400 max(22px,5*var(--q))/1.2 var(--sign);letter-spacing:.06em;padding:.55em 1.1em .6em;white-space:nowrap;text-decoration:none}
-.save:hover{background:var(--blue)}.wide .save{left:75%}.end .tag{background:none!important;color:inherit!important;left:0;right:0;top:calc(9*var(--q));text-align:center;font-size:calc(17*var(--q))}
+.end .tag{background:none!important;color:inherit!important;left:0;right:0;top:calc(9*var(--q));text-align:center;font-size:calc(17*var(--q))}
 /* PDF 與列印 */
 #sheet{position:absolute;left:-9999px;top:0;width:794px}
 #sheet .pg{position:relative;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 #sheet .pg::after{display:none}
 #sheet .foot{left:calc(7*var(--q))!important;right:calc(7*var(--q))!important;justify-content:flex-end;flex-direction:row!important}
-#sheet .save{display:none}#sheet .cut,#sheet .scrap{filter:none}#sheet .h,#sheet .mast{-webkit-mask:none;mask:none}
+#sheet .cut,#sheet .scrap{filter:none}#sheet .h,#sheet .mast{-webkit-mask:none;mask:none}
 @page{size:A4 portrait;margin:0}
 @media print{
 html,.live,.live body{height:auto;overflow:visible;background:none}
@@ -466,8 +464,8 @@ const make = (one, W, H, q) => {
     if (v === 'v5') add('v5', `<div class="art">${scrap(c)}${cuts(a, id, m)}<div class="h" role="heading" aria-level="2" style="--f:${Math.min(13, (H / q - 62) / most(h)).toFixed(2)}">${h.innerHTML}</div></div><div class="hd">${tag}</div>${bd}`, name);
   }));
   P[at] = { cls: 'toc', k: '', html: `<div class="hd"><div class="h" style="--f:19">目錄</div><div class="art">${cuts({ dataset: { art: secs.length ? ($('article', secs[0])?.dataset.art || '').split(' ')[0] : '' }, querySelector: () => null }, 'lead', 1)}</div></div><ol>${toc.map(([a, b, c]) => `<li${a ? ' class="n"' : ''}><button data-to="${c}"><b>${a}</b><span>${b}</span><span>${c}</span></button></li>`).join('')}</ol>` };
-  const bye = `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>${self !== top ? '<a class="save" href="https://rtim0105.github.io/Morning/daily/" target="_blank" rel="noopener">把這一期帶走</a>' : '<button class="save" data-pdf>把這一期帶走</button>'}${goto('', '昱報首頁', 'pal')}`;
-  one || P.length % 2 ? add('end v4 ' + tint(m), bye) : both('end v4 ' + tint(m), bye);
+  // 讀完最後一則就結束。電腦一次看兩頁，剛好缺右頁時才補一張圖
+  if (!one && P.length % 2) add('end v4 ' + tint(m), `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>`);
   return P;
 };
 
@@ -595,7 +593,7 @@ const drop = e => {
   glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 200 : 90);
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
-desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const pk = e.target.closest('[data-pdf]'); if (pk) { settle(); pk.classList.contains('pf') ? bag(pk, '打包中', '好了', '再試') : bag(pk, '打包中⋯', '帶走了'); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
+desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const pk = e.target.closest('[data-pdf]'); if (pk) { settle(); bag(pk, '打包中', '好了', '再試'); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
 desk.addEventListener('dragstart', e => e.preventDefault());
 $('#prev').onclick = prev; $('#next').onclick = next;
 addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'PageDown') next(); if (e.key === 'ArrowLeft' || e.key === 'PageUp') prev() });
