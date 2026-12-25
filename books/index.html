@@ -3,7 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>週讀</title>
+<title>昱報《週讀》</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="昱報">
+<meta property="og:title" content="昱報《週讀》">
+<meta property="og:description" content="每週五推薦十本書，小眾的多一點，附大家的評價。">
+<meta property="og:url" content="https://rtim0105.github.io/Morning/books/">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
 <meta name="claude:search" content="週讀，每週五晚上更新的繁體中文選書雜誌，每期十本書。書店綠的復古雜誌，可以像翻書一樣翻頁，收錄熱門書、小眾懸疑推理和感動人心的故事，附書封、簡介、讀者評價和來源連結。手機左右滑動，電腦攤開兩頁。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@500;600;700;900&display=swap">
 <style>
@@ -318,9 +329,9 @@ const bookCover = (a, plain) => {
   return `<div class="bk" role="img" aria-label="${t}"><div class="tc" style="--t:${Math.min(15, 98 / Math.max(...L.map(wide))).toFixed(1)}"><b>${L.join('<br>')}</b><span>${by}<br>文字版書封</span></div>${a.dataset.cover ? `<img alt="${t}書封" src="${a.dataset.cover}" onload="this.parentNode.classList.add('pic')">` : ''}</div>`;
 };
 // 切換標籤和其他專欄的連結，清單在上一層的 columns.js
-const inApp = self !== top, HERE = 'books', COLS = window.COLUMNS || [{ dir: 'daily', name: '每日昱報' }, { dir: 'puzzle', name: '一題' }, { dir: 'food', name: '開飯' }, { dir: 'books', name: '週讀' }];
+const inApp = self !== top, HERE = 'books', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'puzzle', name: '一題' }, { dir: 'food', name: '開飯' }, { dir: 'books', name: '週讀' }];
 const goto = (dir, t, c = '') => `<a${c && ` class="${c}"`} href="${inApp ? 'https://rtim0105.github.io/Morning/' + (dir && dir + '/') + '" target="_blank" rel="noopener' : '../' + (dir && dir + '/')}">${t}</a>`;
-const tabs = () => `<nav class="tabs" aria-label="專欄">${goto('', '報攤')}${COLS.map(c => c.dir === HERE ? `<b aria-current="page">${c.name}</b>` : goto(c.dir, c.name)).join('')}</nav>`;
+const tabs = () => `<nav class="tabs" aria-label="專欄">${goto('', '昱報')}${COLS.map(c => c.dir === HERE ? `<b aria-current="page">${c.name}</b>` : goto(c.dir, c.name)).join('')}</nav>`;
 const kins = () => `<nav class="kin" aria-label="其他專欄">${COLS.filter(c => c.dir !== HERE).map(c => goto(c.dir, c.name)).join('')}</nav>`;
 const make = (one, W, H, q) => {
   sd = daySeed; const lead = $('#lead', src), h1 = $('h1', lead), arts = $$('article', src), P = [], aw = W / q - 14;
@@ -339,7 +350,7 @@ const make = (one, W, H, q) => {
     add('b', `${box('在講什麼', g('.about').innerHTML)}${box('大家怎麼說', g('.say').innerHTML)}${box('適合誰', `<p>${g('.fit').innerHTML}</p>`)}${g('.warn') ? `<p class="warn">先提醒：${g('.warn').innerHTML}</p>` : ''}<p class="src">${g('.src').innerHTML}</p>`, lines(g('h2')).join(''));
     P[P.length - 1].st = `--k:var(--${{ red: 'red', blue: 'blue', gold: 'olive' }[t]})`;
   });
-  const bye = `<p class="bye">下週五，<br>再換十本</p><div class="eg"></div>${inApp ? '' : '<button class="save" data-pdf>借回家看</button>'}<p class="sm">書封與書籍資料連到金石堂，<br>電子書可以到讀墨搜尋書名。<br>${goto('', '回報攤逛逛')}</p>`;
+  const bye = `<p class="bye">下週五，<br>再換十本</p><div class="eg"></div>${inApp ? '' : '<button class="save" data-pdf>借回家看</button>'}<p class="sm">書封與書籍資料連到金石堂，<br>電子書可以到讀墨搜尋書名。<br>${goto('', '回昱報首頁')}</p>`;
   one || P.length % 2 ? add('end', bye) : both('end', bye);
   return P;
 };
@@ -481,7 +492,7 @@ const prep = (h = 1010) => {
   const w = 794, q = Math.min(w / 100, h / 158); sheet.style.setProperty('--q', q.toFixed(3) + 'px'); sheet.style.setProperty('--m', (h / q * .245).toFixed(1));
   sheet.innerHTML = make(true, w, h, q).map((p, i) => `<div class="pg paper ${p.cls}" style="width:${w}px;height:${h}px;${p.st || ''}"><div class="in">${p.html}</div>${/cover|end/.test(p.cls) ? '' : `<div class="foot"><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>`}</div>`).join('');
   document.body.append(sheet); fitAll(sheet, q);
-  document.title = `${NAME} ${day.split(' ')[0]}`;
+  document.title = `昱報《${NAME}》`;
 };
 const tint = async () => {
   const el = $('.paper', sheet), url = getComputedStyle(el).backgroundImage.slice(5, -2), im = new Image(); im.src = url; await im.decode(); const memo = {};

@@ -1,4 +1,4 @@
-// 《一題》《開飯》共用的翻頁程式，手感和昱報、週讀一樣。內容不會被重畫，換頁或轉向時作答和計時都還在
+// 《一題》《開飯》共用的翻頁程式，手感和號外、週讀一樣。內容不會被重畫，換頁或轉向時作答和計時都還在
 // 用法：const b = Book(one => [{ el, cls, k, max }, ...])；one 是手機一次一頁。el 是內容，太長會自動縮小，max 是最多放大幾倍
 window.Book = pagesOf => {
 const $ = s => document.querySelector(s), root = document.documentElement, calm = matchMedia('(prefers-reduced-motion:reduce)').matches, cap = x => x < 0 ? 0 : x > 1 ? 1 : x;
@@ -136,6 +136,6 @@ return {
 // 封面：刊名、日期、兩行標題和一張圖
 window.Cover = (dir, name) => {
   const e = document.createElement('div'); e.className = 'cv';
-  e.innerHTML = `<nav class="tabs" aria-label="專欄"><a href="../">報攤</a>${COLUMNS.map(c => c.dir === dir ? `<b aria-current="page">${c.name}</b>` : `<a href="../${c.dir}/">${c.name}</a>`).join('')}</nav><h1 class="mast">${name}</h1><div class="art"></div><div class="band"><p class="day"></p><p class="hl"></p></div>`;
+  e.innerHTML = `<nav class="tabs" aria-label="專欄"><a href="../">昱報</a>${COLUMNS.map(c => c.dir === dir ? `<b aria-current="page">${c.name}</b>` : `<a href="../${c.dir}/">${c.name}</a>`).join('')}</nav><h1 class="mast">${name}</h1><div class="art"></div><div class="band"><p class="day"></p><p class="hl"></p></div>`;
   return { el: e, set(day, title, img) { e.querySelector('.day').textContent = day; e.querySelector('.hl').textContent = title.join('\n'); e.querySelector('.art').innerHTML = `<img class="pic" src="${img}" alt="">` } };
 };
