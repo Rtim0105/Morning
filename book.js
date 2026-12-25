@@ -1,4 +1,5 @@
 // 《一題》《開飯》共用的翻頁程式，手感和號外、週讀一樣。內容不會被重畫，換頁或轉向時作答和計時都還在
+// cls 可以加 tone（整頁用專欄自己的底色）；el 加上 class fill，內容會撐滿整頁，不留半頁空白
 // 用法：const b = Book(one => [{ el, cls, k, max }, ...])；one 是手機一次一頁。el 是內容，太長會自動縮小，max 是最多放大幾倍
 window.Book = pagesOf => {
 const $ = s => document.querySelector(s), root = document.documentElement, calm = matchMedia('(prefers-reduced-motion:reduce)').matches, cap = x => x < 0 ? 0 : x > 1 ? 1 : x;
@@ -16,12 +17,13 @@ const fit = i => {
   const p = list[i], e = p.el; if (/cover|end|full/.test(p.cls || '')) return; if (mv) { late.add(i); return }
   const room = e.parentNode.clientHeight - parseFloat(getComputedStyle(e.parentNode).paddingTop) - parseFloat(getComputedStyle(e.parentNode).paddingBottom);
   const ok = z => { e.style.zoom = z; return e.getBoundingClientRect().height <= room + 1 };
-  let hi = p.max || 1.2, lo = .5; if (ok(hi)) return; for (let n = 0; n < 7; n++) { const m = (hi + lo) / 2; ok(m) ? lo = m : hi = m } e.style.zoom = lo;
+  const full = e.classList.contains('fill'), done = z => { e.style.zoom = z; if (full) e.style.minHeight = room / z + 'px' }; e.style.minHeight = '';
+  let hi = p.max || 1.2, lo = .5; if (ok(hi)) return done(hi); for (let n = 0; n < 7; n++) { const m = (hi + lo) / 2; ok(m) ? lo = m : hi = m } done(lo);
 };
 const build = page => {
   const vw = innerWidth, vh = innerHeight; one = vw < 900 || vw < vh; root.classList.toggle('one', one);
   W = one ? vw : vw / 2; H = vh; stage.style.setProperty('--q', Math.min(W / 100, H / (one ? 165 : 138)).toFixed(3) + 'px'); stage.style.setProperty('--h', H + 'px');
-  list = pagesOf(one).filter(Boolean); if (!one && list.length % 2) list.push({ cls: 'end', el: document.createElement('div') }); N = list.length;
+  list = pagesOf(one).filter(Boolean); if (!one && list.length % 2) { const e = document.createElement('div'), m = list[0].el.querySelector('.art img'); e.className = 'bye'; e.innerHTML = '<p>明天見</p>'; if (m) e.prepend(m.cloneNode()); list.push({ cls: 'end', el: e }) } N = list.length;
   book.replaceChildren(); box = []; book.style.left = (one ? 0 : W) + 'px'; B = Math.ceil(Math.hypot(W, H) * 2.4);
   els = list.map((p, i) => {
     const d = document.createElement('div'), n = document.createElement('div'); d.className = `pg paper ${p.cls || ''} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:0`;

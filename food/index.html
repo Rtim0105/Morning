@@ -32,6 +32,9 @@
 .serve div{flex:none}.serve>div{padding:calc(3*var(--q)) calc(7*var(--q)) 48px}html:not(.one) .serve>div{padding:calc(4*var(--q)) calc(10*var(--q)) 58px}.serve .lead{margin:.3em 0 .7em}.serve .fact{margin-bottom:.4em}.serve .fact div{padding:.3em 0 .3em .7em}.serve .fact div:first-child{padding-left:0}.by{font-size:15px;line-height:1.5}.by a,.ref a{display:inline-block;padding:9px 0;font-weight:800;color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px;margin-right:1.2em}.by a{padding:4px 0}
 .note{margin-top:.6em}.pk{display:block;width:100%;min-height:76px;margin-top:1em;background:var(--red);font:400 2em/1 var(--sign);letter-spacing:.12em}.pk:hover{background:var(--ink)}.pkn{font-size:16px;margin:.4em 0 1.1em}.ref{font-size:16px;line-height:1.5}
 .old button{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;min-height:50px;align-items:center;text-align:left;border-top:1px solid #1c181640;font-weight:800;line-height:1.4}.old h2{margin-bottom:.3em}.old button span:last-child{font-weight:500;font-size:16px}.old button:hover{color:var(--red)}
+.card{background:#fffaf0;box-shadow:inset 0 0 0 2px var(--ink);padding:.8em 1em .7em;border-top:14px solid var(--red)}.card .ing label{height:100%}
+.one .do{padding:.7em 0 .9em 3em;border-top:2px solid;font-size:1.12em;line-height:1.65;font-weight:600}.one .do i{position:absolute;font-size:2.8em}.one .do i::after{content:none}.one .tm{width:100%;min-width:0;min-height:54px;font-size:18px;margin-top:.6em}
+.pg.tone .pk{background:var(--ink)}.pg.tone .pk:hover{background:#f0b433;color:var(--ink)}.pg.tone .old button{border-color:#f6eedb66;min-height:46px}.srv .old{margin-top:auto}
 </style>
 </head>
 <body>
@@ -57,18 +60,21 @@ const show = d => {
   const sv = el(`<h2>材料</h2><div class="step"><button aria-label="少一人份">−</button><output></output><button aria-label="多一人份">＋</button></div>`, 'sv');
   const ing = x.items.map(t => { const li = document.createElement('li'); li.innerHTML = `<label><input type="checkbox"><span>${esc(t.name)}${t.swap ? `<small>${esc(t.swap)}</small>` : ''}</span><b></b></label>`; return li });
   const steps = x.steps.map((s, k) => el(`<i data-of="／ ${x.steps.length}">${k + 1}</i><p>${esc(s.text)}</p>${s.minutes ? `<button class="btn tm">計時 ${s.minutes} 分鐘</button>` : ''}`, 'do'));
-  const serve = el(`<h2>上桌</h2><section class="note"><h3>小提醒</h3><ul>${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section><button class="btn pk">打包</button><p class="pkn">存成一張 A4 食譜，份量照你選的人份。</p><p class="ref">份量和做法參考：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>`);
-  const rest = all.slice(0, now.d + 1).filter(o => o !== x).reverse().slice(0, 27), old = []; for (let k = 0; k < rest.length; k += 9) old.push(el(`<h2>之前的菜</h2>${rest.slice(k, k + 9).map(o => `<button data-d="${o.slug}"><span>${esc(o.title.join(''))}</span><span>${o.minutes} 分鐘</span></button>`).join('')}`, 'old'));
-  const wrap = (a, h) => { const e = el(h || ''); e.append(...a); return e }, ul = a => { const u = document.createElement('ul'); u.className = 'ing'; u.append(...a); return u };
-  pages = one => { const half = one && ing.length > 10 ? Math.ceil(ing.length / 2) : ing.length, k = one ? 1 : 3, S = []; for (let j = 0; j < steps.length; j += k) S.push({ el: wrap(steps.slice(j, j + k), one ? '' : `<h2>${j ? '接著做' : '做法'}</h2>`), k: '做法', max: one ? 1.15 : 1.25 });
-    return [{ el: cover.el, cls: 'cover' }, { el: dish, cls: 'full', k: '今天這道' }, { el: wrap([sv, ul(ing.slice(0, half))]), k: '材料', max: 1.15 }, half < ing.length && { el: wrap([ul(ing.slice(half))]), k: '材料', max: 1.15 }, ...S, { el: serve, k: '上桌' }, ...old.map(e => ({ el: e, k: '之前的菜' }))] };
+  // 最近三道直接列在上桌那一頁，更早的才另外翻頁。矮的手機放不下，全部另外翻頁
+  const near = innerHeight < 760 ? 0 : 3;
+  const past = all.slice(0, now.d + 1).filter(o => o !== x).reverse().slice(0, 31), row = o => `<button data-d="${o.slug}"><span>${esc(o.title.join(''))}</span><span>${o.minutes} 分鐘</span></button>`;
+  const serve = el(`<h2>上桌</h2><section class="note"><h3>小提醒</h3><ul>${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section><button class="btn pk">打包</button><p class="pkn">存成一張 A4 食譜，份量照你選的人份。</p><p class="ref">份量和做法參考：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>${near && past.length ? `<div class="old"><h3 class="sub">之前的菜</h3>${past.slice(0, near).map(row).join('')}</div>` : ''}`, 'srv fill');
+  const rest = past.slice(near), old = []; for (let k = 0; k < rest.length; k += 9) old.push(el(`<h2>之前的菜</h2>${rest.slice(k, k + 9).map(row).join('')}`, 'old'));
+  const wrap = (a, h, c) => { const e = el(h || '', c); e.append(...a); return e }, ul = a => { const u = document.createElement('ul'); u.className = 'ing even'; u.append(...a); return u };
+  pages = one => { const half = one && ing.length > 10 ? Math.ceil(ing.length / 2) : ing.length, S = []; for (let j = 0, m = Math.ceil(steps.length / 3); m; m--) { const k = Math.ceil((steps.length - j) / m), b = el('', 'even'); b.append(...steps.slice(j, j + k)); S.push({ el: wrap([b], `<h2>${j ? '接著做' : '做法'}</h2>`, 'fill'), k: '做法', max: k < 3 ? 1.6 : 1.35 }); j += k }
+    return [{ el: cover.el, cls: 'cover' }, { el: dish, cls: 'full', k: '今天這道' }, { el: wrap([sv, ul(ing.slice(0, half))], '', 'card fill'), k: '材料', max: 1.15 }, half < ing.length && { el: wrap([ul(ing.slice(half))], '', 'card fill'), k: '材料', max: 1.15 }, ...S, { el: serve, cls: 'tone', k: '上桌' }, ...old.map(e => ({ el: e, k: '之前的菜' }))] };
   const [less, out, plus] = sv.querySelector('.step').children, fill = () => { out.textContent = `${n} 人份`; ing.forEach((li, k) => { const t = x.items[k]; li.querySelector('b').textContent = amt(t.n == null ? null : t.n * n / x.serves, t.unit) }) };
   less.onclick = () => { if (n > 1) { n--; fill() } }; plus.onclick = () => { if (n < 8) { n++; fill() } }; fill();
   // 計時開始後，每一頁的頁尾都看得到最快到的那一個
   const foot = () => { const on = clocks.filter(c => c.left > 0).sort((a, b) => a.left - b.left)[0], over = clocks.find(c => c.left <= 0), t = on ? `第 ${on.k + 1} 步還有 ${mmss(on.left)}` : over ? `第 ${over.k + 1} 步時間到` : ''; document.querySelectorAll('.ck').forEach(e => e.textContent = t) };
   steps.forEach((e, k) => { const b = e.querySelector('.tm'); if (!b) return; const total = x.steps[k].minutes * 60; let c;
     b.onclick = () => { if (c) { clearInterval(c.t); clocks = clocks.filter(o => o !== c); c = null; b.className = 'btn tm'; b.textContent = `計時 ${total / 60} 分鐘`; foot(); return } try { bell ||= new AudioContext(); bell.resume() } catch {} const me = c = { k, left: total }, end = Date.now() + total * 1000, tick = () => { me.left = Math.ceil((end - Date.now()) / 1000); if (me.left <= 0) { clearInterval(me.t); b.className = 'btn tm end'; b.textContent = '時間到'; ring() } else b.textContent = `還有 ${mmss(me.left)}`; foot() }; b.className = 'btn tm on'; clocks.push(me); me.t = setInterval(tick, 250); tick() } });
-  old.forEach(e => e.onclick = v => { const b = v.target.closest('button'); if (b) location.hash = b.dataset.d });
+  [serve, ...old].forEach(e => e.onclick = v => { const b = v.target.closest('[data-d]'); if (b) location.hash = b.dataset.d });
   PackBtn(serve.querySelector('.pk'), '打包中⋯', '打包好了', async () => {
     const art = await Pic(`art/${x.art}.svg`), RED = '#b43725', CR = '#f6eedb';
     await Pack(`開飯 ${x.name}`, [c => {

@@ -47,6 +47,7 @@
 .tb{width:100%;border-collapse:collapse;table-layout:fixed;margin-bottom:10px}.tb th{font:800 15px/1.25 var(--hei);padding:3px 2px;vertical-align:bottom}.tb tbody th{text-align:left;font-size:17px;vertical-align:middle}.tb td{border:2px solid var(--ink);padding:0;background:#fffaf0}.tb td button{display:block;width:100%;height:40px;font:900 24px/1 var(--hei)}.tb .o{background:#f0b433}.tb .x{color:#1c181688}
 /* 倒水 */
 .jugs{display:flex;justify-content:center;align-items:flex-end;gap:16px;min-height:270px}.jug{display:grid;justify-items:center;gap:8px;flex:1;max-width:120px}.jug .g{display:block;width:100%;border:5px solid var(--ink);border-top:0;position:relative;background:#fffaf0;overflow:hidden}.jug .g i{position:absolute;left:0;right:0;bottom:0;background:#a8531f;transition:height .35s cubic-bezier(.3,.8,.4,1)}.jug .g i::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:#d98a3d}.jug .n{position:absolute;inset:0;display:grid;place-items:center;font:400 52px/1 var(--sign);z-index:1;color:var(--ink);-webkit-text-stroke:7px #fffaf0;paint-order:stroke fill}.jug small{font:800 16px/1.3 var(--hei)}.jug[aria-pressed=true] .g{outline:5px solid var(--red);outline-offset:3px}
+.pg.tone{--tonered:#8f2416}.qa{display:block;height:calc(.3*var(--h));max-width:80%;object-fit:contain;margin:1em 0 0 auto;filter:drop-shadow(4px 5px 0 #0003)}.ans #M{margin-top:auto}.wk button{min-height:min(3.6em,calc(.085*var(--h)))}.tone .more{margin-top:1.4em;border-top:4px solid;padding-top:1.2em}
 </style>
 </head>
 <body>
@@ -72,7 +73,7 @@ const streak = () => { const s = mem('done') || []; let d = TODAY.iso, n = 0; if
 const digits = s => `<span class="dg">${[...s].map(d => `<i>${d}</i>`).join('')}</span>`;
 let z, today, tipN, over, ttl;
 
-const frame = (story, left, right) => { L.innerHTML = `<p class="ti"><small>${today ? '今天的題目' : '練習題'}</small>${ttl.map(t => `<span style="display:inline-block">${t}</span>`).join('')}</p><p class="story">${story}</p><div id="left">${left}</div>`; Q.innerHTML = `<div class="board">${right}</div><div class="bar2" id="acts"></div><p class="msg" id="msg" role="status"></p>`; WN.innerHTML = '<h2>還沒解開</h2><p>解開後，這裡會寫出一步一步的想法。真的卡住，可以回上一頁按「看答案」。</p>'; foot() };
+const frame = (story, left, right) => { L.innerHTML = `<p class="ti"><small>${today ? '今天的題目' : '練習題'}</small>${ttl.map(t => `<span style="display:inline-block">${t}</span>`).join('')}</p><p class="story">${story}</p><div id="left">${left}</div>`; Q.innerHTML = `<div class="board">${right}</div><div class="bar2" id="acts"></div><p class="msg" id="msg" role="status"></p>`; WN.innerHTML = `<h2>還沒解開</h2><p>解開後，這裡會寫出一步一步的想法。真的卡住，可以回上一頁按「看答案」。</p><img class="qa" src="../daily/art/${TODAY.WEEK.find(w => w.kind === last).art}.webp" alt="">`; foot() };
 const btn = (t, f, lite) => { const b = document.createElement('button'); b.className = 'btn' + (lite ? ' lite' : ''); b.textContent = t; b.onclick = f; return b };
 const foot = () => { const n = streak(), s = (mem('done') || []).includes(TODAY.iso); M.innerHTML = `<h2>再來一題</h2><p id="run">${s ? `今天已經解開了，連續 ${n} 天` : n ? `已經連續解了 ${n} 天，今天還沒` : '今天這題還沒解開'}</p><div class="bar2"></div>`; M.lastChild.append(...[btn('隨機抽一題', () => { start(false); show() }), !today && btn('回今天的題目', () => { start(true); show() }, 1), (() => { const b = btn('外帶這一題', null, 1); PackBtn(b, '裝袋中⋯', '帶走了', takeaway); return b })()].filter(Boolean)); if (book) [L, Q, WN, M].forEach(book.fit) };
 const show = () => book.to(L);
@@ -164,8 +165,8 @@ cover.set('今天的題目', now.title, `../daily/art/${now.art}.webp`);
 // 網址後面加 #lock3、#lock4、#liar、#lights、#crime、#jugs 可以直接看某一種題目
 const want = location.hash.slice(1), at = TODAY.WEEK.findIndex(w => w.kind === want);
 if (at >= 0) play(TODAY.WEEK[at], 'demo', false); else start(true);
-const join = (...a) => { const e = document.createElement('div'); e.append(...a); return e };
-book = Book(one => { const c = { el: cover.el, cls: 'cover' }; const two = one && (z.kind === 'crime' || innerHeight < 620); return two ? [c, { el: L, cls: 'nt', k: '題目' }, { el: Q, cls: 'nt', k: '作答', max: 1.1 }, { el: WN, k: '解答' }, { el: join(M, K), k: '再來一題' }] : one ? [c, { el: join(L, Q), cls: 'nt', k: '題目', max: 1.1 }, { el: WN, k: '解答' }, { el: join(M, K), k: '再來一題' }] : [c, { el: K, k: '一週七題' }, { el: L, cls: 'nt', k: '題目' }, { el: Q, cls: 'nt', k: '作答', max: 1.1 }, { el: WN, k: '解答' }, { el: M, k: '再來一題' }] });
+const join = (...a) => { const e = document.createElement('div'); if (a[0] === WN) e.className = 'fill ans'; e.append(...a); return e };
+book = Book(one => { const c = { el: cover.el, cls: 'cover' }; const two = one && (z.kind === 'crime' || innerHeight < 620); return two ? [c, { el: L, cls: 'nt', k: '題目' }, { el: Q, cls: 'nt', k: '作答', max: 1.1 }, { el: join(WN, M), cls: 'tone', k: '解答' }, { el: K, k: '一週七題', max: 1.05 }] : one ? [c, { el: join(L, Q), cls: 'nt', k: '題目', max: 1.1 }, { el: join(WN, M), cls: 'tone', k: '解答' }, { el: K, k: '一週七題', max: 1.05 }] : [c, { el: K, k: '一週七題', max: 1.3 }, { el: L, cls: 'nt', k: '題目' }, { el: Q, cls: 'nt', k: '作答', max: 1.1 }, { el: join(WN, M), cls: 'tone', k: '解答' }] });
 if (at >= 0) book.to(L, true);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && at < 0 && today) { const p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date()); if (p !== TODAY.iso) location.reload() } });
 }
