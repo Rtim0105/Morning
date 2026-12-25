@@ -18,7 +18,7 @@
     { kind: 'jugs', title: ['沒有量杯，', '怎麼分得剛好'], art: 'cups' },
     { kind: 'lock4', title: ['週末加一碼，', '四位數的鎖'], art: 'lock' }
   ];
-  // 唱盤、開飯、異獸、開機：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
+  // 唱盤、開飯、異獸、開機、懸案：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
   const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
   window.TODAY = { iso, label, dow, WEEK, pick };
   window.COLUMNS = [
@@ -27,6 +27,7 @@
     { dir: 'books', name: '週讀', when: '每週五換新', tint: '#2a6150', ink: '#f6eedb', art: 'books/art/lamp.webp' },
     { dir: 'beast', name: '異獸', when: '每天一種怪生物', tint: '#76803f', ink: '#f6eedb', strip: '#1c1816', feed: 'beast/beasts.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `beast/art/${x.art}.svg` } } },
     { dir: 'play', name: '開機', when: '每天一款遊戲', tint: '#8fb5b0', ink: '#1c1816', strip: '#b43725', feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'case', name: '懸案', when: '每天一個謎團', tint: '#3a322d', ink: '#f6eedb', strip: '#e0a336', feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#b43725', ink: '#f6eedb', strip: '#f0e2c0', feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
     { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: '#e0a336', ink: '#1c1816', strip: '#1c1816', today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
   ];
