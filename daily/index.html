@@ -391,7 +391,7 @@ data-art 可放一或兩個圖名，用空格分開。執行 node art.js 看今�
 .k-mailbox{background-image:url(art/mailbox.webp)}
 </style>
 <!-- 雜誌排版與翻頁：原樣保留 -->
-<script src="../columns.js"></script>
+<script>document.write('<script src="../columns.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
 <script>
 {
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];

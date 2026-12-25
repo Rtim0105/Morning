@@ -51,10 +51,10 @@
 </head>
 <body>
 <div id="src"><div id="L"></div><div id="R"></div><div id="W" class="win"></div><div id="M" class="more"></div><div id="K" class="wk"></div></div>
-<script src="../columns.js"></script>
+<script>document.write('<script src="../columns.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
 <script src="engine.js"></script>
-<script src="../book.js"></script>
-<script src="../pack.js"></script>
+<script>document.write('<script src="../book.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
+<script>document.write('<script src="../pack.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
 <script>
 {
 const $ = id => document.getElementById(id), P = PUZZLE, app = document, NUM = P.NUM, [L, Q, WN, M, K] = [...'LRWMK'].map($), cover = Cover('puzzle', '一題');
