@@ -432,7 +432,7 @@ const cuts = (el, id, i, tilt = 7) => {
   return b ? `<div class="cut k-${b}" style="transform:translate(17%,-13%) rotate(${t()}deg) scale(.68)"></div><div class="cut k-${a}" style="transform:translate(-11%,8%) rotate(${t()}deg) scale(.84)"></div>` : `<div class="cut k-${a}" style="transform:rotate(${t()}deg)"></div>`;
 };
 // 切換標籤和其他專欄的連結，清單在上一層的 columns.js
-const inApp = self !== top, HERE = 'daily', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'puzzle', name: '一題' }, { dir: 'food', name: '開飯' }, { dir: 'books', name: '週讀' }];
+const inApp = self !== top, HERE = 'daily', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'music', name: '唱盤' }, { dir: 'books', name: '週讀' }, { dir: 'food', name: '開飯' }, { dir: 'puzzle', name: '一題' }];
 const goto = (dir, t, c = '') => `<a${c && ` class="${c}"`} href="${inApp ? 'https://rtim0105.github.io/Morning/' + (dir && dir + '/') + '" target="_blank" rel="noopener' : '../' + (dir && dir + '/')}">${t}</a>`;
 const tabs = () => `<nav class="tabs" aria-label="專欄">${goto('', '昱報')}${COLS.map(c => c.dir === HERE ? `<b aria-current="page">${c.name}</b>` : goto(c.dir, c.name)).join('')}</nav>`;
 const kins = () => `<nav class="kin" aria-label="其他專欄">${COLS.filter(c => c.dir !== HERE).map(c => goto(c.dir, c.name)).join('')}</nav>`;
