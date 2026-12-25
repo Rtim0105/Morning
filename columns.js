@@ -18,14 +18,14 @@
     { kind: 'jugs', title: ['沒有量杯，', '怎麼分得剛好'], art: 'cups' },
     { kind: 'lock4', title: ['週末加一碼，', '四位數的鎖'], art: 'lock' }
   ];
-  // 唱盤：從 2026-12-25 起一天一張，照 albums.json 的順序；放完就從頭再輪
+  // 唱盤和開飯：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
   const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
   window.TODAY = { iso, label, dow, WEEK, pick };
   window.COLUMNS = [
     { dir: 'daily', name: '號外', when: '每天早上換新', tint: '#ece2cb', ink: '#1c1816' },
     { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: '#dc9a8c', ink: '#1c1816', strip: '#22405c', feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'books', name: '週讀', when: '每週五換新', tint: '#2a6150', ink: '#f6eedb', art: 'books/art/lamp.webp' },
-    { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#b43725', ink: '#f6eedb', strip: '#f0e2c0', feed: 'food/recipes.json' },
+    { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#b43725', ink: '#f6eedb', strip: '#f0e2c0', feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
     { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: '#e0a336', ink: '#1c1816', strip: '#1c1816', today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
   ];
 }

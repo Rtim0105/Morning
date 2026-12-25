@@ -41,7 +41,7 @@
 <script src="../pack.js"></script>
 <script>
 {
-// 料理都放在 recipes.json，最新的排第一。這一頁不用改
+// 料理都放在 recipes.json，照順序一天一道。這一頁不用改
 const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), el = (h, c = '') => { const e = document.createElement('div'); e.className = c; e.innerHTML = h; return e };
 const FR = { 25: '¼', 33: '⅓', 50: '½', 67: '⅔', 75: '¾' };
 const amt = (n, u) => { if (n == null) return u; if (/^(克|毫升|公克)$/.test(u)) { n = n >= 50 ? Math.round(n / 5) * 5 : Math.round(n); return `${n} ${u}` } let w = Math.floor(n), k = Math.round((n - w) * 100), best = [0, 25, 33, 50, 67, 75, 100].reduce((a, b) => Math.abs(b - k) < Math.abs(a - k) ? b : a); if (best === 100) { w++; best = 0 } if (!w && !best) best = 25; return `${w || ''}${best ? (w ? ' ' : '') + FR[best] : ''} ${u}` };
@@ -49,8 +49,8 @@ let bell; const ring = () => { try { bell ||= new AudioContext(); for (let i = 0
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 let all = [], clocks = [], pages = () => [], book; const cover = Cover('food', '開飯');
 const show = d => {
-  clocks.forEach(c => clearInterval(c.t)); clocks = []; const i = Math.max(0, all.findIndex(x => x.date === d)), x = all[i], P = x.photo; let n = x.serves;
-  cover.set(i ? '之前的菜' : '今天的菜', x.title, `art/${x.art}.svg`);
+  clocks.forEach(c => clearInterval(c.t)); clocks = []; const now = TODAY.pick(all), want = all.findIndex(x => x.slug === d), i = want < 0 ? now.i : want, x = all[i], P = x.photo; let n = x.serves;
+  cover.set(i !== now.i ? '之前的菜' : '今天的菜', x.title, `art/${x.art}.svg`);
   const facts = `<div class="fact"><div><b>${esc(x.minutes)}</b><span>分鐘</span></div><div><b>${esc(x.level)}</b><span>難度</span></div><div><b>${esc(x.tool)}</b><span>用什麼煮</span></div></div>`;
   const dish = el(`<figure><img class="pic" src="art/${x.art}.svg" alt=""></figure><div><h2>${esc(x.name)}</h2><p class="lead">${esc(x.lead)}</p>${facts}<p class="by"></p></div>`, 'serve');
   let shot = null; if (P) Pic(P.src).then(m => { if (!m) return; shot = m; m.alt = x.name + '的成品'; dish.querySelector('figure').replaceChildren(m); dish.querySelector('.by').innerHTML = `做好大概長這樣。${P.note ? esc(P.note) + '。' : ''}<br>攝影：<a href="${esc(P.page)}" target="_blank" rel="noopener">${esc(P.by)}，${esc(P.license)}</a>` });
@@ -58,7 +58,7 @@ const show = d => {
   const ing = x.items.map(t => { const li = document.createElement('li'); li.innerHTML = `<label><input type="checkbox"><span>${esc(t.name)}${t.swap ? `<small>${esc(t.swap)}</small>` : ''}</span><b></b></label>`; return li });
   const steps = x.steps.map((s, k) => el(`<i data-of="／ ${x.steps.length}">${k + 1}</i><p>${esc(s.text)}</p>${s.minutes ? `<button class="btn tm">計時 ${s.minutes} 分鐘</button>` : ''}`, 'do'));
   const serve = el(`<h2>上桌</h2><section class="note"><h3>小提醒</h3><ul>${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section><button class="btn pk">打包</button><p class="pkn">存成一張 A4 食譜，份量照你選的人份。</p><p class="ref">份量和做法參考：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>`);
-  const rest = all.filter((_, k) => k !== i).slice(0, 27), old = []; for (let k = 0; k < rest.length; k += 9) old.push(el(`<h2>之前的菜</h2>${rest.slice(k, k + 9).map(o => `<button data-d="${o.date}"><span>${esc(o.title.join(''))}</span><span>${o.minutes} 分鐘</span></button>`).join('')}`, 'old'));
+  const rest = all.slice(0, now.d + 1).filter(o => o !== x).reverse().slice(0, 27), old = []; for (let k = 0; k < rest.length; k += 9) old.push(el(`<h2>之前的菜</h2>${rest.slice(k, k + 9).map(o => `<button data-d="${o.slug}"><span>${esc(o.title.join(''))}</span><span>${o.minutes} 分鐘</span></button>`).join('')}`, 'old'));
   const wrap = (a, h) => { const e = el(h || ''); e.append(...a); return e }, ul = a => { const u = document.createElement('ul'); u.className = 'ing'; u.append(...a); return u };
   pages = one => { const half = one && ing.length > 10 ? Math.ceil(ing.length / 2) : ing.length, k = one ? 1 : 3, S = []; for (let j = 0; j < steps.length; j += k) S.push({ el: wrap(steps.slice(j, j + k), one ? '' : `<h2>${j ? '接著做' : '做法'}</h2>`), k: '做法', max: one ? 1.15 : 1.25 });
     return [{ el: cover.el, cls: 'cover' }, { el: dish, cls: 'full', k: '今天這道' }, { el: wrap([sv, ul(ing.slice(0, half))]), k: '材料', max: 1.15 }, half < ing.length && { el: wrap([ul(ing.slice(half))]), k: '材料', max: 1.15 }, ...S, { el: serve, k: '上桌' }, ...old.map(e => ({ el: e, k: '之前的菜' }))] };
