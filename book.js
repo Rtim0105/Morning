@@ -137,5 +137,5 @@ return {
 window.Cover = (dir, name) => {
   const e = document.createElement('div'); e.className = 'cv';
   e.innerHTML = `<nav class="tabs" aria-label="專欄"><a href="../">報攤</a>${COLUMNS.map(c => c.dir === dir ? `<b aria-current="page">${c.name}</b>` : `<a href="../${c.dir}/">${c.name}</a>`).join('')}</nav><h1 class="mast">${name}</h1><div class="art"></div><div class="band"><p class="day"></p><p class="hl"></p></div>`;
-  return { el: e, set(day, title, img, photo) { e.querySelector('.day').textContent = day; e.querySelector('.hl').textContent = title.join('\n'); const a = e.querySelector('.art'); a.innerHTML = `<img class="pic" src="${img}" alt="">`; a.classList.remove('has'); if (photo) { const i = new Image(); i.className = 'ph'; i.alt = photo.alt || ''; i.onload = () => { a.replaceChildren(i); a.classList.add('has') }; i.src = photo.src } } };
+  return { el: e, set(day, title, img) { e.querySelector('.day').textContent = day; e.querySelector('.hl').textContent = title.join('\n'); e.querySelector('.art').innerHTML = `<img class="pic" src="${img}" alt="">` } };
 };

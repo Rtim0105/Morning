@@ -7,9 +7,11 @@
 
 ## 更新順序
 1. 原稿的 data-date 如果已經是今天，不重寫內容，只補缺少的書封。
-2. 只改 `books/` 裡的檔案：index.html 的原稿、covers、history.json、covers-todo.json。上一期不用的書封刪掉。
-3. 檢查畫面後執行 `git add books`，commit 訊息寫「週讀 年-月-日」，push 到 main。
-4. 等一兩分鐘，用 curl 確認主要網站的《週讀》日期正確、書封打得開。
+2. 只改 `books/` 裡的檔案：index.html 的原稿、covers、history.json、covers-todo.json、pdf。上一期不用的書封刪掉。
+3. 書封補齊後，在 `books/` 執行 `node make_pdf.js`，產生 `pdf/issue.pdf`，給「借回家看」按鈕下載。直接蓋過上一期。失敗就在回報寫清楚，讀者的按鈕會改成開啟列印畫面。
+   - 說「字型沒有載到」時：在儲存庫外面的暫存資料夾用 npm 安裝 @fontsource/wdxl-lubrifont-tc、@fontsource-variable/chiron-hei-hk、@fontsource/noto-serif-tc，照 make_pdf.js 裡 FONTS 的說明做一份 all.css 再試。
+4. 檢查畫面後執行 `git add books`，commit 訊息寫「週讀 年-月-日」，push 到 main。
+5. 等一兩分鐘，用 curl 確認主要網站的《週讀》日期正確、書封打得開。
 
 ## 選書
 - 熱門 2 本、小眾懸疑推理 4 本、感動人心 4 本。好書不夠就少放。

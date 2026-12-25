@@ -18,7 +18,8 @@
 .one .do{padding:0;border:0;font-size:1.5em;line-height:1.65;font-weight:600}.one .do i{position:static;display:block;font-size:7em;line-height:1}.one .do i::after{content:attr(data-of);font:800 16px/1 var(--hei);color:var(--ink);margin-left:12px}
 .tm{display:flex;align-items:center;justify-content:center;margin-top:.6em;min-width:10em;font-size:17px}.one .tm{width:100%;min-height:64px;font-size:20px;margin-top:1.2em}.tm.on{background:var(--red)}.tm.end{background:#f0b433;color:var(--ink)}
 .full .in{padding:0!important}.serve{height:var(--h);display:flex;flex-direction:column}.serve figure{position:relative;flex:1 1 0;min-height:0;margin:0;background:var(--bg)}.serve img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.serve img.pic{object-fit:contain;padding:12%}
-.serve div{flex:none;padding:calc(4*var(--q)) calc(7*var(--q)) 50px}html:not(.one) .serve div{padding:calc(4*var(--q)) calc(10*var(--q)) 58px}.serve p{font-size:16px;line-height:1.55;margin-top:.3em}.serve a{display:inline-block;padding:9px 0;font-weight:800;color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px;margin-right:1.2em}
+.serve div{flex:none}.serve>div{padding:calc(3*var(--q)) calc(7*var(--q)) 48px}html:not(.one) .serve>div{padding:calc(4*var(--q)) calc(10*var(--q)) 58px}.serve .lead{margin:.3em 0 .7em}.serve .fact{margin-bottom:.4em}.serve .fact div{padding:.3em 0 .3em .7em}.serve .fact div:first-child{padding-left:0}.by{font-size:15px;line-height:1.5}.by a,.ref a{display:inline-block;padding:9px 0;font-weight:800;color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px;margin-right:1.2em}.by a{padding:4px 0}
+.note{margin-top:.6em}.pk{display:block;width:100%;min-height:76px;margin-top:1em;background:var(--red);font:400 2em/1 var(--sign);letter-spacing:.12em}.pk:hover{background:var(--ink)}.pkn{font-size:16px;margin:.4em 0 1.1em}.ref{font-size:16px;line-height:1.5}
 .old button{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;min-height:50px;align-items:center;text-align:left;border-top:1px solid #1c181640;font-weight:800;line-height:1.4}.old h2{margin-bottom:.3em}.old button span:last-child{font-weight:500;font-size:16px}.old button:hover{color:var(--red)}
 </style>
 </head>
@@ -26,6 +27,7 @@
 <div id="src"></div>
 <script src="../columns.js"></script>
 <script src="../book.js"></script>
+<script src="../pack.js"></script>
 <script>
 {
 // 料理都放在 recipes.json，最新的排第一。這一頁不用改
@@ -37,17 +39,18 @@ const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 let all = [], clocks = [], pages = () => [], book; const cover = Cover('food', '開飯');
 const show = d => {
   clocks.forEach(c => clearInterval(c.t)); clocks = []; const i = Math.max(0, all.findIndex(x => x.date === d)), x = all[i], P = x.photo; let n = x.serves;
-  cover.set(TODAY.label(x.date) + (i ? '的菜' : ''), x.title, `art/${x.art}.svg`, P && { src: P.src, alt: x.name });
-  const about = el(`<h2>${esc(x.name)}</h2><p class="lead">${esc(x.lead)}</p><div class="fact"><div><b>${esc(x.minutes)}</b><span>分鐘</span></div><div><b>${esc(x.level)}</b><span>難度</span></div><div><b>${esc(x.tool)}</b><span>用什麼煮</span></div></div><section class="note"><h3>小提醒</h3><ul>${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>`);
+  cover.set(TODAY.label(x.date) + (i ? '的菜' : ''), x.title, `art/${x.art}.svg`);
+  const facts = `<div class="fact"><div><b>${esc(x.minutes)}</b><span>分鐘</span></div><div><b>${esc(x.level)}</b><span>難度</span></div><div><b>${esc(x.tool)}</b><span>用什麼煮</span></div></div>`;
+  const dish = el(`<figure><img class="pic" src="art/${x.art}.svg" alt=""></figure><div><h2>${esc(x.name)}</h2><p class="lead">${esc(x.lead)}</p>${facts}<p class="by"></p></div>`, 'serve');
+  let shot = null; if (P) Pic(P.src).then(m => { if (!m) return; shot = m; m.alt = x.name + '的成品'; dish.querySelector('figure').replaceChildren(m); dish.querySelector('.by').innerHTML = `做好大概長這樣。${P.note ? esc(P.note) + '。' : ''}<br>攝影：<a href="${esc(P.page)}" target="_blank" rel="noopener">${esc(P.by)}，${esc(P.license)}</a>` });
   const sv = el(`<h2>材料</h2><div class="step"><button aria-label="少一人份">−</button><output></output><button aria-label="多一人份">＋</button></div>`, 'sv');
   const ing = x.items.map(t => { const li = document.createElement('li'); li.innerHTML = `<label><input type="checkbox"><span>${esc(t.name)}${t.swap ? `<small>${esc(t.swap)}</small>` : ''}</span><b></b></label>`; return li });
   const steps = x.steps.map((s, k) => el(`<i data-of="／ ${x.steps.length}">${k + 1}</i><p>${esc(s.text)}</p>${s.minutes ? `<button class="btn tm">計時 ${s.minutes} 分鐘</button>` : ''}`, 'do'));
-  const serve = el(`<figure><img class="pic" src="art/${x.art}.svg" alt=""></figure><div><h2>做好大概長這樣</h2><p id="by"></p><p>份量和做法參考：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p></div>`, 'serve');
-  if (P) { const m = new Image(); m.alt = x.name; m.onload = () => { serve.querySelector('figure').replaceChildren(m); serve.querySelector('#by').innerHTML = `${P.note ? esc(P.note) + '。<br>' : ''}照片：<a href="${esc(P.page)}" target="_blank" rel="noopener">${esc(P.by)}，${esc(P.license)}</a>` }; m.src = P.src }
+  const serve = el(`<h2>上桌</h2><section class="note"><h3>小提醒</h3><ul>${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section><button class="btn pk">打包</button><p class="pkn">存成一張 A4 食譜，份量照你選的人份。</p><p class="ref">份量和做法參考：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>`);
   const rest = all.filter((_, k) => k !== i).slice(0, 27), old = []; for (let k = 0; k < rest.length; k += 9) old.push(el(`<h2>之前的菜</h2>${rest.slice(k, k + 9).map(o => `<button data-d="${o.date}"><span>${esc(o.title.join(''))}</span><span>${esc(TODAY.label(o.date))}</span></button>`).join('')}`, 'old'));
   const wrap = (a, h) => { const e = el(h || ''); e.append(...a); return e }, ul = a => { const u = document.createElement('ul'); u.className = 'ing'; u.append(...a); return u };
   pages = one => { const half = one && ing.length > 10 ? Math.ceil(ing.length / 2) : ing.length, k = one ? 1 : 3, S = []; for (let j = 0; j < steps.length; j += k) S.push({ el: wrap(steps.slice(j, j + k), one ? '' : `<h2>${j ? '接著做' : '做法'}</h2>`), k: '做法', max: one ? 1.15 : 1.25 });
-    return [{ el: cover.el, cls: 'cover' }, { el: about, k: '今天這道' }, { el: wrap([sv, ul(ing.slice(0, half))]), k: '材料', max: 1.15 }, half < ing.length && { el: wrap([ul(ing.slice(half))]), k: '材料', max: 1.15 }, ...S, { el: serve, cls: 'full', k: '上桌' }, ...old.map(e => ({ el: e, k: '之前的菜' }))] };
+    return [{ el: cover.el, cls: 'cover' }, { el: dish, cls: 'full', k: '今天這道' }, { el: wrap([sv, ul(ing.slice(0, half))]), k: '材料', max: 1.15 }, half < ing.length && { el: wrap([ul(ing.slice(half))]), k: '材料', max: 1.15 }, ...S, { el: serve, k: '上桌' }, ...old.map(e => ({ el: e, k: '之前的菜' }))] };
   const [less, out, plus] = sv.querySelector('.step').children, fill = () => { out.textContent = `${n} 人份`; ing.forEach((li, k) => { const t = x.items[k]; li.querySelector('b').textContent = amt(t.n == null ? null : t.n * n / x.serves, t.unit) }) };
   less.onclick = () => { if (n > 1) { n--; fill() } }; plus.onclick = () => { if (n < 8) { n++; fill() } }; fill();
   // 計時開始後，每一頁的頁尾都看得到最快到的那一個
@@ -55,6 +58,21 @@ const show = d => {
   steps.forEach((e, k) => { const b = e.querySelector('.tm'); if (!b) return; const total = x.steps[k].minutes * 60; let c;
     b.onclick = () => { if (c) { clearInterval(c.t); clocks = clocks.filter(o => o !== c); c = null; b.className = 'btn tm'; b.textContent = `計時 ${total / 60} 分鐘`; foot(); return } try { bell ||= new AudioContext(); bell.resume() } catch {} const me = c = { k, left: total }, end = Date.now() + total * 1000, tick = () => { me.left = Math.ceil((end - Date.now()) / 1000); if (me.left <= 0) { clearInterval(me.t); b.className = 'btn tm end'; b.textContent = '時間到'; ring() } else b.textContent = `還有 ${mmss(me.left)}`; foot() }; b.className = 'btn tm on'; clocks.push(me); me.t = setInterval(tick, 250); tick() } });
   old.forEach(e => e.onclick = v => { const b = v.target.closest('button'); if (b) location.hash = b.dataset.d });
+  PackBtn(serve.querySelector('.pk'), '打包中⋯', '打包好了', async () => {
+    const art = await Pic(`art/${x.art}.svg`), RED = '#b43725', CR = '#f6eedb';
+    await Pack(`開飯 ${x.name}`, [c => {
+      c.box(0, 0, 1240, 520, RED); c.t('開飯', 80, 64, { f: 'sign', s: 76, c: CR }); c.t(TODAY.label(x.date), 80, 160, { s: 26, w: 800, c: CR });
+      const z = c.fitS(x.name, 480, { f: 'sign', s: 130 }); c.t(x.name, 80, 440 - z, { f: 'sign', s: z, c: CR });
+      if (shot) c.cover(shot, 620, 0, 620, 520); else if (art) c.contain(art, 660, 60, 500, 400);
+      [[x.minutes + ' 分鐘', 80], [x.level, 380], [x.tool, 640], [n + ' 人份', 920]].forEach(([t, l]) => c.t(t, l, 556, { f: 'sign', s: 50 })); c.line(80, 632, 1160, 632, 4);
+      const foot = `參考：${x.sources.map(o => o.name).join('；')}${shot ? `　攝影：${P.by}，${P.license}` : ''}`;
+      c.shrink(0, 1640, k => { let a = 664, b = 664; const s = 27 * k;
+        c.t('材料', 80, a, { f: 'sign', s: 54 }); a += 78; c.t('做法', 560, b, { f: 'sign', s: 54 }); b += 78;
+        x.items.forEach(t => { const v = amt(t.n == null ? null : t.n * n / x.serves, t.unit); c.line(80, a, 480, a, 1.5); a += 9 * k; c.rim(82, a + 9 * k, s * .8, s * .8, 2.5); c.t(v, 480, a + s * .3, { s, w: 900, a: 'right' }); const y = c.p(t.name, 80 + s * 1.4, a, 250, { s, w: 700 }); a = t.swap ? c.p(t.swap, 80 + s * 1.4, y - 4, 365, { s: s * .78, w: 500, lh: 1.4 }) : y; a += 7 * k });
+        x.steps.forEach((t, i) => { c.line(560, b, 1160, b, 1.5); c.t(i + 1, 560, b + 14 * k, { f: 'sign', s: 62 * k, c: RED }); b = Math.max(c.p(t.text + (t.minutes ? `（${t.minutes} 分鐘）` : ''), 630, b + 10 * k, 530, { s: s * 1.04, w: 600 }), b + 74 * k) + 12 * k });
+        let y = Math.max(a, b) + 26 * k; const ls = x.tips.reduce((m, t) => m + c.lines(t, 990, { s }).length, 0), h = ls * s * 1.6 + 60 * k; c.box(80, y, 1080, h, c.INK); y += 30 * k; x.tips.forEach(t => { c.t('・', 100, y + s * .3, { s, c: '#f0b433' }); y = c.p(t, 136, y, 990, { s, c: CR }) }); return y + 30 * k });
+      c.p(foot, 80, 1668, 1080, { s: 20, w: 500, lh: 1.4 });
+    }]) });
   if (book) book.build(0); else book = Book(one => pages(one));
 };
 addEventListener('hashchange', () => show(location.hash.slice(1)));
