@@ -309,5 +309,959 @@
   ],
   "cover": "867f9c4d0391216d4e3d132b",
   "spotify": "https://open.spotify.com/album/53YDN7b4vQ5MLMSPcnh9Os"
+ },
+ {
+  "slug": "folk-singer",
+  "album": "Folk Singer",
+  "artist": "Muddy Waters",
+  "year": "1964",
+  "genre": "藍調",
+  "lang": "英語",
+  "art": "chair",
+  "color": "#6b3a2a",
+  "title": [
+   "把插頭拔掉，",
+   "藍調靠很近"
+  ],
+  "lead": "芝加哥藍調大將難得放下電吉他，只留木吉他、低音提琴和輕輕的鼓。連哼聲和嘆氣都聽得到，適合夜裡開小聲聽。",
+  "about": [
+   "這是他唯一一張全程不插電的專輯。當時美國正流行民謠，唱片公司想吸引那批聽眾，專輯名稱也就取成《民謠歌手》。",
+   "1963 年 9 月在芝加哥錄音，原版九首歌大多放慢速度。另一把木吉他由年輕的 Buddy Guy 彈奏。"
+  ],
+  "facts": [
+   "取名的是唱片公司，不是他自己。唱了半輩子藍調，封面上卻寫著民謠歌手。",
+   "錄音時他特別用哼唱和嘆息來帶情緒，樂器少，這些小聲音就變得很清楚。",
+   "發行時在哪一國都沒進排行榜，後來反而因為音質好，被各家公司重新發行很多次。"
+  ],
+  "start": [
+   {
+    "name": "My Home Is In The Delta",
+    "why": "開頭就知道這張有多安靜"
+   },
+   {
+    "name": "Good Morning Little School Girl",
+    "why": "整張少見的輕快歌"
+   },
+   {
+    "name": "Feel Like Going Home",
+    "why": "只剩他自己一個人彈唱"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Folk Singer",
+    "url": "https://en.wikipedia.org/wiki/Folk_Singer_(album)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/4bi0CKFKviadIaSlkakfN7"
+   }
+  ],
+  "cover": "f7ae2efa32ae0e057d170fb5",
+  "spotify": "https://open.spotify.com/album/4bi0CKFKviadIaSlkakfN7"
+ },
+ {
+  "slug": "long-season",
+  "album": "LONG SEASON",
+  "artist": "Fishmans",
+  "year": "1996",
+  "genre": "獨立音樂",
+  "lang": "日語",
+  "art": "hourglass",
+  "color": "#22405c",
+  "title": [
+   "整張專輯，",
+   "只有一首歌"
+  ],
+  "lead": "一首 35 分鐘的歌從頭流到尾，鋼琴、鼓聲和人聲像潮水一樣來回。適合散步、搭車，或什麼都不想做的時候。",
+  "about": [
+   "Fishmans 在 1996 年巡迴途中聊天，有人說「做一首不會結束的歌應該很好玩」，就真的做了。他們拿剛發行的單曲〈SEASON〉當底，錄了一個夏天。",
+   "當時在日本只算小有成績，2010 年代之後才在海外的網路樂迷之間傳開。"
+  ],
+  "facts": [
+   "製作人 ZAK 長時間盯著螢幕剪接，眼睛累到不行，被大家開玩笑說是「從眼睛流血」。",
+   "歌手 UA 來幫忙唱，打擊樂手 ASA-CHANG 則即興打了一長段印度塔布拉鼓。",
+   "美國雜誌《Paste》在 2024 年把它排在史上最佳專輯第 7 名。"
+  ],
+  "start": [
+   {
+    "name": "LONG SEASON",
+    "why": "從頭開始，不要跳著聽"
+   },
+   {
+    "name": "LONG SEASON",
+    "why": "十幾分鐘後，仔細聽中間的鼓"
+   },
+   {
+    "name": "LONG SEASON",
+    "why": "最後五分鐘，旋律又繞回來"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Long Season",
+    "url": "https://en.wikipedia.org/wiki/Long_Season"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/4EX1fAypgQC9wDjGI5QzbZ"
+   }
+  ],
+  "cover": "f9f1de08fccfce6067fbd225",
+  "spotify": "https://open.spotify.com/album/4EX1fAypgQC9wDjGI5QzbZ"
+ },
+ {
+  "slug": "waltz-for-debby",
+  "album": "Waltz for Debby",
+  "artist": "Bill Evans Trio",
+  "year": "1962",
+  "genre": "爵士樂",
+  "lang": "美國",
+  "art": "cups",
+  "color": "#5a4a6b",
+  "title": [
+   "錄完才十天，",
+   "就成了絕響"
+  ],
+  "lead": "1961 年在紐約一間小酒館的現場錄音，鋼琴、貝斯、鼓像三個人輕聲聊天。適合早上配咖啡，或下雨的下午。",
+  "about": [
+   "鋼琴手 Bill Evans、貝斯手 Scott LaFaro 和鼓手 Paul Motian 在 Village Vanguard 的現場錄音，同一天還錄出另一張專輯。",
+   "演出十天後，LaFaro 車禍過世，這就成了三個人最後的合作。Evans 大受打擊，有一陣子不太露面。"
+  ],
+  "facts": [
+   "同名曲寫的是他的小姪女，後來成了他最有名的作品，彈了一輩子。",
+   "這首歌最早出現在他的第一張專輯裡，當時只有鋼琴獨奏。",
+   "三個人輪流帶著走，貝斯不只在後面打拍子，後來成了很多鋼琴三重奏的範本。"
+  ],
+  "start": [
+   {
+    "name": "My Foolish Heart",
+    "why": "慢到像在屏住呼吸"
+   },
+   {
+    "name": "Waltz For Debby",
+    "why": "寫給姪女的圓舞曲"
+   },
+   {
+    "name": "Some Other Time",
+    "why": "深夜最適合的一首"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Waltz for Debby",
+    "url": "https://en.wikipedia.org/wiki/Waltz_for_Debby_(1962_album)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/3SNo2NOIHpUN6AxIXiaixC"
+   }
+  ],
+  "cover": "1eeff2d8424b8f804f0b539d",
+  "spotify": "https://open.spotify.com/album/3SNo2NOIHpUN6AxIXiaixC"
+ },
+ {
+  "slug": "muzai-moratorium",
+  "album": "無罪モラトリアム",
+  "artist": "椎名林檎",
+  "year": "1999",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "lock",
+  "color": "#8e2f3c",
+  "title": [
+   "十幾歲寫的歌",
+   "賣了一百多萬"
+  ],
+  "lead": "搖滾、爵士、龐克和老歌混在一起，歌聲又嗆又華麗。適合需要一點力氣出門的早上。",
+  "about": [
+   "椎名林檎的第一張專輯，歌幾乎都是出道前、十幾歲時寫的。專輯賣出超過 140 萬張。",
+   "預算不多，所以找來樂手用樂團的方式一次錄完，保留當下的氣氛。編曲和找樂手的是貝斯手龜田誠治。"
+  ],
+  "facts": [
+   "外聘的製作人想大改她的歌，她一口回絕。唱片公司的主管後來想，會不會是自己老了才聽不慣，決定照她的意思做。",
+   "專輯名稱的意思是：認真活著的人，總有和社會格格不入的時候，她想說「那沒有罪」。",
+   "〈歌舞伎町の女王〉寫的是新宿，第一首〈正しい街〉則藏著她家鄉福岡的地名。"
+  ],
+  "start": [
+   {
+    "name": "丸ノ内サディスティック",
+    "why": "東京上班族的頹廢日常"
+   },
+   {
+    "name": "歌舞伎町の女王",
+    "why": "像在看一部老電影"
+   },
+   {
+    "name": "正しい街",
+    "why": "寫給家鄉的開場"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Muzai Moratorium",
+    "url": "https://en.wikipedia.org/wiki/Muzai_Moratorium"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/2GPMPtwaSjGKvQ5zZui7s2"
+   }
+  ],
+  "cover": "46be6d955cd9c389fd7da5b2",
+  "spotify": "https://open.spotify.com/album/2GPMPtwaSjGKvQ5zZui7s2"
+ },
+ {
+  "slug": "hot-buttered-soul",
+  "album": "Hot Buttered Soul",
+  "artist": "Isaac Hayes",
+  "year": "1969",
+  "genre": "靈魂樂",
+  "lang": "英語",
+  "art": "crown",
+  "color": "#a8641a",
+  "title": [
+   "全部只有四首",
+   "最長十八分鐘"
+  ],
+  "lead": "弦樂、風琴和低沉的嗓音慢慢鋪開，一首歌可以走十幾分鐘。適合晚上關燈，躺著聽。",
+  "about": [
+   "Stax 唱片在 1968 年和合作的大公司分手，過去的錄音全部拿不回來，只好叫所有歌手趕快錄新專輯，一口氣推出 27 張。",
+   "Isaac Hayes 上一張賣得很差，他說要錄可以，但一切要由他作主。結果他交出一張只有四首歌的專輯。"
+  ],
+  "facts": [
+   "〈By The Time I Get To Phoenix〉接近 19 分鐘，要剪掉一大段才能當單曲發行。",
+   "他一邊彈風琴、一邊唱，還要同時指揮樂團，全部一次錄。",
+   "有一首歌叫〈Hyperbolicsyllabicsesquedalymistic〉，連唸都很難唸完。"
+  ],
+  "start": [
+   {
+    "name": "Walk On By",
+    "why": "十二分鐘，前奏就值得"
+   },
+   {
+    "name": "One Woman",
+    "why": "四首裡最短的一首"
+   },
+   {
+    "name": "By The Time I Get To Phoenix",
+    "why": "先聽他慢慢講故事"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Hot Buttered Soul",
+    "url": "https://en.wikipedia.org/wiki/Hot_Buttered_Soul"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/71rxIr6MJYUzDG9ge6Jq3J"
+   }
+  ],
+  "cover": "6c3db7e63a6f392a678635ba",
+  "spotify": "https://open.spotify.com/album/71rxIr6MJYUzDG9ge6Jq3J"
+ },
+ {
+  "slug": "long-vacation",
+  "album": "A LONG VACATION",
+  "artist": "大瀧詠一",
+  "year": "1981",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "umbrella",
+  "color": "#2f6f8f",
+  "title": [
+   "沒去過的島，",
+   "寫成了夏天"
+  ],
+  "lead": "厚厚的合音和鈴鐺聲，一放就像到了海邊。冬天聽也很好，會想起夏天。",
+  "about": [
+   "大瀧詠一是はっぴいえんど的成員，這張受美國製作人 Phil Spector 影響，聲音一層一層疊得很厚。",
+   "老團員全部來幫忙：松本隆寫了幾乎所有的詞，鈴木茂彈吉他，細野晴臣彈貝斯。專輯賣破百萬張，拿下日本唱片大獎的最佳專輯。"
+  ],
+  "facts": [
+   "松本隆寫〈カナリア諸島にて〉時根本沒去過那裡，全靠想像。1999 年真的去了，發現差很多。",
+   "封面插畫家永井博說，先有他們合作的同名繪本，後來才有這張專輯。",
+   "它在 1982 年 10 月發行 CD，是全世界最早的一批 CD 之一。"
+  ],
+  "start": [
+   {
+    "name": "君は天然色",
+    "why": "一開始就是大晴天"
+   },
+   {
+    "name": "カナリア諸島にて",
+    "why": "想像出來的海島"
+   },
+   {
+    "name": "さらばシベリア鉄道",
+    "why": "最後突然變成冬天"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：A Long Vacation",
+    "url": "https://en.wikipedia.org/wiki/A_Long_Vacation"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/3eUV7xEoXqQb43ek7Db04H"
+   }
+  ],
+  "cover": "02dbd34372e6f84b2ec7e562",
+  "spotify": "https://open.spotify.com/album/3eUV7xEoXqQb43ek7Db04H"
+ },
+ {
+  "slug": "delta-blues",
+  "album": "King Of The Delta Blues Singers",
+  "artist": "Robert Johnson",
+  "year": "1961",
+  "genre": "藍調",
+  "lang": "英語",
+  "art": "signpost",
+  "color": "#3f4a2e",
+  "title": [
+   "過世二十多年",
+   "才紅起來的人"
+  ],
+  "lead": "一個人、一把吉他，錄音帶著沙沙聲，卻像有兩三個人在彈。適合夜深、想聽一點老東西的時候。",
+  "about": [
+   "歌都錄於 1936 和 1937 年，當時一張唱片最多賣五千張左右。1961 年哥倫比亞唱片把它們集成一張，才讓年輕樂手聽見他。",
+   "製作人 John Hammond 早在 1938 年就想請他上卡內基音樂廳，到處找不到人。"
+  ],
+  "facts": [
+   "製作人先拿了一張給剛簽約的 Bob Dylan，他從沒聽過這個人，一聽就入迷，後來還把這張放進自己專輯的封面。",
+   "當時找不到他的照片，封面只好畫一個看不見臉的歌手。兩張照片過了十年才被找到。",
+   "1980 年藍調名人堂第一次選唱片，就選了這張。"
+  ],
+  "start": [
+   {
+    "name": "Cross Road Blues",
+    "why": "在十字路口攔不到車的歌"
+   },
+   {
+    "name": "Terraplane Blues",
+    "why": "他生前賣得最好的歌"
+   },
+   {
+    "name": "Come On In My Kitchen",
+    "why": "吉他像在跟他一起唱"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：King of the Delta Blues Singers",
+    "url": "https://en.wikipedia.org/wiki/King_of_the_Delta_Blues_Singers"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/2IWaNq5o4tG1w6yxve5BMU"
+   }
+  ],
+  "cover": "12549da864353c084cf0faa6",
+  "spotify": "https://open.spotify.com/album/2IWaNq5o4tG1w6yxve5BMU"
+ },
+ {
+  "slug": "sappukei",
+  "album": "SAPPUKEI",
+  "artist": "NUMBER GIRL",
+  "year": "2000",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "megaphone",
+  "color": "#3a3f4a",
+  "title": [
+   "福岡腔搖滾，",
+   "找美國人來錄"
+  ],
+  "lead": "兩把吉他像玻璃一樣尖，鼓一路往前衝。聲音很大，適合塞車、趕路，或想把煩事蓋過去的時候。",
+  "about": [
+   "來自福岡的四人樂團，這是他們在大公司發行的第二張專輯，製作人是美國的 Dave Fridmann，他也替 The Flaming Lips 做唱片。",
+   "主唱向井秀德把家鄉的博多腔寫進歌裡。樂團解散後，他另外組了 ZAZEN BOYS。"
+  ],
+  "facts": [
+   "專輯名稱就是日文的「殺風景」，用英文字母拼出來。",
+   "第一首歌唱到的平尾站，在福岡市真的有這個車站。",
+   "2007 年日本音樂雜誌《snoozer》選 150 張日本搖滾和流行專輯，它排第 37 名。"
+  ],
+  "start": [
+   {
+    "name": "URBAN GUITAR SAYONARA",
+    "why": "先發單曲，最好入口"
+   },
+   {
+    "name": "ZEGEN VS UNDERCOVER",
+    "why": "吉他最尖的一首"
+   },
+   {
+    "name": "TRAMPOLINE GIRL",
+    "why": "比較有旋律的一首"
+   }
+  ],
+  "sources": [
+   {
+    "name": "日文維基百科：SAPPUKEI",
+    "url": "https://ja.wikipedia.org/wiki/SAPPUKEI"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/50vILxBHB0dEjWAAwjtZjz"
+   }
+  ],
+  "cover": "f0712021014b52e7451258f9",
+  "spotify": "https://open.spotify.com/album/50vILxBHB0dEjWAAwjtZjz"
+ },
+ {
+  "slug": "pink-moon",
+  "album": "Pink Moon",
+  "artist": "Nick Drake",
+  "year": "1972",
+  "genre": "獨立音樂",
+  "lang": "英語",
+  "art": "telescope",
+  "color": "#8a5a68",
+  "title": [
+   "兩個晚上，",
+   "一把木吉他"
+  ],
+  "lead": "只有一個人唱歌、彈吉他，28 分鐘就結束。安靜，但不沉重，適合清晨或睡前。",
+  "about": [
+   "前兩張專輯找了很多樂手，賣得都不好。第三張他決定一個人錄，錄音室裡只有他和錄音師 John Wood。",
+   "錄音室白天有人用，他們晚上十一點才進去，兩個晚上就錄完。整張唯一加進去的樂器，是同名曲的一小段鋼琴。"
+  ],
+  "facts": [
+   "傳說他把錄音帶丟在唱片公司櫃台就走，其實他是親手交給老闆的。",
+   "常有人說這張很憂鬱，管理他作品的人卻說，他錄這張時狀況不差，也很以它為榮。",
+   "1999 年福斯汽車拿同名曲拍廣告，很多人這才第一次聽到他。"
+  ],
+  "start": [
+   {
+    "name": "Pink Moon",
+    "why": "全專輯唯一有鋼琴的歌"
+   },
+   {
+    "name": "Place To Be",
+    "why": "兩分多鐘，很溫柔"
+   },
+   {
+    "name": "From The Morning",
+    "why": "最後一首，天亮了"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Pink Moon",
+    "url": "https://en.wikipedia.org/wiki/Pink_Moon"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/5mwOo1zikswhmfHvtqVSXg"
+   }
+  ],
+  "cover": "e369195caf5d169bf5e9eafc",
+  "spotify": "https://open.spotify.com/album/5mwOo1zikswhmfHvtqVSXg"
+ },
+ {
+  "slug": "first-love",
+  "album": "First Love",
+  "artist": "宇多田ヒカル",
+  "year": "1999",
+  "genre": "靈魂樂",
+  "lang": "日語",
+  "art": "envelope",
+  "color": "#4a4a5c",
+  "title": [
+   "只在週末錄音",
+   "賣出八百萬張"
+  ],
+  "lead": "節奏藍調的底，加上貼著耳朵唱的聲音。二十多年後聽還是很新，適合一個人回家的路上。",
+  "about": [
+   "宇多田ヒカル在紐約出生長大，一邊上學一邊寫歌，怕耽誤功課，只有週末進錄音室，前後花了大約一年。",
+   "日本國內賣出超過 800 萬張，到現在還是日本賣得最好的專輯。"
+  ],
+  "facts": [
+   "錄這張的時候，宇多田才十四、五歲。媽媽是演歌歌手藤圭子，爸爸是音樂製作人。",
+   "宇多田在部落格列過這張的材料：電腦、錄音用的 MD、時間、想表達的心情，還有截止日。",
+   "唱片公司原本以為會拿到英文歌，後來才問能不能用日文寫。"
+  ],
+  "start": [
+   {
+    "name": "Automatic",
+    "why": "出道曲，前奏一響就認得"
+   },
+   {
+    "name": "First Love",
+    "why": "同名情歌，慢慢往上推"
+   },
+   {
+    "name": "In My Room",
+    "why": "比較少人提，很耐聽"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：First Love",
+    "url": "https://en.wikipedia.org/wiki/First_Love_(Hikaru_Utada_album)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/29U9LtzSF0ftWiLNNw1CP6"
+   }
+  ],
+  "cover": "4fa36b14a276fe560940baa0",
+  "spotify": "https://open.spotify.com/album/29U9LtzSF0ftWiLNNw1CP6"
+ },
+ {
+  "slug": "rumours",
+  "album": "Rumours",
+  "artist": "Fleetwood Mac",
+  "year": "1977",
+  "genre": "搖滾樂",
+  "lang": "英語",
+  "art": "reel",
+  "color": "#6a5f3a",
+  "title": [
+   "全團都在分手",
+   "歌卻越寫越好"
+  ],
+  "lead": "旋律好記、合音漂亮，聽起來很陽光，歌詞卻都在吵架。適合開車，也適合剛吵完架。",
+  "about": [
+   "錄音那年，團裡一對夫妻剛離婚，一對情侶分分合合，除了音樂的事都不講話。大家把心情寫成歌，再叫對方來一起錄。",
+   "專輯賣出超過 4000 萬張，拿下 1978 年葛萊美年度專輯。"
+  ],
+  "facts": [
+   "名字是貝斯手 John McVie 想的，因為他覺得大家都在用歌寫「日記」互相爆料。",
+   "錄音帶因為反覆播放而磨損，後面的混音差點做不下去。",
+   "〈The Chain〉是唯一一首五個人一起寫的歌，由好幾段沒完成的曲子拼起來。"
+  ],
+  "start": [
+   {
+    "name": "Dreams",
+    "why": "聽一整天也不膩"
+   },
+   {
+    "name": "The Chain",
+    "why": "等後半段的貝斯進來"
+   },
+   {
+    "name": "Songbird",
+    "why": "吵完架，聽這首"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Rumours",
+    "url": "https://en.wikipedia.org/wiki/Rumours_(album)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/1bt6q2SruMsBtcerNVtpZB"
+   }
+  ],
+  "cover": "57df7ce0eac715cf70e519a7",
+  "spotify": "https://open.spotify.com/album/1bt6q2SruMsBtcerNVtpZB"
+ },
+ {
+  "slug": "tokyo",
+  "album": "東京",
+  "artist": "サニーデイ・サービス",
+  "year": "1996",
+  "genre": "獨立音樂",
+  "lang": "日語",
+  "art": "flower",
+  "color": "#a85c6e",
+  "title": [
+   "還沒見面，",
+   "就想到這麼多"
+  ],
+  "lead": "木吉他和慢慢的歌聲，像在東京老街散步。歌裡的人什麼都還沒做，只是想著要去見誰。適合春天，也適合週末早上。",
+  "about": [
+   "主唱曾我部惠一想做一張可以在廣播聽到的流行專輯，把第一張的粗糙感收起來，所以有些歌只有他一個團員參加。",
+   "取名字卡了大約半年，寫出〈東京〉這首短短的開場曲，整張的方向才定下來。"
+  ],
+  "facts": [
+   "封面的櫻花來自一本兒童科學圖鑑《櫻花的一年》，照片拍的是千鳥淵，再另外上色。",
+   "大家都以為當年賣得很好，曾我部自己說「其實完全沒有」。",
+   "有人問為什麼歌裡都還沒見到面，他說：「見面之前才重要啊。」"
+  ],
+  "start": [
+   {
+    "name": "Koi ni Ochitara",
+    "why": "原名〈恋におちたら〉，正要去接她"
+   },
+   {
+    "name": "Ajisai",
+    "why": "原名〈あじさい〉，繡球花的意思"
+   },
+   {
+    "name": "Coffee to Renai",
+    "why": "原名〈コーヒーと恋愛〉，收尾剛好配咖啡"
+   }
+  ],
+  "sources": [
+   {
+    "name": "日文維基百科：東京",
+    "url": "https://ja.wikipedia.org/wiki/東京_(サニーデイ・サービスのアルバム)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/1EDASuzxDyMoPHquQDAP2W"
+   }
+  ],
+  "cover": "26c5b9d57e24305b9e7cac32",
+  "spotify": "https://open.spotify.com/album/1EDASuzxDyMoPHquQDAP2W"
+ },
+ {
+  "slug": "dusty-in-memphis",
+  "album": "Dusty in Memphis",
+  "artist": "Dusty Springfield",
+  "year": "1969",
+  "genre": "靈魂樂",
+  "lang": "英語",
+  "art": "spotlight",
+  "color": "#7a4a63",
+  "title": [
+   "去了曼菲斯，",
+   "卻唱不出來"
+  ],
+  "lead": "英國歌手配上美國南方的靈魂樂團，聲音像煙一樣輕。適合晚餐後，把燈調暗慢慢聽。",
+  "about": [
+   "她跑到曼菲斯，跟替很多靈魂歌手伴奏的樂手一起錄音。想到偶像們也在這裡唱過，她緊張到不行，最後的歌聲回紐約才補錄。",
+   "發行時賣得很差，美國只排到第 99 名，後來才被公認是她最好的作品。"
+  ],
+  "facts": [
+   "製作人準備了一大堆歌給她挑，據他說，她「一首都沒點頭」。她本人不同意，說自己明明選了兩首。",
+   "錄音期間，她向唱片公司推薦一個剛成立的樂團，公司沒看過表演就簽了，那就是齊柏林飛船。",
+   "隔幾個月，貓王也到同一間錄音室，和同一批樂手錄專輯。"
+  ],
+  "start": [
+   {
+    "name": "Son Of A Preacher Man",
+    "why": "她自己挑的那首"
+   },
+   {
+    "name": "Just A Little Lovin'",
+    "why": "適合早上的第一首"
+   },
+   {
+    "name": "The Windmills Of Your Mind",
+    "why": "旋律一直轉、一直轉"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Dusty in Memphis",
+    "url": "https://en.wikipedia.org/wiki/Dusty_in_Memphis"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/5FRB5oQaHxlDNe6gMGuzu2"
+   }
+  ],
+  "cover": "e20037311210924b3c386f00",
+  "spotify": "https://open.spotify.com/album/5FRB5oQaHxlDNe6gMGuzu2"
+ },
+ {
+  "slug": "solid-state-survivor",
+  "album": "Solid State Survivor",
+  "artist": "YELLOW MAGIC ORCHESTRA",
+  "year": "1979",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "chip",
+  "color": "#b43725",
+  "title": [
+   "手錶廣告的歌",
+   "傳到麥可那裡"
+  ],
+  "lead": "細野晴臣、坂本龍一、高橋幸宏用合成器做出的未來感，現在聽像老電動，輕快又好笑。適合打掃和趕工。",
+  "about": [
+   "這是 YMO 的第二張專輯，在日本賣了兩百萬張，也常被說是電子舞曲的起點之一。",
+   "歌名全部用英文，〈TECHNOPOLIS〉把東京寫成一座電子城市。裡面還有一首把披頭四改成機器人口氣的〈DAY TRIPPER〉。"
+  ],
+  "facts": [
+   "〈BEHIND THE MASK〉原本是精工石英錶的廣告音樂。麥可．傑克森很喜歡，填了新詞想放進《Thriller》，因為版權沒談攏而拿掉。",
+   "麥可唱的版本，到 2010 年才在他過世後的專輯裡公開。",
+   "〈RYDEEN〉後來被改編成 1982 年世嘉火車電玩的主題音樂。"
+  ],
+  "start": [
+   {
+    "name": "RYDEEN",
+    "why": "一聽就會跟著點頭"
+   },
+   {
+    "name": "TECHNOPOLIS",
+    "why": "機器人在喊東京"
+   },
+   {
+    "name": "BEHIND THE MASK",
+    "why": "麥可也想唱的那首"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Solid State Survivor",
+    "url": "https://en.wikipedia.org/wiki/Solid_State_Survivor"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/5TmpFE7Xus70ko1QYGxFIe"
+   }
+  ],
+  "cover": "c70aa05c55b6fb116863f6f5",
+  "spotify": "https://open.spotify.com/album/5TmpFE7Xus70ko1QYGxFIe"
+ },
+ {
+  "slug": "lady-soul",
+  "album": "Lady Soul",
+  "artist": "Aretha Franklin",
+  "year": "1968",
+  "genre": "靈魂樂",
+  "lang": "英語",
+  "art": "mic",
+  "color": "#8c2f39",
+  "title": [
+   "站在後面和聲",
+   "都是大人物"
+  ],
+  "lead": "一開口就有力氣，鋼琴、管樂和教會式的合音跟著往上推。適合起床，或需要打氣的時候。",
+  "about": [
+   "Aretha Franklin 的第十二張錄音室專輯，在節奏藍調排行榜待了十六週第一名。",
+   "裡面有她重新詮釋的 James Brown 和 The Impressions 的歌，兩個姊妹 Carolyn 和 Erma 都來幫忙和聲。"
+  ],
+  "facts": [
+   "和聲裡有 Cissy Houston，她是惠妮．休斯頓的媽媽。",
+   "〈Good to Me as I Am to You〉的吉他，是當時還在 Cream 樂團的 Eric Clapton 彈的。",
+   "〈Ain't No Way〉只是單曲的 B 面，也一樣打進排行榜。"
+  ],
+  "start": [
+   {
+    "name": "Chain of Fools",
+    "why": "開場就贏了"
+   },
+   {
+    "name": "(You Make Me Feel Like) A Natural Woman",
+    "why": "很多人心中的第一名"
+   },
+   {
+    "name": "Ain't No Way",
+    "why": "留意後面飄上去的高音"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Lady Soul",
+    "url": "https://en.wikipedia.org/wiki/Lady_Soul"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/7lEOKZaOpqP70UYqdLPejG"
+   }
+  ],
+  "cover": "9e5af96086574b76499dcf70",
+  "spotify": "https://open.spotify.com/album/7lEOKZaOpqP70UYqdLPejG"
+ },
+ {
+  "slug": "highvision",
+  "album": "HIGHVISION",
+  "artist": "SUPERCAR",
+  "year": "2002",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "tv",
+  "color": "#2d3f6b",
+  "title": [
+   "吉他樂團，",
+   "改用電腦作曲"
+  ],
+  "lead": "電子節拍配上輕輕的男女聲，像晚上從高速公路看城市。適合夜車，也適合專心做事。",
+  "about": [
+   "SUPERCAR 是日本的四人搖滾樂團，前幾張以吉他為主，到了第四張突然換成合成器和電腦節拍，找來兩位電子音樂人一起製作。",
+   "電影《乒乓》用了裡面兩首歌，專輯也成了他們賣得最好的一張。"
+  ],
+  "facts": [
+   "所有歌詞由吉他手寫，所有曲子由另一位吉他手寫，分工很清楚。",
+   "〈YUMEGIWA LAST BOY〉是《乒乓》的主題曲，〈STROBOLIGHTS〉也在片中出現。",
+   "樂團解散後，〈STORYWRITER〉又被用在動畫《交響詩篇》裡。2022 年還補拍了音樂錄影帶。"
+  ],
+  "start": [
+   {
+    "name": "YUMEGIWA LAST BOY",
+    "why": "《乒乓》的主題曲"
+   },
+   {
+    "name": "STROBOLIGHTS",
+    "why": "一句一句疊上去"
+   },
+   {
+    "name": "STORYWRITER",
+    "why": "還留著一點吉他"
+   }
+  ],
+  "sources": [
+   {
+    "name": "日文維基百科：HIGHVISION",
+    "url": "https://ja.wikipedia.org/wiki/HIGHVISION"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/2OzhJJHLfsmB25z2NNjOWn"
+   }
+  ],
+  "cover": "46db2aba8e3df0148d2c3df7",
+  "spotify": "https://open.spotify.com/album/2OzhJJHLfsmB25z2NNjOWn"
+ },
+ {
+  "slug": "aeroplane",
+  "album": "In the Aeroplane Over the Sea",
+  "artist": "Neutral Milk Hotel",
+  "year": "1998",
+  "genre": "獨立音樂",
+  "lang": "英語",
+  "art": "trumpet",
+  "color": "#7d8c5c",
+  "title": [
+   "讀完一本日記",
+   "寫了一張專輯"
+  ],
+  "lead": "用力刷的木吉他、管樂和一把會唱歌的鋸子，吵得很溫暖。適合一個人走長路的時候。",
+  "about": [
+   "主唱 Jeff Mangum 讀了《安妮日記》很難過，有些歌就從那裡來。專輯在丹佛一間民宅裡錄音，除了一間臥房，每個房間都用上了。",
+   "唱片公司只壓了 5500 張 CD，以為跟上一張賣得差不多。到 2013 年，已經賣出超過 39 萬張。"
+  ],
+  "facts": [
+   "裡面那個飄飄忽忽的聲音是一把鋸子，他們拿來當樂器。",
+   "破破的音色沒有用效果器，是製作人把聲音壓到很滿做出來的。",
+   "2008 年它排進美國黑膠銷售第六名，那時已經發行十年了。"
+  ],
+  "start": [
+   {
+    "name": "In the Aeroplane Over the Sea",
+    "why": "先聽同名曲，有鋸子"
+   },
+   {
+    "name": "Holland, 1945",
+    "why": "整張最快、最吵的"
+   },
+   {
+    "name": "Two-Headed Boy",
+    "why": "只有吉他和他的聲音"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：In the Aeroplane Over the Sea",
+    "url": "https://en.wikipedia.org/wiki/In_the_Aeroplane_Over_the_Sea"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/17q5eeNk3HAjX1gzQnkTX7"
+   }
+  ],
+  "cover": "bc1e41eed3ddbdfff6f2d74b",
+  "spotify": "https://open.spotify.com/album/17q5eeNk3HAjX1gzQnkTX7"
+ },
+ {
+  "slug": "timely",
+  "album": "Timely!!",
+  "artist": "杏里",
+  "year": "1983",
+  "genre": "靈魂樂",
+  "lang": "日語",
+  "art": "calendar",
+  "color": "#2a7f8a",
+  "title": [
+   "買唱片，送你",
+   "一整年的月曆"
+  ],
+  "lead": "貝斯和銅管都很有彈性，聲音亮亮的，像在海邊開車。適合週五下班，或打掃時放大聲。",
+  "about": [
+   "杏里的第六張專輯，由當時還年輕的角松敏生製作，也讓他以製作人的身分打開知名度。",
+   "這是杏里第一張登上日本排行榜第一名的專輯。封面照片在夏威夷拍攝。近年城市流行音樂在海外翻紅，它常被當成入門推薦。"
+  ],
+  "facts": [
+   "動畫《貓眼》的主題曲也在裡面，不過重新編過曲，跟電視上的版本差很多。",
+   "第一批的五萬張唱片和五萬捲卡帶，裡面附了 1984 年的月曆。",
+   "2023 年重新發行彩色黑膠，澀谷的淘兒唱片還為它辦了照片展。"
+  ],
+  "start": [
+   {
+    "name": "悲しみがとまらない",
+    "why": "歌名很難過，曲子很輕快"
+   },
+   {
+    "name": "WINDY SUMMER",
+    "why": "最像海邊兜風的一首"
+   },
+   {
+    "name": "Remember Summer Days",
+    "why": "收在最後的夏天"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Timely!!",
+    "url": "https://en.wikipedia.org/wiki/Timely!!"
+   },
+   {
+    "name": "日文維基百科：Timely!!",
+    "url": "https://ja.wikipedia.org/wiki/Timely!!"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/3OvZYx7AAGplmJjwD29JiV"
+   }
+  ],
+  "cover": "cfd93d36fe2365f9436587d1",
+  "spotify": "https://open.spotify.com/album/3OvZYx7AAGplmJjwD29JiV"
+ },
+ {
+  "slug": "hikouki-gumo",
+  "album": "ひこうき雲",
+  "artist": "荒井由実",
+  "year": "1973",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "paperplane",
+  "color": "#4f7ea3",
+  "title": [
+   "首張單曲只賣",
+   "三百張的新人"
+  ],
+  "lead": "清淡的歌聲配上很會彈的樂團，像抬頭看到一條飛機雲。適合晴天，也適合想念誰的時候。",
+  "about": [
+   "後來被叫做 Yuming 的松任谷由實，結婚前用本名荒井由實出的第一張專輯。那時流行民謠，她的歌受英國搖滾和法國流行歌手影響，很不一樣。",
+   "伴奏是細野晴臣、鈴木茂、林立夫，還有彈鍵盤的松任谷正隆，後來成了她的先生。"
+  ],
+  "facts": [
+   "第一張單曲只賣掉大約三百張，被叫做「夢幻的出道曲」。",
+   "樂團彈得太好，她的歌聲跟不上，只好一直重唱，整張花了一年多。",
+   "封面樸素得像古典樂唱片，據說是照她的意思，模仿一家德國古樂廠牌的樣子。"
+  ],
+  "start": [
+   {
+    "name": "ひこうき雲",
+    "why": "四十年後成了《風起》的主題曲"
+   },
+   {
+    "name": "ベルベット・イースター",
+    "why": "下雨的早晨"
+   },
+   {
+    "name": "雨の街を",
+    "why": "安靜得像剛睡醒"
+   }
+  ],
+  "sources": [
+   {
+    "name": "日文維基百科：ひこうき雲",
+    "url": "https://ja.wikipedia.org/wiki/ひこうき雲_(荒井由実のアルバム)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/2Apn7plsxGOwwD7anbcAOS"
+   }
+  ],
+  "cover": "3a06aad5c5b8b77c9aff5ce4",
+  "spotify": "https://open.spotify.com/album/2Apn7plsxGOwwD7anbcAOS"
  }
 ]
