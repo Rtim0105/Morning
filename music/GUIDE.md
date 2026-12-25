@@ -31,5 +31,5 @@
 - about：兩段，合計 260 字以內。facts：3 到 4 則，每則 80 字以內。start：三首，name 歌名，why 一句話。
 - art：封面主圖，從 `daily/art/` 挑一張跟這張專輯的故事有關的，不用副檔名，跟前一張不同。color：唱片圓標的顏色，選深一點，上面的字是米白色，所以不要用黃色這種淺色。
 - spotify：專輯頁網址，一定要有，找不到的就換一張專輯。用 WebSearch 限定 `open.spotify.com` 找，確認歌手、年份和曲目對得上，選原版，不選重製版或精選輯。
-- cover：真正的專輯封面，一定要有，這是使用者指定的（封面和首頁用繪圖，翻進去放實際的樣子）。用雲端瀏覽器開 `https://open.spotify.com/oembed?url=專輯頁網址`，`thumbnail_url` 最後 24 個字就是 cover（前面的 `ab67616d00001e02` 不要）。圖直接從 Spotify 載入，不要下載到這個儲存庫，也不要自己畫一張。
+- cover：真正的專輯封面，一定要有，這是使用者指定的（封面和首頁用繪圖，翻進去放實際的樣子）。用雲端瀏覽器開 `https://open.spotify.com/oembed?url=專輯頁網址`，`thumbnail_url` 最後 24 個字就是 cover（前面的 `ab67616d00001e02` 不要）。圖直接從 Spotify 載入，不要下載到這個儲存庫，也不要自己畫一張。上線後用雲端瀏覽器打開 `https://rtim0105.github.io/Morning/music/preview.html?from=原本的張數`，一次看新加的封面對不對，紅色代表載不到。
 - sources：至少一個，name 和 url。
