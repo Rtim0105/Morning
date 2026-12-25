@@ -994,5 +994,39 @@
     "url": "https://en.wikipedia.org/wiki/Emperor_tamarin"
    }
   ]
+ },
+ {
+  "slug": "thorny-devil",
+  "title": [
+   "全身是刺",
+   "用腳喝水"
+  ],
+  "name": "澳洲魔蜥",
+  "latin": "Moloch horridus",
+  "art": "thorny-devil",
+  "photo": {
+   "src": "photos/thorny-devil.jpg",
+   "by": "Bäras",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Thornydevil.jpg"
+  },
+  "lead": "巴掌大的蜥蜴，從頭到尾都是尖刺，走路一頓一頓，像發條沒上好。",
+  "cm": 21,
+  "size": "連尾巴最長 21 公分",
+  "home": "澳洲的沙漠和灌木地",
+  "eat": "只吃螞蟻，一天可以吃上千隻",
+  "odd": "踩到濕沙子，水就會自己流到嘴邊。",
+  "why": "牠的鱗片之間有很細的溝，水會沿著溝往上爬，一路送到嘴裡。下雨或清晨的潮濕沙地，都是牠的水杯。",
+  "more": [
+   "脖子後面有一顆假頭，遇到危險就把真的頭藏下去。",
+   "可以活 15 到 20 年。",
+   "走路會前後搖晃、突然停住。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Thorny devil",
+    "url": "https://en.wikipedia.org/wiki/Thorny_devil"
+   }
+  ]
  }
 ]
