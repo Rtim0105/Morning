@@ -46,7 +46,8 @@
     "name": "維基百科：Bill Withers",
     "url": "https://en.wikipedia.org/wiki/Bill_Withers"
    }
-  ]
+  ],
+  "cover": "f64b9ea8a8a409c6af86134f"
  },
  {
   "slug": "scenery",
@@ -102,7 +103,9 @@
     "name": "Pen 雜誌",
     "url": "https://pen-online.com/culture/ryo-fukui-japanese-jazz-legend-rediscovered"
    }
-  ]
+  ],
+  "cover": "b752bbaa0dd7578b736f7cc1",
+  "spotify": "https://open.spotify.com/album/5Uny0mkKiVGDat7H6SNDyS"
  },
  {
   "slug": "live-at-the-regal",
@@ -151,7 +154,8 @@
     "name": "美國國會圖書館",
     "url": "https://www.loc.gov/item/prn-06-083/"
    }
-  ]
+  ],
+  "cover": "bf373fb956297a3c0aa3a9a0"
  },
  {
   "slug": "kazemachi-roman",
@@ -200,7 +204,9 @@
     "name": "維基百科：Happy End",
     "url": "https://en.wikipedia.org/wiki/Happy_End_(band)"
    }
-  ]
+  ],
+  "cover": "d9ab06698a2ad275c17be689",
+  "spotify": "https://open.spotify.com/album/3N3NdhXkyIKauv6xkoUpwE"
  },
  {
   "slug": "for-emma-forever-ago",
@@ -249,7 +255,9 @@
     "name": "維基百科：Bon Iver",
     "url": "https://en.wikipedia.org/wiki/Bon_Iver"
    }
-  ]
+  ],
+  "cover": "bf7c317a63c4f128b8823406",
+  "spotify": "https://open.spotify.com/album/7EJ0OT5ZqybXxcYRa6mccM"
  },
  {
   "slug": "sunshower",
@@ -298,6 +306,8 @@
     "name": "Red Bull Music Academy 專訪",
     "url": "https://daily.redbullmusicacademy.com/2017/12/taeko-onuki-interview"
    }
-  ]
+  ],
+  "cover": "867f9c4d0391216d4e3d132b",
+  "spotify": "https://open.spotify.com/album/53YDN7b4vQ5MLMSPcnh9Os"
  }
 ]

@@ -22,7 +22,9 @@
 :root{--bg:#dc9a8c;--on:#1c1816;--band:#22405c;--bandink:#f6eedb;--red:#a83420}
 .full .in{padding:0!important}.rec{height:var(--h);display:flex;flex-direction:column}.rec figure{position:relative;flex:1 1 0;min-height:0;margin:0;overflow:hidden;background:var(--bg);container-type:size}
 .rec>div{flex:none;padding:calc(4*var(--q)) calc(7*var(--q)) 50px}html:not(.one) .rec>div{padding:calc(4*var(--q)) calc(10*var(--q)) 60px}
-/* 唱片是畫出來的，圓標顏色每張不同 */
+/* 真正的專輯封面，後面露出半張畫的唱片。封面載不到時只剩唱片 */
+.sl{position:absolute;z-index:1;left:50%;top:50%;width:min(76cqw,86cqh);aspect-ratio:1;transform:translate(-60%,-50%);box-shadow:6px 7px 0 #0005;background:#1c1816}.sl img{display:block;width:100%;height:100%;object-fit:cover}
+.rec figure:has(.sl) .disc{width:min(72cqw,82cqh);transform:translate(-22%,-50%)}.by{font-size:15px;margin-top:.35em}.by a{color:var(--red);font-weight:800;text-underline-offset:4px}
 .disc{position:absolute;left:50%;top:50%;width:min(88cqw,112cqh);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-44%);background:radial-gradient(circle,#0000 34%,#0008 34.4% 35%,#0000 35.4%),conic-gradient(from 20deg,#fff0 0 6%,#ffffff2e 11%,#fff0 17% 50%,#ffffff24 60%,#fff0 67%),repeating-radial-gradient(circle,#171412 0 1.6px,#2c2724 2.2px 3.2px);box-shadow:7px 8px 0 #0004}
 .disc span{position:absolute;inset:32%;border-radius:50%;background:var(--c);color:#f6eedb;display:grid;place-content:center;text-align:center;font:400 clamp(15px,7cqmin,34px)/1.1 var(--sign);padding:4%}.disc span::after{content:"";position:absolute;left:50%;top:50%;width:7%;aspect-ratio:1;border-radius:50%;background:var(--bg);transform:translate(-50%,-50%)}
 .disc i{font-style:normal;display:block}.disc i:first-child{padding-bottom:1em}
@@ -47,10 +49,12 @@
 // 專輯都放在 albums.json，照順序一天一張。這一頁不用改
 const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), el = (h, c = '') => { const e = document.createElement('div'); e.className = c; e.innerHTML = h; return e };
 let all = [], pages = () => [], book; const cover = Cover('music', '唱盤');
+const art = x => `https://i.scdn.co/image/ab67616d0000b273${x.cover}`, far = u => new Promise(r => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => r(i); i.onerror = () => r(null); i.src = u + '?card' });
 const show = slug => {
   const now = TODAY.pick(all), want = all.findIndex(x => x.slug === slug), i = want < 0 ? now.i : want, x = all[i], q = encodeURIComponent(`${x.artist} ${x.album}`);
   cover.set(`${x.genre}，${x.lang}`, x.title, `../daily/art/${x.art}.webp`);
-  const rec = el(`<figure><div class="disc" style="--c:${x.color}"><span><i>唱盤</i><i>${esc(x.year)}</i></span></div></figure><div><h2>${esc(x.album)}</h2><p class="who">${esc(x.artist)}</p><div class="fact"><b>${esc(x.year)}</b><b>${esc(x.genre)}</b><b>${esc(x.lang)}</b></div><p>${esc(x.lead)}</p></div>`, 'rec');
+  const rec = el(`<figure><div class="disc" style="--c:${x.color}"><span><i>唱盤</i><i>${esc(x.year)}</i></span></div><a class="sl" href="${esc(x.spotify)}" target="_blank" rel="noopener"><img src="${art(x)}" alt="${esc(x.album)}的專輯封面"></a></figure><div><h2>${esc(x.album)}</h2><p class="who">${esc(x.artist)}</p><div class="fact"><b>${esc(x.year)}</b><b>${esc(x.genre)}</b><b>${esc(x.lang)}</b></div><p>${esc(x.lead)}</p><p class="by">封面來自 <a href="${esc(x.spotify)}" target="_blank" rel="noopener">Spotify</a>。</p></div>`, 'rec');
+  rec.querySelector('.sl img').onerror = () => rec.querySelector('.sl').remove();
   const about = el(`<h2>這張專輯</h2>${x.about.map(t => `<p>${esc(t)}</p>`).join('')}`, 'ab');
   const fun = el(`<h2>Fun Fact</h2><ol>${x.facts.map((t, k) => `<li><i>${k + 1}</i>${esc(t)}</li>`).join('')}</ol>`, 'ff');
   const tk = el(`<h2>先聽這三首</h2><ol>${x.start.map(t => `<li><b>${esc(t.name)}</b>${esc(t.why)}</li>`).join('')}</ol><div class="go"><a class="btn" href="${esc(x.spotify || `https://open.spotify.com/search/${q}`)}" target="_blank" rel="noopener">到 Spotify 聽</a><a class="btn lite" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">到 YouTube 找</a></div>`, 'tk');
@@ -59,16 +63,16 @@ const show = slug => {
   const rest = all.slice(0, now.d + 1).filter(o => o !== x).reverse().slice(0, 27), old = []; for (let k = 0; k < rest.length; k += 9) old.push(el(`<h2>放過的唱片</h2>${rest.slice(k, k + 9).map(o => `<button data-s="${o.slug}"><span>${esc(o.album)}，${esc(o.artist)}</span><span>${esc(o.genre)}</span></button>`).join('')}`, 'old'));
   old.forEach(e => e.onclick = v => { const b = v.target.closest('button'); if (b) location.hash = b.dataset.s });
   pages = () => [{ el: cover.el, cls: 'cover' }, { el: rec, cls: 'full', k: '今天這張' }, { el: about, k: '這張專輯' }, { el: fun, k: 'Fun Fact' }, { el: tk, k: '先聽這三首' }, { el: bag, k: '帶走' }, ...old.map(e => ({ el: e, k: '放過的唱片' }))];
-  PackBtn(bag.querySelector('.pk'), '裝袋中⋯', '裝好了', () => Pack(`唱盤 ${x.album}`, [c => {
+  PackBtn(bag.querySelector('.pk'), '裝袋中⋯', '裝好了', async () => { const im = await far(art(x)); await Pack(`唱盤 ${x.album}`, [c => {
     const PK = '#dc9a8c', NV = '#22405c', CR = '#f6eedb', g = c.g, dot = (r, f) => { g.beginPath(); g.arc(960, 270, r, 0, 7); g.fillStyle = f; g.fill() };
-    c.box(0, 0, 1240, 540, PK); dot(238, '#1c1816'); g.strokeStyle = '#4a423d'; g.lineWidth = 1.5; for (let r = 98; r < 232; r += 7) { g.beginPath(); g.arc(960, 270, r, 0, 7); g.stroke() } dot(82, x.color); dot(9, PK);
+    c.box(0, 0, 1240, 540, PK); dot(238, '#1c1816'); g.strokeStyle = '#4a423d'; g.lineWidth = 1.5; for (let r = 98; r < 232; r += 7) { g.beginPath(); g.arc(960, 270, r, 0, 7); g.stroke() } dot(82, x.color); dot(9, PK); if (im) { c.box(706, 58, 424, 424, '#0004'); c.cover(im, 700, 52, 424, 424) }
     c.t('唱盤', 80, 64, { f: 'sign', s: 76 }); let y = 210; const zs = c.fitS(x.album.split(' ').sort((a, b) => b.length - a.length)[0], 580, { f: 'sign', s: 92 }), n = c.lines(x.album, 590, { f: 'sign', s: zs }).length; y = 430 - n * zs * 1.12; y = c.p(x.album, 80, y, 590, { f: 'sign', s: zs, lh: 1.12 }); c.t(x.artist, 80, y + 14, { s: 36, w: 900 });
     [[x.year, 80], [x.genre, 330], [x.lang, 640]].forEach(([t, l]) => c.t(t, l, 574, { f: 'sign', s: 50 })); c.line(80, 650, 1160, 650, 4);
     c.shrink(0, 1640, k => { let y = 674; const s = 28 * k; y = c.p(x.lead, 80, y, 1080, { s: s * 1.1, w: 800 }) + 14 * k; x.about.forEach(t => y = c.p(t, 80, y, 1080, { s }) + 10 * k); y += 14 * k; let a = y, b = y;
       c.t('Fun Fact', 80, a, { f: 'sign', s: 50 }); a += 70; x.facts.forEach((t, i) => { c.line(80, a, 640, a, 1.5); c.t(i + 1, 80, a + 14 * k, { f: 'sign', s: 56 * k, c: '#a83420' }); a = Math.max(c.p(t, 140, a + 8 * k, 500, { s }), a + 70 * k) + 10 * k });
       c.t('先聽這三首', 720, b, { f: 'sign', s: 50 }); b += 70; x.start.forEach(t => { c.line(720, b, 1160, b, 1.5); b = c.p(t.name, 720, b + 10 * k, 440, { f: 'ming', s: 34 * k, w: 900, lh: 1.35 }); b = c.p(t.why, 720, b, 440, { s: s * .92 }) + 12 * k }); return Math.max(a, b) });
     c.p(`資料來源：${x.sources.map(o => o.name).join('；')}`, 80, 1672, 1080, { s: 20, w: 500, lh: 1.4 });
-  }]));
+  }]) });
   if (book) book.build(0); else book = Book(() => pages());
 };
 addEventListener('hashchange', () => show(location.hash.slice(1)));

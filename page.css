@@ -29,6 +29,7 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;paddi
 html:not(.one) .pg.L::after{background:linear-gradient(270deg,#2b180a66,#2b180a1a 4%,transparent 13%)}
 html:not(.one) .pg.R::after{background:linear-gradient(90deg,#2b180a55,#2b180a14 4%,transparent 11%)}
 .foot button{padding:0 14px;margin:0 -14px;font-weight:800}
+.foot nav{display:flex;align-items:center;gap:20px}.foot .hm{position:relative;display:block;font:800 14px/30px var(--hei);height:30px;padding:0 10px;background:var(--ink);color:#f6eedb;text-decoration:none;white-space:nowrap}.foot .hm::after{content:"";position:absolute;inset:-8px -6px}.foot .hm:hover{background:#b43725}html:not(.one) .R .foot .hm{display:none}
 html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.one) .L .foot{flex-direction:row-reverse}
 #turnup{display:none;position:absolute;inset:0;margin:auto;height:2em;text-align:center;font:900 26px/2 var(--hei);color:var(--on)}
 @media(max-height:480px) and (orientation:landscape){#stage,.turn{display:none!important}#turnup{display:block}}
