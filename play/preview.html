@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width"><title>開機圖片檢查</title>
+<style>body{margin:8px;font:700 13px/1.4 sans-serif;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 16px}section{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}b{grid-column:1/-1}img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#c00}</style></head><body>
+<!-- 補完存量用這頁檢查圖片，紅色代表載不到。網址加 ?from=14 只看第 15 款以後 -->
+<script>fetch('games.json').then(r => r.json()).then(l => l.slice(+new URLSearchParams(location.search).get('from') || 0).forEach(x => { const s = document.createElement('section'); s.innerHTML = `<b></b>` + [x.cover, ...x.shots.map(t => t.replace(/\.jpg$/, '.600x338.jpg'))].map(u => `<img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${u}">`).join(''); s.firstChild.textContent = x.name; document.body.append(s) }))</script></body></html>
