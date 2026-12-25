@@ -50,3 +50,18 @@
   };
   document.addEventListener('click', e => { if (e.target.closest?.('[data-menu]')) Menu() });
 }
+
+// 手機常把整頁存起來，打開還是舊的。打開頁面或切回來時和網站上的比對，內容不同就自動換上
+{
+  const get = cache => fetch(location.pathname, { cache }).then(r => r.ok ? r.text() : ''), key = 'fresh' + location.pathname;
+  const mine = window === top && /^http/.test(location.protocol) ? get('force-cache').catch(() => '') : null; let at = 0;
+  const fresh = async () => {
+    if (!mine || Date.now() - at < 6e4) return; at = Date.now();
+    try {
+      const a = await mine, b = await get('no-cache');
+      if (!a || !b || a === b || Date.now() - (sessionStorage.getItem(key) || 0) < 6e4) return;
+      sessionStorage.setItem(key, Date.now()); location.reload();
+    } catch { }
+  };
+  fresh(); addEventListener('pageshow', e => e.persisted && fresh()); document.addEventListener('visibilitychange', () => { if (!document.hidden) fresh() });
+}
