@@ -1263,5 +1263,205 @@
   ],
   "cover": "3a06aad5c5b8b77c9aff5ce4",
   "spotify": "https://open.spotify.com/album/2Apn7plsxGOwwD7anbcAOS"
+ },
+ {
+  "slug": "bad-sign",
+  "album": "Born Under A Bad Sign",
+  "artist": "Albert King",
+  "year": "1967",
+  "genre": "藍調",
+  "lang": "英語",
+  "art": "ladder",
+  "color": "#2f4f6b",
+  "title": [
+   "左手彈吉他，",
+   "弦也不換邊"
+  ],
+  "lead": "電吉他又尖又狠，後面卻是一組很會跳的節奏組加銅管。藍調裡少見的好入門，開車、做家事都合適。",
+  "about": [
+   "Albert King 是左撇子，拿的卻是右手用的 Gibson Flying V，也不把弦換過來。別人往上推弦，他往下拉，一次能拉好幾條，聲音因此很好認。",
+   "1966 年 3 月到 1967 年 6 月分五次錄完，伴奏是 Stax 唱片的駐棚樂團 Booker T. & the M.G.'s 和 Memphis Horns。"
+  ],
+  "facts": [
+   "發行時沒進任何排行榜，後來被看成最重要的藍調專輯之一。",
+   "標題曲起於 William Bell 想寫一首占星的歌，吉他句子長達十小節，不照藍調常見的八或十二小節。",
+   "Eric Clapton 把〈Oh, Pretty Woman〉的獨奏搬進自己樂團 Cream 的〈Strange Brew〉。"
+  ],
+  "start": [
+   {
+    "name": "Born Under A Bad Sign",
+    "why": "那句十小節的吉他就在開頭"
+   },
+   {
+    "name": "Oh, Pretty Woman",
+    "why": "Clapton 學走的獨奏在這裡"
+   },
+   {
+    "name": "Laundromat Blues",
+    "why": "慢下來聽他拉弦"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Born Under a Bad Sign",
+    "url": "https://en.wikipedia.org/wiki/Born_Under_a_Bad_Sign"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/42WQ76qWDQmHlHvJa6Z3Uw"
+   }
+  ],
+  "cover": "599bb610f6243326e6176663",
+  "spotify": "https://open.spotify.com/album/42WQ76qWDQmHlHvJa6Z3Uw"
+ },
+ {
+  "slug": "kyoiku",
+  "album": "教育",
+  "artist": "東京事変",
+  "year": "2004",
+  "genre": "搖滾樂",
+  "lang": "日語",
+  "art": "pencil",
+  "color": "#8c2f39",
+  "title": [
+   "單飛三張後，",
+   "終於有樂團"
+  ],
+  "lead": "椎名林檎加上四個厲害的樂手，鋼琴跑得比吉他還快，像打翻的玩具箱。需要提神的早上，從第一首放到最後。",
+  "about": [
+   "椎名林檎一直想當樂團的一員。前三張個人專輯，她說是拿來給想合作的樂手看的作品。2003 年巡演的伴奏團員，隔年就成了東京事変。",
+   "2004 年 11 月 25 日發行，這是唯一一張由最初五人錄的專輯。十二首裡有三首由鋼琴手 H Zett M 作曲。"
+  ],
+  "facts": [
+   "每張專輯對應一個電視頻道，這張是 NHK 教育台，所以叫《教育》。",
+   "她把歌當成寫給每位團員的情書，專門寫出能讓對方露一手的段落。",
+   "第一首〈林檎の唄〉是她個人時期的單曲重錄，讓老歌迷慢慢習慣她變成團員。"
+  ],
+  "start": [
+   {
+    "name": "群青日和",
+    "why": "鋼琴手寫的歌，她說像是專門為她寫的"
+   },
+   {
+    "name": "遭難",
+    "why": "整張最早寫好的一首"
+   },
+   {
+    "name": "林檎の唄",
+    "why": "從個人走向樂團的那扇門"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Kyōiku",
+    "url": "https://en.wikipedia.org/wiki/Ky%C5%8Diku"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/0WhNxc2V5kYKaPevYHVT5v"
+   }
+  ],
+  "cover": "c8f7c8f061c36721d6fb10e8",
+  "spotify": "https://open.spotify.com/album/0WhNxc2V5kYKaPevYHVT5v"
+ },
+ {
+  "slug": "time-out",
+  "album": "Time Out",
+  "artist": "The Dave Brubeck Quartet",
+  "year": "1959",
+  "genre": "爵士樂",
+  "lang": "美國",
+  "art": "watch",
+  "color": "#3b5a78",
+  "title": [
+   "數不到四拍，",
+   "卻賣了百萬張"
+  ],
+  "lead": "拍子一直在變，腳還是會跟著點。薩克斯風聲音很乾淨，工作時當背景舒服，認真聽又有很多機關。",
+  "about": [
+   "Dave Brubeck 跟著美國國務院的巡演走過歐亞，在土耳其街頭聽到樂手演奏少見的節拍，回來就做了一張專門玩拍子的專輯。",
+   "唱片公司開的條件是先錄一張傳統歌曲集，才肯冒險出這張。結果它成了第一張賣破百萬的爵士專輯。"
+  ],
+  "facts": [
+   "〈Take Five〉是整張唯一不是 Brubeck 寫的歌。作曲的 Paul Desmond 說，原本只想讓鼓手獨奏。",
+   "〈Blue Rondo à la Turk〉的歌名在玩莫札特〈土耳其進行曲〉的哏，節奏則是在土耳其聽來的。",
+   "〈Kathy's Waltz〉寫給女兒 Cathy，名字卻拼錯了。"
+  ],
+  "start": [
+   {
+    "name": "Take Five",
+    "why": "五拍一組，數數看"
+   },
+   {
+    "name": "Blue Rondo à la Turk",
+    "why": "開頭的節奏最好玩"
+   },
+   {
+    "name": "Kathy's Waltz",
+    "why": "寫給女兒的溫柔圓舞曲"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Time Out",
+    "url": "https://en.wikipedia.org/wiki/Time_Out_(Dave_Brubeck_Quartet_album)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/0nTTEAhCZsbbeplyDMIFuA"
+   }
+  ],
+  "cover": "b6bd44cf06bf8f4d5ce1e080",
+  "spotify": "https://open.spotify.com/album/0nTTEAhCZsbbeplyDMIFuA"
+ },
+ {
+  "slug": "tapestry",
+  "album": "Tapestry",
+  "artist": "Carole King",
+  "year": "1971",
+  "genre": "搖滾樂",
+  "lang": "英語",
+  "art": "house",
+  "color": "#7a4a2c",
+  "title": [
+   "寫歌的人，",
+   "終於自己唱"
+  ],
+  "lead": "一架鋼琴、一副不刻意修飾的嗓子，像朋友坐在客廳彈給你聽。心裡有事不想說話的晚上，放這張剛剛好。",
+  "about": [
+   "Carole King 從六〇年代初就幫別人寫歌，寫出一串暢銷曲，後來才決定自己唱。James Taylor 一直鼓勵她開口，也來這張專輯裡彈琴。",
+   "1971 年 1 月錄音，2 月 10 日就發行。隔年拿下四座葛萊美，包括年度專輯、年度歌曲和年度製作。"
+  ],
+  "facts": [
+   "封面在她家客廳拍。她光著腳坐在窗邊，手上拿著自己縫的織品，腳邊是她的貓 Telemachus。",
+   "錄音時同一棟樓很熱鬧：木匠兄妹在 A 棚，Joni Mitchell 在 C 棚錄《Blue》。",
+   "有兩首歌早就被別人唱紅，一首是艾瑞莎．弗蘭克林的〈A Natural Woman〉，這裡聽得到作者自己的版本。"
+  ],
+  "start": [
+   {
+    "name": "It's Too Late",
+    "why": "講分手，卻沒有人被責怪"
+   },
+   {
+    "name": "You've Got a Friend",
+    "why": "同一年 James Taylor 也唱到冠軍"
+   },
+   {
+    "name": "(You Make Me Feel Like) A Natural Woman",
+    "why": "跟艾瑞莎的版本連著聽"
+   }
+  ],
+  "sources": [
+   {
+    "name": "維基百科：Tapestry",
+    "url": "https://en.wikipedia.org/wiki/Tapestry_(Carole_King_album)"
+   },
+   {
+    "name": "Spotify 專輯頁",
+    "url": "https://open.spotify.com/album/12n11cgnpjXKLeqrnIERoS"
+   }
+  ],
+  "cover": "08fe0c9b647742b06d3b9f87",
+  "spotify": "https://open.spotify.com/album/12n11cgnpjXKLeqrnIERoS"
  }
 ]
