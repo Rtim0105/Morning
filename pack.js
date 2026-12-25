@@ -1,12 +1,14 @@
-// 《一題》《開飯》的打包：在讀者自己的裝置上畫好 A4，直接存成 PDF，不用排程先做檔案
+// 所有專欄共用的打包：在讀者自己的裝置上畫好 A4，直接存成 PDF，網站上不放 PDF 檔
 // 用法：await Pack('檔名', [c => {...}, c => {...}])，每個函式畫一頁。座標以 1240 x 1754 為準
 {
 const K = 1.36, W = 1240, H = 1754, F = { hei: '"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif', ming: '"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif', sign: '"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif' };
 const INK = '#1c1816', NOSTART = '，。、；：？！」』）》％', NOEND = '「『（《';
-const pen = (g, seen) => {
+const pen = (g, seen, hot = []) => {
   const font = o => { const f = `${o.w || (o.f === 'sign' ? 400 : 600)} ${o.s}px ${F[o.f || 'hei']}`; g.font = f; g.fillStyle = o.c || INK; g.textAlign = o.a || 'left'; g.textBaseline = 'alphabetic'; return f };
   const c = {
     W, H, INK, g,
+    // PDF 裡可以點的連結
+    link(x, y, w, h, url) { hot.push([x, y, w, h, url]) },
     // 一行字，y 是字的上緣
     t(s, x, y, o) { const f = font(o); s = String(s); if (seen) seen[f] = (seen[f] || '') + s; g.fillText(s, x, y + o.s * .88); return g.measureText(s).width },
     fitS(s, w, o) { let z = o.s; for (; z > 20; z -= 2) { font({ ...o, s: z }); if (g.measureText(s).width <= w) break } return z },
@@ -34,7 +36,7 @@ const pdf = shots => {
   const enc = new TextEncoder(), out = [], pos = []; let n = 0; const put = x => { const b = typeof x === 'string' ? enc.encode(x) : x; out.push(b); n += b.length };
   const obj = (id, ...body) => { pos[id] = n; put(`${id} 0 obj\n`); body.forEach(put); put('\nendobj\n') };
   put('%PDF-1.4\n%\u00e2\u00e3\n'); obj(1, '<</Type/Catalog/Pages 2 0 R>>'); obj(2, `<</Type/Pages/Count ${shots.length}/Kids[${shots.map((_, i) => `${3 + i * 3} 0 R`).join(' ')}]>>`);
-  shots.forEach(({ b, w, h }, i) => { const a = 3 + i * 3, s = 'q 595.28 0 0 841.89 0 0 cm /I Do Q'; obj(a, `<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Contents ${a + 1} 0 R/Resources<</XObject<</I ${a + 2} 0 R>>>>>>`); obj(a + 1, `<</Length ${s.length}>>stream\n${s}\nendstream`); obj(a + 2, `<</Type/XObject/Subtype/Image/Width ${w}/Height ${h}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${b.length}>>stream\n`, b, '\nendstream') });
+  shots.forEach(({ b, w, h, hot }, i) => { const z = 595.28 / W, an = hot.map(([x, y, w, h, u]) => `<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[${[x * z, 841.89 - (y + h) * z, (x + w) * z, 841.89 - y * z].map(n => n.toFixed(1)).join(' ')}]/A<</S/URI/URI(${new URL(u).href.replace(/[\\()]/g, '\\$&')})>>>>`).join(''); const a = 3 + i * 3, s = 'q 595.28 0 0 841.89 0 0 cm /I Do Q'; obj(a, `<</Type/Page/Parent 2 0 R/MediaBox[0 0 595.28 841.89]/Contents ${a + 1} 0 R/Annots[${an}]/Resources<</XObject<</I ${a + 2} 0 R>>>>>>`); obj(a + 1, `<</Length ${s.length}>>stream\n${s}\nendstream`); obj(a + 2, `<</Type/XObject/Subtype/Image/Width ${w}/Height ${h}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${b.length}>>stream\n`, b, '\nendstream') });
   const at = n; put(`xref\n0 ${pos.length}\n0000000000 65535 f \n${pos.slice(1).map(p => String(p).padStart(10, '0') + ' 00000 n \n').join('')}trailer<</Size ${pos.length}/Root 1 0 R>>\nstartxref\n${at}\n%%EOF`);
   return new Blob(out, { type: 'application/pdf' });
 };
@@ -42,7 +44,7 @@ window.Pack = async (name, pages) => {
   // 第一遍只收集用到的字，把網路字型載齊，第二遍才真的畫
   const seen = {}; { const [, g] = blank(), c = pen(g, seen); pages.forEach(f => f(c)) }
   await Promise.race([Promise.allSettled(Object.entries(seen).map(([f, s]) => document.fonts.load(f, [...new Set(s)].join('')))), new Promise(r => setTimeout(r, 6000))]);
-  const shots = []; for (const f of pages) { const [v, g] = blank(); f(pen(g)); const b = await new Promise(r => v.toBlob(r, 'image/jpeg', .9)); shots.push({ b: new Uint8Array(await b.arrayBuffer()), w: v.width, h: v.height }) }
+  const shots = []; for (const f of pages) { const [v, g] = blank(), hot = []; f(pen(g, null, hot)); const b = await new Promise(r => v.toBlob(r, 'image/jpeg', .9)); shots.push({ b: new Uint8Array(await b.arrayBuffer()), w: v.width, h: v.height, hot }) }
   const u = URL.createObjectURL(pdf(shots)), a = document.createElement('a'); a.href = u; a.download = name + '.pdf'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000);
 };
 window.Pic = src => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src });

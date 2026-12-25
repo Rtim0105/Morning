@@ -393,6 +393,7 @@ data-art 可放一或兩個圖名，用空格分開。執行 node art.js 看今�
 </style>
 <!-- 雜誌排版與翻頁：原樣保留 -->
 <script>document.write('<script src="../columns.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
+<script>document.write('<script src="../pack.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
 <script>
 {
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
@@ -593,15 +594,35 @@ const drop = e => {
   glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 200 : 90);
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
-desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } if (e.target.closest('[data-pdf]')) { settle(); take(); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
+desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const pk = e.target.closest('[data-pdf]'); if (pk) { settle(); bag(pk, '打包中⋯', '帶走了'); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
 desk.addEventListener('dragstart', e => e.preventDefault());
 $('#prev').onclick = prev; $('#next').onclick = next;
 addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'PageDown') next(); if (e.key === 'ArrowLeft' || e.key === 'PageUp') prev() });
 /* ---------- 存成 PDF：另外排一份 A4 直式的手冊，只在列印時出現 ---------- */
-const title = document.title, [, mo2, da2] = (day.match(/(\d+)月(\d+)日/) || [0, '0', '0']).map(x => String(x).padStart(2, '0')); let sheet = null;
-const file = `pdf/${mo2}${da2}.pdf`; let ready = false;
-if (/^http/.test(location.protocol) && self === top) fetch(file, { method: 'HEAD', cache: 'no-cache' }).then(x => ready = x.ok).catch(() => {});
-const take = () => { if (!ready) { prep(); print(); return } const a = document.createElement('a'); a.href = file; a.download = `${NAME} ${day.split(' ')[0]}.pdf`; document.body.append(a); a.click(); a.remove() };
+const title = document.title; let sheet = null;
+// 頁面會重畫，所以按下去才接上按鈕
+const bag = (b, busy, done) => { if (!window.PackBtn) return take(); if (!b.onclick) { PackBtn(b, busy, done, take); b.onclick() } };
+// 「把這一期帶走」：在讀者的裝置上排成 A4 直接下載，不用事先做檔案
+const take = async () => {
+  if (!window.Pack) { prep(); print(); return }
+  const RED = '#b43725', CR = '#f6eedb', T = e => e ? e.textContent.trim() : '', two = e => e ? e.innerHTML.split(/<br\s*\/?>/).map(t => t.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim()) : [];
+  const item = (a, h, tag) => { const s = $('.src', a), l = s && $('a', s); return { tag, h: two(h), p: $$('p', a).filter(p => !p.className).map(T), note: T($('.note', a)), src: s ? s.childNodes[0].textContent.trim() : '', url: l && l.href, art: (a.dataset.art || '').split(/\s+/).filter(Boolean) } };
+  const lead = $('#lead', src), top = item(lead, $('h1', lead), '頭條'), rest = $$('section', src).filter(s => s !== lead).flatMap(s => $$('article', s).map((a, i) => item(a, i ? $('h3', a) : $('h2', s), T($('.topic', s)))));
+  const im = {}; await Promise.all([top, ...rest].flatMap(x => x.art).map(async n => { im[n] = await Pic(`art/${n}.webp`) }));
+  const link = (c, x, l, y, s) => { const t = x.src + (x.url ? '　閱讀原文' : ''); c.t(t, l, y, { s, w: 800, c: x.url ? RED : c.INK }); if (x.url) c.link(l, y - 6, s * t.length, s + 14, x.url) };
+  const n = Math.ceil(rest.length / 4), pages = [c => {
+    c.box(0, 0, 1240, 1754, '#f0e8d6'); c.t('號外', 74, 56, { f: 'sign', s: 250 }); c.box(860, 0, 300, 190, RED); const [md, wk] = day.split(' '); c.t(md, 1010, 46, { f: 'sign', s: 62, c: CR, a: 'center' }); c.t(wk || '', 1010, 126, { s: 28, w: 800, c: CR, a: 'center' });
+    c.box(80, 360, 1080, 560, '#e0a336'); top.art.slice(0, 2).forEach((k, i, l) => im[k] && c.contain(im[k], l.length > 1 ? 130 + i * 500 : 330, 400, l.length > 1 ? 460 : 580, 480));
+    const z = Math.min(...top.h.map(t => c.fitS(t, 1080, { f: 'hei', s: 118, w: 900 }))); top.h.forEach((t, i) => c.t(t, 80, 970 + i * z * 1.2, { s: z, w: 900 })); const y0 = 970 + top.h.length * z * 1.2 + 24; c.line(80, y0, 1160, y0, 5);
+    c.shrink(0, 1640, k => { let y = y0 + 22; for (const t of top.p) y = c.p(t, 80, y, 1080, { f: 'ming', w: 700, s: 36 * k, lh: 1.7 }) + 10 * k; if (top.note) y = c.p(top.note, 80, y + 6 * k, 1080, { s: 27 * k }) + 12 * k; link(c, top, 80, y + 6 * k, 25 * k); return y + 44 * k }, 1.15);
+  }];
+  for (let q = 0, i = 0; q < n; q++) { const m = Math.ceil((rest.length - i) / (n - q)), part = rest.slice(i, i += m), no = q + 2; pages.push(c => {
+    c.box(0, 0, 1240, 1754, '#f0e8d6'); c.t('號外', 80, 52, { f: 'sign', s: 60 }); c.t(day, 1160, 74, { s: 26, w: 800, a: 'right' }); const cell = 1530 / 4;
+    part.forEach((x, r) => { const y0 = 140 + r * cell, col = ['#e0a336', '#8fa6b8', '#d08a74', '#a3a888'][(q + r) % 4]; c.line(80, y0, 1160, y0, 4); c.box(80, y0 + 24, 300, cell - 48, col); const p = im[x.art[0]]; if (p) c.contain(p, 104, y0 + 44, 252, cell - 88);
+      c.shrink(0, y0 + cell - 16, k => { let y = y0 + 24; c.box(420, y, 27 * k * [...x.tag].reduce((n, u) => n + (u < '\u007f' ? .62 : 1), 0) + 28, 44 * k, c.INK); c.t(x.tag, 434, y + 8 * k, { s: 27 * k, w: 800, c: CR }); y += 56 * k; const z = c.fitS(x.h.join(''), 740, { s: 44 * k, w: 900 }); c.t(x.h.join(''), 420, y, { s: z, w: 900 }); y += z * 1.35; for (const t of x.p) y = c.p(t, 420, y, 740, { f: 'ming', w: 700, s: 25 * k, lh: 1.6 }); if (x.note) y = c.p(x.note, 420, y + 6 * k, 740, { s: 21 * k, lh: 1.5 }); link(c, x, 420, y + 10 * k, 20 * k); return y + 34 * k }, 1.1) });
+    c.t(no, 1160, 1694, { s: 24, w: 800, a: 'right' }) }) }
+  await Pack(`號外 ${day.split(' ')[0]}`, pages);
+};
 const prep = (h = 1010) => {
   sheet?.remove(); sheet = document.createElement('div'); sheet.id = 'sheet';
   const w = 794, q = Math.min(w / 100, h / 158); sheet.style.setProperty('--q', q.toFixed(3) + 'px'); sheet.style.setProperty('--m', (h / q * .245).toFixed(1));
@@ -609,27 +630,12 @@ const prep = (h = 1010) => {
   document.body.append(sheet); fitAll(sheet, q);
   document.title = `昱報《${NAME}》`;
 };
-const tint = async () => {
-  const el = $('.paper', sheet), url = getComputedStyle(el).backgroundImage.slice(5, -2), im = new Image(); im.src = url; await im.decode(); const memo = {};
-  for (const e of $$('.paper', sheet)) {
-    const c = getComputedStyle(e); if (c.backgroundBlendMode !== 'multiply') { e.style.backgroundColor = 'transparent'; continue }
-    const k = c.backgroundColor; if (!memo[k]) { const v = document.createElement('canvas'); v.width = v.height = 420; const g = v.getContext('2d'); g.drawImage(im, 0, 0, 420, 420); g.globalCompositeOperation = 'multiply'; g.fillStyle = k; g.fillRect(0, 0, 420, 420); memo[k] = `url(${v.toDataURL('image/jpeg', .72)})` }
-    e.style.backgroundImage = memo[k]; e.style.backgroundBlendMode = 'normal';
-  }
-  // 剪貼圖只有墨色到紙色，減成 10 階，PDF 會小很多
-  const done = {};
-  for (const e of $$('.cut', sheet)) {
-    const u = getComputedStyle(e).backgroundImage.slice(5, -2);
-    if (!done[u]) { const i = new Image(); i.src = u; await i.decode(); const v = document.createElement('canvas'); v.width = i.width; v.height = i.height; const g = v.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, v.width, v.height), p = d.data; for (let n = 0; n < p.length; n += 4) { const t = Math.round(cap((p[n] - 28) / 212) * 9) / 9; p[n] = 28 + 212 * t; p[n + 1] = 24 + 207 * t; p[n + 2] = 22 + 189 * t; if (p[n + 3] < 8) p[n] = p[n + 1] = p[n + 2] = 0 } g.putImageData(d, 0, 0); done[u] = `url(${v.toDataURL()})` }
-    e.style.backgroundImage = done[u];
-  }
-};
 addEventListener('beforeprint', () => { if (!sheet) prep() });
 addEventListener('afterprint', () => { document.title = title; sheet?.remove(); sheet = null });
 const pageNow = () => one ? at : at * 2;
 let rt, lw = innerWidth, lh = innerHeight; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (innerWidth === lw && Math.abs(innerHeight - lh) < (lw < 900 ? 120 : 20)) return; settle(); lw = innerWidth; lh = innerHeight; build(pageNow()) }, 220) });
 build(0); document.fonts?.ready.then(() => { settle(); build(pageNow()) });
-window.mag = { prep, tint, file, flip, begin, turn, settle, glide, jump: i => { settle(); at = spreadOf(i); rest() }, get at() { return at }, get busy() { return !!mv }, get n() { return N }, last };
+window.mag = { prep, flip, begin, turn, settle, glide, jump: i => { settle(); at = spreadOf(i); rest() }, get at() { return at }, get busy() { return !!mv }, get n() { return N }, last };
 }
 </script>
 </body>
