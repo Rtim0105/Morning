@@ -49,5 +49,5 @@ window.Pack = async (name, pages) => {
 };
 window.Pic = src => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src });
 // 按鈕：按下去先說正在做，做好再說好了
-window.PackBtn = (b, busy, done, job) => { const old = b.textContent; b.onclick = async () => { if (b.disabled) return; b.disabled = true; b.textContent = busy; try { await job(); b.textContent = done } catch (e) { console.error(e); b.textContent = '沒有成功，再按一次' } b.disabled = false; setTimeout(() => b.textContent = old, 2600) } };
+window.PackBtn = (b, busy, done, job, fail = '沒有成功，再按一次') => { const old = b.textContent; b.onclick = async () => { if (b.disabled) return; b.disabled = true; b.textContent = busy; try { await job(); b.textContent = done } catch (e) { console.error(e); b.textContent = fail } b.disabled = false; setTimeout(() => b.textContent = old, 2600) } };
 }

@@ -75,10 +75,10 @@ let z, today, tipN, over, ttl;
 
 const frame = (story, left, right) => { L.innerHTML = `<p class="ti"><small>${today ? '今天的題目' : '練習題'}</small>${ttl.map(t => `<span style="display:inline-block">${t}</span>`).join('')}</p><p class="story">${story}</p><div id="left">${left}</div>`; Q.innerHTML = `<div class="board">${right}</div><div class="bar2" id="acts"></div><p class="msg" id="msg" role="status"></p>`; WN.innerHTML = `<h2>還沒解開</h2><p>解開後，這裡會寫出一步一步的想法。真的卡住，可以回上一頁按「看答案」。</p><img class="qa" src="../daily/art/${TODAY.WEEK.find(w => w.kind === last).art}.webp" alt="">`; foot() };
 const btn = (t, f, lite) => { const b = document.createElement('button'); b.className = 'btn' + (lite ? ' lite' : ''); b.textContent = t; b.onclick = f; return b };
-const foot = () => { const n = streak(), s = (mem('done') || []).includes(TODAY.iso); M.innerHTML = `<h2>再來一題</h2><p id="run">${s ? `今天已經解開了，連續 ${n} 天` : n ? `已經連續解了 ${n} 天，今天還沒` : '今天這題還沒解開'}</p><div class="bar2"></div>`; M.lastChild.append(...[btn('隨機抽一題', () => { start(false); show() }), !today && btn('回今天的題目', () => { start(true); show() }, 1), (() => { const b = btn('外帶這一題', null, 1); PackBtn(b, '裝袋中⋯', '帶走了', takeaway); return b })()].filter(Boolean)); if (book) [L, Q, WN, M].forEach(book.fit) };
+const foot = () => { const n = streak(), s = (mem('done') || []).includes(TODAY.iso); M.innerHTML = `<h2>再來一題</h2><p id="run">${s ? `今天已經解開了，連續 ${n} 天` : n ? `已經連續解了 ${n} 天，今天還沒` : '今天這題還沒解開'}</p><div class="bar2"></div>`; M.lastChild.append(...[btn('隨機抽一題', () => { start(false); show() }), !today && btn('回今天的題目', () => { start(true); show() }, 1)].filter(Boolean)); if (book) [L, Q, WN, M].forEach(book.fit) };
 const show = () => book.to(L);
 // 外帶：第一頁是可以用筆寫的題目，第二頁是解答
-const takeaway = async () => {
+window.Take = async () => {
   const art = await Pic(`../daily/art/${now.art}.webp`), g = z, txt = s => L.querySelector(s)?.textContent || '', when = today ? '今天的題目' : '練習題', doc = new DOMParser().parseFromString(g.how(), 'text/html').body, [tn, tt] = TRAIN[g.kind];
   const clue = [...L.querySelectorAll('.clue li')].map(l => l.lastChild.textContent), GO = '#e0a336', head = (c, t) => { c.box(0, 0, 1240, 330, GO); c.t('一題', 80, 56, { f: 'sign', s: 150 }); c.t(when, 80, 244, { s: 28, w: 800 }); if (art && today) c.contain(art, 760, 40, 400, 250); c.t(t, 80, 376, { f: 'ming', s: c.fitS(t, 1080, { f: 'ming', s: 56, w: 900 }), w: 900 }) };
   const Q1 = {

@@ -71,6 +71,7 @@ html:not(.one) .pg.R::after{background:linear-gradient(90deg,#2b180a55,#2b180a14
 .foot{position:absolute;z-index:3;left:calc(7*var(--q));right:calc(7*var(--q));bottom:4px;display:flex;justify-content:space-between;font:600 14px/40px var(--hei)}
 .foot button{padding:0 14px;margin:0 -14px;font-weight:800}
 .foot nav{display:flex;align-items:center;gap:20px}.foot .hm{position:relative;display:block;font:800 14px/30px var(--hei);height:30px;padding:0 10px;background:var(--ink);color:#f6eedb;text-decoration:none;white-space:nowrap}.foot .hm::after{content:"";position:absolute;inset:-8px -6px}.foot .hm:hover{background:#b43725}html:not(.one) .R .foot .hm{display:none}
+.foot .pf{position:relative;margin:0;padding:0 9px;min-width:46px;height:30px;font:800 14px/30px var(--hei);text-align:center;white-space:nowrap;box-shadow:inset 0 0 0 2px currentColor}.foot .pf::after{content:"";position:absolute;inset:-8px -6px}.foot .pf:hover{background:#b43725;color:#f6eedb;box-shadow:none}html:not(.one) .bx:nth-child(n+3) .R .foot .pf{display:none}.foot span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.one) .L .foot{flex-direction:row-reverse}
 /* 撕紙：底層米白毛邊，上層顏色 */
 .scrap{position:relative;--c:var(--red);color:#f3ead6}
@@ -377,7 +378,7 @@ const build = page => {
     const d = document.createElement('div'), foot = !/cover|end/.test(p.cls);
     d.className = `pg paper ${p.cls} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:0;${p.st || ''}`;
     const bx = frame(d); box.push(bx);
-    d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><nav>${goto('', '昱報', 'hm')}<button data-to="${one ? 2 : 3}">目錄</button></nav><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
+    d.innerHTML = `<div class="in">${p.html}</div>` + (foot ? `<div class="foot"><nav>${goto('', '昱報', 'hm')}<button data-to="${one ? 2 : 3}">目錄</button>${inApp ? '' : '<button class="pf" data-pdf>打包</button>'}</nav><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>` : '');
     book.append(bx); return d;
   });
   // 手機：翻過去的那張紙背，影子放在書的範圍裡
@@ -480,14 +481,14 @@ const drop = e => {
   glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 200 : 90);
 };
 addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
-desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const pk = e.target.closest('[data-pdf]'); if (pk) { settle(); bag(pk, '包書中⋯', '借走了'); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
+desk.addEventListener('click', e => { if (hush) { e.preventDefault(); e.stopPropagation(); hush = false; return } const pk = e.target.closest('[data-pdf]'); if (pk) { settle(); pk.classList.contains('pf') ? bag(pk, '打包中', '好了', '再試') : bag(pk, '包書中⋯', '借走了'); return } const b = e.target.closest('[data-to]'); if (b) { wait = 0; settle(); flip(spreadOf(+b.dataset.to - 1)) } }, true);
 desk.addEventListener('dragstart', e => e.preventDefault());
 $('#prev').onclick = prev; $('#next').onclick = next;
 addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'PageDown') next(); if (e.key === 'ArrowLeft' || e.key === 'PageUp') prev() });
 /* ---------- 存成 PDF：另外排一份 A4 直式的手冊，只在列印時出現 ---------- */
 const title = document.title; let sheet = null;
 // 頁面會重畫，所以按下去才接上按鈕
-const bag = (b, busy, done) => { if (!window.PackBtn) return take(); if (!b.onclick) { PackBtn(b, busy, done, take); b.onclick() } };
+const bag = (b, busy, done, fail) => { if (!window.PackBtn) return take(); if (!b.onclick) { PackBtn(b, busy, done, take, fail); b.onclick() } };
 // 「借回家看」：在讀者的裝置上排成 A4 直接下載，不用事先做檔案
 const take = async () => {
   if (!window.Pack) { prep(); print(); return }

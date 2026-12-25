@@ -28,7 +28,9 @@ const build = page => {
   els = list.map((p, i) => {
     const d = document.createElement('div'), n = document.createElement('div'); d.className = `pg paper ${p.cls || ''} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:0`;
     n.className = 'in'; n.append(p.el); d.append(n);
-    if (!/cover|end/.test(p.cls || '')) d.insertAdjacentHTML('beforeend', `<div class="foot"><nav><a class="hm" href="../">昱報</a><button data-to="0">封面</button></nav><b class="ck"></b><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>`);
+    if (!/cover|end/.test(p.cls || '')) d.insertAdjacentHTML('beforeend', `<div class="foot"><nav><a class="hm" href="../">昱報</a><button data-to="0">封面</button><button class="pf">打包</button></nav><b class="ck"></b><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>`);
+    // 每一頁都能打包：各專欄把 window.Take 換成自己的打包動作
+    const pf = d.querySelector('.pf'); if (pf) window.PackBtn && window.Take ? PackBtn(pf, '打包中', '好了', () => Take(), '再試') : pf.remove();
     const bx = frame(d); box.push(bx); book.append(bx); return d;
   });
   const paper = () => { const d = document.createElement('div'); d.className = 'pg paper verso'; d.style.cssText = `width:${W}px;height:${H}px;left:0`; return d };

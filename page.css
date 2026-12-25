@@ -30,6 +30,7 @@ html:not(.one) .pg.L::after{background:linear-gradient(270deg,#2b180a66,#2b180a1
 html:not(.one) .pg.R::after{background:linear-gradient(90deg,#2b180a55,#2b180a14 4%,transparent 11%)}
 .foot button{padding:0 14px;margin:0 -14px;font-weight:800}
 .foot nav{display:flex;align-items:center;gap:20px}.foot .hm{position:relative;display:block;font:800 14px/30px var(--hei);height:30px;padding:0 10px;background:var(--ink);color:#f6eedb;text-decoration:none;white-space:nowrap}.foot .hm::after{content:"";position:absolute;inset:-8px -6px}.foot .hm:hover{background:#b43725}html:not(.one) .R .foot .hm{display:none}
+.foot .pf{position:relative;margin:0;padding:0 9px;min-width:46px;height:30px;font:800 14px/30px var(--hei);text-align:center;white-space:nowrap;box-shadow:inset 0 0 0 2px currentColor}.foot .pf::after{content:"";position:absolute;inset:-8px -6px}.foot .pf:hover{background:#b43725;color:#f6eedb;box-shadow:none}html:not(.one) .bx:nth-child(n+3) .R .foot .pf{display:none}.foot span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.one) .L .foot{flex-direction:row-reverse}
 #turnup{display:none;position:absolute;inset:0;margin:auto;height:2em;text-align:center;font:900 26px/2 var(--hei);color:var(--on)}
 @media(max-height:480px) and (orientation:landscape){#stage,.turn{display:none!important}#turnup{display:block}}
@@ -51,6 +52,8 @@ h2{font:400 2.2em/1.15 var(--sign);letter-spacing:.03em}
 /* 內頁：tone 是整頁用專欄自己的底色，fill 讓內容撐滿一頁，even 把清單平均分開 */
 .tone{background-color:var(--tone,var(--bg));background-blend-mode:multiply;color:var(--toneink,var(--on));--red:var(--tonered,#f0b433)}.tone .foot .hm:hover{background:#b43725}
 .fill{display:flex;flex-direction:column}.fill>*{flex:none}.fill>.even{flex:1 0 auto;display:flex;flex-direction:column}.fill>.even>*{flex:1 0 auto}.fill>.push{margin-top:auto}
+/* gap：頁面還有空位時放插圖，沒空位就自己不見 */
+.fill>.gap{flex:1 1 0;min-height:0;container-type:size;position:relative}.gap img{position:absolute;inset:.6em 0;width:100%;height:calc(100% - 1.2em);object-fit:contain;filter:drop-shadow(4px 5px 0 #0003)}@container (max-height:110px){.gap img{display:none}}.fill>.ref{margin-top:.8em}
 .sub{font:400 1.6em/1.2 var(--sign);letter-spacing:.03em}
 .end .in{padding:0!important}.bye{height:var(--h);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(5*var(--q))}.bye img{width:calc(38*var(--q));height:calc(38*var(--q));object-fit:contain;filter:drop-shadow(4px 5px 0 #0003)}.bye p{font:400 calc(13*var(--q))/1 var(--sign);-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
