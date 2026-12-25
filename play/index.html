@@ -26,7 +26,9 @@
 .li li{padding:.75em 0 .8em 1.5em;border-top:1px solid #1c181640;position:relative}.li li:first-child{border-top:2px solid}.li li::before{content:"";position:absolute;left:0;top:1.35em;width:.6em;height:.6em;background:var(--red)}.li{margin-top:.4em}
 .note{background:var(--ink);color:var(--cream);padding:1.1em}.note h3{font:400 1.7em/1.2 var(--sign);color:#f0b433;margin-bottom:.2em}
 .pk{display:block;width:100%;min-height:76px;margin-top:1em;background:var(--red);font:400 2em/1 var(--sign);letter-spacing:.12em}.pk:hover{background:var(--ink)}.pkn{font-size:16px;margin:.4em 0 1.1em}
-.shot figure{background:#1c1816}.shot figure::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0004 0 2px,#0000 2px 5px)}.shot .en{font:800 17px/1.4 var(--hei)}
+.shot figure{background:#1c1816;container-type:size}.shot .box,.shot .play{height:auto;inset:auto}.shot .box{top:0;left:0;height:46%}.shot .play{bottom:0;left:0;height:calc(54% - 4px)}
+@container(min-aspect-ratio:12/10){.shot .play{height:100%}.shot .box{top:auto;left:14px;bottom:14px;width:44%;height:auto;box-shadow:0 0 0 4px #f0e8d6}}
+.pics img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1c1816}.pics img+img{margin-top:.6em}.pics h2{margin-bottom:.4em}.pics .pkn{margin:.5em 0 0}.shot .en{font:800 17px/1.4 var(--hei)}
 .fact{display:grid;grid-template-columns:1.15fr 1fr 1.15fr;border-block:3px solid;margin:.2em 0 .5em}.fact div{padding:.35em 0 .35em .6em;border-left:2px solid}.fact div:first-child{border:0;padding-left:0}.fact b{display:block;font:800 1em/1.4 var(--hei)}.fact span{font-size:.88em}
 .go{display:flex;align-items:center;justify-content:center;text-decoration:none;min-height:56px;margin-top:1em}.want{width:100%;margin-top:.7em}.want.on{background:#f0b433!important;color:var(--ink)!important}
 .old button{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;min-height:50px;align-items:center;text-align:left;border-top:1px solid #1c181640;font-weight:800;line-height:1.4}.old h2{margin-bottom:.3em}.old button span:last-child{font-weight:600;font-size:15px}.old button:hover{color:var(--red)}
@@ -44,23 +46,30 @@ const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`), el
 const kept = (k, v) => { try { if (v) localStorage.setItem(k, JSON.stringify(v)); return JSON.parse(localStorage.getItem(k)) || [] } catch { return v || [] } };
 const refs = x => `<p class="ref">資料來源：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>`;
 let all = [], pages = () => [], book; const cover = Cover('play', '開機');
+// 官方封面和遊戲畫面直接從 Steam 的圖庫載入，不存進這個網站
+const CDN = 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/', shotImg = (s, c, t) => `<img class="${c}" src="${CDN + s.replace(/\.jpg$/, '.600x338.jpg')}" srcset="${CDN + s.replace(/\.jpg$/, '.600x338.jpg')} 600w, ${CDN + s.replace(/\.jpg$/, '.1920x1080.jpg')} 1920w" sizes="(max-width:900px) 100vw, 50vw" alt="${esc(t)}">`;
+const far = u => new Promise(r => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => r(i); i.onerror = () => r(null); i.src = u + '?card' });
 const show = d => {
   const now = TODAY.pick(all), want = all.findIndex(x => x.slug === d), i = want < 0 ? now.i : want, x = all[i], store = x.sources[0].url, art = `../daily/art/${x.art}.webp`;
   cover.set(i !== now.i ? '之前玩過的' : '今天玩這個', x.title, art);
-  const first = el(`<figure><img class="pic" src="${art}" alt=""></figure><div><h2>${esc(x.zh || x.name)}</h2><p class="en">${x.zh ? esc(x.name) + '，' : ''}${esc(x.maker)}，${x.year} 年</p><p class="lead">${esc(x.lead)}</p><div class="fact"><div><b>${esc(x.kind)}</b><span>類型</span></div><div><b>${esc(x.people)}</b><span>人數</span></div><div><b>${esc(x.view)}</b><span>畫面</span></div></div></div>`, 'shot');
+  const first = el(`<figure>${shotImg(x.shots[0], 'play', x.name + '的遊戲畫面')}<img class="box" src="${CDN + x.cover}" alt="${esc(x.name)}的封面"></figure><div><h2>${esc(x.zh || x.name)}</h2><p class="en">${x.zh ? esc(x.name) + '，' : ''}${esc(x.maker)}，${x.year} 年</p><p class="lead">${esc(x.lead)}</p><div class="fact"><div><b>${esc(x.kind)}</b><span>類型</span></div><div><b>${esc(x.people)}</b><span>人數</span></div><div><b>${esc(x.view)}</b><span>畫面</span></div></div></div>`, 'shot');
+  // 圖載不到的時候退回插圖，不留空洞
+  first.querySelector('.play').onerror = () => { first.querySelector('figure').innerHTML = `<img class="pic" src="${art}" alt="">` };
+  const pics = el(`<h2>實際畫面</h2>${x.shots.slice(1).map((s, k) => shotImg(s, '', `${x.name}的遊戲畫面 ${k + 2}`)).join('')}<p class="pkn">畫面來自 Steam 商店頁，版權屬於 ${esc(x.maker)}。</p>`, 'pics');
+  pics.querySelectorAll('img').forEach(m => m.onerror = () => { m.remove(); book?.fit(pics) });
   const good = el(`<h2>好玩在哪</h2><ul class="li">${x.good.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`);
-  const hour = el(`<h2>第一個小時</h2><p class="lead">${esc(x.hour)}</p><section class="note" style="margin-top:1.2em"><h3>什麼時候玩</h3><p>${esc(x.mood)}</p></section><a class="btn go" href="${store}" target="_blank" rel="noopener">看實際畫面和價格</a><p class="pkn">會打開 Steam 商店頁，上面有遊戲影片。</p>`);
+  const hour = el(`<h2>第一個小時</h2><p class="lead">${esc(x.hour)}</p><section class="note" style="margin-top:1.2em"><h3>什麼時候玩</h3><p>${esc(x.mood)}</p></section><a class="btn go" href="${store}" target="_blank" rel="noopener">去 Steam 看影片和價格</a><p class="pkn">會打開 Steam 商店頁。</p>`);
   const note = el(`<h2>先知道這些</h2><ul class="li"><li>有繁體中文。</li><li>${esc(x.view)}，沒有第一人稱視角。</li>${x.note.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`);
   const end = el(`<h2>要不要玩</h2><button class="btn lite want"></button><button class="btn pk">存檔</button><p class="pkn">存成一張 A4 遊戲卡。想玩的清單只記在這台裝置。</p>${refs(x)}`), w = end.querySelector('.want');
   const old = [], rest = all.slice(0, now.d + 1).filter(o => o !== x).reverse(), list = () => { const like = kept('play-want'); old.forEach((e, k) => { e.innerHTML = `<h2>之前的遊戲</h2>${rest.slice(k * 9, k * 9 + 9).map(o => `<button data-d="${o.slug}"><span>${esc(o.zh || o.name)}</span><span>${like.includes(o.slug) ? '想玩' : esc(o.kind)}</span></button>`).join('')}` }) };
   for (let k = 0; k < rest.length; k += 9) { const e = el('', 'old'); e.onclick = v => { const b = v.target.closest('[data-d]'); if (b) location.hash = b.dataset.d }; old.push(e) } list();
   const face = () => { const on = kept('play-want').includes(x.slug); w.textContent = on ? '已經放進想玩清單' : '放進想玩清單'; w.classList.toggle('on', on); w.setAttribute('aria-pressed', on) }; face();
   w.onclick = () => { const l = kept('play-want'); kept('play-want', l.includes(x.slug) ? l.filter(s => s !== x.slug) : [...l, x.slug]); face() };
-  PackBtn(end.querySelector('.pk'), '存檔中⋯', '存好了', async () => { const im = await Pic(art), CR = '#f6eedb';
-    await Pack(`開機 ${x.zh || x.name}`, [c => { c.box(0, 0, 1240, 560, '#8fb5b0'); c.t('開機', 80, 64, { f: 'sign', s: 76 }); if (im) c.contain(im, 640, 60, 520, 440); const n = x.zh || x.name, L = c.lines(n, 600, { f: 'sign', s: 100 }), z = L.length > 2 ? 76 : 100; let q = 500 - Math.min(3, c.lines(n, 600, { f: 'sign', s: z }).length) * z * 1.05; c.p(n, 80, q, 600, { f: 'sign', s: z, lh: 1.05 }); c.box(0, 560, 1240, 84, '#b43725'); c.t(`${x.kind}　${x.people}　${x.view}　${x.year} 年`, 80, 584, { s: 34, w: 800, c: CR });
+  PackBtn(end.querySelector('.pk'), '存檔中⋯', '存好了', async () => { const im = await far(CDN + x.shots[0].replace(/\.jpg$/, '.1920x1080.jpg')) || await Pic(art), real = im && im.crossOrigin, CR = '#f6eedb';
+    await Pack(`開機 ${x.zh || x.name}`, [c => { c.box(0, 0, 1240, 560, '#8fb5b0'); c.t('開機', 80, 64, { f: 'sign', s: 76 }); if (real) c.cover(im, 520, 0, 720, 560); else if (im) c.contain(im, 640, 60, 520, 440); const n = x.zh || x.name, L = c.lines(n, 420, { f: 'sign', s: 92 }), z = L.length > 3 ? 64 : 92; let q = 500 - Math.min(3, c.lines(n, 420, { f: 'sign', s: z }).length) * z * 1.05; c.p(n, 80, q, 420, { f: 'sign', s: z, lh: 1.05 }); c.box(0, 560, 1240, 84, '#b43725'); c.t(`${x.kind}　${x.people}　${x.view}　${x.year} 年`, 80, 584, { s: 34, w: 800, c: CR });
       c.shrink(0, 1640, k => { let y = 690; y = c.p(x.lead, 80, y, 1080, { f: 'ming', w: 900, s: 38 * k, lh: 1.5 }) + 24 * k; for (const [h, l] of [['好玩在哪', x.good], ['第一個小時', [x.hour]], ['先知道這些', ['有繁體中文。', ...x.note]], ['什麼時候玩', [x.mood]]]) { c.line(80, y, 1160, y, 2); c.t(h, 80, y + 16 * k, { f: 'sign', s: 44 * k, c: '#b43725' }); let v = y + 8 * k; for (const t of l) v = c.p(t, 340, v, 820, { s: 28 * k }); y = Math.max(v, y + 70 * k) + 14 * k } return y });
       c.p(`${x.maker}　${store}`, 80, 1676, 1080, { s: 20, w: 500, lh: 1.4 }) }]) });
-  pages = () => [{ el: cover.el, cls: 'cover' }, { el: first, cls: 'full', k: '今天這款' }, { el: good, k: '好玩在哪', max: 1.5 }, { el: hour, k: '第一個小時', max: 1.25 }, { el: note, k: '先知道這些', max: 1.45 }, { el: end, k: '要不要玩' }, ...old.map(e => ({ el: e, k: '之前的遊戲' }))];
+  pages = () => [{ el: cover.el, cls: 'cover' }, { el: first, cls: 'full', k: '今天這款' }, { el: pics, k: '實際畫面', max: 1 }, { el: good, k: '好玩在哪', max: 1.5 }, { el: hour, k: '第一個小時', max: 1.25 }, { el: note, k: '先知道這些', max: 1.45 }, { el: end, k: '要不要玩' }, ...old.map(e => ({ el: e, k: '之前的遊戲' }))];
   if (book) book.build(0); else book = Book(() => pages());
 };
 addEventListener('hashchange', () => show(location.hash.slice(1)));

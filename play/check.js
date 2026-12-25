@@ -5,7 +5,7 @@ all.forEach((x, i) => {
   no(!/^[a-z0-9-]+$/.test(x.slug || ''), n + 'slug 只能用小寫英文、數字和連字號');
   no(!Array.isArray(x.title) || x.title.length !== 2 || x.title.some(t => len(t) > 9), n + '標題要兩行，每行最多 9 個字');
   no(len(x.lead) < 10 || len(x.lead) > 60, n + 'lead 要 10 到 60 字');
-  no(!fs.existsSync(at(`../daily/art/${x.art}.webp`)), n + '沒有這張圖'); no(!['生存建造', '種田經營', '動作經營', '溫馨經營', '解謎', '療癒解謎', '探索'].includes(x.kind), n + '類型'); no(!(x.year > 2000) || !x.maker || !x.people || !/^2D/.test(x.view || ''), n + '年份、製作團隊、人數，畫面要是 2D');
+  no(!fs.existsSync(at(`../daily/art/${x.art}.webp`)), n + '沒有這張圖'); no(!/^\d+\/.+\.jpg$/.test(x.cover || '') || x.shots?.length !== 3 || x.shots.some(s => !/^\d+\/.*ss_[0-9a-f]+\.jpg$/.test(s)), n + '要有官方封面 cover 和 3 張遊戲畫面 shots'); no(!['生存建造', '種田經營', '動作經營', '溫馨經營', '解謎', '療癒解謎', '探索'].includes(x.kind), n + '類型'); no(!(x.year > 2000) || !x.maker || !x.people || !/^2D/.test(x.view || ''), n + '年份、製作團隊、人數，畫面要是 2D');
   no(x.good?.length !== 3 || x.good.some(t => len(t) > 40), n + 'good 要 3 則，每則 40 字以內'); no(!x.note?.length || x.note.length > 3 || x.note.some(t => len(t) > 40), n + 'note 1 到 3 則'); no(len(x.hour) < 20 || len(x.hour) > 70, n + 'hour 20 到 70 字'); no(!x.mood || len(x.mood) > 20, n + 'mood 20 字以內'); no(!/^https:\/\/store\.steampowered\.com\/app\/\d+\/$/.test(x.sources?.[0]?.url || ''), n + '第一個來源要是 Steam 商店頁');
   no(!x.sources?.length || x.sources.some(s => !s.name || !/^https:\/\//.test(s.url)), n + '來源連結');
   const t = JSON.stringify(x); no(/——|顯示|明顯/.test(t), n + '有不用的詞或破折號');

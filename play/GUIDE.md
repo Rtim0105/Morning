@@ -29,7 +29,11 @@
 
 - title：兩行，每行最多 9 個字，講出玩起來的感覺。
 - name 原名；zh 官方中文名，沒有就留空字串。
-- art：從 `daily/art/` 挑一張合適的圖，只寫檔名。遊戲畫面和標誌有版權，不要放進網站，頁面上已經有商店連結可以看。
+- art：封面和首頁的繪圖，從 `daily/art/` 挑一張合適的，只寫檔名。
+- cover：官方封面。shots：剛好 3 張遊戲畫面。翻進去一定要看到遊戲實際長怎樣，這是使用者指定的，沒有就不收。
+  - 查法：上面的網址把 data_request 改成 `{"include_assets":true,"include_screenshots":true}`。cover 用 `assets.header_2x`（沒有就 `header`），shots 從 `all_ages_screenshots` 挑，不用 `mature_content_screenshots`。
+  - 寫成 `編號/檔名`，拿掉前面的 `steam/apps/` 和後面的 `?t=`。第一張最重要，選看得出玩法的畫面，不要選純文字或標題畫面。
+  - 圖直接從 Steam 載入，不要下載到這個儲存庫。
 - kind：生存建造、種田經營、動作經營、溫馨經營、解謎、療癒解謎、探索。
 - people 人數；view 以「2D」開頭。
 - good 剛好 3 則，note 1 到 3 則，每則 40 字以內。note 要誠實寫哪裡會煩、會不會緊張、有沒有血腥。
