@@ -36,9 +36,10 @@
   window.Tabs = dir => `<nav class="tabs" aria-label="專欄"><a href="../">昱報</a><b aria-current="page">${(COLUMNS.find(c => c.dir === dir) || {}).name || ''}</b></nav>`;
 }
 
-// 轉場：點首頁的封面，封面從原地放大成整頁；按「昱報」回首頁，封面縮回原位。
-// 做法是先在這一頁鋪一張和封面一樣的紙（sheet），把它存進 sessionStorage，下一頁的 <head> 一開頭就鋪上同一張，等內容畫好才收掉，中間不會閃白。
-// 每一頁 <head> 裡有 id="glide-in" 的那一小段就是在鋪這張紙，新專欄也要照抄。手機設定「減少動態效果」時不做動畫
+// 轉場：點首頁的封面，封面從原地放大成整頁；按「昱報」，封面縮回原位。全程不換網頁：
+// 首頁用一個 iframe 在底下打開專欄，上面蓋一張和封面一樣的紙（sheet），專欄畫好就把紙淡掉，網址用 pushState 換。手指一碰到封面就先開始載入。
+// 專欄直接打開（別人傳的連結）時照樣是獨立的網頁，按「昱報」才需要換頁：先鋪紙、存進 sessionStorage，首頁 <head> 裡 id="glide-in" 的那一小段一開頭就鋪上同一張。
+// 新專欄照抄 <head> 那一段就好。手機設定「減少動態效果」時不做動畫，直接換頁
 {
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, EASE = 'cubic-bezier(.4,.3,.05,1)', doc = document, esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
   const box = () => { const W = innerWidth, H = innerHeight, one = W < 900 || W < H, w = one ? W : W / 2; return { W, H, one, w, q: Math.min(w / 100, H / (one ? 165 : 138)) } };
@@ -53,16 +54,10 @@
   // 縮到首頁那個封面的位置和大小
   const at = r => { const { W, H, w } = box(), s = Math.max(r.width / w, r.height / H); return { transform: `translate(${r.left}px,${r.top}px) scale(${s})`, clipPath: `inset(0 ${W - r.width / s}px ${H - r.height / s}px 0)` } }, full = { transform: 'translate(0px,0px) scale(1)', clipPath: 'inset(0 0 0 0)' };
   const go = u => { location.href = u }, plain = e => e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey;
-  let busy = false;
+  let busy = false, HOST = null; try { if (parent !== window && parent.GlideHost) HOST = parent.GlideHost } catch { }
+  window.HOST = HOST; // 專欄被首頁打開時，這是首頁；單獨打開時是 null
   window.Glide = {
     calm,
-    // 首頁：點下去放大
-    open(card, o, u) {
-      if (busy) return; busy = true; store('sheet-' + o.dir, o); const e = lay(o), r = card.getBoundingClientRect(), rack = doc.getElementById('rack');
-      rack.animate([{ transform: 'scale(1)' }, { transform: 'scale(.95)' }], { duration: 580, easing: EASE, fill: 'forwards' });
-      e.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 110 }); const a = e.animate([at(r), full], { duration: 580, easing: EASE, fill: 'forwards' });
-      pass(e); let gone = false; const done = () => { if (!gone) { gone = true; pass(e); go(u) } }; a.onfinish = done; setTimeout(done, 760);
-    },
     // 首頁：從專欄回來，縮回原位
     back(card, dir) {
       const e = on(); if (!e) return; const r = card.getBoundingClientRect(); if (!r.width) return off();
@@ -71,22 +66,64 @@
     },
     off
   };
+  // 首頁的舞台。放大縮小只動 transform，外框負責裁切、內層反向縮放，手機才不會卡
+  Glide.stage = rack => {
+    const main = rack.closest('main'), HOME = location.href.split(/[?#]/)[0], cardOf = d => rack.querySelector(`[data-dir="${d}"]`), name = doc.title;
+    let S = null, len = 0, skip = false;
+    const bez = x => { let lo = 0, hi = 1, u = x; const f = (u, a, b) => 3 * u * (1 - u) ** 2 * a + 3 * u * u * (1 - u) * b + u ** 3; for (let i = 0; i < 18; i++) { u = (lo + hi) / 2; f(u, .4, .05) < x ? lo = u : hi = u } return f(u, .3, 1) };
+    const move = (s, open, ms) => { const { W, H, w } = box(), r = cardOf(s.dir).querySelector('.cv').getBoundingClientRect(), k = Math.max(r.width / w, r.height / H), A = [], B = [];
+      for (let i = 0; i <= 36; i++) { const e = bez(i / 36), v = open ? 1 - e : e, m = (a, b) => a + (b - a) * v, sx = m(1, r.width / W), sy = m(1, r.height / H), z = m(1, k); A.push({ transform: `translate(${m(0, r.left)}px,${m(0, r.top)}px) scale(${sx},${sy})` }); B.push({ transform: `scale(${z / sx},${z / sy})` }) }
+      const o = { duration: ms, fill: 'both' }; s.inner.animate(B, o); return s.box.animate(A, o) };
+    const kill = s => { if (s) { s.dead = true; clearTimeout(s.t); s.box.remove(); if (S === s) S = null } };
+    // 先在看不到的地方載入，一次只準備一個
+    const warm = d => { if (S) { if (S.dir === d || S.open) return S; kill(S) }
+      const el = cardOf(d), c = COLUMNS.find(x => x.dir === d), o = el.sheet || { dir: d, name: c.name, tint: c.tint, ink: c.ink }, b = doc.createElement('div'); b.style.cssText = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;visibility:hidden;will-change:transform;background:' + o.tint;
+      b.innerHTML = `<div style="position:absolute;inset:0;transform-origin:0 0;will-change:transform"><iframe title="${esc(c.name)}" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe><div style="position:absolute;inset:0;will-change:opacity"></div></div>`;
+      const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = html(o); frame.src = el.href; doc.body.append(b);
+      return S = { dir: d, box: b, inner, frame, sheet, url: el.href, name: c.name } };
+    const bare = s => { if (s.dead || s.closing || !s.ready || !s.open || s.bared) return; s.bared = true; s.sheet.style.pointerEvents = 'none'; s.sheet.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-out', fill: 'forwards' }) };
+    const veil = (s, ms) => { s.bared = false; s.sheet.style.pointerEvents = ''; return s.sheet.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms, easing: 'ease-out', fill: 'forwards' }) };
+    const open = (d, o = {}) => { if (S && S.open) return; const s = warm(d); s.open = true; s.box.style.visibility = ''; main.inert = true;
+      if (!o.keep) { len = history.length + 1; history.pushState({ dir: d }, '', s.url) } doc.title = '昱報《' + s.name + '》';
+      const end = () => { if (s.dead || s.closing) return; s.still = true; s.box.getAnimations().concat(s.inner.getAnimations()).forEach(a => a.cancel()); if (s.ready) s.frame.contentWindow.focus(); cardOf(d).querySelector('.pin')?.remove() };
+      if (o.still) end(); else { move(s, true, 580).onfinish = end; rack.animate([{ transform: 'scale(1)' }, { transform: 'scale(.95)' }], { duration: 580, easing: EASE }) }
+      setTimeout(() => { s.early = true; bare(s) }, o.still ? 0 : 230); s.t = setTimeout(() => { if (!s.ready) location.href = s.url }, 9000) };
+    const shut = (o = {}) => { const s = S; if (!s || !s.open || s.closing) return; s.closing = true; clearTimeout(s.t); main.inert = false; doc.title = name;
+      if (!o.popped) { if (history.length === len) { skip = true; history.back() } else history.replaceState(null, '', HOME) }
+      const end = () => { kill(s); rack.focus({ preventScroll: true }); if (Glide.stale && Glide.stale()) location.reload() }; if (o.still) return end();
+      veil(s, s.bared ? 170 : 1); rack.animate([{ transform: 'scale(.95)' }, { transform: 'scale(1)' }], { duration: 560, easing: EASE }); move(s, false, 560); setTimeout(() => s.box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 140, fill: 'forwards' }), 430); setTimeout(end, 590) };
+    addEventListener('popstate', e => { if (skip) { skip = false; return } const d = e.state && e.state.dir; if (d) { if (S && S.open) { if (S.dir === d) return; shut({ popped: 1, still: 1 }) } open(d, { keep: 1, still: 1 }) } else shut({ popped: 1, still: e.hasUAVisualTransition }) });
+    const card = e => e.target.closest('.mag');
+    rack.addEventListener('click', e => { const el = card(e); if (!el || plain(e)) return; e.preventDefault(); open(el.dataset.dir) });
+    rack.addEventListener('pointerdown', e => { const el = card(e); if (el && !e.button) warm(el.dataset.dir) });
+    rack.addEventListener('pointerover', e => { const el = card(e); if (el && e.pointerType === 'mouse') warm(el.dataset.dir) });
+    // 先把每個專欄的網頁放進瀏覽器的暫存，點的時候更快
+    setTimeout(() => { const up = HOME.replace(/[^/]*$/, ''); for (const u of ['page.css', 'book.js?' + V, 'pack.js?' + V, ...COLUMNS.map(c => c.dir + '/')]) fetch(up + u, { priority: 'low' }).catch(() => { }); if (!S) warm('daily') }, 1800);
+    window.GlideHost = {
+      get open() { return !!(S && S.open) }, close: () => shut(),
+      ready(w) { if (S && S.frame.contentWindow === w) { S.ready = true; if (S.still) w.focus(); if (S.early) bare(S) } },
+      // 專欄要自己重新載入時：正在看就先蓋上紙
+      swap(w, then) { const s = S; if (!s || s.frame.contentWindow !== w) return; s.ready = false; if (!s.bared) return then(); veil(s, 200); setTimeout(then, 210) },
+      hash(h) { if (S && S.open) history.replaceState(history.state, '', S.url + h) }
+    };
+  };
   const dir = (location.pathname.match(/([a-z]+)\/(?:index\.html)?$/) || [])[1], mine = COLUMNS.find(c => c.dir === dir);
+  if (mine && window === top) addEventListener('popstate', () => { if (!location.pathname.includes('/' + dir + '/')) location.reload() });
   if (mine && !calm) {
-    // 專欄頁：內容、字體和主圖都好了，才把紙收掉
-    if (on()) { const t0 = performance.now(); let fonts = false; const look = () => {
-      const e = on(); if (!e) return; const pg = doc.querySelector('#book .pg'), im = pg && pg.querySelector('img'), late = performance.now() - t0 > 2500;
-      if (pg && !fonts) { fonts = true; doc.fonts.ready.then(() => { fonts = 2 }) }
-      if (late || (fonts === 2 && (!im || im.complete))) return requestAnimationFrame(() => { const a = e.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' }); a.onfinish = off; setTimeout(off, 500) });
+    // 專欄頁：內容、封面用到的字體和主圖都好了，才把紙收掉
+    if (on() || HOST) { const t0 = performance.now(); let fonts = false; const look = () => {
+      const e = on(); if (!e && !HOST) return; const pg = doc.querySelector('#book .pg'), im = pg && pg.querySelector('img'), late = performance.now() - t0 > 2500;
+      if (pg && !fonts) { fonts = true; const q = s => (doc.querySelector('#book .pg') || doc).querySelector(s), load = (f, t) => t ? doc.fonts.load(f, t) : 0; Promise.race([doc.fonts.ready, Promise.all([load('400 40px "WDXL Lubrifont TC"', mine.name + '昱報'), load('900 40px "Noto Serif TC"', q('.hl, .say')?.textContent)])]).catch(() => { }).then(() => { fonts = 2 }) }
+      if (late || (fonts === 2 && (!im || im.complete))) { if (HOST) { off(); return HOST.ready(window) } return requestAnimationFrame(() => { const a = e.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' }); a.onfinish = off; setTimeout(off, 500) }) }
       setTimeout(look, 40) }; look() }
     const cloak = then => { busy = true; const e = lay(store('sheet-' + dir) || { dir, name: mine.name, tint: mine.tint, ink: mine.ink }), x = e.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out', fill: 'forwards' }); let gone = false; const done = () => { if (!gone) { gone = true; pass(e); then() } }; x.onfinish = done; setTimeout(done, 350) };
-    Glide.swap = then => { if (!busy) cloak(then) };
+    Glide.swap = then => HOST ? HOST.swap(window, then) : busy || cloak(then);
     // 按「昱報」：封面先淡入蓋住這一頁，回到首頁再縮回去
     addEventListener('click', ev => {
-      const a = ev.target.closest && ev.target.closest('a[href="../"]'); if (!a || plain(ev) || a.target || busy) return; ev.preventDefault(); store('glide-from', dir); cloak(() => go(a.href));
+      const a = ev.target.closest && ev.target.closest('a[href="../"]'); if (!a || plain(ev) || a.target || busy) return; ev.preventDefault(); if (HOST) return HOST.close(); store('glide-from', dir); cloak(() => go(a.href));
     });
     // 同一頁換到別期：舊的畫面淡出，新的在底下接上
-    addEventListener('hashchange', () => { const s = doc.getElementById('stage'); if (!s) return; const c = s.cloneNode(true); c.style.zIndex = 8; c.style.pointerEvents = 'none'; c.inert = true; s.after(c); const a = c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 380, easing: 'ease-out', fill: 'forwards' }); a.onfinish = () => c.remove(); setTimeout(() => c.remove(), 600) });
+    addEventListener('hashchange', () => { if (HOST) HOST.hash(location.hash); const s = doc.getElementById('stage'); if (!s) return; const c = s.cloneNode(true); c.style.zIndex = 8; c.style.pointerEvents = 'none'; c.inert = true; s.after(c); const a = c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 380, easing: 'ease-out', fill: 'forwards' }); a.onfinish = () => c.remove(); setTimeout(() => c.remove(), 600) });
   }
   // 按上一頁回來時，手機會把整頁原封不動拿出來，把放大到一半的紙收掉
   addEventListener('pageshow', e => { if (e.persisted) { busy = false; off(); doc.getElementById('rack')?.getAnimations().forEach(a => a.cancel()) } });
@@ -94,10 +131,10 @@
 
 // 手機常把整頁存起來，打開還是舊的。打開頁面或切回來時和網站上的比對，內容不同就自動換上
 {
-  const get = cache => fetch(location.pathname, { cache }).then(r => r.ok ? r.text() : ''), key = 'fresh' + location.pathname;
-  const mine = window === top && /^http/.test(location.protocol) ? get('force-cache').catch(() => '') : null; let at = 0;
+  const path = location.pathname, get = cache => fetch(path, { cache }).then(r => r.ok ? r.text() : ''), key = 'fresh' + path;
+  const mine = (window === top || window.HOST) && /^http/.test(location.protocol) ? get('force-cache').catch(() => '') : null; let at = 0;
   const fresh = async () => {
-    if (!mine || Date.now() - at < 6e4) return; at = Date.now();
+    if (!mine || Date.now() - at < 6e4 || (window.GlideHost && GlideHost.open)) return; at = Date.now();
     try {
       const a = await mine, b = await get('no-cache');
       if (!a || !b || a === b || Date.now() - (sessionStorage.getItem(key) || 0) < 6e4) return;

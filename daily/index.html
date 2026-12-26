@@ -169,6 +169,7 @@ html,.live,.live body{height:auto;overflow:visible;background:none}
 #sheet *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
 </style>
+<script>var V;try{V=parent.V}catch{}V=V||Math.floor(Date.now()/6e4)</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body>
@@ -375,8 +376,8 @@ data-art 可放一或兩個圖名，用空格分開。執行 node art.js 看今�
 .k-mailbox{background-image:url(art/mailbox.webp)}
 </style>
 <!-- 雜誌排版與翻頁：原樣保留 -->
-<script>document.write('<script src="../columns.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
-<script>document.write('<script src="../pack.js?'+Math.floor(Date.now()/6e4)+'"><\/script>')</script>
+<script>document.write('<script src="../columns.js?'+V+'"><\/script>')</script>
+<script>document.write('<script src="../pack.js?'+V+'"><\/script>')</script>
 <script>
 {
 const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
@@ -417,7 +418,7 @@ const cuts = (el, id, i, tilt = 7) => {
   return b ? `<div class="cut k-${b}" style="transform:translate(17%,-13%) rotate(${t()}deg) scale(.68)"></div><div class="cut k-${a}" style="transform:translate(-11%,8%) rotate(${t()}deg) scale(.84)"></div>` : `<div class="cut k-${a}" style="transform:rotate(${t()}deg)"></div>`;
 };
 // 切換標籤和其他專欄的連結，清單在上一層的 columns.js
-const inApp = self !== top, HERE = 'daily', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'music', name: '唱盤' }, { dir: 'books', name: '週讀' }, { dir: 'food', name: '開飯' }, { dir: 'puzzle', name: '一題' }];
+const inApp = self !== top && !window.HOST, HERE = 'daily', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'music', name: '唱盤' }, { dir: 'books', name: '週讀' }, { dir: 'food', name: '開飯' }, { dir: 'puzzle', name: '一題' }];
 const goto = (dir, t, c = '') => `<a${c && ` class="${c}"`} href="${inApp ? 'https://rtim0105.github.io/Morning/' + (dir && dir + '/') + '" target="_blank" rel="noopener' : '../' + (dir && dir + '/')}">${t}</a>`;
 const tabs = () => Tabs(HERE);
 const make = (one, W, H, q) => {
