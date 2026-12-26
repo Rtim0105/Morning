@@ -16,4 +16,4 @@ const names = all.map(x => x.name), dup = names.filter((n, i) => names.indexOf(n
 if (bad.length) { console.error(bad.join('\n')); process.exitCode = 1 } else console.log(`格式正確，共 ${all.length} 道。照順序：${names.join('、')}`);
 if (wait.length) process.exitCode = 1, console.log('還缺照片：' + wait.join('、'));
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date()), left = all.length - 1 - Math.round((Date.parse(today) - Date.parse('2026-12-25')) / 864e5);
-console.log(left < 90 ? `存量剩 ${Math.max(0, left)} 天，今天要補 14 道` : `存量還有 ${left} 天，今天不用補`);
+console.log(require('../stock.js')(__dirname, left, '道'));

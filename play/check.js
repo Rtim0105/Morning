@@ -14,4 +14,4 @@ for (const k of ['slug', 'name']) { const l = all.map(x => x[k]), d = l.filter((
 if (bad.length) { console.error(bad.join('\n')); process.exitCode = 1 } else console.log(`格式正確，共 ${all.length} 款。照順序：${all.map(x => x.name).join('、')}`);
 const g = all.slice(-14), s = g.filter(x => x.kind === '生存建造').length / g.length; if (s < .5) { console.error('最近 14 款的生存建造不到一半'); process.exitCode = 1 }
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date()), left = all.length - 1 - Math.round((Date.parse(today) - Date.parse('2026-12-25')) / 864e5);
-console.log(left < 90 ? `存量剩 ${Math.max(0, left)} 天，今天要補 14 款` : `存量還有 ${left} 天，今天不用補`);
+console.log(require('../stock.js')(__dirname, left, '款'));
