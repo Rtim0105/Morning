@@ -31,7 +31,8 @@
 - about：兩段，合計 260 字以內。facts：3 到 4 則，每則 80 字以內。start：三首，name 歌名，why 一句話。
 - art：封面主圖，從 `daily/art/` 挑一張跟這張專輯的故事有關的，不用副檔名，跟前一張不同。color：唱片圓標的顏色，選深一點，上面的字是米白色，所以不要用黃色這種淺色。
 - spotify：專輯頁網址，一定要有，找不到的就換一張專輯。用 WebSearch 限定 `open.spotify.com` 找，確認歌手、年份和曲目對得上，選原版，不選重製版或精選輯。
-- 聽歌的按鈕只有 Spotify 和 Apple Music，不放 YouTube，這是使用者指定的。Apple Music 用歌手加專輯名稱自動開台灣區的搜尋，不用填欄位。
+- 聽歌的按鈕只有 Spotify 和 Apple Music，不放 YouTube，這是使用者指定的。
+- apple：Apple Music 台灣區的專輯頁，寫成 `https://music.apple.com/tw/album/數字`。用 curl 抓 `https://itunes.apple.com/search?term=歌手 專輯&country=tw&entity=album`，歌手、曲數、年份對得上的那一筆，`collectionId` 就是數字，選原版。查太快會回 403，每次隔 8 秒，日文歌手改用羅馬拼音比較找得到。真的沒有就不寫這個欄位，按鈕會自動改成開搜尋頁。
 - 專輯要在台灣聽得到：用 curl 抓專輯頁，`og:restrictions:country:allowed` 裡要有 `TW`。沒有就換另一個版本，都沒有就換一張專輯。`start` 的歌名照這一頁的寫法。
 - cover：真正的專輯封面，一定要有，這是使用者指定的（封面和首頁用繪圖，翻進去放實際的樣子）。用 curl（被擋再用雲端瀏覽器）抓 `https://open.spotify.com/oembed?url=專輯頁網址`，`thumbnail_url` 最後 24 個字就是 cover（前面的 `ab67616d00001e02` 不要）。圖直接從 Spotify 載入，不要下載到這個儲存庫，也不要自己畫一張。上線後用雲端瀏覽器打開 `https://rtim0105.github.io/Morning/music/preview.html?from=原本的張數`，一次看新加的封面對不對，紅色代表載不到。
 - sources：至少一個，name 和 url。
