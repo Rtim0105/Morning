@@ -10,14 +10,13 @@ html.big[data-col=home],html.big[data-col=home] body{background:var(--ink);color
 .big .pin{right:0;top:0;z-index:4;background:#0d0d0d;color:#fff;transform:none;box-shadow:none;font:900 12px/1 var(--hei);padding:5px 7px}
 .big[data-col=home] main{width:100%}
 .big #rack{display:flex;flex-direction:column;gap:0;padding:0;--n:10.3}
-/* 刊名是日出：黑色天空，太陽從第一條黃色的《號外》升起來，字碰到太陽就變黑。.day 是同一份字，只露出太陽裡的部分 */
-.big #rack h1{--x:50%;--y:112%;--r:min(43vw,21vh);flex:none;height:23.5vh;height:23.5dvh;align-self:stretch;width:auto;margin:0;position:relative;overflow:hidden;background:#0d0d0d;color:#fff;font:900 min(46vw,21.5vh)/1 var(--sign);letter-spacing:0;-webkit-mask:none;mask:none}
-.big h1 span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:1.5vw;padding:0 0 .04em}.big h1 i{font-style:normal}.big h1 .day{background:#ffd400;color:#0d0d0d;clip-path:circle(var(--r) at var(--x) var(--y))}
+/* 刊名是報頭：白底明體，跟專欄的黑體色帶分開 */
+.big #rack h1{flex:none;height:21vh;height:21dvh;align-self:stretch;width:auto;margin:0;background:#fff;color:#0d0d0d;font:900 min(37vw,17vh)/1 "Noto Serif TC",serif;letter-spacing:0;display:flex;align-items:center;justify-content:center;gap:min(13vw,6vh);padding:0 0 .05em;-webkit-mask:none;mask:none}.big h1 i{font-style:normal}
 .big .mag{flex:1 1 0}.big .cv{display:flex;align-items:center;gap:12px;padding:0 0 0 4vw;box-shadow:none;transition:none;container-type:size}.big .mag:hover .cv,.big .mag:focus-visible .cv{transform:none}
 .big .cv b{position:static;flex:none;font:900 min(94cqh,18.6cqw)/1 var(--sign);letter-spacing:-.05em;padding-bottom:.06em}
 .big .cv q{position:static;height:auto;background:none;color:inherit;padding:0;flex:1;display:block;font:900 clamp(14px,4.15cqw,26px)/1.32 var(--hei);z-index:3}
 .big .cv img{position:absolute;right:42px;top:8cqh;bottom:auto;width:16.5cqw;height:130cqh;object-position:50% 0;filter:none}
-@media(min-aspect-ratio:1/1){.big #rack{display:grid;grid-template:repeat(9,minmax(0,1fr))/minmax(0,.62fr) 1fr}.big #rack h1{--y:100%;--r:min(30vw,48vh);grid-row:1/-1;height:auto;font-size:min(47vh,30vw)}.big h1 span{flex-direction:column;gap:0;justify-content:center;padding:0;line-height:1.02}.big .mag{grid-column:2!important;grid-row:auto!important}.big .cv{gap:3cqw;padding-left:2vw}.big .cv b{font-size:min(94cqh,16cqw)}.big .cv q{font-size:clamp(15px,30cqh,28px)}.big .cv img{width:22cqw;height:170cqh}}
+@media(min-aspect-ratio:1/1){.big #rack{display:grid;grid-template:repeat(9,minmax(0,1fr))/minmax(0,.62fr) 1fr}.big #rack h1{grid-row:1/-1;height:auto;font-size:min(44vh,28vw);flex-direction:column;justify-content:center;gap:2vh;padding:0}.big .mag{grid-column:2!important;grid-row:auto!important}.big .cv{gap:3cqw;padding-left:2vw}.big .cv b{font-size:min(94cqh,16cqw)}.big .cv q{font-size:clamp(15px,30cqh,28px)}.big .cv img{width:22cqw;height:170cqh}}
 /* 封面 */
 .big .cover .cv{display:block;position:relative;padding:0;container-type:normal}.big .cover .cv .tabs{position:relative;z-index:4}
 .big .tabs{gap:16px}.big .tabs>*,.big .tabs>b{box-shadow:none;background:none;color:var(--ink);padding:0;margin:0;font-size:17px;font-weight:900}
