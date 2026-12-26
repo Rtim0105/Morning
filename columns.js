@@ -36,6 +36,10 @@
   window.Tabs = dir => `<nav class="tabs" aria-label="專欄"><a href="../">昱報</a><b aria-current="page">${(COLUMNS.find(c => c.dir === dir) || {}).name || ''}</b></nav>`;
 }
 
+// 試用中的「大字」版面：每個專欄換成亮色
+window.Look = document.documentElement.classList.contains('big');
+if (Look) { const T = { daily: '#ffd400', music: '#ff8fb0', books: '#1fae6b', beast: '#ff5a1f', play: '#5cc8ff', case: '#e4e4e0', care: '#c79bff', food: '#ff4a3d', puzzle: '#b8e600' }; COLUMNS.forEach(c => { c.tint = T[c.dir] || c.tint; c.ink = '#0d0d0d'; c.strip = '#0d0d0d' }) }
+
 // 轉場：點首頁的封面，封面從原地放大成整頁；按「昱報」，封面縮回原位。全程不換網頁：
 // 首頁用一個 iframe 在底下打開專欄，上面蓋一張和封面一樣的紙（sheet），專欄畫好就把紙淡掉，網址用 pushState 換。手指一碰到封面就先開始載入。
 // 專欄直接打開（別人傳的連結）時照樣是獨立的網頁，按「昱報」才需要換頁：先鋪紙、存進 sessionStorage，首頁 <head> 裡 id="glide-in" 的那一小段一開頭就鋪上同一張。
@@ -48,8 +52,11 @@
   // 一張和專欄封面同樣排法的紙。o：name 刊名、tint 底色、ink 字色、strip 色帶、sk 色帶字色、title 標題、art 主圖的完整網址
   const html = o => { const { H, one, w, q } = box(), p = n => (n * q).toFixed(1) + 'px';
     return `<div class="paper" style="position:absolute;inset:0;background-color:${o.tint};--wash:${o.tint};background-size:100% 100%,560px"></div><div style="position:absolute;left:0;top:0;width:${w}px;height:100%;display:flex;flex-direction:column;color:${o.ink}"><div style="flex:none;height:50px"></div><div style="flex:none;font:400 ${one ? `min(${p(45)},${(.34 * H).toFixed(1)}px)` : `${(.27 * H).toFixed(1)}px`}/.98 'WDXL Lubrifont TC','Chiron Hei HK','Noto Sans CJK TC',sans-serif;letter-spacing:-.02em;padding:0 ${p(5)};margin:${p(2)} 0;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px">${esc(o.name)}</div><div style="position:relative;flex:1 1 0;min-height:0">${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;inset:0 ${p(6)} ${p(-2)} auto;width:calc(100% - ${p(12)});height:calc(100% + ${p(1)});object-fit:contain;object-position:100% 100%;filter:drop-shadow(4px 5px 0 #0003)">` : ''}</div>${o.title ? `<div style="position:relative;flex:none;background:${o.strip};color:${o.sk};padding:${p(5)} ${p(6)} calc(${p(5)} + 6px);clip-path:polygon(0 7px,6% 2px,13% 8px,22% 3px,31% 9px,40% 2px,52% 7px,61% 1px,70% 8px,82% 3px,91% 9px,100% 4px,100% 100%,0 100%)"><div style="font:800 clamp(16px,${p(2.8)},20px)/1.5 sans-serif">&nbsp;</div><div style="font:900 ${p(10.5)}/1.25 'Noto Serif TC','Noto Serif CJK TC',serif;white-space:pre-line">${esc(o.title.join('\n'))}</div></div>` : ''}</div>` };
+  // 試用中的「大字」版面（?look=big，樣式在 look.css）：封面的排法不同，這張紙也要跟著不同
+  const bigHtml = o => { const { H, one, q } = box(), f = Math.min(100 * q, .465 * H), n = x => x.toFixed(1) + 'px', F = "'Noto Sans TC','Noto Sans CJK TC',sans-serif";
+    return `<div style="position:absolute;inset:0;background:${o.tint}"></div><div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:#0d0d0d"><div style="position:absolute;left:0;top:${n(.052 * H)};width:1em;font:900 ${n(f)}/.96 ${F};word-break:break-all">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;right:${n((one ? -2 : 2) * q)};top:${one ? 27 : 22}%;width:${n((one ? 66 : 80) * q)};height:${one ? 47 : 54}%;object-fit:contain;object-position:100% 50%;transform:rotate(6deg)">` : ''}${o.title ? `<div style="position:absolute;left:0;bottom:0;background:#0d0d0d;color:#fff;padding:${n(3 * q)} ${n(5 * q)} ${n(3.6 * q)}"><div style="font:800 clamp(16px,${n(2.8 * q)},20px)/1.5 sans-serif">&nbsp;</div><div style="font:900 ${n(8.6 * q)}/1.25 ${F};letter-spacing:-.02em;white-space:pre-line">${esc(o.title.join('\n'))}</div></div>` : ''}</div>` };
   const CSS = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;will-change:transform,clip-path,opacity;pointer-events:none';
-  const lay = o => { off(); const e = doc.createElement('div'); e.id = 'glide'; e.style.cssText = CSS; e.innerHTML = html(o); doc.documentElement.append(e); return e };
+  const lay = o => { off(); const e = doc.createElement('div'); e.id = 'glide'; e.style.cssText = CSS; e.innerHTML = (window.Look ? bigHtml : html)(o); doc.documentElement.append(e); return e };
   const pass = e => store('glide', { t: Date.now(), h: e.innerHTML, css: CSS });
   // 縮到首頁那個封面的位置和大小
   const at = r => { const { W, H, w } = box(), s = Math.max(r.width / w, r.height / H); return { transform: `translate(${r.left}px,${r.top}px) scale(${s})`, clipPath: `inset(0 ${W - r.width / s}px ${H - r.height / s}px 0)` } }, full = { transform: 'translate(0px,0px) scale(1)', clipPath: 'inset(0 0 0 0)' };
@@ -79,14 +86,14 @@
     const warm = d => { if (S) { if (S.dir === d || S.open) return S; kill(S) }
       const el = cardOf(d), c = COLUMNS.find(x => x.dir === d), o = el.sheet || { dir: d, name: c.name, tint: c.tint, ink: c.ink }, b = doc.createElement('div'); b.style.cssText = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;visibility:hidden;will-change:transform;background:' + o.tint;
       b.innerHTML = `<div style="position:absolute;inset:0;transform-origin:0 0;will-change:transform"><iframe title="${esc(c.name)}" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe><div style="position:absolute;inset:0;will-change:opacity"></div></div>`;
-      const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = html(o); frame.src = el.href; doc.body.append(b);
+      const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = (window.Look ? bigHtml : html)(o); frame.src = el.href; doc.body.append(b);
       return S = { dir: d, box: b, inner, frame, sheet, url: el.href, name: c.name } };
     const bare = s => { if (s.dead || s.closing || !s.ready || !s.open || s.bared) return; s.bared = true; s.sheet.style.pointerEvents = 'none'; s.sheet.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-out', fill: 'forwards' }) };
     const veil = (s, ms) => { s.bared = false; s.sheet.style.pointerEvents = ''; return s.sheet.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms, easing: 'ease-out', fill: 'forwards' }) };
     const open = (d, o = {}) => { if (S && S.open) return; const s = warm(d); s.open = true; s.box.style.visibility = ''; main.inert = true;
       if (!o.keep) { len = history.length + 1; history.pushState({ dir: d }, '', s.url) } doc.title = '昱報《' + s.name + '》';
       const end = () => { if (s.dead || s.closing) return; s.still = true; s.box.getAnimations().concat(s.inner.getAnimations()).forEach(a => a.cancel()); if (s.ready) s.frame.contentWindow.focus(); cardOf(d).querySelector('.pin')?.remove() };
-      if (o.still) end(); else { move(s, true, 580).onfinish = end; rack.animate([{ transform: 'scale(1)' }, { transform: 'scale(.95)' }], { duration: 580, easing: EASE }) }
+      if (o.still) end(); else { if (window.Look) s.box.firstChild.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 170 }); move(s, true, 580).onfinish = end; rack.animate([{ transform: 'scale(1)' }, { transform: 'scale(.95)' }], { duration: 580, easing: EASE }) }
       setTimeout(() => { s.early = true; bare(s) }, o.still ? 0 : 230); s.t = setTimeout(() => { if (!s.ready) location.href = s.url }, 9000) };
     const shut = (o = {}) => { const s = S; if (!s || !s.open || s.closing) return; s.closing = true; clearTimeout(s.t); main.inert = false; doc.title = name;
       if (!o.popped) { if (history.length === len) { skip = true; history.back() } else history.replaceState(null, '', HOME) }

@@ -27,7 +27,7 @@ const build = page => {
   book.replaceChildren(); box = []; book.style.left = (one ? 0 : W) + 'px'; B = Math.ceil(Math.hypot(W, H) * 2.4);
   els = list.map((p, i) => {
     const d = document.createElement('div'), n = document.createElement('div'); d.className = `pg paper ${p.cls || ''} ${i % 2 ? 'R' : 'L'}`; d.style.cssText = `width:${W}px;height:${H}px;left:0`;
-    n.className = 'in'; n.append(p.el); d.append(n);
+    n.className = 'in'; n.append(p.el); d.append(n); p.el.querySelectorAll('h2').forEach(h => h.style.setProperty('--n', Math.max(2, [...h.textContent].reduce((s, c) => s + (c < '\u2000' ? .6 : 1), 0))));
     if (!/cover|end/.test(p.cls || '')) d.insertAdjacentHTML('beforeend', `<div class="foot"><nav><a class="hm" href="../">昱報</a><button data-to="0">封面</button><button class="pf">打包</button></nav><b class="ck"></b><span>${p.k ? p.k + '　' : ''}${i + 1}</span></div>`);
     // 每一頁都能打包：各專欄把 window.Take 換成自己的打包動作
     const pf = d.querySelector('.pf'); if (pf) window.PackBtn && window.Take ? PackBtn(pf, '打包中', '好了', () => Take(), '再試') : pf.remove();
