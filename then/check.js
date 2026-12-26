@@ -5,7 +5,7 @@ all.forEach((x, i) => {
   no(isNaN(t) || t.toISOString().slice(5, 10) !== x.slug, n + 'slug 要是兩位數的月-日，例如 03-05'); no(!Number.isInteger(x.year) || x.year > +new Date().getFullYear(), n + 'year 要是西元年的數字');
   no(out(x.name, 2, 14), n + 'name 14 字以內'); no(!Array.isArray(x.title) || x.title.length !== 2 || x.title.some(t => len(t) > 9), n + '標題要兩行，每行最多 9 個字'); no(out(x.lead, 10, 60), n + 'lead 要 10 到 60 字');
   no(out(x.where, 1, 9), n + 'where 9 字以內'); no(x.story?.length !== 2 || out(x.story.join(''), 60, 230), n + 'story 兩段，合計 60 到 230 字');
-  no(x.more?.length !== 3 || x.more.some(t => out(t, 6, 50)), n + 'more 三則，每則 50 字以內'); no(out(x.ask, 6, 40) || !/？$/.test(x.ask), n + 'ask 一個問句，40 字以內');
+  no(x.more?.length !== 3 || x.more.some(t => out(t, 6, 50)), n + 'more 三則，每則 50 字以內');
   no(!fs.existsSync(at(`../daily/art/${x.art}.webp`)), n + '沒有這張插圖'); no(x.art === all[i - 1]?.art, n + '插圖和前一筆一樣');
   const f = at(x.photo?.src || '-'); no(!x.photo?.by || !x.photo.license || !/^https:\/\//.test(x.photo.page || '') || !fs.existsSync(f), n + '照片要有檔案、by、license、page'); no(fs.existsSync(f) && fs.statSync(f).size > 450e3, n + '照片超過 450KB');
   no(!x.sources?.length || x.sources.some(s => !s.name || !/^https:\/\//.test(s.url)), n + '來源連結'); no(/——|顯示|明顯/.test(JSON.stringify(x)), n + '有不用的詞或破折號');

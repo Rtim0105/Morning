@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.png?3">
 <link rel="apple-touch-icon" href="../icon.png?3">
-<meta name="description" content="每天一件以前的今天發生過的事，附照片、故事和一個可以聊的問題。">
+<meta name="description" content="每天一件以前的今天發生過的事，附照片和故事。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Sans+TC:wght@900&display=swap">
 <link rel="stylesheet" href="../page.css">
 <style>
@@ -51,20 +51,19 @@ const show = d => {
   const first = el(`<figure><img class="whole" src="${art}" alt=""></figure><div><h2>${esc(x.name)}</h2><p class="lead">${esc(x.lead)}</p><div class="fact">${fact.map(f => `<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div><p class="by">${P.note ? esc(P.note) + '。<br>' : ''}圖片：<a href="${esc(P.page)}" target="_blank" rel="noopener">${esc(P.by)}，${esc(P.license)}</a></p></div>`, 'shot');
   let shot; Pic(P.src).then(m => { if (!m) return; shot = m; m.alt = x.name; if (P.whole) m.className = 'whole'; else m.style.objectPosition = `${P.focus ?? 50}% 50%`; first.querySelector('figure').replaceChildren(m) });
   const file = el(`<h2>那天的事</h2>${x.story.map(t => `<p>${esc(t)}</p>`).join('')}<div class="pic"><img src="${art}" alt=""></div>`, 'file fill');
-  const clue = el(`<h2>你知道嗎</h2><ol class="even">${x.more.map((t, k) => `<li><i>${k + 1}</i>${esc(t)}</li>`).join('')}</ol>`, 'clue fill');
+  const clue = el(`<h2>你知道嗎</h2><ol class="even">${x.more.map((t, k) => `<li><i>${k + 1}</i>${esc(t)}</li>`).join('')}</ol><p class="ref">資料來源：${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p>`, 'clue fill');
   // 之前的那天：從昨天往回排，還沒到的日子不先列出來
-  const past = [...Array(now).keys()].reverse().map(k => all[k]).filter(o => o !== x), last = `<h2>聊聊看</h2><section class="now"><b>今天的問題</b><p>${esc(x.ask)}</p></section>`;
-  const near = innerHeight < 600 ? 0 : 3, row = o => `<button data-d="${o.slug}"><span>${esc(o.name)}</span><span>${esc(side(o))}</span></button>`, jump = v => { const b = v.target.closest('[data-d]'); if (b) location.hash = b.dataset.d };
-  const end = el(`${last}<p class="ref">資料來源：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p><div class="gap"><img src="${art}" alt=""></div>${near && past.length ? `<div class="old"><h3 class="sub">之前的那天</h3>${past.slice(0, near).map(row).join('')}</div>` : ''}`, 'tail fill'); end.onclick = jump;
-  const old = [], rest = past.slice(near); for (let k = 0; k < rest.length; k += 9) { const e = el(`<h2>之前的那天</h2>${rest.slice(k, k + 9).map(row).join('')}`, 'old'); e.onclick = jump; old.push(e) }
+  const past = [...Array(now).keys()].reverse().map(k => all[k]).filter(o => o !== x);
+  const row = o => `<button data-d="${o.slug}"><span>${esc(o.name)}</span><span>${esc(side(o))}</span></button>`, jump = v => { const b = v.target.closest('[data-d]'); if (b) location.hash = b.dataset.d };
+  const old = []; for (let k = 0; k < past.length; k += 9) { const e = el(`<h2>之前的那天</h2>${past.slice(k, k + 9).map(row).join('')}<div class="gap"><img src="${art}" alt=""></div>`, 'old fill'); e.onclick = jump; old.push(e) }
   window.Take = async () => { const im = await Pic(art), BG = '#ffb37a';
     await Pack(`那天 ${x.name}`, [c => { c.box(0, 0, 1240, 1754, '#fff'); c.box(0, 0, 1240, 640, BG); c.t('那天', 80, 56, { f: 'sign', s: 76 }); if (shot) P.whole ? c.contain(shot, 640, 40, 520, 560) : c.cover(shot, 540, 0, 700, 640); else if (im) c.contain(im, 700, 80, 460, 480);
       const n = z => c.lines(x.name, 430, { f: 'sign', s: z }).length, z = n(88) > 2 ? 64 : 88, bar = fact.map(f => f[0]).join('　'); c.p(x.name, 80, 600 - n(z) * z * 1.12, 430, { f: 'sign', s: z, lh: 1.12 }); c.box(0, 640, 1240, 76, c.INK); c.t(bar, 80, 660, { s: c.fitS(bar, 1080, { s: 32, w: 800 }), w: 800, c: '#fff' });
       c.shrink(0, 1650, k => { let y = 752; const s = 29 * k; y = c.p(x.lead, 80, y, 1080, { s: 34 * k, w: 800, lh: 1.5 }) + 14 * k; for (const t of x.story) y = c.p(t, 80, y, 1080, { s, lh: 1.7 }) + 10 * k; y += 16 * k; c.t('你知道嗎', 80, y, { f: 'sign', s: 46 * k }); y += 68 * k;
         x.more.forEach((t, i) => { c.line(80, y, 1160, y, 1.5); c.t(i + 1, 80, y + 12 * k, { f: 'sign', s: 46 * k }); y = Math.max(c.p(t, 140, y + 12 * k, 1020, { s, lh: 1.6 }), y + 62 * k) + 12 * k });
-        const h = c.lines(x.ask, 1010, { s: 34 * k, w: 800 }).length * 34 * k * 1.5 + 92 * k; y += 10 * k; c.box(80, y, 1080, h, c.INK); c.t('聊聊看', 112, y + 20 * k, { f: 'sign', s: 34 * k, c: BG }); c.p(x.ask, 112, y + 66 * k, 1010, { s: 34 * k, w: 800, lh: 1.5, c: '#fff' }); return y + h }, 1.35);
+        return y }, 1.35);
       c.p(`資料：${x.sources.map(s => s.name).join('；')}　圖片：${P.by}，${P.license}${P.note ? '，' + P.note : ''}`, 80, 1680, 1080, { s: 19, w: 500, lh: 1.4 }) }]) };
-  pages = () => [{ el: cover.el, cls: 'cover' }, { el: first, cls: 'full', k: x.name }, { el: file, k: '那天的事', max: 1.3 }, { el: clue, cls: 'tone', k: '你知道嗎', max: 1.35 }, { el: end, k: '聊聊看', max: 1.25 }, ...old.map(e => ({ el: e, k: '之前的那天' }))];
+  pages = () => [{ el: cover.el, cls: 'cover' }, { el: first, cls: 'full', k: x.name }, { el: file, k: '那天的事', max: 1.3 }, { el: clue, cls: 'tone', k: '你知道嗎', max: 1.35 }, ...old.map(e => ({ el: e, k: '之前的那天' }))];
   if (book) book.build(0); else book = Book(() => pages());
 };
 addEventListener('hashchange', () => show(location.hash.slice(1)));
