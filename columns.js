@@ -28,6 +28,7 @@
     { dir: 'beast', name: '異獸', when: '每天一種怪生物', tint: '#76803f', ink: '#f6eedb', strip: '#1c1816', feed: 'beast/beasts.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `beast/art/${x.art}.svg` } } },
     { dir: 'play', name: '開機', when: '每天一款遊戲', tint: '#8fb5b0', ink: '#1c1816', strip: '#b43725', feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'case', name: '懸案', when: '每天一個謎團', tint: '#3a322d', ink: '#f6eedb', strip: '#e0a336', feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'care', name: '記得', when: '每週一換新', tint: '#6a4560', ink: '#f6eedb', strip: '#e6b9a6', feed: 'care/issues.json', pick: l => ({ date: l[0].slug, title: l[0].title, art: `daily/art/${l[0].art}.webp` }) },
     { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#b43725', ink: '#f6eedb', strip: '#f0e2c0', feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
     { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: '#e0a336', ink: '#1c1816', strip: '#1c1816', today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
   ];
