@@ -1028,5 +1028,2277 @@
     "url": "https://en.wikipedia.org/wiki/Thorny_devil"
    }
   ]
+ },
+ {
+  "slug": "bush-dog",
+  "title": [
+   "先找到化石",
+   "才發現還活著"
+  ],
+  "name": "藪犬",
+  "latin": "Speothos venaticus",
+  "art": "bush-dog",
+  "photo": {
+   "src": "photos/bush-dog.jpg",
+   "by": "Evan Hargus",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bush_Dogs_at_the_Detroit_Zoo.jpg",
+   "focus": 5
+  },
+  "lead": "腿短短、臉像小熊的野狗，跟同伴一起在森林和河邊打獵。",
+  "cm": 75,
+  "size": "身長 57 到 75 公分，肩高 20 到 30 公分",
+  "home": "中美洲和南美洲",
+  "eat": "大型齧齒動物等獵物",
+  "odd": "一開始大家以為牠早就滅絕了。",
+  "why": "科學家在巴西的山洞找到牠的骨頭，把牠寫成滅絕的動物，後來才看到活的。這種「死而復生」的物種，叫拉撒路物種。",
+  "more": [
+   "腳趾之間有蹼，游泳游得更好。",
+   "一胎通常三到六隻小狗。",
+   "人工飼養最長可以活 10 年。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Bush dog",
+    "url": "https://en.wikipedia.org/wiki/Bush_dog"
+   }
+  ]
+ },
+ {
+  "slug": "swordbill",
+  "title": [
+   "嘴巴比",
+   "身體還長的鳥"
+  ],
+  "name": "刀嘴蜂鳥",
+  "latin": "Ensifera ensifera",
+  "art": "swordbill",
+  "photo": {
+   "src": "photos/swordbill.jpg",
+   "by": "Andy Morffew",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_(male)_at_Guango_Lodge,_Ecuador_(21310837273).jpg",
+   "focus": 20
+  },
+  "lead": "綠色的小蜂鳥，前面伸出一根跟身體差不多長的嘴。",
+  "cm": 14,
+  "size": "身體 13 到 14 公分，嘴 8 到 12 公分",
+  "home": "安地斯山脈",
+  "eat": "長筒形花朵的花蜜",
+  "odd": "不算尾巴，牠是唯一嘴比身體長的鳥。",
+  "why": "有一種百香果的花，管子特別長，別的鳥喝不到。牠和這種花一起演化，花越來越長，嘴也越來越長。",
+  "more": [
+   "嘴太長，整理羽毛只能用腳抓。",
+   "休息時把嘴抬高，脖子才不會累。",
+   "會倒著飛，也會停在空中。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Sword-billed hummingbird",
+    "url": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
+   }
+  ]
+ },
+ {
+  "slug": "quoll",
+  "title": [
+   "身上有白點",
+   "袋鼠的親戚"
+  ],
+  "name": "東方袋鼬",
+  "latin": "Dasyurus viverrinus",
+  "art": "quoll",
+  "photo": {
+   "src": "photos/quoll.jpg",
+   "by": "Dr.GunjanPandey",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eastern_quoll_Gunjan_Pandey.jpg",
+   "focus": 0
+  },
+  "lead": "貓的大小，尖尖的鼻子，褐色或黑色的毛上撒滿白點。",
+  "cm": 66,
+  "size": "公的連尾巴 53 到 66 公分",
+  "home": "澳洲塔斯馬尼亞",
+  "eat": "小動物、昆蟲、果實和草",
+  "odd": "一次最多生 30 隻，媽媽卻只有六到八個奶頭。",
+  "why": "寶寶一出生就要爬進袋子，搶到奶頭才活得下來。牠在澳洲本島 1963 年後就看不到了，現在有人把牠放回有圍籬的保護區。",
+  "more": [
+   "同一窩可以有褐色也有黑色的。",
+   "會去撿袋獾吃剩的肉。",
+   "晚上在紫外線下會發光，2025 年第一次在野外拍到。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Eastern quoll",
+    "url": "https://en.wikipedia.org/wiki/Eastern_quoll"
+   }
+  ]
+ },
+ {
+  "slug": "echidna",
+  "title": [
+   "身上長刺",
+   "還會下蛋"
+  ],
+  "name": "短吻針鼴",
+  "latin": "Tachyglossus aculeatus",
+  "art": "echidna",
+  "photo": {
+   "src": "photos/echidna.jpg",
+   "by": "Krigore",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tachyglossus_aculeatus_%E2%80%93_Short-beaked_echidna_%E2%80%93_Kolczatka_australijska.jpg",
+   "focus": 80
+  },
+  "lead": "像刺蝟，也像食蟻獸，嘴巴是一根細管子，走路搖搖晃晃。",
+  "cm": 45,
+  "size": "身長 30 到 45 公分",
+  "home": "澳洲和新幾內亞",
+  "eat": "螞蟻和白蟻",
+  "odd": "牠是哺乳類，卻跟鴨嘴獸一樣會下蛋。",
+  "why": "牠的舌頭可以伸出 18 公分，一分鐘進出一百次。鼻子還能感覺到很弱的電，幫牠找到地底下的蟲。",
+  "more": [
+   "十隻公的會排成一列，跟著一隻母的走好幾個星期。",
+   "游泳時把鼻子伸出水面，當成呼吸管。",
+   "動物園裡最長壽的一隻，活到 49 歲。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Short-beaked echidna",
+    "url": "https://en.wikipedia.org/wiki/Short-beaked_echidna"
+   }
+  ]
+ },
+ {
+  "slug": "lyrebird",
+  "title": [
+   "會學電鋸聲",
+   "和相機快門"
+  ],
+  "name": "華麗琴鳥",
+  "latin": "Menura novaehollandiae",
+  "art": "lyrebird",
+  "photo": {
+   "src": "photos/lyrebird.jpg",
+   "by": "Melburnian",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lyrebird.jpg"
+  },
+  "lead": "咖啡色的大鳥，公的尾巴打開，像一把古希臘的豎琴。",
+  "cm": 100,
+  "size": "公的大約 1 公尺，尾巴就有 70 公分",
+  "home": "澳洲東南部的森林",
+  "eat": "土裡的昆蟲和小動物",
+  "odd": "牠學得會二十種鳥叫，還有汽車警報器。",
+  "why": "公鳥在森林裡堆幾個圓圓的土丘當舞台，把尾巴整個張開，一邊跳舞一邊唱。學得越多，越能吸引母鳥。",
+  "more": [
+   "牠是世界上最大的鳴禽之一。",
+   "一年可以翻動每公頃 200 公噸的落葉和土。",
+   "澳洲的 10 分錢硬幣上就是牠。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Superb lyrebird",
+    "url": "https://en.wikipedia.org/wiki/Superb_lyrebird"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "hooded-seal",
+  "title": [
+   "鼻孔裡吹出",
+   "一顆紅氣球"
+  ],
+  "name": "冠海豹",
+  "latin": "Cystophora cristata",
+  "art": "hooded-seal",
+  "photo": {
+   "src": "photos/hooded-seal.jpg",
+   "by": "NOAA Fisheries",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Hooded_seal_crop.JPG"
+  },
+  "lead": "銀灰色帶黑斑的大海豹。公的生氣時，從鼻孔吹出一顆粉紅色的球。",
+  "cm": 260,
+  "size": "公的平均 2.6 公尺，最長 3.5 公尺",
+  "home": "北大西洋的浮冰",
+  "eat": "魚、磷蝦和小型甲殼類",
+  "odd": "寶寶只喝四天奶，是哺乳類裡最短的。",
+  "why": "媽媽的奶有六成是脂肪，寶寶一天胖 7 公斤，四天體重就變兩倍。冰會裂、會漂走，長得快才安全。",
+  "more": [
+   "氣囊平常垂在上唇前面，吹起來才變大。",
+   "有的可以潛到 1,000 公尺以下，待 52 分鐘。",
+   "寶寶背是藍灰色，大約 14 個月後換掉。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Hooded seal",
+    "url": "https://en.wikipedia.org/wiki/Hooded_seal"
+   }
+  ]
+ },
+ {
+  "slug": "mara",
+  "title": [
+   "長腿天竺鼠",
+   "一輩子一個伴"
+  ],
+  "name": "巴塔哥尼亞野兔",
+  "latin": "Dolichotis patagonum",
+  "art": "mara",
+  "photo": {
+   "src": "photos/mara.jpg",
+   "by": "Hugo Hulsberg",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dolichotis_patagonum_99386074.jpg"
+  },
+  "lead": "臉像天竺鼠，耳朵像兔子，腿細細長長像小鹿。",
+  "cm": 75,
+  "size": "身長 69 到 75 公分",
+  "home": "阿根廷的草原",
+  "eat": "草和果實",
+  "odd": "牠不是兔子，是天竺鼠和水豚的親戚。",
+  "why": "牠們選好伴侶就在一起一輩子。母的吃草時，公的坐在旁邊看有沒有敵人。小孩放在大家共用的洞裡，最多有 29 對一起用。",
+  "more": [
+   "剛出生的寶寶，幾乎馬上就會走。",
+   "有一群不知道怎麼跑到杜拜附近的沙漠，大約 200 隻。",
+   "一天有將近一半的時間在吃。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Patagonian mara",
+    "url": "https://en.wikipedia.org/wiki/Patagonian_mara"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "satanic-gecko",
+  "title": [
+   "躲在樹上的",
+   "一片枯葉"
+  ],
+  "name": "撒旦葉尾守宮",
+  "latin": "Uroplatus phantasticus",
+  "art": "satanic-gecko",
+  "photo": {
+   "src": "photos/satanic-gecko.jpg",
+   "by": "Julien Renoult",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Uroplatus_phantasticus_12893423.jpg",
+   "focus": 70
+  },
+  "lead": "尾巴像被蟲咬過的枯葉，眼睛上面還有兩根小角，掛在樹枝上完全看不出來。",
+  "cm": 9,
+  "size": "大約 9 公分",
+  "home": "馬達加斯加島的森林",
+  "eat": "蟋蟀和蛾等昆蟲",
+  "odd": "有的尾巴還有缺口，像葉子爛了一塊。",
+  "why": "白天牠貼在樹枝上，把身體壓扁，連影子都不見。真的被發現，就張開嘴，露出嚇人的鮮紅色。",
+  "more": [
+   "沒有眼皮，髒了就用舌頭舔眼睛。",
+   "可以丟掉尾巴騙過敵人。",
+   "環境一被破壞，牠就住不下去。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Uroplatus phantasticus",
+    "url": "https://en.wikipedia.org/wiki/Uroplatus_phantasticus"
+   }
+  ]
+ },
+ {
+  "slug": "binturong",
+  "title": [
+   "全身聞起來",
+   "像剛爆的爆米花"
+  ],
+  "name": "熊狸",
+  "latin": "Arctictis binturong",
+  "art": "binturong",
+  "photo": {
+   "src": "photos/binturong.jpg",
+   "by": "Tassilo Rau",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Binturong_in_Overloon.jpg",
+   "focus": 75
+  },
+  "lead": "黑色長毛、白色鬍鬚，尾巴跟身體差不多長，慢慢在樹上走。",
+  "cm": 84,
+  "size": "身長 71 到 84 公分，尾巴 66 到 69 公分",
+  "home": "南亞和東南亞的森林",
+  "eat": "主要吃果實，特別是無花果",
+  "odd": "尿裡有一種成分，跟爆米花的香味一模一樣。",
+  "why": "那個成分叫 2-乙醯基-1-吡咯啉，玉米爆開時也會產生。牠走過的樹枝會留下味道，讓別隻知道這裡有人。",
+  "more": [
+   "尾巴可以捲住樹枝，像第五隻手。",
+   "牠幫無花果散播種子，對森林很重要。",
+   "英文俗名 bearcat，把熊和貓湊在一起。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Binturong",
+    "url": "https://en.wikipedia.org/wiki/Binturong"
+   }
+  ]
+ },
+ {
+  "slug": "armadillo-lizard",
+  "title": [
+   "害怕的時候",
+   "咬住自己尾巴"
+  ],
+  "name": "犰狳環尾蜥",
+  "latin": "Ouroboros cataphractus",
+  "art": "armadillo-lizard",
+  "photo": {
+   "src": "photos/armadillo-lizard.jpg",
+   "by": "cndyntdhn",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cu19.jpg"
+  },
+  "lead": "全身是方方的硬鱗，尾巴帶刺，一受驚就捲成一個甜甜圈。",
+  "cm": 9,
+  "size": "身體 7.5 到 9 公分，不算尾巴",
+  "home": "南非西岸的乾燥地區",
+  "eat": "白蟻等昆蟲和蜘蛛",
+  "odd": "牠是少數不下蛋、直接生寶寶的蜥蜴。",
+  "why": "捲起來以後，軟軟的肚子藏在中間，外面只剩硬鱗和尾巴的刺，敵人很難下口。",
+  "more": [
+   "屬名 Ouroboros，來自神話裡咬著尾巴的蛇。",
+   "最多三十到六十隻住在一起，大多數沒那麼多。",
+   "媽媽有時候會餵小孩，蜥蜴裡很少見。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Armadillo girdled lizard",
+    "url": "https://en.wikipedia.org/wiki/Armadillo_girdled_lizard"
+   }
+  ]
+ },
+ {
+  "slug": "tapir",
+  "title": [
+   "前半黑後半白",
+   "像沒畫完"
+  ],
+  "name": "馬來貘",
+  "latin": "Tapirus indicus",
+  "art": "tapir",
+  "photo": {
+   "src": "photos/tapir.jpg",
+   "by": "Rufus46",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg",
+   "focus": 0
+  },
+  "lead": "頭和腳是黑的，中間一大塊白，鼻子短短會動，像沒長完的大象。",
+  "cm": 250,
+  "size": "身長 1.8 到 2.5 公尺，肩高 90 到 110 公分",
+  "home": "馬來半島和蘇門答臘",
+  "eat": "草、葉子、嫩芽和果實",
+  "odd": "小時候身上全是白點和白條，像小西瓜。",
+  "why": "寶寶的花紋像樹葉間的光點，在森林裡很難發現，長大才換成黑白兩色。牠是美洲以外，唯一還活著的貘。",
+  "more": [
+   "喜歡住在水邊，常常泡水、游泳。",
+   "可以活到 30 歲。",
+   "野外成年的不到 2,500 隻。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Malayan tapir",
+    "url": "https://en.wikipedia.org/wiki/Malayan_tapir"
+   }
+  ]
+ },
+ {
+  "slug": "spatuletail",
+  "title": [
+   "尾巴掛著",
+   "兩把小扇子"
+  ],
+  "name": "葉尾蜂鳥",
+  "latin": "Loddigesia mirabilis",
+  "art": "spatuletail",
+  "photo": {
+   "src": "photos/spatuletail.jpg",
+   "by": "thibaudaronson",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Loddigesia_mirabilis_114707728.jpg",
+   "focus": 60
+  },
+  "lead": "小小的蜂鳥，尾巴兩根羽毛又細又長，交叉以後，末端各有一片紫黑色的圓片。",
+  "cm": 17,
+  "size": "公的 15 到 17 公分，尾巴占 11 到 13 公分",
+  "home": "秘魯北部的山裡",
+  "eat": "花蜜",
+  "odd": "數量估計不到一千隻，只住在秘魯。",
+  "why": "公鳥聚在一起，在空中跳舞給母鳥看，甩動那兩片圓圓的尾巴。牠只住在秘魯北部山裡一小塊地方，當地人種了三萬多棵樹幫牠。",
+  "more": [
+   "尾巴長度超過全身的一半。",
+   "母鳥尾巴短一點，也沒有圓片。",
+   "牠每天照固定路線，一朵一朵去找花。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Marvelous spatuletail",
+    "url": "https://en.wikipedia.org/wiki/Marvelous_spatuletail"
+   }
+  ]
+ },
+ {
+  "slug": "sawfish",
+  "title": [
+   "臉上長一把",
+   "兩面的鋸子"
+  ],
+  "name": "大齒鋸鰩",
+  "latin": "Pristis pristis",
+  "art": "sawfish",
+  "photo": {
+   "src": "photos/sawfish.jpg",
+   "by": "Diliff",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pristis_pristis_-_Georgia_Aquarium_Jan_2006.jpg",
+   "focus": 7
+  },
+  "lead": "像鯊魚，其實是魟魚的親戚，嘴巴前面伸出一把長長的鋸子。",
+  "cm": 700,
+  "size": "常見 2 到 2.5 公尺，最大紀錄 7 公尺",
+  "home": "全世界的熱帶海岸，也會游進河裡",
+  "eat": "魚、貝類和甲殼類",
+  "odd": "鋸子兩邊，各有 14 到 24 顆牙。",
+  "why": "牠用鋸子翻開海底的泥找吃的，也會衝進魚群裡左右揮。牠的數量掉得很快，以前住的地方，只剩四成不到確定還有牠。",
+  "more": [
+   "小隻的鋸子占全長三成，長大比例會變小。",
+   "媽媽可能會回到自己出生的地方生小孩。",
+   "國際自然保護聯盟列為極度瀕危。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Largetooth sawfish",
+    "url": "https://en.wikipedia.org/wiki/Largetooth_sawfish"
+   }
+  ]
+ },
+ {
+  "slug": "aardvark",
+  "title": [
+   "豬鼻子、兔耳朵",
+   "一晚吃五萬隻"
+  ],
+  "name": "土豚",
+  "latin": "Orycteropus afer",
+  "art": "aardvark",
+  "photo": {
+   "src": "photos/aardvark.jpg",
+   "by": "Theo Kruse Burgers' Zoo",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aardvark_(Orycteropus_afer).jpg",
+   "focus": 10
+  },
+  "lead": "背拱得高高的，鼻子像豬，耳朵像兔子，尾巴又粗又長。",
+  "cm": 130,
+  "size": "身長 105 到 130 公分，不算尾巴",
+  "home": "撒哈拉以南的非洲",
+  "eat": "螞蟻和白蟻",
+  "odd": "整個管齒目，現在就剩牠這一種。",
+  "why": "牠晚上出門，用有力的前腳挖開蟻窩，再伸出 30 公分長的黏舌頭舔。皮很厚，螞蟻咬、白蟻叮都不怕。",
+  "more": [
+   "有紀錄一個晚上吃掉五萬隻昆蟲。",
+   "住的地洞可以長到 13 公尺，還有好幾個出入口。",
+   "會游泳，水流很急也沒問題。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Aardvark",
+    "url": "https://en.wikipedia.org/wiki/Aardvark"
+   }
+  ]
+ },
+ {
+  "slug": "markhor",
+  "title": [
+   "頭上兩根",
+   "螺旋開瓶器"
+  ],
+  "name": "捻角山羊",
+  "latin": "Capra falconeri",
+  "art": "markhor",
+  "photo": {
+   "src": "photos/markhor.jpg",
+   "by": "Rufus46",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Markhor_Schraubenziege_Capra_falconeri_Zoo_Augsburg-02.jpg"
+  },
+  "lead": "長長的鬍子和鬃毛，頭上兩根往上捲的大角，站在陡峭的山壁上。",
+  "cm": 115,
+  "size": "肩高 65 到 115 公分",
+  "home": "巴基斯坦、阿富汗和中亞的高山",
+  "eat": "草和樹葉",
+  "odd": "公羊的角可以長到 160 公分。",
+  "why": "牠是巴基斯坦的國獸，角像開瓶器一樣一圈一圈往上捲。以前很多人為了角獵牠，後來開始保護，2013 年估計有 5,800 隻左右。",
+  "more": [
+   "波斯文的名字，字面意思是「吃蛇的」。",
+   "母羊也有角，最長 25 公分。",
+   "阿富汗有一種偶戲，用的就是牠的木偶。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Markhor",
+    "url": "https://en.wikipedia.org/wiki/Markhor"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "pygmy-seahorse",
+  "title": [
+   "比指甲還小",
+   "躲在珊瑚上"
+  ],
+  "name": "巴氏豆丁海馬",
+  "latin": "Hippocampus bargibanti",
+  "art": "pygmy-seahorse",
+  "photo": {
+   "src": "photos/pygmy-seahorse.jpg",
+   "by": "SamuelTa",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hippocampus_bargibanti_-_Samuel_Taverne.jpg"
+  },
+  "lead": "不到兩公分，身上一粒一粒的粉紅疙瘩，跟海扇長得一模一樣。",
+  "cm": 2,
+  "size": "不到 2 公分",
+  "home": "日本南部、印尼到澳洲北部",
+  "eat": "小型甲殼類等浮游動物",
+  "odd": "是在實驗室裡檢查珊瑚時，才被發現的。",
+  "why": "1969 年，一位研究人員採了海扇回來，放進實驗室，檢查時才看到上面有小海馬。牠的顏色和疙瘩，跟海扇的珊瑚蟲一樣。",
+  "more": [
+   "一輩子都住在海扇上，一片上最多找到 28 隻。",
+   "由爸爸懷孕，有一次生了 34 隻。",
+   "有灰底紅疙瘩，也有黃底橘疙瘩。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Hippocampus bargibanti",
+    "url": "https://en.wikipedia.org/wiki/Hippocampus_bargibanti"
+   },
+   {
+    "name": "維基百科（英文），Seahorse",
+    "url": "https://en.wikipedia.org/wiki/Seahorse"
+   }
+  ]
+ },
+ {
+  "slug": "elephant-seal",
+  "title": [
+   "會吼的大鼻子",
+   "重三千公斤"
+  ],
+  "name": "南象鼻海豹",
+  "latin": "Mirounga leonina",
+  "art": "elephant-seal",
+  "photo": {
+   "src": "photos/elephant-seal.jpg",
+   "by": "Antoine Lamielle",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg"
+  },
+  "lead": "公的比小貨車還重，鼻子垂到嘴巴前面，一吼整個海灘都聽得見。",
+  "cm": 580,
+  "size": "公的 4.6 到 5.8 公尺，母的 2.6 到 3 公尺",
+  "home": "南極附近的海和島嶼",
+  "eat": "魷魚和魚",
+  "odd": "除了鯨魚這一類，牠是最大的海洋哺乳動物。",
+  "why": "公的比母的重好幾倍。繁殖季節牠用大鼻子發出吼聲，搶海灘上的地盤。平常潛到 400 至 1,000 公尺深抓魷魚。",
+  "more": [
+   "每次潛水都超過 20 分鐘，一次接一次。",
+   "小海豹剛出生 40 公斤，斷奶時長到 120 公斤以上。",
+   "19 世紀差點被獵光，現在大約有 70 萬隻。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Southern elephant seal",
+    "url": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+   }
+  ]
+ },
+ {
+  "slug": "wombat",
+  "title": [
+   "腿短短的",
+   "挖地道高手"
+  ],
+  "name": "袋熊",
+  "latin": "Vombatus ursinus",
+  "art": "wombat",
+  "photo": {
+   "src": "photos/wombat.jpg",
+   "by": "JJ Harrison",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+   "focus": 15
+  },
+  "lead": "矮矮胖胖，腿短短，大鼻子，走起路來像一台小推土機。",
+  "cm": 100,
+  "size": "大約 1 公尺，27 公斤",
+  "home": "澳洲東南部和塔斯馬尼亞",
+  "eat": "草",
+  "odd": "有袋動物裡，只有牠的牙齒一直長。",
+  "why": "牠吃的草很粗，牙齒一直磨，也一直長，邊邊自己會變利。白天睡在自己挖的地道，過幾天就換一間。",
+  "more": [
+   "同一間睡 1 到 9 天，就搬去別間。",
+   "兩年才生一隻小孩。",
+   "野外平均活 15 年。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Common wombat",
+    "url": "https://en.wikipedia.org/wiki/Common_wombat"
+   }
+  ]
+ },
+ {
+  "slug": "tuatara",
+  "title": [
+   "比恐龍還早",
+   "的家族"
+  ],
+  "name": "喙頭蜥",
+  "latin": "Sphenodon punctatus",
+  "art": "tuatara",
+  "photo": {
+   "src": "photos/tuatara.jpg",
+   "by": "Sid Mosdell",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tuatara_(5205719005).jpg",
+   "focus": 85
+  },
+  "lead": "看起來像蜥蜴，背上一排軟刺，跟蜥蜴卻是不同的一家。",
+  "cm": 61,
+  "size": "公的大約 61 公分，母的 45 公分",
+  "home": "紐西蘭的小島",
+  "eat": "昆蟲、蜥蜴、海鳥的蛋和小鳥",
+  "odd": "這一家只剩牠，其他都滅絕了。",
+  "why": "牠的家族兩億四千多萬年前就有，恐龍時代到處都是。現在只剩紐西蘭這一種，喜歡涼涼的天氣，冬天會冬眠。",
+  "more": [
+   "平均活 60 年，有的超過 100 歲。",
+   "上排牙齒有兩排，下排剛好卡在中間。",
+   "10 到 20 年才長大，四年才生一次蛋。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Tuatara",
+    "url": "https://en.wikipedia.org/wiki/Tuatara"
+   }
+  ]
+ },
+ {
+  "slug": "olm",
+  "title": [
+   "住在洞裡的龍",
+   "十年不吃也行"
+  ],
+  "name": "洞螈",
+  "latin": "Proteus",
+  "art": "olm",
+  "photo": {
+   "src": "photos/olm.jpg",
+   "by": "Boštjan Burger",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Proteus_anguinus_Postojnska_Jama_Slovenija.jpg",
+   "focus": 95
+  },
+  "lead": "細長的粉白色身體，四隻小小的腳，脖子旁邊有一叢紅色的鰓。",
+  "cm": 25,
+  "size": "平均 23 到 25 公分，有的到 40 公分",
+  "home": "斯洛維尼亞、克羅埃西亞一帶的地下水",
+  "eat": "水裡的小蝦、小蟲",
+  "odd": "實驗裡，牠十年沒吃東西還活著。",
+  "why": "洞裡沒有光，牠的眼睛沒有發育，改靠鼻子和耳朵，還能感覺很弱的電。一輩子都住在水裡，長大了也留著外面的鰓。",
+  "more": [
+   "1689 年的書寫到，大雨把牠沖出來，當地人以為是洞裡的龍的小孩。",
+   "估計最長可以活到 58 歲。",
+   "平均 12 年半才生一次。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Olm",
+    "url": "https://en.wikipedia.org/wiki/Olm"
+   }
+  ]
+ },
+ {
+  "slug": "archerfish",
+  "title": [
+   "用嘴巴射水",
+   "把蟲打下來"
+  ],
+  "name": "射水魚",
+  "latin": "Toxotes jaculatrix",
+  "art": "archerfish",
+  "photo": {
+   "src": "photos/archerfish.jpg",
+   "by": "Pierre Pericard",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix_580492570.jpg"
+  },
+  "lead": "銀色的身體，背上幾塊黑斑，在水面下瞄準樹葉上的小蟲。",
+  "cm": 20,
+  "size": "平均 20 公分，最長 30 公分",
+  "home": "印度洋到太平洋的河口、紅樹林",
+  "eat": "岸邊的昆蟲，也吃小魚和蝦蟹",
+  "odd": "從水裡看出去東西會偏掉，牠照樣射得準。",
+  "why": "牠把舌頭頂住上顎，變成一根管子，再用力把水擠出去。多數能射 1.5 公尺遠，大隻的可以射到 2、3 公尺。",
+  "more": [
+   "蟲一掉進水裡，牠 0.05 秒內就能趕到。",
+   "枝葉很低的時候，乾脆跳起來咬。",
+   "兩隻眼睛一起對準目標，這在魚裡面很少見。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Banded archerfish",
+    "url": "https://en.wikipedia.org/wiki/Banded_archerfish"
+   }
+  ]
+ },
+ {
+  "slug": "olinguito",
+  "title": [
+   "認錯一百年",
+   "才知道是新的"
+  ],
+  "name": "小尖吻浣熊",
+  "latin": "Bassaricyon neblina",
+  "art": "olinguito",
+  "photo": {
+   "src": "photos/olinguito.jpg",
+   "by": "Mark Gurney",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Olinguito_ZooKeys_324,_solo.jpg",
+   "focus": 100
+  },
+  "lead": "圓臉、大眼睛、蓬鬆的橘褐色毛，像泰迪熊和貓的混合。",
+  "cm": 36,
+  "size": "身長大約 36 公分，尾巴差不多長",
+  "home": "哥倫比亞和厄瓜多的雲霧森林",
+  "eat": "果實，也吃昆蟲和花蜜",
+  "odd": "2013 年才正式有自己的名字。",
+  "why": "1923 年就有人採到牠的標本，當時認成別的動物。美國的動物園還養過一隻叫 Ringerl 的，跟別種配對一直沒成功，因為牠根本是另一種。",
+  "more": [
+   "名字裡的 neblina，西班牙文是「霧」。",
+   "牠是浣熊家族裡最小的，大約 900 公克。",
+   "美洲 35 年來，第一次發現新的食肉目動物。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Olinguito",
+    "url": "https://en.wikipedia.org/wiki/Olinguito"
+   }
+  ]
+ },
+ {
+  "slug": "tarsier",
+  "title": [
+   "眼睛太大",
+   "轉不動"
+  ],
+  "name": "菲律賓眼鏡猴",
+  "latin": "Carlito syrichta",
+  "art": "tarsier",
+  "photo": {
+   "src": "photos/tarsier.jpg",
+   "by": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg",
+   "focus": 25
+  },
+  "lead": "只有手掌大，兩顆眼睛占掉半張臉，細長的手指抓著小樹枝。",
+  "cm": 16,
+  "size": "高 8.5 到 16 公分",
+  "home": "菲律賓的保和、薩馬和雷伊泰等島",
+  "eat": "昆蟲、蜘蛛、小蜥蜴和小鳥",
+  "odd": "跟體重比，牠的眼睛是哺乳類裡最大的。",
+  "why": "白天瞳孔縮成一條線，晚上放大到快占滿整顆眼睛。腳踝的骨頭特別長，可以從一棵樹跳到 3 公尺外的另一棵。",
+  "more": [
+   "牠會用人聽不到的超音波講話。",
+   "尾巴大約是身體的兩倍長。",
+   "野外可以活到 24 歲，被抓來養會短很多。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Philippine tarsier",
+    "url": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+   }
+  ]
+ },
+ {
+  "slug": "horned-lizard",
+  "title": [
+   "從眼睛",
+   "噴血嚇跑敵人"
+  ],
+  "name": "德州角蜥",
+  "latin": "Phrynosoma cornutum",
+  "art": "horned-lizard",
+  "photo": {
+   "src": "photos/horned-lizard.jpg",
+   "by": "Patrick Alexander",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Phrynosoma_cornutum_-_Flickr_-_aspidoscelis_(9).jpg",
+   "focus": 95
+  },
+  "lead": "扁扁圓圓像一塊小鬆餅，頭上一圈尖角，趴在沙地上很難發現。",
+  "cm": 13,
+  "size": "身體長度母的大約 13 公分，公的 9 公分",
+  "home": "美國中南部到墨西哥東北部",
+  "eat": "七成是收割蟻",
+  "odd": "牠能從眼角噴出血，最遠 1.5 公尺。",
+  "why": "遇到危險，牠先把身體吹胖，讓鱗片立起來，敵人就很難吞。還有一招，是從眼角噴血。一次可能用掉體重的 6%。",
+  "more": [
+   "每天平均只走 50 公尺。",
+   "另外至少還有三種角蜥也會這一招。",
+   "有一隻叫老瑞普，後來變成卡通青蛙的靈感。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Texas horned lizard",
+    "url": "https://en.wikipedia.org/wiki/Texas_horned_lizard"
+   }
+  ]
+ },
+ {
+  "slug": "dugong",
+  "title": [
+   "整天低頭",
+   "吃草的海牛"
+  ],
+  "name": "儒艮",
+  "latin": "Dugong dugon",
+  "art": "dugong",
+  "photo": {
+   "src": "photos/dugong.jpg",
+   "by": "Gejuni",
+   "license": "CC BY-SA 3.0 de",
+   "page": "https://commons.wikimedia.org/wiki/File:Dugong.JPG"
+  },
+  "lead": "圓滾滾的灰色身體，嘴巴朝下，尾巴像鯨魚，一路低頭吃草。",
+  "cm": 300,
+  "size": "很少超過 3 公尺，重約 420 公斤",
+  "home": "印度洋到太平洋的溫暖淺海",
+  "eat": "海草",
+  "odd": "牠最近的親戚，體型大很多，18 世紀被獵光了。",
+  "why": "那個親戚叫史特拉海牛。儒艮現在還分布在 37 個國家和地區的海裡，可是生得很慢，數量一直在減少。",
+  "more": [
+   "可以活到 70 歲以上。",
+   "剛出生就有 1.2 公尺長。",
+   "台灣海域隔了 88 年，又有人看到活的。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Dugong",
+    "url": "https://en.wikipedia.org/wiki/Dugong"
+   }
+  ]
+ },
+ {
+  "slug": "naked-mole-rat",
+  "title": [
+   "沒有毛",
+   "活得比誰都久"
+  ],
+  "name": "裸鼴鼠",
+  "latin": "Heterocephalus glaber",
+  "art": "naked-mole-rat",
+  "photo": {
+   "src": "photos/naked-mole-rat.jpg",
+   "by": "Kein keen",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Webs180130-rat.jpg"
+  },
+  "lead": "粉紅色、皺巴巴、幾乎沒有毛，兩顆大門牙露在嘴巴外面。",
+  "cm": 10,
+  "size": "大約 8 到 10 公分",
+  "home": "非洲東北部的地底下",
+  "eat": "植物的塊根",
+  "odd": "完全沒有氧氣，牠可以撐 18 分鐘。",
+  "why": "牠們像螞蟻一樣，一群只有一隻女王生小孩，其他負責挖洞、找吃的、顧小孩。一窩平均七、八十隻，地道可以長達 3 到 5 公里。",
+  "more": [
+   "最長可以活到 37 歲，齧齒動物裡的第一名。",
+   "皮膚不太會痛，也很少得癌症。",
+   "嘴唇長在門牙後面，挖土不會吃到土。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Naked mole-rat",
+    "url": "https://en.wikipedia.org/wiki/Naked_mole-rat"
+   }
+  ]
+ },
+ {
+  "slug": "red-handfish",
+  "title": [
+   "不愛游泳",
+   "用手走路的魚"
+  ],
+  "name": "紅手魚",
+  "latin": "Thymichthys politus",
+  "art": "red-handfish",
+  "photo": {
+   "src": "photos/red-handfish.jpg",
+   "by": "Mark Green／CSIRO",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2535_The_Red_Handfish.jpg",
+   "focus": 80
+  },
+  "lead": "身上紅紅的，皺著一張臉，兩片胸鰭長得像手，在海底一步一步走。",
+  "cm": 8,
+  "size": "平均全長 8 公分",
+  "home": "澳洲塔斯馬尼亞的一個海灣",
+  "eat": "小型甲殼類和海蟲",
+  "odd": "野外只剩兩塊小礁石上找得到牠。",
+  "why": "那兩塊礁石，每塊直徑都不到 50 公尺。海藻被海膽吃光，牠就沒地方躲、沒地方下蛋。研究人員在水族缸裡幫牠們繁殖，養出了兩百多隻。",
+  "more": [
+   "蛋產在海草的底部，一次 30 到 60 顆，爸媽會守著。",
+   "小魚孵出來不會漂走，直接住在海底。",
+   "國際自然保護聯盟列為極度瀕危。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Red handfish",
+    "url": "https://en.wikipedia.org/wiki/Red_handfish"
+   }
+  ]
+ },
+ {
+  "slug": "gerenuk",
+  "title": [
+   "站起來吃葉子",
+   "像迷你長頸鹿"
+  ],
+  "name": "長頸羚",
+  "latin": "Litocranius walleri",
+  "art": "gerenuk",
+  "photo": {
+   "src": "photos/gerenuk.jpg",
+   "by": "Laura Wolf",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:San_diego_zoo_group_3_DSC_0908_(35305473932).jpg"
+  },
+  "lead": "脖子細長、腿也細長，用後腿站得直直的，伸長脖子吃樹葉。",
+  "cm": 105,
+  "size": "肩高 80 到 105 公分",
+  "home": "非洲東部的乾燥灌木林",
+  "eat": "樹葉、嫩芽和花",
+  "odd": "平常幾乎不用喝水，從葉子就夠了。",
+  "why": "牠用兩隻後腳站起來，脖子伸直，可以吃到兩公尺高的葉子。別的羚羊吃不到，牠就不用跟大家搶。",
+  "more": [
+   "只有公的有角，彎成 S 形。",
+   "英文另一個名字叫「長頸鹿瞪羚」。",
+   "人工飼養可以活 13 年以上。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Gerenuk",
+    "url": "https://en.wikipedia.org/wiki/Gerenuk"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "paddlefish",
+  "title": [
+   "鼻子前面",
+   "裝了一支槳"
+  ],
+  "name": "美洲匙吻鱘",
+  "latin": "Polyodon spathula",
+  "art": "paddlefish",
+  "photo": {
+   "src": "photos/paddlefish.jpg",
+   "by": "U.S. Fish and Wildlife Service",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Paddlefish-USFWS-Fish-and-Aquatic-Conservation-2160x1440.jpg",
+   "focus": 2
+  },
+  "lead": "像小鯊魚，前面多一片又長又扁的槳，張著大嘴在河裡游。",
+  "cm": 150,
+  "size": "平均 1.5 公尺，重 27 公斤",
+  "home": "美國密西西比河流域",
+  "eat": "浮游動物",
+  "odd": "長大以後沒有牙齒，張嘴游就能吃飯。",
+  "why": "那支槳上有很多感應器，可以找到成群的浮游動物。牠張開大嘴往前游，用鰓把吃的濾下來。",
+  "more": [
+   "匙吻鱘這一家現在只剩牠一種。",
+   "這一家的化石，最早到 1 億 2,500 萬年前。",
+   "有的可以活 60 年以上。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），American paddlefish",
+    "url": "https://en.wikipedia.org/wiki/American_paddlefish"
+   }
+  ]
+ },
+ {
+  "slug": "pignose",
+  "title": [
+   "豬鼻子的烏龜",
+   "在河裡飛"
+  ],
+  "name": "豬鼻龜",
+  "latin": "Carettochelys insculpta",
+  "art": "pignose",
+  "photo": {
+   "src": "photos/pignose.jpg",
+   "by": "Bjoertvedt",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Carettochelys_insculpta_01.JPG",
+   "focus": 0
+  },
+  "lead": "鼻子像豬，四隻腳像海龜的鰭，在淡水裡划起來像在飛。",
+  "cm": 75,
+  "size": "背甲最長 70 到 75 公分",
+  "home": "澳洲北部和新幾內亞南部的河流",
+  "eat": "無花果的果實、花和葉子，也吃蝦和螺",
+  "odd": "蛋泡到水，寶寶才決定孵出來。",
+  "why": "媽媽把蛋下在河邊的沙灘。等雨季來，水淹過來，或氣壓突然下降，寶寶就知道可以出來了，剛好游進河裡。",
+  "more": [
+   "這一家以前到處都有，現在只剩牠。",
+   "1981 到 2011 年，數量少了一半以上。",
+   "母的要到 18 歲以上才成熟。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Pig-nosed turtle",
+    "url": "https://en.wikipedia.org/wiki/Pig-nosed_turtle"
+   }
+  ]
+ },
+ {
+  "slug": "fossa",
+  "title": [
+   "像貓又像狗",
+   "馬島的王"
+  ],
+  "name": "馬島長尾狸貓",
+  "latin": "Cryptoprocta ferox",
+  "art": "fossa",
+  "photo": {
+   "src": "photos/fossa.jpg",
+   "by": "Ran Kirlian",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cryptoprocta_Ferox.JPG",
+   "focus": 100
+  },
+  "lead": "身體細長，臉像貓，尾巴跟身體差不多長，頭朝下也能爬下樹。",
+  "cm": 80,
+  "size": "身長 70 到 80 公分，尾巴 65 到 70 公分",
+  "home": "馬達加斯加島",
+  "eat": "狐猴等小動物",
+  "odd": "看起來像小型美洲獅，跟貓卻不同科。",
+  "why": "馬達加斯加沒有貓科動物，牠自己演化成貓的樣子。腳踝很靈活，可以頭朝下爬下樹，也能從一棵樹跳到另一棵。",
+  "more": [
+   "牠是島上最大的肉食哺乳類。",
+   "只有牠抓得到所有種類的狐猴，大隻的也不例外。",
+   "保護區裡估計大約有 2,500 隻。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Fossa (animal)",
+    "url": "https://en.wikipedia.org/wiki/Fossa_(animal)"
+   }
+  ]
+ },
+ {
+  "slug": "frilled-lizard",
+  "title": [
+   "打不贏的時候",
+   "先撐傘嚇人"
+  ],
+  "name": "傘蜥蜴",
+  "latin": "Chlamydosaurus kingii",
+  "art": "frilled-lizard",
+  "photo": {
+   "src": "photos/frilled-lizard.jpg",
+   "by": "Matt",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Frill-necked_Lizard_(Chlamydosaurus_kingii)_(8692622586).jpg"
+  },
+  "lead": "平常像披著圍巾，生氣就張開大嘴，脖子上撐起一把圓傘。",
+  "cm": 90,
+  "size": "連尾巴大約 90 公分",
+  "home": "澳洲北部和新幾內亞南部",
+  "eat": "昆蟲和其他小動物",
+  "odd": "傘打開有 30 公分寬，比牠的身體還大。",
+  "why": "平常那片皮摺在脖子旁邊。遇到敵人，牠張開嘴、撐開傘、嘶嘶叫、甩尾巴，把自己變大。要是沒用，就站起來用兩隻腳跑掉。",
+  "more": [
+   "牠在樹上等獵物，看到了才爬下來抓。",
+   "澳洲有硬幣印過牠。",
+   "公的活到 6 歲，母的大約 4 歲。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Frilled lizard",
+    "url": "https://en.wikipedia.org/wiki/Frilled_lizard"
+   }
+  ]
+ },
+ {
+  "slug": "garden-eel",
+  "title": [
+   "半個身體",
+   "種在沙子裡"
+  ],
+  "name": "斑點花園鰻",
+  "latin": "Heteroconger hassi",
+  "art": "garden-eel",
+  "photo": {
+   "src": "photos/garden-eel.jpg",
+   "by": "Esquilo",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6r%C3%A5lar.jpg",
+   "focus": 100
+  },
+  "lead": "一群細細長長的鰻魚從沙子裡伸出來，跟著水流搖，像一片草地。",
+  "cm": 40,
+  "size": "最長 40 公分，粗 1.4 公分",
+  "home": "紅海、東非到太平洋的沙地",
+  "eat": "水流帶來的浮游生物",
+  "odd": "洞挖好以後，牠幾乎不離開家。",
+  "why": "牠把三分之二的身體留在洞裡，上半身迎著水流，等吃的自己漂過來。一大群一起住，遠遠看就像長滿草的花園。",
+  "more": [
+   "住在 15 到 45 公尺深、有水流的沙地。",
+   "繁殖時會把洞搬近一點，讓兩隻碰得到對方。",
+   "身上有三個大黑點，其他是小點。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Spotted garden eel",
+    "url": "https://en.wikipedia.org/wiki/Spotted_garden_eel"
+   }
+  ]
+ },
+ {
+  "slug": "platypus",
+  "title": [
+   "鴨嘴、海狸尾",
+   "還有毒"
+  ],
+  "name": "鴨嘴獸",
+  "latin": "Ornithorhynchus anatinus",
+  "art": "platypus",
+  "photo": {
+   "src": "photos/platypus.jpg",
+   "by": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+   "focus": 0
+  },
+  "lead": "鴨子的嘴、海狸的尾巴、水獺的腳，摸起來毛茸茸，生小孩卻是下蛋。",
+  "cm": 50,
+  "size": "大約 40 到 50 公分",
+  "home": "澳洲東部和塔斯馬尼亞",
+  "eat": "蟲、蝦和小型水生動物",
+  "odd": "1799 年，科學家以為標本是縫出來的假貨。",
+  "why": "牠潛水時，眼睛、耳朵和鼻子全部關起來，靠嘴巴感覺獵物發出的微弱電流。公的後腳有一根毒刺，刺到非常痛。",
+  "more": [
+   "照紫外線會發出藍綠色的光。",
+   "一次通常生兩顆蛋，長度只有 1.7 公分左右。",
+   "人工飼養最長活到 30 歲。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Platypus",
+    "url": "https://en.wikipedia.org/wiki/Platypus"
+   }
+  ]
+ },
+ {
+  "slug": "kagu",
+  "title": [
+   "不太會飛的",
+   "灰色森林幽靈"
+  ],
+  "name": "鷺鶴",
+  "latin": "Rhynochetos jubatus",
+  "art": "kagu",
+  "photo": {
+   "src": "photos/kagu.jpg",
+   "by": "JJ Harrison",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kagu_0A2A2595.jpg"
+  },
+  "lead": "淺灰色的鳥，紅色的長腿，頭上一把長羽冠，生氣就整個豎起來。",
+  "cm": 55,
+  "size": "大約 55 公分",
+  "home": "南太平洋的新喀里多尼亞",
+  "eat": "土裡的小蟲、蝸牛和蜥蜴",
+  "odd": "鼻孔上有兩片小蓋子，別的鳥都沒有。",
+  "why": "島上本來沒有會抓牠的動物，牠就慢慢不飛了，翅膀只拿來嚇人和滑下坡。後來人帶來狗和老鼠，狗會咬牠，老鼠會吃小鳥，牠變得很危險。",
+  "more": [
+   "這一家現在只剩牠一種，最近的親戚在南美洲。",
+   "一次只生一顆蛋，爸媽輪流孵，一人 24 小時。",
+   "孩子長大後，有的會留在家裡六年。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Kagu",
+    "url": "https://en.wikipedia.org/wiki/Kagu"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "babirusa",
+  "title": [
+   "牙齒往上長",
+   "穿過自己的鼻子"
+  ],
+  "name": "鹿豚",
+  "latin": "Babyrousa",
+  "art": "babirusa",
+  "photo": {
+   "src": "photos/babirusa.jpg",
+   "by": "Masteraah",
+   "license": "CC BY-SA 2.0 de",
+   "page": "https://commons.wikimedia.org/wiki/File:Hirscheber1a.jpg",
+   "focus": 100
+  },
+  "lead": "像一隻皮膚皺皺的豬，臉上卻多了兩根彎彎的長牙，往額頭捲過去。",
+  "cm": 100,
+  "size": "大約一隻中型豬",
+  "home": "印尼蘇拉威西島附近",
+  "eat": "葉子、根、果實，也吃小動物",
+  "odd": "那兩根長牙是從鼻子的皮膚穿出來的。",
+  "why": "公的上排犬齒不往下長，反而往上，穿過口鼻的皮膚，再往後彎。平常要磨牙，不磨的話會一直長，很少數會刺到自己的頭骨。",
+  "more": [
+   "馬來文的名字，意思是「鹿豬」。",
+   "蘇拉威西的洞穴裡，有三萬五千年前畫牠的壁畫。",
+   "有一群母的帶小孩，數到 84 隻。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Babirusa",
+    "url": "https://en.wikipedia.org/wiki/Babirusa"
+   }
+  ]
+ },
+ {
+  "slug": "roseate-spoonbill",
+  "title": [
+   "吃出來的",
+   "粉紅色"
+  ],
+  "name": "粉紅琵鷺",
+  "latin": "Platalea ajaja",
+  "art": "roseate-spoonbill",
+  "photo": {
+   "src": "photos/roseate-spoonbill.jpg",
+   "by": "Mwanner",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roseate_Spoonbill_-_Myakka_River_State_Park.jpg"
+  },
+  "lead": "粉紅色的翅膀，光禿禿的頭，嘴巴像一支扁扁的飯匙。",
+  "cm": 80,
+  "size": "大約 71 到 86 公分",
+  "home": "美國南部到南美洲的濕地",
+  "eat": "甲殼類、小魚、青蛙和水生昆蟲",
+  "odd": "身上的粉紅色，是從食物來的。",
+  "why": "牠跟紅鶴一樣，羽毛的顏色來自食物裡的色素。吃飯時把嘴巴放進淺水，左右甩來甩去，碰到東西就夾起來。",
+  "more": [
+   "飛的時候脖子伸直，跟鷺鷥不一樣。",
+   "2022 年找到一隻 18 歲的，是野外最老的紀錄。",
+   "海平面上升，牠們的窩越搬越北。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Roseate spoonbill",
+    "url": "https://en.wikipedia.org/wiki/Roseate_spoonbill"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "nautilus",
+  "title": [
+   "背著潛水艇",
+   "的活化石"
+  ],
+  "name": "鸚鵡螺",
+  "latin": "Nautilus pompilius",
+  "art": "nautilus",
+  "photo": {
+   "src": "photos/nautilus.jpg",
+   "by": "Hans Hillewaert",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius_(detail).jpg",
+   "focus": 15
+  },
+  "lead": "乳白色的殼有紅褐色的條紋，殼口伸出一大把細細的觸手。",
+  "cm": 16,
+  "size": "殼大約 16 公分，最大的到 25 公分",
+  "home": "印度洋到太平洋的深水珊瑚坡",
+  "eat": "蝦蟹、魚和屍體",
+  "odd": "牠的眼睛沒有水晶體，像一個針孔相機。",
+  "why": "殼裡隔成一間一間，調整裡面的水和氣體，就能往上浮或往下沉。大約九十條觸手，都沒有吸盤。",
+  "more": [
+   "殼的上面深、下面淺，從上或從下看都不容易發現。",
+   "蛋要 9 到 15 個月才孵出來。",
+   "大約 5 歲才長大。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Chambered nautilus",
+    "url": "https://en.wikipedia.org/wiki/Chambered_nautilus"
+   }
+  ]
+ },
+ {
+  "slug": "rhino-hornbill",
+  "title": [
+   "頭上頂著",
+   "橘紅色大角"
+  ],
+  "name": "馬來犀鳥",
+  "latin": "Buceros rhinoceros",
+  "art": "rhino-hornbill",
+  "photo": {
+   "src": "photos/rhino-hornbill.jpg",
+   "by": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhinoceros_Hornbill_nipping_a_peanut_(24075109683).jpg",
+   "focus": 90
+  },
+  "lead": "黑色的大鳥，嘴上多長一根往上翹的角，紅色和橘色像在發光。",
+  "cm": 90,
+  "size": "大約 80 到 90 公分",
+  "home": "馬來半島、婆羅洲、蘇門答臘和爪哇",
+  "eat": "果實，也吃昆蟲和小動物",
+  "odd": "媽媽孵蛋時，把自己關在樹洞裡。",
+  "why": "爸媽一起用泥巴把洞口封起來，只留一條小縫，爸爸從縫裡送吃的進去。敵人進不來，媽媽和寶寶都很安全。",
+  "more": [
+   "角的橘紅色，是牠自己抹油染上去的。",
+   "牠是馬來西亞的國鳥。",
+   "人工飼養可以活 35 年。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Rhinoceros hornbill",
+    "url": "https://en.wikipedia.org/wiki/Rhinoceros_hornbill"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "coconut-crab",
+  "title": [
+   "爬上樹的",
+   "巨大寄居蟹"
+  ],
+  "name": "椰子蟹",
+  "latin": "Birgus latro",
+  "art": "coconut-crab",
+  "photo": {
+   "src": "photos/coconut-crab.jpg",
+   "by": "U.S. Fish and Wildlife Service Headquarters",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Palmyra_Atoll_National_Wildlife_Refuge,_Pacific_Islands_(6109853163).jpg"
+  },
+  "lead": "兩隻大鉗子，八隻長腳張開快一公尺寬，慢慢爬上椰子樹。",
+  "cm": 40,
+  "size": "身體最長 40 公分，腳張開 91 公分以上",
+  "home": "印度洋到太平洋的熱帶島嶼",
+  "eat": "果實、堅果、種子，也吃動物屍體",
+  "odd": "牠是陸地上最大的節肢動物，會重到 4.1 公斤。",
+  "why": "小時候牠跟其他寄居蟹一樣，背著空的螺殼。長大以後，肚子變硬，就不再背殼了。牠已經不會游泳，掉進海裡會淹死。",
+  "more": [
+   "長得很慢，要 40 到 60 年才長到最大。",
+   "下樹常常直接掉下來，從 4.5 公尺高摔下來也沒事。",
+   "靠鼻子找吃的，嗅覺很靈。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Coconut crab",
+    "url": "https://en.wikipedia.org/wiki/Coconut_crab"
+   }
+  ]
+ },
+ {
+  "slug": "hamerkop",
+  "title": [
+   "蓋一間超大",
+   "有大門的家"
+  ],
+  "name": "錘頭鸛",
+  "latin": "Scopus umbretta",
+  "art": "hamerkop",
+  "photo": {
+   "src": "photos/hamerkop.jpg",
+   "by": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamerkop_(Scopus_umbretta_umbretta).jpg"
+  },
+  "lead": "咖啡色的水鳥，嘴巴往前、羽冠往後，頭看起來像一把鐵鎚。",
+  "cm": 56,
+  "size": "大約 56 公分",
+  "home": "非洲、馬達加斯加和阿拉伯半島的水邊",
+  "eat": "青蛙、魚、蝦、昆蟲和老鼠",
+  "odd": "牠的窩有大門，還有一條小走廊。",
+  "why": "窩可以超過 1.5 公尺寬，結實到站得住一個大人。入口寬 13 到 18 公分，走進去是 60 公分長的通道，最裡面才是爸媽和小孩住的房間。",
+  "more": [
+   "名字是南非語的「鐵鎚頭」。",
+   "這一家現在只剩牠一種。",
+   "白蟻飛出來時，五分鐘抓過 47 隻。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Hamerkop",
+    "url": "https://en.wikipedia.org/wiki/Hamerkop"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "star-nosed-mole",
+  "title": [
+   "鼻子開出",
+   "一顆星星"
+  ],
+  "name": "星鼻鼴",
+  "latin": "Condylura cristata",
+  "art": "star-nosed-mole",
+  "photo": {
+   "src": "photos/star-nosed-mole.jpg",
+   "by": "Hillbraith",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Baby_star-nosed_moles.jpg",
+   "focus": 30
+  },
+  "lead": "鼻子周圍有 22 根粉紅色的小指頭，一直動來動去，摸東摸西。",
+  "cm": 15,
+  "size": "大約一隻倉鼠大",
+  "home": "北美洲東北部潮濕的低地",
+  "eat": "蟲、水生昆蟲和小型動物",
+  "odd": "牠是吃東西最快的哺乳類。",
+  "why": "鼻子只有 1.5 公分寬，卻有兩萬五千多個感應器。牠摸一下就知道能不能吃，最快 0.12 秒，不用眼睛看。",
+  "more": [
+   "牠可以在水裡聞味道，先吹泡泡再吸回來。",
+   "大腦皮質有一半，都在處理鼻子的感覺。",
+   "寶寶出生大約 14 天，星星才打開。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Star-nosed mole",
+    "url": "https://en.wikipedia.org/wiki/Star-nosed_mole"
+   }
+  ]
+ },
+ {
+  "slug": "bowerbird",
+  "title": [
+   "蒐集藍色東西",
+   "蓋一間客廳"
+  ],
+  "name": "緞藍園丁鳥",
+  "latin": "Ptilonorhynchus violaceus",
+  "art": "bowerbird",
+  "photo": {
+   "src": "photos/bowerbird.jpg",
+   "by": "JJ Harrison",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_at_Bower_6533.jpg"
+  },
+  "lead": "公鳥全身亮亮的深藍色，眼睛也是藍紫色，最愛撿藍色的小東西。",
+  "cm": 32,
+  "size": "全長 27 到 33 公分",
+  "home": "澳洲東部的森林",
+  "eat": "果實、葉子和昆蟲",
+  "odd": "牠會撿原子筆、吸管和曬衣夾來布置。",
+  "why": "公鳥用樹枝搭兩面牆，中間留一條路，前面擺滿藍色、黃色和亮亮的東西。母鳥來看房子，也看牠跳舞，滿意才留下來。",
+  "more": [
+   "那間房子只用來約會，不是鳥窩。",
+   "野外最長壽的一隻，活到 26 歲。",
+   "小時候主要吃甲蟲、蚱蜢和蟬。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Satin bowerbird",
+    "url": "https://en.wikipedia.org/wiki/Satin_bowerbird"
+   },
+   {
+    "name": "維基百科（日文），アオアズマヤドリ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%BA%E3%83%9E%E3%83%A4%E3%83%89%E3%83%AA"
+   }
+  ]
+ },
+ {
+  "slug": "giant-isopod",
+  "title": [
+   "五年沒吃飯的",
+   "深海大蟲"
+  ],
+  "name": "大王具足蟲",
+  "latin": "Bathynomus",
+  "art": "giant-isopod",
+  "photo": {
+   "src": "photos/giant-isopod.jpg",
+   "by": "NOAA",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Bathynomus_giganteus_hi-res.jpg",
+   "focus": 80
+  },
+  "lead": "像放大一百倍的鼠婦，十四隻腳，複眼亮亮的，在海底慢慢走。",
+  "cm": 36,
+  "size": "常見 19 到 36 公分，最大大約 50 公分",
+  "home": "大西洋、太平洋和印度洋的深海底",
+  "eat": "沉到海底的動物屍體",
+  "odd": "日本鳥羽水族館有一隻，五年沒吃東西。",
+  "why": "深海很少有東西掉下來，牠很會挨餓。那隻「一號」一直不理飼養員給的食物，撐了五年，2014 年過世，在日本變得很有名。",
+  "more": [
+   "牠跟花盆底下的鼠婦是親戚，也能捲起來。",
+   "一隻眼睛有將近 4,000 個小鏡面。",
+   "住在大約 300 到 2,500 公尺深的地方。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Giant isopod",
+    "url": "https://en.wikipedia.org/wiki/Giant_isopod"
+   }
+  ]
+ },
+ {
+  "slug": "quetzal",
+  "title": [
+   "拖著一公尺的",
+   "綠色尾巴"
+  ],
+  "name": "鳳尾綠咬鵑",
+  "latin": "Pharomachrus mocinno",
+  "art": "quetzal",
+  "photo": {
+   "src": "photos/quetzal.jpg",
+   "by": "Supreet Sahoo",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Resplendent_Quetzal_in_Costa_Rica.jpg"
+  },
+  "lead": "亮綠色的背、大紅色的肚子，頭上像戴一頂小刺蝟帽，後面拖著長尾巴。",
+  "cm": 38,
+  "size": "身體 36 到 40 公分，尾巴另外最長 1 公尺",
+  "home": "墨西哥南部到中美洲的雲霧森林",
+  "eat": "野生酪梨等月桂科果實",
+  "odd": "瓜地馬拉的錢，就叫這種鳥的名字。",
+  "why": "中美洲的古文明把牠跟羽蛇神連在一起。牠是瓜地馬拉的國鳥，畫在國旗上，連貨幣都叫格查爾。",
+  "more": [
+   "長尾巴要三年才長得出來。",
+   "爸爸白天孵蛋，媽媽晚上孵。",
+   "在腐爛的樹幹上挖洞當家。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Resplendent quetzal",
+    "url": "https://en.wikipedia.org/wiki/Resplendent_quetzal"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "quokka",
+  "title": [
+   "看到人",
+   "就笑的小袋鼠"
+  ],
+  "name": "短尾矮袋鼠",
+  "latin": "Setonix brachyurus",
+  "art": "quokka",
+  "photo": {
+   "src": "photos/quokka.jpg",
+   "by": "Christophe95",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg"
+  },
+  "lead": "圓圓的耳朵，嘴角往上翹，像一直在笑，跟貓差不多大。",
+  "cm": 54,
+  "size": "身長 40 到 54 公分，尾巴 25 到 30 公分",
+  "home": "澳洲西南部，羅特尼斯島最多",
+  "eat": "草、莎草和葉子",
+  "odd": "很多人去島上，就為了跟牠自拍。",
+  "why": "羅特尼斯島上牠的天敵只有蛇，2007 年估計有 8,000 到 12,000 隻。看可以，不要餵，人吃的麵包會讓牠生病。",
+  "more": [
+   "會爬樹，可以爬到 1.5 公尺高。",
+   "寶寶在媽媽的袋子裡住 6 個月。",
+   "2024 年底，伯斯的山區又發現一群。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Quokka",
+    "url": "https://en.wikipedia.org/wiki/Quokka"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "wobbegong",
+  "title": [
+   "會動的",
+   "一塊海底地毯"
+  ],
+  "name": "葉鬚鯊",
+  "latin": "Eucrossorhinus dasypogon",
+  "art": "wobbegong",
+  "photo": {
+   "src": "photos/wobbegong.jpg",
+   "by": "jon hanson",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tasseled_wobbegong_shark.jpg"
+  },
+  "lead": "扁扁的鯊魚，臉邊長滿像珊瑚的鬍鬚，全身都是花紋，趴著就不見了。",
+  "cm": 180,
+  "size": "最長 1.8 公尺",
+  "home": "澳洲北部和新幾內亞的珊瑚礁",
+  "eat": "魚、甲殼類和頭足類",
+  "odd": "牠搖尾巴，假裝是一條小魚。",
+  "why": "白天牠趴在礁石下面，尾巴捲起來輕輕晃，看起來像小魚在游。別的魚靠過來看，就被牠一口吃掉。",
+  "more": [
+   "鬍鬚從鼻子一路長到胸鰭，下巴也有。",
+   "晚上才游出來找吃的。",
+   "剛出生大約 20 公分長。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Tasselled wobbegong",
+    "url": "https://en.wikipedia.org/wiki/Tasselled_wobbegong"
+   }
+  ]
+ },
+ {
+  "slug": "mata-mata",
+  "title": [
+   "假裝是落葉",
+   "張嘴就吸"
+  ],
+  "name": "蛇頸龜",
+  "latin": "Chelus",
+  "art": "mata-mata",
+  "photo": {
+   "src": "photos/mata-mata.jpg",
+   "by": "Dick Culbert",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelus_fimbriatus_-_Flickr_-_Dick_Culbert.jpg",
+   "focus": 0
+  },
+  "lead": "頭是三角形，邊邊掛著皮膚做的碎葉子，鼻子像一根吸管。",
+  "cm": 45,
+  "size": "背甲最長 45 公分",
+  "home": "南美洲的河流和沼澤",
+  "eat": "魚",
+  "odd": "牠不咬，牠把魚用吸的。",
+  "why": "龜殼像樹皮，頭像落葉，趴在混濁的水底很難發現。魚一靠近，牠伸出頭、張大嘴，水和魚一起被吸進去，再把水慢慢吐掉，整隻吞。",
+  "more": [
+   "站在淺水裡，只把鼻管伸出來呼吸。",
+   "2020 年才確定，牠們其實是兩種。",
+   "晚上出來找吃的，眼睛會反光。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Chelus",
+    "url": "https://en.wikipedia.org/wiki/Chelus"
+   }
+  ]
+ },
+ {
+  "slug": "silky-anteater",
+  "title": [
+   "一球金色的毛",
+   "住在樹上"
+  ],
+  "name": "侏食蟻獸",
+  "latin": "Cyclopes",
+  "art": "silky-anteater",
+  "photo": {
+   "src": "photos/silky-anteater.jpg",
+   "by": "Quinten Questel",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Silky_Anteater.jpg"
+  },
+  "lead": "金黃色的絨毛，小小的黑眼睛，白天捲成一顆球掛在樹枝上。",
+  "cm": 45,
+  "size": "連尾巴 36 到 45 公分",
+  "home": "中美洲和南美洲的雨林",
+  "eat": "螞蟻，一天 700 到 5,000 隻",
+  "odd": "生氣時會站起來，把兩隻手舉在臉旁邊。",
+  "why": "牠看起來像在投降，其實是在準備打架。前腳有一根很大的爪子，誰靠太近就抓下去。",
+  "more": [
+   "牠是最小的食蟻獸，175 到 400 公克。",
+   "毛的顏色跟某些樹的種子毛很像，躲在裡面看不出來。",
+   "尾巴可以幫忙捲住樹枝。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Cyclopes (genus)",
+    "url": "https://en.wikipedia.org/wiki/Cyclopes_(genus)"
+   }
+  ]
+ },
+ {
+  "slug": "proboscis-monkey",
+  "title": [
+   "鼻子越大",
+   "叫得越響"
+  ],
+  "name": "長鼻猴",
+  "latin": "Nasalis larvatus",
+  "art": "proboscis-monkey",
+  "photo": {
+   "src": "photos/proboscis-monkey.jpg",
+   "by": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Proboscis_monkey_(Nasalis_larvatus)_female_Labuk_Bay.jpg"
+  },
+  "lead": "公猴的鼻子又長又垂，比嘴巴還低，挺著大肚子坐在樹上。",
+  "cm": 76,
+  "size": "公的 66 到 76 公分，母的 53 到 62 公分",
+  "home": "婆羅洲的紅樹林和河邊",
+  "eat": "嫩葉、沒熟的果實和種子",
+  "odd": "牠可以在水裡潛泳 20 公尺。",
+  "why": "公猴的鼻子會超過 10 公分。科學家推測，大鼻子讓叫聲更大，母猴比較喜歡。母猴的鼻子就小很多。",
+  "more": [
+   "只住在婆羅洲這座島。",
+   "牠可能是最會游泳的靈長類。",
+   "2008 年往前算的 36 到 40 年，數量少了一半以上。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Proboscis monkey",
+    "url": "https://en.wikipedia.org/wiki/Proboscis_monkey"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "flamboyant-cuttlefish",
+  "title": [
+   "懶得游泳",
+   "會走路的花枝"
+  ],
+  "name": "火焰花枝",
+  "latin": "Ascarosepion pfefferi",
+  "art": "flamboyant-cuttlefish",
+  "photo": {
+   "src": "photos/flamboyant-cuttlefish.jpg",
+   "by": "Lakshmi Sawitri",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lembeh84_5-12-11_-_9_flamboyant_cuttlefish_-_not_so_angry_(6569434407).jpg",
+   "focus": 70
+  },
+  "lead": "只有手掌一半大，紫色、黃色、白色在身上流動，像會走路的霓虹燈。",
+  "cm": 8,
+  "size": "身體大約 6 到 8 公分",
+  "home": "澳洲北部到東南亞的淺海沙地",
+  "eat": "小魚和甲殼類",
+  "odd": "牠的肉有毒，在頭足類裡很少見。",
+  "why": "牠的內殼很小，浮不了多久，所以乾脆用腳和身體下面的皮在海底走。鮮豔的顏色是在說：我有毒，不要咬我。",
+  "more": [
+   "蛋一顆一顆產，藏在珊瑚和石頭縫裡。",
+   "有人在翻過來的半個椰子殼底下，找到十幾顆蛋。",
+   "牠靠變色和偽裝，慢慢靠近獵物。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Ascarosepion pfefferi",
+    "url": "https://en.wikipedia.org/wiki/Ascarosepion_pfefferi"
+   }
+  ]
+ },
+ {
+  "slug": "marine-iguana",
+  "title": [
+   "會潛水的",
+   "吃海藻蜥蜴"
+  ],
+  "name": "海鬣蜥",
+  "latin": "Amblyrhynchus cristatus",
+  "art": "marine-iguana",
+  "photo": {
+   "src": "photos/marine-iguana.jpg",
+   "by": "Wragge",
+   "license": "CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Marineiguana03.jpg",
+   "focus": 70
+  },
+  "lead": "黑黑的大蜥蜴，背上一排刺，趴在火山岩上曬太陽，臉上沾著鹽。",
+  "cm": 140,
+  "size": "身體最長 56 公分，尾巴最長 84 公分",
+  "home": "加拉巴哥群島",
+  "eat": "幾乎只吃海藻",
+  "odd": "沒東西吃的時候，牠會把自己縮短。",
+  "why": "聖嬰現象讓海藻變少，兩年裡有的縮短了兩成，科學家推測連骨頭都變短。等海藻回來，數量很快就會恢復。",
+  "more": [
+   "現在的蜥蜴，只有牠在海裡找吃的。",
+   "最深可以潛到 30 公尺，最久待一小時。",
+   "有的活到 60 歲，平均不到 12 歲。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Marine iguana",
+    "url": "https://en.wikipedia.org/wiki/Marine_iguana"
+   }
+  ]
+ },
+ {
+  "slug": "secretarybird",
+  "title": [
+   "穿黑短褲",
+   "用腳踢蛇"
+  ],
+  "name": "蛇鷲",
+  "latin": "Sagittarius serpentarius",
+  "art": "secretarybird",
+  "photo": {
+   "src": "photos/secretarybird.jpg",
+   "by": "Sumeet Moghe",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_bird_Mara_for_WC.jpg"
+  },
+  "lead": "老鷹的臉，鶴的長腿，穿著黑色短褲，頭後面插著一排羽毛。",
+  "cm": 130,
+  "size": "身長 1.1 到 1.5 公尺，翅膀展開約 2 公尺",
+  "home": "非洲撒哈拉以南的草原",
+  "eat": "昆蟲、老鼠、蜥蜴和蛇",
+  "odd": "一腳踢下去，力量是體重的五倍。",
+  "why": "研究人員讓一隻公鳥踢橡皮蛇，腳碰到的時間只有千分之 10 到 15 秒。牠平常在草原上走路找獵物，看到蛇就用腳踩。",
+  "more": [
+   "有一種說法，頭上的羽毛像秘書夾在耳後的羽毛筆。",
+   "南非的國徽上有牠。",
+   "會飛，還能飛到離地 3,800 公尺。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Secretarybird",
+    "url": "https://en.wikipedia.org/wiki/Secretarybird"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "ribbon-seal",
+  "title": [
+   "身上綁著",
+   "四條白緞帶"
+  ],
+  "name": "環海豹",
+  "latin": "Histriophoca fasciata",
+  "art": "ribbon-seal",
+  "photo": {
+   "src": "photos/ribbon-seal.jpg",
+   "by": "Bering Land Bridge National Preserve",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ribbon-seal-male_Josh_London_NOAAedit_(16086029928)_(cropped).jpg",
+   "focus": 95
+  },
+  "lead": "黑褐色的身體，脖子、屁股和兩隻手各繞一圈白色，像綁好緞帶的禮物。",
+  "cm": 160,
+  "size": "大約 1.6 公尺，95 公斤",
+  "home": "北太平洋的浮冰，白令海和鄂霍次克海",
+  "eat": "魚、魷魚和章魚",
+  "odd": "小時候沒有緞帶，四歲才會長出來。",
+  "why": "牠每次換毛，有的地方變深，有的地方變淺，換了三年，到四歲花紋才清楚。公的顏色比較深，對比更強。",
+  "more": [
+   "會潛到 200 公尺深找吃的。",
+   "喜歡自己一隻，不成群。",
+   "1969 年開始限制獵捕後，現在大約有 25 萬隻。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Ribbon seal",
+    "url": "https://en.wikipedia.org/wiki/Ribbon_seal"
+   }
+  ]
+ },
+ {
+  "slug": "hairy-frogfish",
+  "title": [
+   "長滿毛的",
+   "海底釣魚人"
+  ],
+  "name": "條紋躄魚",
+  "latin": "Antennarius striatus",
+  "art": "hairy-frogfish",
+  "photo": {
+   "src": "photos/hairy-frogfish.jpg",
+   "by": "Jens Petersen",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antennarius_striatus.JPG",
+   "focus": 70
+  },
+  "lead": "全身像長毛的石頭，眼睛小小的，鼻子上掛一條像蟲的餌。",
+  "cm": 22,
+  "size": "最長 22 公分",
+  "home": "印度洋、太平洋和大西洋東部",
+  "eat": "魚和甲殼類",
+  "odd": "把獵物吸進嘴裡，只要千分之六秒。",
+  "why": "牠的第一根背鰭變成釣竿，尖端有假餌。牠趴著不動，讓餌輕輕晃，小魚一靠近就整隻吸進去。",
+  "more": [
+   "幾個星期就能換一身顏色，跟旁邊的海綿一樣。",
+   "被咬時會灌水把自己撐大，讓敵人吞不下去。",
+   "不釣的時候，會把餌捲起來收好。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Striated frogfish",
+    "url": "https://en.wikipedia.org/wiki/Striated_frogfish"
+   }
+  ]
+ },
+ {
+  "slug": "colugo",
+  "title": [
+   "把自己攤開",
+   "變成一張風箏"
+  ],
+  "name": "馬來鼯猴",
+  "latin": "Galeopterus variegatus",
+  "art": "colugo",
+  "photo": {
+   "src": "photos/colugo.jpg",
+   "by": "Bernard Dupont",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Colugo_Cynocephalus_variegatus_(%22red%22_morph)_(8064098756).jpg"
+  },
+  "lead": "大眼睛，全身包著一張皮，從脖子一直連到指尖和尾巴尖。",
+  "cm": 42,
+  "size": "身長 33 到 42 公分",
+  "home": "東南亞的森林",
+  "eat": "嫩葉、花和果實",
+  "odd": "名字叫「飛狐猴」，牠不會飛，也不是狐猴。",
+  "why": "張開四隻腳，那張皮就變成風箏。從一棵樹滑到另一棵，可以滑 100 公尺，高度只掉不到 10 公尺。",
+  "more": [
+   "晚上比較活躍，早上和下午有時也會動。",
+   "幾乎整天都待在樹上。",
+   "體重大約 0.9 到 1.3 公斤。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Sunda flying lemur",
+    "url": "https://en.wikipedia.org/wiki/Sunda_flying_lemur"
+   }
+  ]
+ },
+ {
+  "slug": "alligator-turtle",
+  "title": [
+   "舌頭長一條蟲",
+   "張嘴等魚來"
+  ],
+  "name": "真鱷龜",
+  "latin": "Macrochelys temminckii",
+  "art": "alligator-turtle",
+  "photo": {
+   "src": "photos/alligator-turtle.jpg",
+   "by": "Gary M. Stolz/U.S. Fish and Wildlife Service",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Alligator_snapping_turtle.jpg",
+   "focus": 0
+  },
+  "lead": "背上一條條尖尖的稜，常常長滿綠藻，躺在河底像一塊老石頭。",
+  "cm": 80,
+  "size": "背甲 35 到 81 公分",
+  "home": "美國的河流和湖泊",
+  "eat": "橡實、魚和小動物，抓得到都吃",
+  "odd": "舌尖有一條像蟲的肉，用來騙魚游進嘴裡。",
+  "why": "嘴巴裡面的顏色跟河底很像。牠張開嘴不動，只讓那條假蟲動，魚以為有東西吃，自己游進來。",
+  "more": [
+   "牠是北美洲最大的淡水龜。",
+   "大約 12 歲才成熟，一次下 10 到 50 顆蛋。",
+   "人工飼養常活到 20 至 70 歲。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Alligator snapping turtle",
+    "url": "https://en.wikipedia.org/wiki/Alligator_snapping_turtle"
+   }
+  ]
+ },
+ {
+  "slug": "cowfish",
+  "title": [
+   "長角的箱子",
+   "在海裡慢慢游"
+  ],
+  "name": "長角牛魚",
+  "latin": "Lactoria cornuta",
+  "art": "cowfish",
+  "photo": {
+   "src": "photos/cowfish.jpg",
+   "by": "Nick Hobgood",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lactoria_cornuta_(Longhorn_cowfish)_Timor.jpg",
+   "focus": 100
+  },
+  "lead": "方方的黃色身體，頭上兩根長角，嘴巴嘟嘟的，像一個會游泳的盒子。",
+  "cm": 50,
+  "size": "最長 50 公分",
+  "home": "印度洋到太平洋的珊瑚礁",
+  "eat": "藻類、海綿，還有沙裡的小動物",
+  "odd": "被抓起來會發出哼哼的聲音。",
+  "why": "牠的鱗片是六角形，一片片接在一起，變成硬硬的盒子，只有鰭和尾巴露在外面。所以游得很慢，用手就抓得到，靠硬殼和毒保護自己。",
+  "more": [
+   "角斷了，幾個月會再長回來。",
+   "會往沙子噴水，把躲著的小動物吹出來。",
+   "太緊張時，皮膚可能會放出毒。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Longhorn cowfish",
+    "url": "https://en.wikipedia.org/wiki/Longhorn_cowfish"
+   }
+  ]
+ },
+ {
+  "slug": "vampire-squid",
+  "title": [
+   "地獄來的",
+   "披風魷魚"
+  ],
+  "name": "幽靈蛸",
+  "latin": "Vampyroteuthis infernalis",
+  "art": "vampire-squid",
+  "photo": {
+   "src": "photos/vampire-squid.jpg",
+   "by": "National Marine Sanctuaries",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:MBNMS_juvenile_vampire_squid_(49041024167).jpg"
+  },
+  "lead": "深紅色的身體，手臂中間連著披風，眼睛像藍色的玻璃珠。",
+  "cm": 30,
+  "size": "最長大約 30 公分",
+  "home": "全世界溫暖海域的深海",
+  "eat": "海裡飄下來的碎屑",
+  "odd": "名字叫吸血鬼，吃的是海底的碎屑。",
+  "why": "牠住在氧氣特別少的深海，別的動物受不了。那裡沒有光，牠不噴墨，改噴出一團發光的東西，可以亮將近 10 分鐘。",
+  "more": [
+   "跟身體比，眼睛可能是動物裡最大的。",
+   "整個目現在只剩牠一種。",
+   "媽媽可能要守著蛋 400 天。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Vampire squid",
+    "url": "https://en.wikipedia.org/wiki/Vampire_squid"
+   }
+  ]
+ },
+ {
+  "slug": "kiwi",
+  "title": [
+   "靠鼻子吃飯",
+   "蛋大得誇張"
+  ],
+  "name": "北島褐鷸鴕",
+  "latin": "Apteryx mantelli",
+  "art": "kiwi",
+  "photo": {
+   "src": "photos/kiwi.jpg",
+   "by": "Maungatautari Ecological Island Trust",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:TeTuatahianui.jpg"
+  },
+  "lead": "圓圓的身體，羽毛像毛，沒有尾巴，用長長的嘴到處聞。",
+  "cm": 40,
+  "size": "跟一隻雞差不多大",
+  "home": "紐西蘭北島",
+  "eat": "蚯蚓、昆蟲和掉下來的果實",
+  "odd": "蛋有 430 公克，跟體型比起來大得誇張。",
+  "why": "媽媽大概 2 到 4 公斤，一顆蛋就有 12.5 公分長。小鳥要自己面對外面，沒有保護的地方，平均只有 5% 能長大。",
+  "more": [
+   "鼻孔長在嘴巴最前端，全世界的鳥只有鷸鴕這樣。",
+   "曾經有一隻狗，六個星期殺了大約五百隻。",
+   "有人持續抓掉外來的動物後，一個地區的數量變成將近兩倍。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），North Island brown kiwi",
+    "url": "https://en.wikipedia.org/wiki/North_Island_brown_kiwi"
+   },
+   {
+    "name": "維基百科（英文），Kiwi (bird)",
+    "url": "https://en.wikipedia.org/wiki/Kiwi_(bird)"
+   }
+  ],
+  "tall": true
+ },
+ {
+  "slug": "basilisk",
+  "title": [
+   "跑得夠快",
+   "就能在水上走"
+  ],
+  "name": "雙冠蜥",
+  "latin": "Basiliscus basiliscus",
+  "art": "basilisk",
+  "photo": {
+   "src": "photos/basilisk.jpg",
+   "by": "Jan Ebr",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Basiliscus_basiliscus_151385405.jpg"
+  },
+  "lead": "頭上和背上立著帆一樣的冠，看到危險，拔腿就往河面上衝。",
+  "cm": 76,
+  "size": "連尾巴最長 76 公分",
+  "home": "中美洲到南美洲西北部的雨林",
+  "eat": "昆蟲、花，也吃小蛇、小鳥和蛋",
+  "odd": "有人叫牠「耶穌蜥蜴」，因為會在水上跑。",
+  "why": "後腳很大，腳趾有一片片的皮，踩下去會抓住小氣泡。牠站起來用兩隻腳跑，速度一慢就沉下去，改用游的。",
+  "more": [
+   "小的可以在水上跑 10 到 20 公尺，大隻的只能跑幾公尺。",
+   "尾巴占全身長度的七成以上。",
+   "剛孵出來只有 2 公克重。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Common basilisk",
+    "url": "https://en.wikipedia.org/wiki/Common_basilisk"
+   }
+  ]
+ },
+ {
+  "slug": "oilbird",
+  "title": [
+   "用聲音看路",
+   "住在洞裡的鳥"
+  ],
+  "name": "油鴟",
+  "latin": "Steatornis caripensis",
+  "art": "oilbird",
+  "photo": {
+   "src": "photos/oilbird.jpg",
+   "by": "Christoph Moning",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Steatornis_caripensis_104822412.jpg",
+   "focus": 100
+  },
+  "lead": "紅褐色羽毛帶白點，嘴像老鷹，白天擠在黑漆漆的山洞裡。",
+  "cm": 48,
+  "size": "大約 40 到 49 公分",
+  "home": "南美洲北部和千里達島",
+  "eat": "油棕和月桂的果實",
+  "odd": "牠跟蝙蝠一樣，靠回聲在黑暗裡飛。",
+  "why": "會用回聲認路的鳥很少，除了牠，只有幾種雨燕。牠的眼睛每平方公釐有一百萬個感光細胞，是脊椎動物裡最密的。",
+  "more": [
+   "小鳥吃得太好，可以比爸媽還重。",
+   "鳥窩是用自己的大便堆起來的。",
+   "在洞裡的叫聲很刺耳，像在尖叫。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Oilbird",
+    "url": "https://en.wikipedia.org/wiki/Oilbird"
+   }
+  ]
+ },
+ {
+  "slug": "pangolin",
+  "title": [
+   "兩隻腳走路的",
+   "會動松果"
+  ],
+  "name": "南非穿山甲",
+  "latin": "Smutsia temminckii",
+  "art": "pangolin",
+  "photo": {
+   "src": "photos/pangolin.jpg",
+   "by": "U.S. Fish and Wildlife Service Headquarters",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manis_temminckii_(29645803646).jpg",
+   "focus": 95
+  },
+  "lead": "全身蓋滿硬鱗片，前腳縮在胸前，用後腳走路，像在煩惱什麼。",
+  "cm": 90,
+  "size": "身長 30 到 90 公分，不算尾巴",
+  "home": "非洲南部和東部",
+  "eat": "只吃螞蟻和白蟻",
+  "odd": "鱗片跟我們的指甲是同一種東西。",
+  "why": "遇到危險就捲成一顆球，把軟肚子藏起來，鱗片占體重的兩成。牠沒有牙齒，靠又長又黏的舌頭把螞蟻舔起來。",
+  "more": [
+   "走路主要用後腳，前腳和尾巴幫忙平衡。",
+   "一胎通常一隻，一個月大就開始吃白蟻。",
+   "寶寶剛出生大約 15 公分長。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Ground pangolin",
+    "url": "https://en.wikipedia.org/wiki/Ground_pangolin"
+   }
+  ]
+ },
+ {
+  "slug": "goblin-shark",
+  "title": [
+   "長鼻子鯊魚",
+   "下巴會彈出去"
+  ],
+  "name": "歐氏尖吻鯊",
+  "latin": "Mitsukurina owstoni",
+  "art": "goblin-shark",
+  "photo": {
+   "src": "photos/goblin-shark.jpg",
+   "by": "Michigan State University/USFWS",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Goblin_shark_(Mitsukurina_owstoni).jpg",
+   "focus": 3
+  },
+  "lead": "粉紅色的身體，鼻子像一把長刀，下巴平常收著，咬東西時整個往前彈。",
+  "cm": 400,
+  "size": "常見 3 到 4 公尺，有的可能到 6 公尺",
+  "home": "全世界的深海",
+  "eat": "魚、魷魚和甲殼類",
+  "odd": "這一家在一億多年前就有，現在只剩牠。",
+  "why": "牠游得慢，長鼻子下面能感覺到很弱的電。獵物一靠近，下巴像彈弓一樣射出去，每秒可以到 3.1 公尺。",
+  "more": [
+   "日文叫天狗鮫，因為鼻子像天狗。",
+   "研究推測可以活到 60 歲。",
+   "2023 年，台灣東北外海抓到過一隻 800 公斤重的。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Goblin shark",
+    "url": "https://en.wikipedia.org/wiki/Goblin_shark"
+   }
+  ]
+ },
+ {
+  "slug": "blue-dragon",
+  "title": [
+   "漂在海上的",
+   "藍色小龍"
+  ],
+  "name": "大西洋海神海蛞蝓",
+  "latin": "Glaucus atlanticus",
+  "art": "blue-dragon",
+  "photo": {
+   "src": "photos/blue-dragon.jpg",
+   "by": "Sylke Rohrlach",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_dragon-glaucus_atlanticus_(8599051974).jpg"
+  },
+  "lead": "只有拇指大，銀藍色，兩邊像張開的翅膀，被風和海浪推著走。",
+  "cm": 3,
+  "size": "大約 3 公分",
+  "home": "全世界溫暖的海面",
+  "eat": "僧帽水母等有毒的管水母",
+  "odd": "牠把水母的毒針存起來，自己拿來用。",
+  "why": "牠專吃僧帽水母，吃下去的刺細胞不會消化，搬到身體尖端存著。因為集中在一起，被牠刺到可能比水母還痛。",
+  "more": [
+   "牠是肚子朝上漂的，我們看到的藍色是肚子。",
+   "胃裡有一顆氣泡，幫牠浮著。",
+   "看到漂上岸的千萬不要摸。"
+  ],
+  "sources": [
+   {
+    "name": "維基百科（英文），Glaucus atlanticus",
+    "url": "https://en.wikipedia.org/wiki/Glaucus_atlanticus"
+   }
+  ]
  }
 ]
