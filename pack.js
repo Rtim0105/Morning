@@ -1,10 +1,10 @@
 // 所有專欄共用的打包：在讀者自己的裝置上畫好 A4，直接存成 PDF，網站上不放 PDF 檔
 // 用法：await Pack('檔名', [c => {...}, c => {...}])，每個函式畫一頁。座標以 1240 x 1754 為準
 {
-const K = 1.36, W = 1240, H = 1754, F = { hei: '"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif', ming: '"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif', sign: '"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif' };
-const INK = '#1c1816', NOSTART = '，。、；：？！」』）》〉％', NOEND = '「『（《〈';
+const K = 1.36, W = 1240, H = 1754, F = { hei: '"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif', sign: '"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif' };
+const INK = '#0d0d0d', NOSTART = '，。、；：？！」』）》〉％', NOEND = '「『（《〈';
 const pen = (g, seen, hot = []) => {
-  const font = o => { const f = `${o.w || (o.f === 'sign' ? 400 : 600)} ${o.s}px ${F[o.f || 'hei']}`; g.font = f; g.fillStyle = o.c || INK; g.textAlign = o.a || 'left'; g.textBaseline = 'alphabetic'; return f };
+  const font = o => { const big = o.f && (o.f === 'sign' || o.w >= 900), f = `${big ? 900 : o.w || 600} ${o.s}px ${F[big ? 'sign' : 'hei']}`; g.font = f; g.fillStyle = o.c || INK; g.textAlign = o.a || 'left'; g.textBaseline = 'alphabetic'; return f };
   const c = {
     W, H, INK, g,
     // PDF 裡可以點的連結

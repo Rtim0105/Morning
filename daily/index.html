@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《號外》">
 <meta property="og:description" content="每天早上更新，國際大事、AI、電影和動漫新聞。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/daily/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?2">
-<link rel="apple-touch-icon" href="../icon.png?2">
+<link rel="icon" href="../icon.png?3">
+<link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="claude:search" content="號外，每天早上更新的繁體中文電子雜誌，復古舊紙、撕紙拼貼和網點黑白剪貼圖，可以像翻書一樣翻頁，收錄國際大事、AI、電影與動漫新聞。手機左右滑動翻頁，電腦滿版攤開兩頁，每則附原文連結。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@500;600;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@500;600;900&family=Noto+Sans+TC:wght@900&display=swap">
 <style>
 :root{--paper:#ece2cb;--ink:#1c1816;--red:#b43725;--blue:#1f4a7c;--gold:#d9a02a;--olive:#4a5231;--hei:"Chiron Hei HK","Noto Sans TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK",sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -170,7 +170,7 @@ html,.live,.live body{height:auto;overflow:visible;background:none}
 }
 </style>
 <script>var V;try{V=parent.V}catch{}V=V||Math.floor(Date.now()/6e4)</script>
-<script>try{const s=sessionStorage,k=new URLSearchParams(location.search).get('look');if(k)s.look=k;if(s.look==='big'){const d=document.documentElement;d.classList.add('big');d.dataset.col='daily';document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&display=swap"><link rel="stylesheet" href="../look.css?'+V+'">')}}catch{}</script>
+<script>if(/\/daily\//.test(location.pathname)){const d=document.documentElement;d.classList.add('big');d.dataset.col='daily';document.write('<link rel="stylesheet" href="../look.css?'+V+'">')}</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body>
@@ -421,7 +421,7 @@ const cuts = (el, id, i, tilt = 7) => {
 // 切換標籤和其他專欄的連結，清單在上一層的 columns.js
 const inApp = self !== top && !window.HOST, HERE = 'daily', COLS = window.COLUMNS || [{ dir: 'daily', name: '號外' }, { dir: 'music', name: '唱盤' }, { dir: 'books', name: '週讀' }, { dir: 'food', name: '開飯' }, { dir: 'puzzle', name: '一題' }];
 const goto = (dir, t, c = '') => `<a${c && ` class="${c}"`} href="${inApp ? 'https://rtim0105.github.io/Morning/' + (dir && dir + '/') + '" target="_blank" rel="noopener' : '../' + (dir && dir + '/')}">${t}</a>`;
-const tabs = () => Tabs(HERE);
+const tabs = () => window.Tabs ? Tabs(HERE) : '';
 const make = (one, W, H, q) => {
   sd = daySeed; const lead = $('#lead', src), h1 = $('h1', lead), secs = $$('section', src).slice(1), P = [], toc = [], aw = W / q - 14;
   const add = (cls, html, k = '') => P.push({ cls, html, k }), both = (cls, html) => { add(cls + ' wide', html); add(cls + ' wide', html) };
@@ -590,20 +590,20 @@ const bag = (b, busy, done, fail) => { if (!window.PackBtn) return take(); if (!
 // 「把這一期帶走」：在讀者的裝置上排成 A4 直接下載，不用事先做檔案
 const take = async () => {
   if (!window.Pack) { prep(); print(); return }
-  const RED = '#b43725', CR = '#f6eedb', T = e => e ? e.textContent.trim() : '', two = e => e ? e.innerHTML.split(/<br\s*\/?>/).map(t => t.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim()) : [];
+  const RED = '#0d0d0d', CR = '#fff', T = e => e ? e.textContent.trim() : '', two = e => e ? e.innerHTML.split(/<br\s*\/?>/).map(t => t.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim()) : [];
   const item = (a, h, tag) => { const s = $('.src', a), l = s && $('a', s); return { tag, h: two(h), p: $$('p', a).filter(p => !p.className).map(T), note: T($('.note', a)), src: s ? s.childNodes[0].textContent.trim() : '', url: l && l.href, art: (a.dataset.art || '').split(/\s+/).filter(Boolean) } };
   const lead = $('#lead', src), top = item(lead, $('h1', lead), '頭條'), rest = $$('section', src).filter(s => s !== lead).flatMap(s => $$('article', s).map((a, i) => item(a, i ? $('h3', a) : $('h2', s), T($('.topic', s)))));
   const im = {}; await Promise.all([top, ...rest].flatMap(x => x.art).map(async n => { im[n] = await Pic(`art/${n}.webp`) }));
   const link = (c, x, l, y, s) => { const t = x.src + (x.url ? '　閱讀原文' : ''); c.t(t, l, y, { s, w: 800, c: x.url ? RED : c.INK }); if (x.url) c.link(l, y - 6, s * t.length, s + 14, x.url) };
   const n = Math.ceil(rest.length / 4), pages = [c => {
-    c.box(0, 0, 1240, 1754, '#f0e8d6'); c.t('號外', 74, 56, { f: 'sign', s: 250 }); c.box(860, 0, 300, 190, RED); const [md, wk] = day.split(' '); c.t(md, 1010, 46, { f: 'sign', s: 62, c: CR, a: 'center' }); c.t(wk || '', 1010, 126, { s: 28, w: 800, c: CR, a: 'center' });
-    c.box(80, 360, 1080, 560, '#e0a336'); top.art.slice(0, 2).forEach((k, i, l) => im[k] && c.contain(im[k], l.length > 1 ? 130 + i * 500 : 330, 400, l.length > 1 ? 460 : 580, 480));
+    c.box(0, 0, 1240, 1754, '#fff'); c.box(0, 0, 1240, 920, '#ffd400'); c.t('號外', 74, 56, { f: 'sign', s: 250 }); c.box(860, 0, 300, 190, RED); const [md, wk] = day.split(' '); c.t(md, 1010, 46, { f: 'sign', s: 62, c: CR, a: 'center' }); c.t(wk || '', 1010, 126, { s: 28, w: 800, c: CR, a: 'center' });
+    top.art.slice(0, 2).forEach((k, i, l) => im[k] && c.contain(im[k], l.length > 1 ? 130 + i * 500 : 330, 400, l.length > 1 ? 460 : 580, 480));
     const z = Math.min(...top.h.map(t => c.fitS(t, 1080, { f: 'hei', s: 118, w: 900 }))); top.h.forEach((t, i) => c.t(t, 80, 970 + i * z * 1.2, { s: z, w: 900 })); const y0 = 970 + top.h.length * z * 1.2 + 24; c.line(80, y0, 1160, y0, 5);
     c.shrink(0, 1640, k => { let y = y0 + 22; for (const t of top.p) y = c.p(t, 80, y, 1080, { f: 'ming', w: 700, s: 36 * k, lh: 1.7 }) + 10 * k; if (top.note) y = c.p(top.note, 80, y + 6 * k, 1080, { s: 27 * k }) + 12 * k; link(c, top, 80, y + 6 * k, 25 * k); return y + 44 * k }, 1.15);
   }];
   for (let q = 0, i = 0; q < n; q++) { const m = Math.ceil((rest.length - i) / (n - q)), part = rest.slice(i, i += m), no = q + 2; pages.push(c => {
-    c.box(0, 0, 1240, 1754, '#f0e8d6'); c.t('號外', 80, 52, { f: 'sign', s: 60 }); c.t(day, 1160, 74, { s: 26, w: 800, a: 'right' }); const cell = 1530 / 4;
-    part.forEach((x, r) => { const y0 = 140 + r * cell, col = ['#e0a336', '#8fa6b8', '#d08a74', '#a3a888'][(q + r) % 4]; c.line(80, y0, 1160, y0, 4); c.box(80, y0 + 24, 300, cell - 48, col); const p = im[x.art[0]]; if (p) c.contain(p, 104, y0 + 44, 252, cell - 88);
+    c.box(0, 0, 1240, 1754, '#fff'); c.t('號外', 80, 52, { f: 'sign', s: 60 }); c.t(day, 1160, 74, { s: 26, w: 800, a: 'right' }); const cell = 1530 / 4;
+    part.forEach((x, r) => { const y0 = 140 + r * cell, col = ['#ffd400', '#5cc8ff', '#ff5a1f', '#b8e600'][(q + r) % 4]; c.line(80, y0, 1160, y0, 4); c.box(80, y0 + 24, 300, cell - 48, col); const p = im[x.art[0]]; if (p) c.contain(p, 104, y0 + 44, 252, cell - 88);
       c.shrink(0, y0 + cell - 16, k => { let y = y0 + 24; c.box(420, y, 27 * k * [...x.tag].reduce((n, u) => n + (u < '\u007f' ? .62 : 1), 0) + 28, 44 * k, c.INK); c.t(x.tag, 434, y + 8 * k, { s: 27 * k, w: 800, c: CR }); y += 56 * k; const z = c.fitS(x.h.join(''), 740, { s: 44 * k, w: 900 }); c.t(x.h.join(''), 420, y, { s: z, w: 900 }); y += z * 1.35; for (const t of x.p) y = c.p(t, 420, y, 740, { f: 'ming', w: 700, s: 25 * k, lh: 1.6 }); if (x.note) y = c.p(x.note, 420, y + 6 * k, 740, { s: 21 * k, lh: 1.5 }); link(c, x, 420, y + 10 * k, 20 * k); return y + 34 * k }, 1.1) });
     c.t(no, 1160, 1694, { s: 24, w: 800, a: 'right' }) }) }
   await Pack(`號外 ${day.split(' ')[0]}`, pages);

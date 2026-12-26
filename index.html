@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" class="big" data-col="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報">
 <meta property="og:description" content="新聞、專輯、料理、解謎、怪生物和遊戲，每天換新，每週五再推薦十本書。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="icon.png?2">
-<link rel="apple-touch-icon" href="icon.png?2">
+<link rel="icon" href="icon.png?3">
+<link rel="apple-touch-icon" href="icon.png?3">
 <meta name="description" content="每天換新的個人期刊，週讀每週五換新。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@900&display=swap">
 <style>
 :root{--hei:"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif;--cream:#f0e8d6;--ink:#1c1816;--red:#b43725}
 *{box-sizing:border-box;min-width:0;min-height:0}
@@ -56,7 +56,7 @@ h1+.mag{grid-row:1/-1}
 </style>
 <script>document.head.insertAdjacentHTML('beforeend','<base href="'+location.href.split(/[?#]/)[0]+'">')</script>
 <script>var V=Math.floor(Date.now()/6e4)</script>
-<script>try{const s=sessionStorage,k=new URLSearchParams(location.search).get('look');if(k)s.look=k;if(s.look==='big'){const d=document.documentElement;d.classList.add('big');d.dataset.col='home';document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&display=swap"><link rel="stylesheet" href="look.css?'+V+'">')}}catch{}</script>
+<script>document.write('<link rel="stylesheet" href="look.css?'+V+'">')</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body class="paper">
@@ -73,10 +73,9 @@ const seen = (k, v) => { try { if (v) localStorage.setItem('seen-' + k, v); retu
 const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(Math.ceil(n.length / 2))] : [n];
 const mags = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` });
 // 直的螢幕：刊名佔一格，8 格以內兩欄，15 格以內三欄，再多四欄。橫的螢幕：第一本放大，其他排兩排，超過 9 本排三排
-// 「昱」是重畫的：字體裡的這個字會黏成一團，看不出是日和立。要改回文字就把 svg 換成昱
-rack.innerHTML = '<h1 aria-label="昱報"><svg viewBox="0 0 667 918" aria-hidden="true"><path fill-rule="evenodd" d="M89 2L81 7L75 13L71 21L70 30L70 394L71 400L74 408L77 413L83 419L91 423L100 424L517 424L526 422L534 417L588 363L592 358L596 350L597 342L597 30L596 21L593 16L590 11L584 5L576 1L567 0L100 0L94 1ZM482 91L486 93L492 97L496 103L498 107L499 114L499 142L497 151L494 157L488 162L480 166L190 166L183 164L175 159L171 153L168 147L168 114L169 107L172 101L175 97L181 93L187 90L475 90ZM480 256L488 260L494 265L498 273L499 280L499 310L497 317L495 321L490 327L486 329L480 332L190 332L183 330L177 327L172 321L168 313L168 280L169 273L172 267L177 261L181 259L187 256ZM42 519L37 520L29 525L25 529L20 537L18 545L18 576L19 582L20 587L25 595L29 599L34 602L39 605L45 606L619 606L625 605L630 604L638 599L642 595L645 590L648 585L649 579L649 548L648 539L645 534L642 529L638 525L630 520L625 519L619 518L410 518L404 517L398 515L394 513L389 508L386 504L384 495L383 476L381 471L378 465L375 461L370 457L362 453L356 452L311 452L305 453L297 457L292 461L289 465L285 473L284 479L283 496L280 505L273 513L269 515L263 517L257 518L48 518ZM161 631L153 635L148 639L144 644L141 652L140 661L140 667L167 783L170 791L175 798L180 801L185 804L193 806L245 806L250 805L256 802L263 797L268 789L271 781L271 772L242 653L238 645L235 640L231 636L224 632L218 631L170 630ZM396 784L400 792L406 799L414 804L422 806L471 806L477 805L485 803L490 799L494 795L498 788L500 783L527 664L527 655L525 649L521 641L517 637L509 632L500 630L454 630L449 631L443 632L436 636L432 640L429 645L425 653L396 769L395 775ZM16 834L11 837L7 841L4 846L1 851L0 860L0 891L1 897L4 902L9 909L16 914L21 917L27 918L637 918L643 917L648 916L656 911L660 907L663 902L666 897L667 891L667 857L665 849L660 841L654 835L646 831L640 830L30 830L21 831Z"/></svg><span aria-hidden="true">報</span></h1>' + mags.join('');
+// 刊名用明體，專欄用黑體，兩種字分開，才看得出哪個是這份報的名字
+rack.innerHTML = '<h1 aria-label="昱報"><i aria-hidden="true">昱</i><i aria-hidden="true">報</i></h1>' + mags.join('');
 const shape = () => { const n = mags.length, wide = innerWidth >= innerHeight, r = n > 9 ? 3 : 2, c = wide ? Math.ceil((n - 1) / r) : n < 8 ? 2 : n < 15 ? 3 : 4, left = (n + 1) % c, last = rack.lastElementChild; rack.style.setProperty('--c', c); rack.style.setProperty('--r', r); last.style.gridColumn = !wide && left ? `span ${c - left + 1}` : '' };
-if (window.Look) rack.querySelector('h1').innerHTML = '<i aria-hidden="true">昱</i><i aria-hidden="true">報</i>';
 shape(); addEventListener('resize', shape);
 // 點封面放大、從專欄回來縮回去，動畫都在 columns.js 的 Glide
 const born = TODAY.iso, stale = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date()) !== born;

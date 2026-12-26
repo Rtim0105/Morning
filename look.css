@@ -1,4 +1,5 @@
-/* 「大字」版面，試用中。只有網址加 ?look=big 才會套用，見每頁 <head> 的 V 那一行；?look=off 關掉。
+/* 「大字」版面，全站的外觀。各專欄的顏色也寫在 columns.js（首頁和放大動畫用），改色時兩邊一起改。
+   蓋在 page.css 和各頁自己的樣式上面，要調外觀改這裡。
    Noto Sans TC 只載 900，大標用它；內文用 Chiron Hei HK */
 html.big{--hei:"Chiron Hei HK","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--sign:"Noto Sans TC","Noto Sans CJK TC",sans-serif;--ming:"Noto Sans TC","Noto Sans CJK TC",sans-serif;--ink:#0d0d0d;--cream:#fff;--paper:#fff;--red:var(--ink);--gold:#ffd400;--worn:none;--on:var(--ink);--band:var(--ink);--bandink:#fff;--bg:#ffd400}
 html.big[data-col=music]{--bg:#ff8fb0}html.big[data-col=beast]{--bg:#ff5a1f}html.big[data-col=play]{--bg:#5cc8ff}html.big[data-col=case]{--bg:#e4e4e0}html.big[data-col=care]{--bg:#e4d6f0;--ink:#3b2a52}html.big[data-col=food]{--bg:#ff4a3d}html.big[data-col=puzzle]{--bg:#b8e600}
@@ -65,3 +66,5 @@ html.big[data-col=books]{--bg:#1fae6b;--blue:var(--ink);--olive:var(--ink)}html.
 html.big:is([data-col=music],[data-col=case],[data-col=play]) :is(.shot,.serve,.rec)>div>h2{margin-top:.05em}
 /* 「昱報」按鈕一律黑底白字，和專欄名分開 */
 .big .tabs>a,.big .cover .in>.tabs>a{background:var(--ink);color:#fff;padding:0 .5em;height:30px;align-self:center}.big .foot .hm,.big .foot .hm:hover{background:var(--ink);color:#fff;padding:0 .5em;height:28px;line-height:28px}
+.big h2:not(:is(.shot,.serve,.rec) h2){padding-bottom:.1em}
+.big .disc span{font-size:1.1em;white-space:nowrap}

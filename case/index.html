@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" class="big" data-col="case">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《懸案》">
 <meta property="og:description" content="每天一個真實的謎團，看完線索，選一個你相信的說法。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/case/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?2">
-<link rel="apple-touch-icon" href="../icon.png?2">
+<link rel="icon" href="../icon.png?3">
+<link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="description" content="每天一個真實發生過的謎團，附照片、線索、各種說法和目前的進度。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Sans+TC:wght@900&display=swap">
 <link rel="stylesheet" href="../page.css">
 <style>
 :root{--bg:#3a322d;--on:#f6eedb;--band:#e0a336;--bandink:#1c1816}
@@ -32,7 +32,7 @@
 .old button{display:grid;grid-template-columns:1fr auto;gap:12px;width:100%;min-height:46px;align-items:center;text-align:left;border-top:1px solid #1c181640;font-weight:800;line-height:1.4}.old h2{margin-bottom:.3em}.old button span:last-child{font-weight:600;font-size:15px}.old button:hover{color:var(--red)}.tail .old{margin-top:auto}
 </style>
 <script>var V;try{V=parent.V}catch{}V=V||Math.floor(Date.now()/6e4)</script>
-<script>try{const s=sessionStorage,k=new URLSearchParams(location.search).get('look');if(k)s.look=k;if(s.look==='big'){const d=document.documentElement;d.classList.add('big');d.dataset.col='case';document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&display=swap"><link rel="stylesheet" href="../look.css?'+V+'">')}}catch{}</script>
+<script>document.write('<link rel="stylesheet" href="../look.css?'+V+'">')</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body>
@@ -61,12 +61,12 @@ const show = d => {
   const near = innerHeight < 600 ? 0 : 3, past = all.slice(0, now.d + 1).filter(o => o !== x).reverse(), row = o => `<button data-d="${o.slug}"><span>${esc(o.name)}</span><span>${esc(o.state)}</span></button>`, jump = v => { const b = v.target.closest('[data-d]'); if (b) location.hash = b.dataset.d };
   const end = el(`<h2>查到哪裡了</h2><section class="now"><b>${esc(x.state)}</b><p>${esc(x.now)}</p></section><p class="ref">資料來源：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p><div class="gap"><img src="${art}" alt=""></div>${near && past.length ? `<div class="old"><h3 class="sub">之前的檔案</h3>${past.slice(0, near).map(row).join('')}</div>` : ''}`, 'tail fill'); end.onclick = jump;
   const old = [], rest = past.slice(near); for (let k = 0; k < rest.length; k += 9) { const e = el(`<h2>之前的檔案</h2>${rest.slice(k, k + 9).map(row).join('')}`, 'old'); e.onclick = jump; old.push(e) }
-  window.Take = async () => { const im = await Pic(art), BG = '#3a322d', CR = '#f6eedb', GO = '#e0a336', RED = '#b43725', mine = kept()[x.slug];
-    await Pack(`懸案 ${x.name}`, [c => { c.box(0, 0, 1240, 1754, '#f0e8d6'); c.box(0, 0, 1240, 520, BG); c.t('懸案', 80, 56, { f: 'sign', s: 76, c: CR }); if (shot) P.whole ? c.contain(shot, 640, 40, 520, 440) : c.cover(shot, 620, 0, 620, 520); else if (im) c.contain(im, 700, 60, 460, 400);
-      const L = c.lines(x.name, 500, { f: 'sign', s: 88 }), z = L.length > 2 ? 68 : 88, n = c.lines(x.name, 500, { f: 'sign', s: z }).length; c.p(x.name, 80, 480 - n * z * 1.12, 500, { f: 'sign', s: z, lh: 1.12, c: CR }); c.box(0, 520, 1240, 76, GO); c.t(`${x.when}　${x.where}　${x.state}`, 80, 540, { s: c.fitS(`${x.when}　${x.where}　${x.state}`, 1080, { s: 32, w: 800 }), w: 800 });
-      c.shrink(0, 1650, k => { let y = 616; const s = 25 * k; for (const t of x.story) y = c.p(t, 80, y, 1080, { s, lh: 1.62 }) + 8 * k; let a = y + 16 * k, b = a; c.t('線索', 80, a, { f: 'sign', s: 46 * k }); a += 62 * k; x.clues.forEach((t, i) => { c.line(80, a, 590, a, 1.5); c.t(i + 1, 80, a + 12 * k, { f: 'sign', s: 46 * k, c: RED }); a = Math.max(c.p(t, 132, a + 6 * k, 458, { s: s * .96 }), a + 60 * k) + 8 * k });
-        c.t('幾種說法', 650, b, { f: 'sign', s: 46 * k }); b += 62 * k; x.says.forEach((o, i) => { c.line(650, b, 1160, b, 1.5); b = c.p((mine === i ? '【我選這個】' : '') + o.name, 650, b + 8 * k, 510, { f: 'ming', w: 900, s: 29 * k, lh: 1.45 }); b = c.p(o.text, 650, b, 510, { s: s * .96 }); b = c.p('說不通：' + o.hole, 650, b, 510, { s: s * .96, w: 800, c: RED }) + 10 * k });
-        y = Math.max(a, b) + 14 * k; const h = c.lines(x.now, 1010, { s }).length * s * 1.6 + 82 * k; c.box(80, y, 1080, h, c.INK); c.t('查到哪裡了', 112, y + 18 * k, { f: 'sign', s: 34 * k, c: '#f0b433' }); c.p(x.now, 112, y + 62 * k, 1010, { s, c: CR }); return y + h }, 1.25);
+  window.Take = async () => { const im = await Pic(art), BG = '#e4e4e0', CR = '#fff', mine = kept()[x.slug];
+    await Pack(`懸案 ${x.name}`, [c => { c.box(0, 0, 1240, 1754, '#fff'); c.box(0, 0, 1240, 520, BG); c.t('懸案', 80, 56, { f: 'sign', s: 76 }); if (shot) P.whole ? c.contain(shot, 640, 40, 520, 440) : c.cover(shot, 620, 0, 620, 520); else if (im) c.contain(im, 700, 60, 460, 400);
+      const L = c.lines(x.name, 500, { f: 'sign', s: 88 }), z = L.length > 2 ? 68 : 88, n = c.lines(x.name, 500, { f: 'sign', s: z }).length; c.p(x.name, 80, 480 - n * z * 1.12, 500, { f: 'sign', s: z, lh: 1.12 }); c.box(0, 520, 1240, 76, c.INK); c.t(`${x.when}　${x.where}　${x.state}`, 80, 540, { s: c.fitS(`${x.when}　${x.where}　${x.state}`, 1080, { s: 32, w: 800 }), w: 800, c: CR });
+      c.shrink(0, 1650, k => { let y = 616; const s = 25 * k; for (const t of x.story) y = c.p(t, 80, y, 1080, { s, lh: 1.62 }) + 8 * k; let a = y + 16 * k, b = a; c.t('線索', 80, a, { f: 'sign', s: 46 * k }); a += 62 * k; x.clues.forEach((t, i) => { c.line(80, a, 590, a, 1.5); c.t(i + 1, 80, a + 12 * k, { f: 'sign', s: 46 * k }); a = Math.max(c.p(t, 132, a + 6 * k, 458, { s: s * .96 }), a + 60 * k) + 8 * k });
+        c.t('幾種說法', 650, b, { f: 'sign', s: 46 * k }); b += 62 * k; x.says.forEach((o, i) => { c.line(650, b, 1160, b, 1.5); b = c.p((mine === i ? '【我選這個】' : '') + o.name, 650, b + 8 * k, 510, { f: 'ming', w: 900, s: 29 * k, lh: 1.45 }); b = c.p(o.text, 650, b, 510, { s: s * .96 }); b = c.p('說不通：' + o.hole, 650, b, 510, { s: s * .96, w: 800 }) + 10 * k });
+        y = Math.max(a, b) + 14 * k; const h = c.lines(x.now, 1010, { s }).length * s * 1.6 + 82 * k; c.box(80, y, 1080, h, c.INK); c.t('查到哪裡了', 112, y + 18 * k, { f: 'sign', s: 34 * k, c: '#fff' }); c.p(x.now, 112, y + 62 * k, 1010, { s, c: CR }); return y + h }, 1.25);
       c.p(`資料：${x.sources.map(s => s.name).join('；')}　圖片：${P.by}，${P.license}`, 80, 1680, 1080, { s: 19, w: 500, lh: 1.4 }) }]) };
   pages = () => [{ el: cover.el, cls: 'cover' }, { el: first, cls: 'full', k: x.name }, { el: file, k: '案情' }, { el: clue, cls: 'tone', k: '線索', max: 1.3 }, { el: say, k: '幾種說法', max: 1.15 }, { el: end, k: '查到哪裡了', max: 1.15 }, ...old.map(e => ({ el: e, k: '之前的檔案' }))];
   if (book) book.build(0); else book = Book(() => pages());

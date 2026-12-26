@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" class="big" data-col="books">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《週讀》">
 <meta property="og:description" content="每週五推薦十本書，小眾的多一點，附大家的評價。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/books/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?2">
-<link rel="apple-touch-icon" href="../icon.png?2">
+<link rel="icon" href="../icon.png?3">
+<link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="claude:search" content="週讀，每週五晚上更新的繁體中文選書雜誌，每期十本書。書店綠的復古雜誌，可以像翻書一樣翻頁，收錄熱門書、小眾懸疑推理和感動人心的故事，附書封、簡介、讀者評價和來源連結。手機左右滑動，電腦攤開兩頁。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@500;600;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Sans+TC:wght@900&display=swap">
 <style>
 :root{--paper:#f0e8d6;--ink:#1b1f1c;--red:#a8322d;--blue:#22405c;--gold:#e0a336;--olive:#1f4a3d;--hei:"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -158,7 +158,7 @@ html,.live,.live body{height:auto;overflow:visible;background:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 <script>var V;try{V=parent.V}catch{}V=V||Math.floor(Date.now()/6e4)</script>
-<script>try{const s=sessionStorage,k=new URLSearchParams(location.search).get('look');if(k)s.look=k;if(s.look==='big'){const d=document.documentElement;d.classList.add('big');d.dataset.col='books';document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&display=swap"><link rel="stylesheet" href="../look.css?'+V+'">')}}catch{}</script>
+<script>document.write('<link rel="stylesheet" href="../look.css?'+V+'">')</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body>
@@ -486,17 +486,17 @@ const bag = (b, busy, done, fail) => { if (!window.PackBtn) return take(); if (!
 // 「打包」：在讀者的裝置上排成 A4 直接下載，不用事先做檔案
 const take = async () => {
   if (!window.Pack) { prep(); print(); return }
-  const CR = '#f6eedb', INK = '#1c1816', T = e => e ? e.textContent.trim() : '', col = { 熱門: '#b43725', 推理: '#22405c', 感動: '#76803f' }, lead = $('#lead', src), h1 = $('h1', lead).innerHTML.split(/<br\s*\/?>/), note = $('#note', src);
+  const INK = '#0d0d0d', T = e => e ? e.textContent.trim() : '', col = { 熱門: INK, 推理: INK, 感動: INK }, lead = $('#lead', src), h1 = $('h1', lead).innerHTML.split(/<br\s*\/?>/), note = $('#note', src);
   const list = await Promise.all($$('article', src).map(async a => ({ cat: a.dataset.cat, im: await Pic(a.dataset.cover), h: T($('h2', a)), by: $('.by', a).innerHTML.split(/<br\s*\/?>/).join('　'), hook: T($('.hook', a)), about: $$('.about p', a).map(T), say: $$('.say p', a).map(T), fit: T($('.fit', a)), warn: T($('.warn', a)), src: $$('.src a', a).map(l => [T(l), l.href]) })));
   const lamp = await Pic('art/lamp.webp'), pages = [c => {
-    c.box(0, 0, 1240, 800, '#2a6150'); c.t('週讀', 74, 56, { f: 'sign', s: 290, c: CR }); c.t(`${lead.dataset.no}　${day}`, 84, 374, { s: 30, w: 800, c: CR }); if (lamp) c.contain(lamp, 740, 200, 420, 560); c.box(0, 740, 1240, 270, '#e0a336'); h1.forEach((t, i) => c.t(t, 80, 776 + i * 104, { f: 'ming', s: 84, w: 900 }));
-    c.shrink(0, 1680, k => { let y = 1046; const ps = $$('p', note).map(T); c.t('這期怎麼選', 80, y, { f: 'sign', s: 50 * k }); let a = y + 70 * k; ps.forEach((t, i) => { if (i === ps.length - 1 && $('h3', note)) { c.t(T($('h3', note)), 80, a + 16 * k, { s: 30 * k, w: 900, c: '#b43725' }); a += 62 * k } a = c.p(t, 80, a, 500, { s: 25 * k }) + 10 * k });
+    c.box(0, 0, 1240, 800, '#1fae6b'); c.t('週讀', 74, 56, { f: 'sign', s: 290 }); c.t(`${lead.dataset.no}　${day}`, 84, 374, { s: 30, w: 800 }); if (lamp) c.contain(lamp, 740, 200, 420, 560); c.box(0, 740, 1240, 270, INK); h1.forEach((t, i) => c.t(t, 80, 776 + i * 104, { f: 'ming', s: 84, w: 900, c: '#fff' }));
+    c.shrink(0, 1680, k => { let y = 1046; const ps = $$('p', note).map(T); c.t('這期怎麼選', 80, y, { f: 'sign', s: 50 * k }); let a = y + 70 * k; ps.forEach((t, i) => { if (i === ps.length - 1 && $('h3', note)) { c.t(T($('h3', note)), 80, a + 16 * k, { s: 30 * k, w: 900, c: '#0d0d0d' }); a += 62 * k } a = c.p(t, 80, a, 500, { s: 25 * k }) + 10 * k });
       c.t('目錄', 660, y, { f: 'sign', s: 50 * k }); let b = y + 70 * k; list.forEach(x => { c.line(660, b, 1160, b, 1.5); c.t(x.cat, 660, b + 12 * k, { s: 23 * k, w: 900, c: col[x.cat] }); b = c.p(x.h, 740, b + 3 * k, 420, { f: 'ming', w: 900, s: 27 * k, lh: 1.5 }) + 4 * k }); return Math.max(a, b) }, 1.1)
   }];
-  for (let i = 0; i < list.length; i += 2) pages.push(c => { list.slice(i, i + 2).forEach((x, r) => { const y0 = 60 + r * 815, k0 = col[x.cat] || INK; c.box(80, y0, 1080, 8, k0); if (x.im) c.g.drawImage(x.im, 80, y0 + 40, 300, 300 * x.im.naturalHeight / x.im.naturalWidth);
+  for (let i = 0; i < list.length; i += 2) pages.push(c => { list.slice(i, i + 2).forEach((x, r) => { const y0 = 60 + r * 815, k0 = col[x.cat] || INK; c.box(80, y0, 1080, 8, '#1fae6b'); if (x.im) c.g.drawImage(x.im, 80, y0 + 40, 300, 300 * x.im.naturalHeight / x.im.naturalWidth);
     c.shrink(0, y0 + 770, k => { let y = y0 + 34; const S = 24 * k; c.t(x.cat, 420, y, { s: 25 * k, w: 900, c: k0 }); y += 38 * k; y = c.p(x.h, 420, y, 740, { f: 'ming', w: 900, s: 48 * k, lh: 1.25 }) + 6 * k; y = c.p(x.by, 420, y, 740, { s: 21 * k, lh: 1.5 }); y = c.p(x.hook, 420, y + 8 * k, 740, { s: 28 * k, w: 900, lh: 1.5 }) + 10 * k;
       for (const [h, ps] of [['在講什麼', x.about], ['大家怎麼說', x.say], ['適合誰', [x.fit]]]) { c.line(420, y, 1160, y, 1.5); c.t(h, 420, y + 12 * k, { f: 'sign', s: 32 * k, c: k0 }); y += 52 * k; for (const t of ps) y = c.p(t, 420, y, 740, { s: S, lh: 1.55 }) + 4 * k; y += 6 * k }
-      if (x.warn) y = c.p(`先提醒：${x.warn}`, 420, y, 740, { s: S, w: 900, lh: 1.5 }) + 6 * k; let l = 420; for (const [t, u] of x.src) { const w = c.t(t, l, y + 8 * k, { s: 21 * k, w: 800, c: '#b43725' }); c.link(l, y, w, 40 * k, u); l += w + 30 * k } return y + 40 * k }, 1.2) }); c.t(i / 2 + 2, 1160, 1696, { s: 24, w: 800, a: 'right' }) });
+      if (x.warn) y = c.p(`先提醒：${x.warn}`, 420, y, 740, { s: S, w: 900, lh: 1.5 }) + 6 * k; let l = 420; for (const [t, u] of x.src) { const w = c.t(t, l, y + 8 * k, { s: 21 * k, w: 800, c: '#0d0d0d' }); c.link(l, y, w, 40 * k, u); l += w + 30 * k } return y + 40 * k }, 1.2) }); c.t(i / 2 + 2, 1160, 1696, { s: 24, w: 800, a: 'right' }) });
   await Pack(`週讀 ${day.split(' ')[0]}`, pages);
 };
 const prep = (h = 1010) => {

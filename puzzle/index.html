@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" class="big" data-col="puzzle">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《一題》">
 <meta property="og:description" content="每天一道解謎，動動腦。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/puzzle/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?2">
-<link rel="apple-touch-icon" href="../icon.png?2">
+<link rel="icon" href="../icon.png?3">
+<link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="description" content="每天一道解謎，練習一種思考方式。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Sans+TC:wght@900&display=swap">
 <link rel="stylesheet" href="../page.css">
 <style>
 :root{--bg:#e0a336;--on:#1c1816;--band:#1c1816;--bandink:#f6eedb}
@@ -50,7 +50,7 @@
 .pg.tone{--tonered:#8f2416}.qa{display:block;height:calc(.3*var(--h));max-width:80%;object-fit:contain;margin:1em 0 0 auto;filter:drop-shadow(4px 5px 0 #0003)}.ans #M{margin-top:auto}.wk button{min-height:min(3.6em,calc(.085*var(--h)))}.tone .more{margin-top:1.4em;border-top:4px solid;padding-top:1.2em}
 </style>
 <script>var V;try{V=parent.V}catch{}V=V||Math.floor(Date.now()/6e4)</script>
-<script>try{const s=sessionStorage,k=new URLSearchParams(location.search).get('look');if(k)s.look=k;if(s.look==='big'){const d=document.documentElement;d.classList.add('big');d.dataset.col='puzzle';document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&display=swap"><link rel="stylesheet" href="../look.css?'+V+'">')}}catch{}</script>
+<script>document.write('<link rel="stylesheet" href="../look.css?'+V+'">')</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body>
@@ -83,18 +83,18 @@ const show = () => book.to(L);
 // 外帶：第一頁是可以用筆寫的題目，第二頁是解答
 window.Take = async () => {
   const art = await Pic(`../daily/art/${now.art}.webp`), g = z, txt = s => L.querySelector(s)?.textContent || '', when = today ? '今天的題目' : '練習題', doc = new DOMParser().parseFromString(g.how(), 'text/html').body, [tn, tt] = TRAIN[g.kind];
-  const clue = [...L.querySelectorAll('.clue li')].map(l => l.lastChild.textContent), GO = '#e0a336', head = (c, t) => { c.box(0, 0, 1240, 330, GO); c.t('一題', 80, 56, { f: 'sign', s: 150 }); c.t(when, 80, 244, { s: 28, w: 800 }); if (art && today) c.contain(art, 760, 40, 400, 250); c.t(t, 80, 376, { f: 'ming', s: c.fitS(t, 1080, { f: 'ming', s: 56, w: 900 }), w: 900 }) };
+  const clue = [...L.querySelectorAll('.clue li')].map(l => l.lastChild.textContent), GO = '#b8e600', head = (c, t) => { c.box(0, 0, 1240, 330, GO); c.t('一題', 80, 56, { f: 'sign', s: 150 }); c.t(when, 80, 244, { s: 28, w: 800 }); if (art && today) c.contain(art, 760, 40, 400, 250); c.t(t, 80, 376, { f: 'ming', s: c.fitS(t, 1080, { f: 'ming', s: 56, w: 900 }), w: 900 }) };
   const Q1 = {
     lock(c, y) { g.clues.forEach(([d], i) => { c.line(80, y, 1160, y, 2); [...d].forEach((n, k) => { c.rim(84 + k * 82, y + 22, 70, 78); c.t(n, 119 + k * 82, y + 38, { s: 48, w: 900, a: 'center' }) }); c.t(clue[i], 120 + g.n * 82, y + 46, { s: 32, w: 700 }); y += 122 }); y += 40; c.t('我的答案', 80, y + 50, { f: 'sign', s: 56 }); for (let k = 0; k < g.n; k++) c.rim(360 + k * 150, y, 130, 150, 5); y += 200; c.t('可以在這裡把刪掉的數字畫叉', 80, y, { s: 26, w: 700 }); y += 52; for (let r = 0; r < g.n && y < 1640; r++) { c.t(`第${'一二三四'[r]}位`, 80, y + 14, { s: 28, w: 800 }); for (let n = 0; n < 10; n++) { c.rim(210 + n * 94, y, 78, 62, 2); c.t(n, 249 + n * 94, y + 12, { s: 34, w: 700, a: 'center' }) } y += 82 } },
     liar(c, y) { g.say.forEach((s, i) => { c.t(g.who[i], 80, y + 26, { s: 34, w: 900 }); c.rim(230, y, 930, 88); c.t(s, 258, y + 28, { s: 32, w: 600 }); y += 108 }); y += 30; c.t('一個一個假設，算算看有幾句真話', 80, y, { f: 'sign', s: 44 }); y += 74; const w = 170; ['如果是', ...g.who].forEach((t, k) => c.t(t, k ? 230 + (k - .5) * 186 : 80, y, { s: 28, w: 800, a: k ? 'center' : 'left' })); y += 52; c.t('真話數', 80, y + 26, { s: 28, w: 800 }); g.who.forEach((_, k) => c.rim(230 + k * 186, y, 186, 90, 3)); y += 140; c.t('是誰吃的？', 80, y + 14, { f: 'sign', s: 56 }); c.line(380, y + 78, 900, y + 78, 4) },
-    lights(c, y) { const grid = (x, y, u, on) => { for (let i = 0; i < 25; i++) { const a = x + i % 5 * u, b = y + (i / 5 | 0) * u; if (on) c.box(a, b, u, u, g.state >> i & 1 ? '#ffd76a' : '#22405c'); c.rim(a, b, u, u, on ? 5 : 2.5) } }; grid(80, y, 104, true); c.t('題目', 640, y, { f: 'sign', s: 50 }); c.p('黃色是亮著的窗。關燈的時候，自己和上下左右都會變。', 640, y + 72, 500, { s: 30 }); y += 556; c.t('每按一次，就畫一次', 80, y, { f: 'sign', s: 44 }); y += 72; for (let i = 0; i < 6; i++) grid(80 + i % 3 * 376, y + (i / 3 | 0) * 250, 46) },
+    lights(c, y) { const grid = (x, y, u, on) => { for (let i = 0; i < 25; i++) { const a = x + i % 5 * u, b = y + (i / 5 | 0) * u; if (on) c.box(a, b, u, u, g.state >> i & 1 ? '#ffd400' : '#0d0d0d'); c.rim(a, b, u, u, on ? 5 : 2.5) } }; grid(80, y, 104, true); c.t('題目', 640, y, { f: 'sign', s: 50 }); c.p('黃色是亮著的窗。關燈的時候，自己和上下左右都會變。', 640, y + 72, 500, { s: 30 }); y += 556; c.t('每按一次，就畫一次', 80, y, { f: 'sign', s: 44 }); y += 72; for (let i = 0; i < 6; i++) grid(80 + i % 3 * 376, y + (i / 3 | 0) * 250, 46) },
     crime(c, y) { y = c.shrink(0, 1140, k => { let b = y; g.clues.forEach((t, i) => { c.line(80, b, 1160, b, 1.5); c.t(i + 1, 84, b + 16 * k, { s: 30 * k, w: 900 }); b = c.p(t, 140, b + 8 * k, 1010, { s: 30 * k }) + 8 * k }); return b }) + 30; const tb = (x, cols) => { cols.forEach((t, i) => c.t(t, x + 110 + (i + .5) * 100, y, { s: c.fitS(t, 96, { s: 24, w: 800 }), w: 800, a: 'center' })); g.who.forEach((w, a) => { c.t(w, x, y + 66 + a * 92, { s: 28, w: 900 }); for (let i = 0; i < 4; i++) c.rim(x + 110 + i * 100, y + 40 + a * 92, 100, 92, 3) }) }; tb(80, g.place); tb(650, g.item); y += 460; c.t('是誰拿走的？', 80, y, { f: 'sign', s: 56 }); c.line(440, y + 66, 900, y + 66, 4) },
-    jugs(c, y) { const N = ['大壺', '中壺', '小壺'], u = 300 / g.cap[0]; g.cap.forEach((n, i) => { const x = 80 + i * 220, h = n * u; c.box(x, y + 300 - h * g.start[i] / n, 170, h * g.start[i] / n, '#a8531f'); c.line(x, y + 300 - h, x, y + 302, 6); c.line(x + 170, y + 300 - h, x + 170, y + 302, 6); c.line(x - 3, y + 300, x + 173, y + 300, 6); c.t(`${N[i]} ${n} 杯`, x + 85, y + 320, { s: 28, w: 800, a: 'center' }) }); c.t('目標', 800, y + 90, { s: 30, w: 800 }); c.t(`${g.goal} 杯`, 800, y + 130, { f: 'sign', s: 110 }); y += 410; c.t('每倒一次，記下三個壺剩多少', 80, y, { f: 'sign', s: 44 }); y += 76; [0, 1].forEach(s => { const x = 80 + s * 560; N.forEach((t, i) => c.t(t, x + 145 + i * 125, y, { s: 26, w: 800, a: 'center' })); const rows = Math.min(8, Math.floor((1690 - y - 44) / 70)); for (let r = 0; r < rows; r++) { const k = r + s * rows; c.t(k || '開始', x, y + 60 + r * 70, { s: 26, w: 800 }); for (let i = 0; i < 3; i++) { c.rim(x + 82 + i * 125, y + 42 + r * 70, 125, 70, 2.5); if (!k) c.t(g.start[i], x + 145 + i * 125, y + 58, { s: 34, w: 900, a: 'center' }) } } }) }
+    jugs(c, y) { const N = ['大壺', '中壺', '小壺'], u = 300 / g.cap[0]; g.cap.forEach((n, i) => { const x = 80 + i * 220, h = n * u; c.box(x, y + 300 - h * g.start[i] / n, 170, h * g.start[i] / n, '#5cc8ff'); c.line(x, y + 300 - h, x, y + 302, 6); c.line(x + 170, y + 300 - h, x + 170, y + 302, 6); c.line(x - 3, y + 300, x + 173, y + 300, 6); c.t(`${N[i]} ${n} 杯`, x + 85, y + 320, { s: 28, w: 800, a: 'center' }) }); c.t('目標', 800, y + 90, { s: 30, w: 800 }); c.t(`${g.goal} 杯`, 800, y + 130, { f: 'sign', s: 110 }); y += 410; c.t('每倒一次，記下三個壺剩多少', 80, y, { f: 'sign', s: 44 }); y += 76; [0, 1].forEach(s => { const x = 80 + s * 560; N.forEach((t, i) => c.t(t, x + 145 + i * 125, y, { s: 26, w: 800, a: 'center' })); const rows = Math.min(8, Math.floor((1690 - y - 44) / 70)); for (let r = 0; r < rows; r++) { const k = r + s * rows; c.t(k || '開始', x, y + 60 + r * 70, { s: 26, w: 800 }); for (let i = 0; i < 3; i++) { c.rim(x + 82 + i * 125, y + 42 + r * 70, 125, 70, 2.5); if (!k) c.t(g.start[i], x + 145 + i * 125, y + 58, { s: 34, w: 900, a: 'center' }) } } }) }
   };
   const st = txt('.story'), left = [...L.querySelectorAll('#left > p:not(.cln)')].map(e => e.textContent).filter(t => g.kind !== 'crime'), name = ttl.join('');
   await Pack(`一題 ${name.replace('，', '')}`, [
     c => { head(c, name); let y = c.p(st, 80, 462, 1080, { s: 31, lh: 1.65 }); left.forEach(t => y = c.p(g.kind === 'jugs' ? `最少 ${g.par} 步。` : t, 80, y + 4, 1080, { s: 28 })); Q1[g.kind](c, y + 30) },
-    c => { head(c, '解答，自己解完再看'); c.shrink(0, 1660, k => { let y = 480; [...doc.children].forEach(e => { if (e.tagName === 'H3') y = c.p(e.textContent, 80, y + 24 * k, 1080, { s: 38 * k, w: 900 }); else if (e.tagName === 'P') { if (e.textContent) y = c.p(e.textContent, 80, y, 1080, { s: 32 * k }) } else [...e.children].forEach((l, i) => { c.t(i + 1, 84, y + 10 * k, { s: 32 * k, w: 900 }); y = c.p(l.textContent, 140, y, 1020, { s: 32 * k }) }) }); y += 50 * k; const h = c.lines(tt, 1000, { s: 32 * k }).length * 51.2 * k + 130 * k; c.box(80, y, 1080, h, c.INK); c.t(`這題練的是：${tn}`, 120, y + 32 * k, { s: 36 * k, w: 900, c: '#f0b433' }); c.p(tt, 120, y + 90 * k, 1000, { s: 32 * k, c: '#f6eedb' }); return y + h }, 1.1) }
+    c => { head(c, '解答，自己解完再看'); c.shrink(0, 1660, k => { let y = 480; [...doc.children].forEach(e => { if (e.tagName === 'H3') y = c.p(e.textContent, 80, y + 24 * k, 1080, { s: 38 * k, w: 900 }); else if (e.tagName === 'P') { if (e.textContent) y = c.p(e.textContent, 80, y, 1080, { s: 32 * k }) } else [...e.children].forEach((l, i) => { c.t(i + 1, 84, y + 10 * k, { s: 32 * k, w: 900 }); y = c.p(l.textContent, 140, y, 1020, { s: 32 * k }) }) }); y += 50 * k; const h = c.lines(tt, 1000, { s: 32 * k }).length * 51.2 * k + 130 * k; c.box(80, y, 1080, h, c.INK); c.t(`這題練的是：${tn}`, 120, y + 32 * k, { s: 36 * k, w: 900, c: '#fff' }); c.p(tt, 120, y + 90 * k, 1000, { s: 32 * k, c: '#fff' }); return y + h }, 1.1) }
   ]);
 };
 const say = (t, no) => { $('msg').textContent = t; $('msg').className = 'msg' + (no ? ' no' : ''); if (book) book.fit(Q) };

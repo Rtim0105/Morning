@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" class="big" data-col="food">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《開飯》">
 <meta property="og:description" content="每天一道料理，有成品照片、份量換算和計時。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/food/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?2">
-<link rel="apple-touch-icon" href="../icon.png?2">
+<link rel="icon" href="../icon.png?3">
+<link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="description" content="每天一道家裡做得出來的料理，附實際照片、份量換算、步驟和計時。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Sans+TC:wght@900&display=swap">
 <link rel="stylesheet" href="../page.css">
 <style>
 :root{--bg:#b43725;--on:#f6eedb;--band:#f0e2c0;--bandink:#1c1816}
@@ -37,7 +37,7 @@
 .pg.tone .old button{border-color:#f6eedb66;min-height:46px}.srv .old{margin-top:auto}
 </style>
 <script>var V;try{V=parent.V}catch{}V=V||Math.floor(Date.now()/6e4)</script>
-<script>try{const s=sessionStorage,k=new URLSearchParams(location.search).get('look');if(k)s.look=k;if(s.look==='big'){const d=document.documentElement;d.classList.add('big');d.dataset.col='food';document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&display=swap"><link rel="stylesheet" href="../look.css?'+V+'">')}}catch{}</script>
+<script>document.write('<link rel="stylesheet" href="../look.css?'+V+'">')</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body>
@@ -79,18 +79,18 @@ const show = d => {
     b.onclick = () => { if (c) { clearInterval(c.t); clocks = clocks.filter(o => o !== c); c = null; b.className = 'btn tm'; b.textContent = `計時 ${total / 60} 分鐘`; foot(); return } try { bell ||= new AudioContext(); bell.resume() } catch {} const me = c = { k, left: total }, end = Date.now() + total * 1000, tick = () => { me.left = Math.ceil((end - Date.now()) / 1000); if (me.left <= 0) { clearInterval(me.t); b.className = 'btn tm end'; b.textContent = '時間到'; ring() } else b.textContent = `還有 ${mmss(me.left)}`; foot() }; b.className = 'btn tm on'; clocks.push(me); me.t = setInterval(tick, 250); tick() } });
   [serve, ...old].forEach(e => e.onclick = v => { const b = v.target.closest('[data-d]'); if (b) location.hash = b.dataset.d });
   window.Take = async () => {
-    const art = await Pic(`art/${x.art}.svg`), RED = '#b43725', CR = '#f6eedb';
+    const art = await Pic(`art/${x.art}.svg`), RED = '#ff4a3d';
     await Pack(`開飯 ${x.name}`, [c => {
-      c.box(0, 0, 1240, 520, RED); c.t('開飯', 80, 64, { f: 'sign', s: 76, c: CR }); 
-      const z = c.fitS(x.name, 480, { f: 'sign', s: 130 }); c.t(x.name, 80, 440 - z, { f: 'sign', s: z, c: CR });
+      c.box(0, 0, 1240, 520, RED); c.t('開飯', 80, 64, { f: 'sign', s: 76 }); 
+      const z = c.fitS(x.name, 480, { f: 'sign', s: 130 }); c.t(x.name, 80, 440 - z, { f: 'sign', s: z });
       if (shot) c.cover(shot, 620, 0, 620, 520); else if (art) c.contain(art, 660, 60, 500, 400);
       [[x.minutes + ' 分鐘', 80], [x.level, 380], [x.tool, 640], [n + ' 人份', 920]].forEach(([t, l]) => c.t(t, l, 556, { f: 'sign', s: 50 })); c.line(80, 632, 1160, 632, 4);
       const foot = `參考：${x.sources.map(o => o.name).join('；')}${shot ? `　攝影：${P.by}，${P.license}` : ''}`;
       c.shrink(0, 1640, k => { let a = 664, b = 664; const s = 27 * k;
         c.t('材料', 80, a, { f: 'sign', s: 54 }); a += 78; c.t('做法', 560, b, { f: 'sign', s: 54 }); b += 78;
         x.items.forEach(t => { const v = amt(t.n == null ? null : t.n * n / x.serves, t.unit); c.line(80, a, 480, a, 1.5); a += 9 * k; c.rim(82, a + 9 * k, s * .8, s * .8, 2.5); c.t(v, 480, a + s * .3, { s, w: 900, a: 'right' }); const y = c.p(t.name, 80 + s * 1.4, a, 250, { s, w: 700 }); a = t.swap ? c.p(t.swap, 80 + s * 1.4, y - 4, 365, { s: s * .78, w: 500, lh: 1.4 }) : y; a += 7 * k });
-        x.steps.forEach((t, i) => { c.line(560, b, 1160, b, 1.5); c.t(i + 1, 560, b + 14 * k, { f: 'sign', s: 62 * k, c: RED }); b = Math.max(c.p(t.text + (t.minutes ? `（${t.minutes} 分鐘）` : ''), 630, b + 10 * k, 530, { s: s * 1.04, w: 600 }), b + 74 * k) + 12 * k });
-        let y = Math.max(a, b) + 26 * k; const ls = x.tips.reduce((m, t) => m + c.lines(t, 990, { s }).length, 0), h = ls * s * 1.6 + 60 * k; c.box(80, y, 1080, h, c.INK); y += 30 * k; x.tips.forEach(t => { c.t('・', 100, y + s * .3, { s, c: '#f0b433' }); y = c.p(t, 136, y, 990, { s, c: CR }) }); return y + 30 * k });
+        x.steps.forEach((t, i) => { c.line(560, b, 1160, b, 1.5); c.t(i + 1, 560, b + 14 * k, { f: 'sign', s: 62 * k }); b = Math.max(c.p(t.text + (t.minutes ? `（${t.minutes} 分鐘）` : ''), 630, b + 10 * k, 530, { s: s * 1.04, w: 600 }), b + 74 * k) + 12 * k });
+        let y = Math.max(a, b) + 26 * k; const ls = x.tips.reduce((m, t) => m + c.lines(t, 990, { s }).length, 0), h = ls * s * 1.6 + 60 * k; c.box(80, y, 1080, h, c.INK); y += 30 * k; x.tips.forEach(t => { c.t('・', 100, y + s * .3, { s, c: '#ffd400' }); y = c.p(t, 136, y, 990, { s, c: '#fff' }) }); return y + 30 * k });
       c.p(foot, 80, 1668, 1080, { s: 20, w: 500, lh: 1.4 });
     }]) };
   if (book) book.build(0); else book = Book(one => pages(one));

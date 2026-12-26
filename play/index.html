@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" class="big" data-col="play">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《開機》">
 <meta property="og:description" content="每天一款電腦遊戲，生存建造多一點，不選會讓人頭暈的。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/play/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?2">
-<link rel="apple-touch-icon" href="../icon.png?2">
+<link rel="icon" href="../icon.png?3">
+<link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="description" content="每天介紹一款 Steam 遊戲，寫好玩在哪、第一個小時會做什麼、哪裡要留意。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Sans+TC:wght@900&display=swap">
 <link rel="stylesheet" href="../page.css">
 <style>
 :root{--bg:#8fb5b0;--on:#1c1816;--band:#b43725;--bandink:#f6eedb}
@@ -37,7 +37,7 @@
 .tail .old{margin-top:auto}.tail .old button{min-height:46px}.tail .sub{margin-bottom:.2em}
 </style>
 <script>var V;try{V=parent.V}catch{}V=V||Math.floor(Date.now()/6e4)</script>
-<script>try{const s=sessionStorage,k=new URLSearchParams(location.search).get('look');if(k)s.look=k;if(s.look==='big'){const d=document.documentElement;d.classList.add('big');d.dataset.col='play';document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@900&display=swap"><link rel="stylesheet" href="../look.css?'+V+'">')}}catch{}</script>
+<script>document.write('<link rel="stylesheet" href="../look.css?'+V+'">')</script>
 <script id="glide-in">try{const g=JSON.parse(sessionStorage.getItem('glide'));sessionStorage.removeItem('glide');if(g&&Date.now()-g.t<8e3){const d=document.createElement('div');d.id='glide';d.style.cssText=g.css;d.innerHTML=g.h;document.documentElement.append(d)}}catch{}</script>
 </head>
 <body>
@@ -67,9 +67,9 @@ const show = d => {
   // 最近幾款直接列在最後一頁，更早的才另外翻頁
   const end = el(`<h2>什麼時候玩</h2><p class="big">${esc(x.mood)}</p><a class="btn go lite" href="${store}" target="_blank" rel="noopener">去 Steam 看影片和價格</a>${refs(x)}<div class="gap"><img src="${art}" alt=""></div>${near && past.length ? `<div class="old"><h3 class="sub">之前的遊戲</h3>${past.slice(0, near).map(row).join('')}</div>` : ''}`, 'tail fill'); end.onclick = jump;
   for (let k = 0; k < rest.length; k += 9) { const e = el(`<h2>之前的遊戲</h2>${rest.slice(k, k + 9).map(row).join('')}`, 'old'); e.onclick = jump; old.push(e) }
-  window.Take = async () => { const im = await far(CDN + x.shots[0].replace(/\.jpg$/, '.1920x1080.jpg')) || await Pic(art), real = im && im.crossOrigin, CR = '#f6eedb';
-    await Pack(`開機 ${x.zh || x.name}`, [c => { c.box(0, 0, 1240, 560, '#8fb5b0'); c.t('開機', 80, 64, { f: 'sign', s: 76 }); if (real) c.cover(im, 520, 0, 720, 560); else if (im) c.contain(im, 640, 60, 520, 440); const n = x.zh || x.name, L = c.lines(n, 420, { f: 'sign', s: 92 }), z = L.length > 3 ? 64 : 92; let q = 500 - Math.min(3, c.lines(n, 420, { f: 'sign', s: z }).length) * z * 1.05; c.p(n, 80, q, 420, { f: 'sign', s: z, lh: 1.05 }); c.box(0, 560, 1240, 84, '#b43725'); c.t(`${x.kind}　${x.people}　${x.view}　${x.year} 年`, 80, 584, { s: 34, w: 800, c: CR });
-      c.shrink(0, 1640, k => { let y = 690; y = c.p(x.lead, 80, y, 1080, { f: 'ming', w: 900, s: 38 * k, lh: 1.5 }) + 24 * k; for (const [h, l] of [['好玩在哪', x.good], ['第一個小時', [x.hour]], ['先知道這些', ['有繁體中文。', ...x.note]], ['什麼時候玩', [x.mood]]]) { c.line(80, y, 1160, y, 2); c.t(h, 80, y + 16 * k, { f: 'sign', s: 44 * k, c: '#b43725' }); let v = y + 8 * k; for (const t of l) v = c.p(t, 340, v, 820, { s: 28 * k }); y = Math.max(v, y + 70 * k) + 14 * k } return y });
+  window.Take = async () => { const im = await far(CDN + x.shots[0].replace(/\.jpg$/, '.1920x1080.jpg')) || await Pic(art), real = im && im.crossOrigin, CR = '#fff';
+    await Pack(`開機 ${x.zh || x.name}`, [c => { c.box(0, 0, 1240, 560, '#5cc8ff'); c.t('開機', 80, 64, { f: 'sign', s: 76 }); if (real) c.cover(im, 520, 0, 720, 560); else if (im) c.contain(im, 640, 60, 520, 440); const n = x.zh || x.name, L = c.lines(n, 420, { f: 'sign', s: 92 }), z = L.length > 3 ? 64 : 92; let q = 500 - Math.min(3, c.lines(n, 420, { f: 'sign', s: z }).length) * z * 1.05; c.p(n, 80, q, 420, { f: 'sign', s: z, lh: 1.05 }); c.box(0, 560, 1240, 84, c.INK); c.t(`${x.kind}　${x.people}　${x.view}　${x.year} 年`, 80, 584, { s: 34, w: 800, c: CR });
+      c.shrink(0, 1640, k => { let y = 690; y = c.p(x.lead, 80, y, 1080, { f: 'ming', w: 900, s: 38 * k, lh: 1.5 }) + 24 * k; for (const [h, l] of [['好玩在哪', x.good], ['第一個小時', [x.hour]], ['先知道這些', ['有繁體中文。', ...x.note]], ['什麼時候玩', [x.mood]]]) { c.line(80, y, 1160, y, 2); c.t(h, 80, y + 14 * k, { f: 'sign', s: 38 * k }); let v = y + 8 * k; for (const t of l) v = c.p(t, 340, v, 820, { s: 28 * k }); y = Math.max(v, y + 70 * k) + 14 * k } return y });
       c.p(`${x.maker}　${store}`, 80, 1676, 1080, { s: 20, w: 500, lh: 1.4 }) }]) };
   pages = () => [{ el: cover.el, cls: 'cover' }, { el: first, cls: 'full', k: '今天這款' }, { el: pics, k: '實際畫面', max: 1.1 }, { el: good, cls: 'tone', k: '好玩在哪', max: 1.15 }, { el: end, k: '什麼時候玩' }, ...old.map(e => ({ el: e, k: '之前的遊戲' }))];
   if (book) book.build(0); else book = Book(() => pages());

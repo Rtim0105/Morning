@@ -22,23 +22,19 @@
   const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
   window.TODAY = { iso, label, dow, WEEK, pick };
   window.COLUMNS = [
-    { dir: 'daily', name: '號外', when: '每天早上換新', tint: '#ece2cb', ink: '#1c1816' },
-    { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: '#dc9a8c', ink: '#1c1816', strip: '#22405c', feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'books', name: '週讀', when: '每週五換新', tint: '#2a6150', ink: '#f6eedb', art: 'books/art/lamp.webp' },
-    { dir: 'beast', name: '異獸', when: '每天一種怪生物', tint: '#76803f', ink: '#f6eedb', strip: '#1c1816', feed: 'beast/beasts.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `beast/art/${x.art}.svg` } } },
-    { dir: 'play', name: '開機', when: '每天一款遊戲', tint: '#8fb5b0', ink: '#1c1816', strip: '#b43725', feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'case', name: '懸案', when: '每天一個謎團', tint: '#3a322d', ink: '#f6eedb', strip: '#e0a336', feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'care', name: '記得', when: '每週一換新', tint: '#6a4560', ink: '#f6eedb', strip: '#e6b9a6', feed: 'care/issues.json', pick: l => ({ date: l[0].slug, title: l[0].title, art: `daily/art/${l[0].art}.webp` }) },
-    { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#b43725', ink: '#f6eedb', strip: '#f0e2c0', feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
-    { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: '#e0a336', ink: '#1c1816', strip: '#1c1816', today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
+    { dir: 'daily', name: '號外', when: '每天早上換新', tint: '#ffd400', ink: '#0d0d0d' },
+    { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: '#ff8fb0', ink: '#0d0d0d', feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'books', name: '週讀', when: '每週五換新', tint: '#1fae6b', ink: '#0d0d0d', art: 'books/art/lamp.webp' },
+    { dir: 'beast', name: '異獸', when: '每天一種怪生物', tint: '#ff5a1f', ink: '#0d0d0d', feed: 'beast/beasts.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `beast/art/${x.art}.svg` } } },
+    { dir: 'play', name: '開機', when: '每天一款遊戲', tint: '#5cc8ff', ink: '#0d0d0d', feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'case', name: '懸案', when: '每天一個謎團', tint: '#e4e4e0', ink: '#0d0d0d', feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'care', name: '記得', when: '每週一換新', tint: '#e4d6f0', ink: '#3b2a52', feed: 'care/issues.json', pick: l => ({ date: l[0].slug, title: l[0].title, art: `daily/art/${l[0].art}.webp` }) },
+    { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#ff4a3d', ink: '#0d0d0d', feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
+    { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: '#b8e600', ink: '#0d0d0d', today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
   ];
   // 切換列：封面上只放「昱報」和這個專欄的名字。要看全部專欄就按「昱報」回首頁
   window.Tabs = dir => `<nav class="tabs" aria-label="專欄"><a href="../">昱報</a><b aria-current="page">${(COLUMNS.find(c => c.dir === dir) || {}).name || ''}</b></nav>`;
 }
-
-// 試用中的「大字」版面：每個專欄換成亮色
-window.Look = document.documentElement.classList.contains('big');
-if (Look) { const T = { daily: '#ffd400', music: '#ff8fb0', books: '#1fae6b', beast: '#ff5a1f', play: '#5cc8ff', case: '#e4e4e0', care: '#e4d6f0', food: '#ff4a3d', puzzle: '#b8e600' }; COLUMNS.forEach(c => { c.tint = T[c.dir] || c.tint; c.ink = c.strip = c.dir === 'care' ? '#3b2a52' : '#0d0d0d' }) }
 
 // 轉場：點首頁的封面，封面從原地放大成整頁；按「昱報」，封面縮回原位。全程不換網頁：
 // 首頁用一個 iframe 在底下打開專欄，上面蓋一張和封面一樣的紙（sheet），專欄畫好就把紙淡掉，網址用 pushState 換。手指一碰到封面就先開始載入。
@@ -49,14 +45,11 @@ if (Look) { const T = { daily: '#ffd400', music: '#ff8fb0', books: '#1fae6b', be
   const box = () => { const W = innerWidth, H = innerHeight, one = W < 900 || W < H, w = one ? W : W / 2; return { W, H, one, w, q: Math.min(w / 100, H / (one ? 165 : 138)) } };
   const store = (k, v) => { try { if (v === undefined) return JSON.parse(sessionStorage.getItem(k)); sessionStorage.setItem(k, JSON.stringify(v)) } catch { return null } };
   const on = () => doc.getElementById('glide'), off = () => doc.querySelectorAll('#glide').forEach(e => e.remove());
-  // 一張和專欄封面同樣排法的紙。o：name 刊名、tint 底色、ink 字色、strip 色帶、sk 色帶字色、title 標題、art 主圖的完整網址
-  const html = o => { const { H, one, w, q } = box(), p = n => (n * q).toFixed(1) + 'px';
-    return `<div class="paper" style="position:absolute;inset:0;background-color:${o.tint};--wash:${o.tint};background-size:100% 100%,560px"></div><div style="position:absolute;left:0;top:0;width:${w}px;height:100%;display:flex;flex-direction:column;color:${o.ink}"><div style="flex:none;height:50px"></div><div style="flex:none;font:400 ${one ? `min(${p(45)},${(.34 * H).toFixed(1)}px)` : `${(.27 * H).toFixed(1)}px`}/.98 'WDXL Lubrifont TC','Chiron Hei HK','Noto Sans CJK TC',sans-serif;letter-spacing:-.02em;padding:0 ${p(5)};margin:${p(2)} 0;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px">${esc(o.name)}</div><div style="position:relative;flex:1 1 0;min-height:0">${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;inset:0 ${p(6)} ${p(-2)} auto;width:calc(100% - ${p(12)});height:calc(100% + ${p(1)});object-fit:contain;object-position:100% 100%;filter:drop-shadow(4px 5px 0 #0003)">` : ''}</div>${o.title ? `<div style="position:relative;flex:none;background:${o.strip};color:${o.sk};padding:${p(5)} ${p(6)} calc(${p(5)} + 6px);clip-path:polygon(0 7px,6% 2px,13% 8px,22% 3px,31% 9px,40% 2px,52% 7px,61% 1px,70% 8px,82% 3px,91% 9px,100% 4px,100% 100%,0 100%)"><div style="font:800 clamp(16px,${p(2.8)},20px)/1.5 sans-serif">&nbsp;</div><div style="font:900 ${p(10.5)}/1.25 'Noto Serif TC','Noto Serif CJK TC',serif;white-space:pre-line">${esc(o.title.join('\n'))}</div></div>` : ''}</div>` };
-  // 試用中的「大字」版面（?look=big，樣式在 look.css）：封面的排法不同，這張紙也要跟著不同
-  const bigHtml = o => { const { H, one, q } = box(), f = Math.min(100 * q, .465 * H), n = x => x.toFixed(1) + 'px', F = "'Noto Sans TC','Noto Sans CJK TC',sans-serif";
+  // 一張和專欄封面同樣排法的紙，封面樣式在 look.css，那邊改了這裡也要跟著改。o：name 刊名、tint 底色、ink 字色、title 標題、art 主圖的完整網址
+  const html = o => { const { H, one, q } = box(), f = Math.min(100 * q, .465 * H), n = x => x.toFixed(1) + 'px', F = "'Noto Sans TC','Noto Sans CJK TC',sans-serif";
     return `<div style="position:absolute;inset:0;background:${o.tint}"></div><div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:${o.ink}"><div style="position:absolute;left:0;top:${n(.052 * H)};width:1em;font:900 ${n(f)}/.96 ${F};word-break:break-all">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;right:${n((one ? -2 : 2) * q)};top:${one ? 27 : 22}%;width:${n((one ? 66 : 80) * q)};height:${one ? 47 : 54}%;object-fit:contain;object-position:100% 50%;transform:rotate(6deg)">` : ''}${o.title ? `<div style="position:absolute;left:0;bottom:0;background:${o.ink};color:#fff;padding:${n(3 * q)} ${n(5 * q)} ${n(3.6 * q)}"><div style="font:800 clamp(16px,${n(2.8 * q)},20px)/1.5 sans-serif">&nbsp;</div><div style="font:900 ${n(8.6 * q)}/1.25 ${F};letter-spacing:-.02em;white-space:pre-line">${esc(o.title.join('\n'))}</div></div>` : ''}</div>` };
   const CSS = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;will-change:transform,clip-path,opacity;pointer-events:none';
-  const lay = o => { off(); const e = doc.createElement('div'); e.id = 'glide'; e.style.cssText = CSS; e.innerHTML = (window.Look ? bigHtml : html)(o); doc.documentElement.append(e); return e };
+  const lay = o => { off(); const e = doc.createElement('div'); e.id = 'glide'; e.style.cssText = CSS; e.innerHTML = html(o); doc.documentElement.append(e); return e };
   const pass = e => store('glide', { t: Date.now(), h: e.innerHTML, css: CSS });
   // 縮到首頁那個封面的位置和大小
   const at = r => { const { W, H, w } = box(), s = Math.max(r.width / w, r.height / H); return { transform: `translate(${r.left}px,${r.top}px) scale(${s})`, clipPath: `inset(0 ${W - r.width / s}px ${H - r.height / s}px 0)` } }, full = { transform: 'translate(0px,0px) scale(1)', clipPath: 'inset(0 0 0 0)' };
@@ -86,14 +79,14 @@ if (Look) { const T = { daily: '#ffd400', music: '#ff8fb0', books: '#1fae6b', be
     const warm = d => { if (S) { if (S.dir === d || S.open) return S; kill(S) }
       const el = cardOf(d), c = COLUMNS.find(x => x.dir === d), o = el.sheet || { dir: d, name: c.name, tint: c.tint, ink: c.ink }, b = doc.createElement('div'); b.style.cssText = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;visibility:hidden;will-change:transform;background:' + o.tint;
       b.innerHTML = `<div style="position:absolute;inset:0;transform-origin:0 0;will-change:transform"><iframe title="${esc(c.name)}" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe><div style="position:absolute;inset:0;will-change:opacity"></div></div>`;
-      const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = (window.Look ? bigHtml : html)(o); frame.src = el.href; doc.body.append(b);
+      const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = html(o); frame.src = el.href; doc.body.append(b);
       return S = { dir: d, box: b, inner, frame, sheet, url: el.href, name: c.name } };
     const bare = s => { if (s.dead || s.closing || !s.ready || !s.open || s.bared) return; s.bared = true; s.sheet.style.pointerEvents = 'none'; s.sheet.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-out', fill: 'forwards' }) };
     const veil = (s, ms) => { s.bared = false; s.sheet.style.pointerEvents = ''; return s.sheet.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms, easing: 'ease-out', fill: 'forwards' }) };
     const open = (d, o = {}) => { if (S && S.open) return; const s = warm(d); s.open = true; s.box.style.visibility = ''; main.inert = true;
       if (!o.keep) { len = history.length + 1; history.pushState({ dir: d }, '', s.url) } doc.title = '昱報《' + s.name + '》';
       const end = () => { if (s.dead || s.closing) return; s.still = true; s.box.getAnimations().concat(s.inner.getAnimations()).forEach(a => a.cancel()); if (s.ready) s.frame.contentWindow.focus(); cardOf(d).querySelector('.pin')?.remove() };
-      if (o.still) end(); else { if (window.Look) s.box.firstChild.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 170 }); move(s, true, 580).onfinish = end; rack.animate([{ transform: 'scale(1)' }, { transform: 'scale(.95)' }], { duration: 580, easing: EASE }) }
+      if (o.still) end(); else { s.box.firstChild.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 170 }); move(s, true, 580).onfinish = end; rack.animate([{ transform: 'scale(1)' }, { transform: 'scale(.95)' }], { duration: 580, easing: EASE }) }
       setTimeout(() => { s.early = true; bare(s) }, o.still ? 0 : 230); s.t = setTimeout(() => { if (!s.ready) location.href = s.url }, 9000) };
     const shut = (o = {}) => { const s = S; if (!s || !s.open || s.closing) return; s.closing = true; clearTimeout(s.t); main.inert = false; doc.title = name;
       if (!o.popped) { if (history.length === len) { skip = true; history.back() } else history.replaceState(null, '', HOME) }
@@ -120,7 +113,7 @@ if (Look) { const T = { daily: '#ffd400', music: '#ff8fb0', books: '#1fae6b', be
     // 專欄頁：內容、封面用到的字體和主圖都好了，才把紙收掉
     if (on() || HOST) { const t0 = performance.now(); let fonts = false; const look = () => {
       const e = on(); if (!e && !HOST) return; const pg = doc.querySelector('#book .pg'), im = pg && pg.querySelector('img'), late = performance.now() - t0 > 2500;
-      if (pg && !fonts) { fonts = true; const q = s => (doc.querySelector('#book .pg') || doc).querySelector(s), load = (f, t) => t ? doc.fonts.load(f, t) : 0; Promise.race([doc.fonts.ready, Promise.all([load('400 40px "WDXL Lubrifont TC"', mine.name + '昱報'), load('900 40px "Noto Serif TC"', q('.hl, .say')?.textContent)])]).catch(() => { }).then(() => { fonts = 2 }) }
+      if (pg && !fonts) { fonts = true; const q = s => (doc.querySelector('#book .pg') || doc).querySelector(s), load = (f, t) => t ? doc.fonts.load(f, t) : 0; Promise.race([doc.fonts.ready, Promise.all([load('900 40px "Noto Sans TC"', mine.name + (q('.hl, .say, .line')?.textContent || ''))])]).catch(() => { }).then(() => { fonts = 2 }) }
       if (late || (fonts === 2 && (!im || im.complete))) { if (HOST) { off(); return HOST.ready(window) } return requestAnimationFrame(() => { const a = e.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' }); a.onfinish = off; setTimeout(off, 500) }) }
       setTimeout(look, 40) }; look() }
     const cloak = then => { busy = true; const e = lay(store('sheet-' + dir) || { dir, name: mine.name, tint: mine.tint, ink: mine.ink }), x = e.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out', fill: 'forwards' }); let gone = false; const done = () => { if (!gone) { gone = true; pass(e); then() } }; x.onfinish = done; setTimeout(done, 350) };
