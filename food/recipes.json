@@ -3758,5 +3758,6562 @@
     "url": "https://icook.tw/recipes/477987"
    }
   ]
+ },
+ {
+  "slug": "kinpira-gobo",
+  "title": [
+   "越嚼越香，",
+   "金平牛蒡"
+  ],
+  "name": "金平牛蒡",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/kinpira-gobo.jpg",
+   "by": "yoppy",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kinpira_002.jpg"
+  },
+  "lead": "做一次可以吃三天，冰過更入味。帶便當、配稀飯都好。",
+  "minutes": 30,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛蒡",
+    "n": 1,
+    "unit": "根"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.33,
+    "unit": "條"
+   },
+   {
+    "name": "香油",
+    "n": 1.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "清酒",
+    "n": 1,
+    "unit": "大匙",
+    "swap": "用米酒代替"
+   },
+   {
+    "name": "味醂",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "白芝麻",
+    "n": 2,
+    "unit": "小匙"
+   },
+   {
+    "name": "乾辣椒",
+    "n": 1,
+    "unit": "根，看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "牛蒡用刀背刮掉外皮，斜切薄片，再切成細絲。"
+   },
+   {
+    "text": "泡水，中間換一次水，瀝乾。",
+    "minutes": 10
+   },
+   {
+    "text": "紅蘿蔔切一樣粗的絲。"
+   },
+   {
+    "text": "平底鍋放香油，中大火先炒牛蒡。",
+    "minutes": 3
+   },
+   {
+    "text": "放紅蘿蔔和乾辣椒，炒到有點軟。",
+    "minutes": 3
+   },
+   {
+    "text": "倒清酒、味醂、糖和醬油，炒到湯汁收乾。",
+    "minutes": 4
+   },
+   {
+    "text": "關火，撒白芝麻。"
+   }
+  ],
+  "tips": [
+   "香味都在皮下面，用刮的就好，不要削太厚。",
+   "切越細越快熟，喜歡脆就切粗一點。",
+   "含芝麻、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "Just One Cookbook，Kinpira Gobo",
+    "url": "https://www.justonecookbook.com/kinpira-gobo-braised-burdock-root/"
+   },
+   {
+    "name": "愛料理，金平牛蒡絲",
+    "url": "https://icook.tw/recipes/437151"
+   }
+  ]
+ },
+ {
+  "slug": "kimchi-jjigae",
+  "title": [
+   "泡菜越酸，",
+   "鍋子越香"
+  ],
+  "name": "韓式泡菜鍋",
+  "art": "pot",
+  "photo": {
+   "src": "photos/kimchi-jjigae.jpg",
+   "by": "韓國農水產食品流通公社",
+   "license": "KOGL 第 1 類",
+   "page": "https://commons.wikimedia.org/wiki/File:Korean_stew_dish_-_Kimchi-jjigae_Kimchi_Stew_2019_(01).jpg"
+  },
+  "lead": "放到變酸的泡菜，煮鍋最剛好。豬肉先炒過，湯頭就有味道。",
+  "minutes": 35,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "素泡菜",
+    "n": 250,
+    "unit": "克"
+   },
+   {
+    "name": "豬五花肉片",
+    "n": 200,
+    "unit": "克"
+   },
+   {
+    "name": "嫩豆腐",
+    "n": 1,
+    "unit": "盒"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "金針菇",
+    "n": 1,
+    "unit": "包"
+   },
+   {
+    "name": "蔥",
+    "n": 2,
+    "unit": "根"
+   },
+   {
+    "name": "蒜末",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "韓式辣椒粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "水",
+    "n": 700,
+    "unit": "毫升"
+   }
+  ],
+  "steps": [
+   {
+    "text": "洋蔥切絲，泡菜切小段，泡菜汁留著。"
+   },
+   {
+    "text": "湯鍋放一點油，炒五花肉片到出油、沒有血色。",
+    "minutes": 3
+   },
+   {
+    "text": "放洋蔥和泡菜，炒到泡菜變軟、有點透明。",
+    "minutes": 4
+   },
+   {
+    "text": "轉小火，放蒜末和辣椒粉，炒二十秒。"
+   },
+   {
+    "text": "加水、泡菜汁、醬油和糖，煮滾後轉中小火。",
+    "minutes": 12
+   },
+   {
+    "text": "放豆腐和金針菇，再煮一下。",
+    "minutes": 5
+   },
+   {
+    "text": "撒蔥段，配白飯。"
+   }
+  ],
+  "tips": [
+   "一般泡菜會加海鮮調味，看成分，選素的。",
+   "泡菜不夠酸，可以加一小匙白醋。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韓式豆腐泡菜鍋",
+    "url": "https://icook.tw/recipes/492860"
+   },
+   {
+    "name": "愛料理，韓式泡菜鍋",
+    "url": "https://icook.tw/recipes/446397"
+   }
+  ]
+ },
+ {
+  "slug": "rosti",
+  "title": [
+   "馬鈴薯刨絲，",
+   "瑞士薯餅"
+  ],
+  "name": "瑞士薯餅",
+  "art": "pan",
+  "photo": {
+   "src": "photos/rosti.jpg",
+   "by": "Mussklprozz",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roesti.jpg"
+  },
+  "lead": "材料只要馬鈴薯和鹽。水擠得越乾，邊緣就越脆。",
+  "minutes": 25,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "馬鈴薯",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "鹽",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "黑胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "披薩起司絲",
+    "n": 40,
+    "unit": "克，看喜好"
+   },
+   {
+    "name": "奶油",
+    "n": 10,
+    "unit": "克"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "荷包蛋",
+    "n": 2,
+    "unit": "顆，看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "馬鈴薯削皮，刨成粗絲。"
+   },
+   {
+    "text": "撒鹽拌一拌，放五分鐘，用手把水擠乾。",
+    "minutes": 5
+   },
+   {
+    "text": "加黑胡椒和起司絲拌勻。"
+   },
+   {
+    "text": "平底鍋放油和奶油，中小火，把薯絲鋪平壓緊。"
+   },
+   {
+    "text": "慢慢煎，底部金黃又定型了再翻面。",
+    "minutes": 7
+   },
+   {
+    "text": "蓋個盤子倒扣翻面，另一面也煎到金黃。",
+    "minutes": 6
+   },
+   {
+    "text": "切成四份，可以放一顆荷包蛋。"
+   }
+  ],
+  "tips": [
+   "發芽或變綠的馬鈴薯不要用。",
+   "翻面怕散，就分成幾個小的來煎。",
+   "放起司的話含奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，瑞士薯餅 Rösti",
+    "url": "https://icook.tw/recipes/459861"
+   },
+   {
+    "name": "愛料理，瑞士薯餅",
+    "url": "https://icook.tw/recipes/363724"
+   }
+  ]
+ },
+ {
+  "slug": "gomaae",
+  "title": [
+   "三分鐘小菜，",
+   "胡麻菠菜"
+  ],
+  "name": "日式胡麻菠菜",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/gomaae.jpg",
+   "by": "Alice Seba",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Goma-ae_salad.jpg"
+  },
+  "lead": "冬天的菠菜最甜。燙過擠乾，拌上芝麻醬就能上桌。",
+  "minutes": 10,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "菠菜",
+    "n": 1,
+    "unit": "把"
+   },
+   {
+    "name": "白芝麻",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "芝麻醬",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "味醂",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽",
+    "n": 1,
+    "unit": "小匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "菠菜洗乾淨，根部的泥沙要沖掉。"
+   },
+   {
+    "text": "白芝麻用小火乾炒到微黃，磨碎或壓碎。",
+    "minutes": 2
+   },
+   {
+    "text": "芝麻、芝麻醬、醬油、味醂和糖調成醬。"
+   },
+   {
+    "text": "滾水加鹽，菠菜先放根部，再整把壓下去燙。",
+    "minutes": 1
+   },
+   {
+    "text": "撈起來泡冰水，擠乾，切成五公分長。"
+   },
+   {
+    "text": "要吃之前再拌醬，撒一點芝麻。"
+   }
+  ],
+  "tips": [
+   "水一定要擠乾，醬才不會變淡。",
+   "味醂含酒精，要給小孩吃，先煮滾一下。",
+   "含芝麻、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，日式胡麻涼拌菠菜",
+    "url": "https://icook.tw/recipes/456650"
+   },
+   {
+    "name": "愛料理，日式胡麻菠菜",
+    "url": "https://icook.tw/recipes/488553"
+   }
+  ]
+ },
+ {
+  "slug": "swedish-meatballs",
+  "title": [
+   "不用去賣場，",
+   "瑞典肉丸"
+  ],
+  "name": "瑞典肉丸佐奶油醬",
+  "art": "plate",
+  "photo": {
+   "src": "photos/swedish-meatballs.jpg",
+   "by": "Steffen Wurzel",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Koettbullar_stockholm2006.jpg",
+   "note": "旁邊配馬鈴薯泥、果醬和小黃瓜"
+  },
+  "lead": "肉丸、薯泥、奶油醬，一盤裝滿。肉餡前一晚先拌好更省事。",
+  "minutes": 60,
+  "level": "有點難",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛豬混合絞肉",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "麵包粉",
+    "n": 30,
+    "unit": "克"
+   },
+   {
+    "name": "雞蛋",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "馬鈴薯",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "奶油",
+    "n": 40,
+    "unit": "克"
+   },
+   {
+    "name": "麵粉",
+    "n": 1.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "高湯",
+    "n": 300,
+    "unit": "毫升"
+   },
+   {
+    "name": "鮮奶油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "果醬",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "洋蔥切碎，用一點奶油炒到微黃，放涼。"
+   },
+   {
+    "text": "絞肉、洋蔥、麵包粉、蛋、鹽和黑胡椒拌到有黏性，搓成三公分肉丸。"
+   },
+   {
+    "text": "馬鈴薯切塊煮軟，瀝乾，加奶油和鹽壓成泥。",
+    "minutes": 15
+   },
+   {
+    "text": "平底鍋放油，中小火煎肉丸，滾動著煎到每一面都金黃。",
+    "minutes": 8
+   },
+   {
+    "text": "加半杯水蓋鍋燜，切開一顆看，中間沒有粉紅色才算熟，盛起來。",
+    "minutes": 6
+   },
+   {
+    "text": "鍋裡融化奶油，放麵粉炒一下，高湯分次倒進去攪到濃稠。",
+    "minutes": 4
+   },
+   {
+    "text": "加鮮奶油和醬油，肉丸放回去滾一下，淋在薯泥上。"
+   }
+  ],
+  "tips": [
+   "肉餡先冷藏一小時，會比較好搓。",
+   "當地習慣配越橘果醬，用莓果醬代替也可以。",
+   "含奶、蛋、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，瑞典肉丸子和薯泥",
+    "url": "https://icook.tw/recipes/437990"
+   },
+   {
+    "name": "愛料理，日式多蜜醬肉丸",
+    "url": "https://icook.tw/recipes/485607"
+   }
+  ]
+ },
+ {
+  "slug": "omelette",
+  "title": [
+   "外面滑裡面軟，",
+   "經典歐姆蛋"
+  ],
+  "name": "法式歐姆蛋",
+  "art": "plate",
+  "photo": {
+   "src": "photos/omelette.jpg",
+   "by": "Renee Comet，National Cancer Institute",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg"
+  },
+  "lead": "三顆蛋、一點牛奶，五分鐘就好。訣竅只有小火和慢慢推。",
+  "minutes": 10,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "雞蛋",
+    "n": 3,
+    "unit": "顆"
+   },
+   {
+    "name": "牛奶",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "奶油",
+    "n": 10,
+    "unit": "克"
+   },
+   {
+    "name": "鹽",
+    "n": 1,
+    "unit": "小撮"
+   },
+   {
+    "name": "黑胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "生菜",
+    "n": null,
+    "unit": "看喜好"
+   },
+   {
+    "name": "麵包",
+    "n": 2,
+    "unit": "片"
+   }
+  ],
+  "steps": [
+   {
+    "text": "蛋、牛奶和鹽打散，打到看不見蛋白。"
+   },
+   {
+    "text": "平底鍋開小火，放奶油，搖一搖讓鍋面都有油。"
+   },
+   {
+    "text": "倒蛋液，邊緣開始凝固時，用刮刀從外往內推。",
+    "minutes": 1
+   },
+   {
+    "text": "底部成形、上面還有一點濕，就先關火。"
+   },
+   {
+    "text": "把蛋往一邊折起來，推成半月形。"
+   },
+   {
+    "text": "再開小火，讓裡面的蛋熟到你要的程度。",
+    "minutes": 1
+   },
+   {
+    "text": "滑到盤子上，撒黑胡椒，配麵包和生菜。"
+   }
+  ],
+  "tips": [
+   "孕婦、小孩、長輩請煎到中間沒有流動的蛋液。",
+   "選不沾鍋，鍋子小一點，蛋才會厚。",
+   "含蛋和奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，歐姆蛋，簡單早餐",
+    "url": "https://icook.tw/recipes/487953"
+   },
+   {
+    "name": "愛料理，鮮蔬歐姆蛋",
+    "url": "https://icook.tw/recipes/487782"
+   }
+  ]
+ },
+ {
+  "slug": "sukiyaki",
+  "title": [
+   "牛肉先煎再煮，",
+   "壽喜燒"
+  ],
+  "name": "壽喜燒",
+  "art": "pot",
+  "photo": {
+   "src": "photos/sukiyaki.jpg",
+   "by": "MDRX",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sukiyaki123.jpg",
+   "note": "剛排好、還沒煮的樣子"
+  },
+  "lead": "甜甜鹹鹹的醬汁，牛肉、豆腐、蔬菜輪流下鍋。圍著一鍋慢慢吃。",
+  "minutes": 35,
+  "level": "簡單",
+  "tool": "淺湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛肉片",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "板豆腐",
+    "n": 1,
+    "unit": "塊"
+   },
+   {
+    "name": "大白菜",
+    "n": 4,
+    "unit": "片"
+   },
+   {
+    "name": "蔥",
+    "n": 2,
+    "unit": "根"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "金針菇",
+    "n": 0.5,
+    "unit": "包"
+   },
+   {
+    "name": "鮮香菇",
+    "n": 4,
+    "unit": "朵"
+   },
+   {
+    "name": "醬油",
+    "n": 100,
+    "unit": "毫升"
+   },
+   {
+    "name": "味醂",
+    "n": 100,
+    "unit": "毫升"
+   },
+   {
+    "name": "清酒",
+    "n": 100,
+    "unit": "毫升",
+    "swap": "用米酒代替"
+   },
+   {
+    "name": "糖",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 300,
+    "unit": "毫升"
+   }
+  ],
+  "steps": [
+   {
+    "text": "清酒和味醂煮滾一分鐘，加醬油和糖，攪到糖化開，就是醬汁。",
+    "minutes": 2
+   },
+   {
+    "text": "豆腐切厚片，白菜、蔥切段，洋蔥切絲，菇去蒂。"
+   },
+   {
+    "text": "鍋裡抹一點油，先煎幾片牛肉，淋一點醬汁，吃第一口。"
+   },
+   {
+    "text": "放洋蔥和蔥炒香，再把豆腐、白菜、菇排進去。"
+   },
+   {
+    "text": "倒剩下的醬汁和水，蓋鍋煮到白菜軟。",
+    "minutes": 8
+   },
+   {
+    "text": "牛肉片一片片涮，變色就能吃。"
+   }
+  ],
+  "tips": [
+   "日本人會沾生蛋。孕婦、小孩、長輩不要吃生蛋，沾熟的溏心蛋也要避開。",
+   "越煮越鹹，要記得補水。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "Just One Cookbook，Sukiyaki",
+    "url": "https://www.justonecookbook.com/sukiyaki/"
+   },
+   {
+    "name": "愛料理，壽喜燒",
+    "url": "https://icook.tw/recipes/493725"
+   }
+  ]
+ },
+ {
+  "slug": "mac-and-cheese",
+  "title": [
+   "起司牽絲，",
+   "通心粉一鍋"
+  ],
+  "name": "起司通心粉",
+  "art": "pot",
+  "photo": {
+   "src": "photos/mac-and-cheese.jpg",
+   "by": "@joefoodie",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Macaroni_and_cheese_(3).jpg"
+  },
+  "lead": "牛奶和起司煮成醬，把通心粉裹得滿滿的。心情不好的晚上很適合。",
+  "minutes": 20,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "通心粉",
+    "n": 170,
+    "unit": "克"
+   },
+   {
+    "name": "牛奶",
+    "n": 250,
+    "unit": "毫升"
+   },
+   {
+    "name": "切達起司",
+    "n": 100,
+    "unit": "克",
+    "swap": "用披薩起司絲也行"
+   },
+   {
+    "name": "奶油",
+    "n": 15,
+    "unit": "克"
+   },
+   {
+    "name": "麵粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "花椰菜",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "滾水加鹽，通心粉煮到還有一點硬，撈起來。",
+    "minutes": 6
+   },
+   {
+    "text": "湯鍋小火融化奶油，放麵粉炒一分鐘，不要上色。"
+   },
+   {
+    "text": "牛奶分三次倒進去，每次都攪到沒有顆粒。",
+    "minutes": 3
+   },
+   {
+    "text": "關小火，放起司，攪到全部融化。"
+   },
+   {
+    "text": "通心粉放回鍋裡，小火拌到醬變濃。",
+    "minutes": 3
+   },
+   {
+    "text": "加黑胡椒，嚐過再決定要不要加鹽。"
+   }
+  ],
+  "tips": [
+   "起司本來就鹹，鹽最後才放。",
+   "牛奶一次倒太多會結塊，慢慢來。",
+   "含奶和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，起司通心粉",
+    "url": "https://icook.tw/recipes/442928"
+   },
+   {
+    "name": "愛料理，香煎雞排佐起司通心粉",
+    "url": "https://icook.tw/recipes/459060"
+   }
+  ]
+ },
+ {
+  "slug": "bak-kut-teh",
+  "title": [
+   "胡椒香的湯，",
+   "新加坡肉骨茶"
+  ],
+  "name": "新加坡肉骨茶",
+  "art": "pot",
+  "photo": {
+   "src": "photos/bak-kut-teh.jpg",
+   "by": "Chainwit",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Song_Fa_Bak_Kut_Teh,_New_Bridge_Rd,_Singapore_(2023)_06.jpg",
+   "note": "新加坡店家的胡椒湯"
+  },
+  "lead": "名字有茶，其實是排骨湯。湯清清的，胡椒和蒜頭的味道很暖。",
+  "minutes": 70,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豬肋排",
+    "n": 600,
+    "unit": "克"
+   },
+   {
+    "name": "蒜頭",
+    "n": 1,
+    "unit": "整顆"
+   },
+   {
+    "name": "白胡椒粒",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "肉骨茶包",
+    "n": 1,
+    "unit": "包"
+   },
+   {
+    "name": "白蘿蔔",
+    "n": 0.5,
+    "unit": "條"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 1500,
+    "unit": "毫升"
+   },
+   {
+    "name": "鹽",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "油條",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "排骨放冷水裡煮滾，撈起來沖乾淨。",
+    "minutes": 5
+   },
+   {
+    "text": "白胡椒粒拍裂，裝進棉布袋。蒜頭整瓣，不用剝皮。"
+   },
+   {
+    "text": "湯鍋放水、排骨、胡椒袋和肉骨茶包，煮滾。"
+   },
+   {
+    "text": "鍋蓋留一條縫，中小火煮。",
+    "minutes": 30
+   },
+   {
+    "text": "放蒜頭和切塊的白蘿蔔，煮到肉能輕鬆離骨。",
+    "minutes": 25
+   },
+   {
+    "text": "拿掉茶包和胡椒袋，加醬油和鹽。"
+   },
+   {
+    "text": "盛碗，配油條或白飯。"
+   }
+  ],
+  "tips": [
+   "胡椒粒先放一半，喝過再決定要不要多煮。",
+   "有慢性病在吃藥的人，藥材包先看成分。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，新加坡肉骨茶",
+    "url": "https://icook.tw/recipes/496752"
+   },
+   {
+    "name": "愛料理，肉骨茶",
+    "url": "https://icook.tw/recipes/495972"
+   }
+  ]
+ },
+ {
+  "slug": "egg-fried-rice",
+  "title": [
+   "什麼都沒有，",
+   "就炒一盤蛋炒飯"
+  ],
+  "name": "蛋炒飯",
+  "art": "plate",
+  "photo": {
+   "src": "photos/egg-fried-rice.jpg",
+   "by": "ProjectManhattan",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Egg_fried_rice.jpg",
+   "note": "照片多放了火腿丁"
+  },
+  "lead": "冷飯、蛋和蔥。順序對了，每一粒飯都是乾爽的。",
+  "minutes": 15,
+  "level": "簡單",
+  "tool": "炒鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "冷飯",
+    "n": 2,
+    "unit": "碗"
+   },
+   {
+    "name": "雞蛋",
+    "n": 3,
+    "unit": "顆"
+   },
+   {
+    "name": "蔥",
+    "n": 2,
+    "unit": "根"
+   },
+   {
+    "name": "蒜頭",
+    "n": 1,
+    "unit": "瓣"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "白胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "油",
+    "n": 2,
+    "unit": "大匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "冷飯先用手或飯匙撥散。蔥切花，蔥白和蔥綠分開，蛋打散。"
+   },
+   {
+    "text": "炒鍋燒熱，放一半的油，倒蛋液炒到八分熟，先盛起來。"
+   },
+   {
+    "text": "補油，小火炒蔥白和蒜末到有香味。"
+   },
+   {
+    "text": "放冷飯，轉中大火，用鍋鏟背面壓散，炒到飯粒會跳。",
+    "minutes": 4
+   },
+   {
+    "text": "醬油沿著鍋邊淋，撒鹽和白胡椒，炒勻。"
+   },
+   {
+    "text": "蛋放回去，撒蔥綠，翻炒到蛋全熟就起鍋。",
+    "minutes": 1
+   }
+  ],
+  "tips": [
+   "剛煮好的熱飯水分多，攤開放涼再炒。",
+   "剩飯要當天冰起來，放室溫過夜的不要用。",
+   "含蛋、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，蛋炒飯",
+    "url": "https://icook.tw/recipes/495730"
+   },
+   {
+    "name": "愛料理，青椒蛋炒飯",
+    "url": "https://icook.tw/recipes/497129"
+   }
+  ]
+ },
+ {
+  "slug": "mushroom-soup",
+  "title": [
+   "一整盒蘑菇，",
+   "打成濃湯"
+  ],
+  "name": "法式蘑菇濃湯",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/mushroom-soup.jpg",
+   "by": "MichalPL",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cream_of_mushroom_soup.jpg"
+  },
+  "lead": "蘑菇炒到出水又收乾，香味才會濃。顏色不白，味道很深。",
+  "minutes": 45,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "蘑菇",
+    "n": 250,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 2,
+    "unit": "瓣"
+   },
+   {
+    "name": "奶油",
+    "n": 20,
+    "unit": "克"
+   },
+   {
+    "name": "橄欖油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "雞高湯",
+    "n": 700,
+    "unit": "毫升"
+   },
+   {
+    "name": "鮮奶油",
+    "n": 50,
+    "unit": "毫升"
+   },
+   {
+    "name": "乾燥百里香",
+    "n": 0.25,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "麵包",
+    "n": 2,
+    "unit": "片"
+   }
+  ],
+  "steps": [
+   {
+    "text": "蘑菇擦乾淨切片，洋蔥切丁，蒜頭切末。"
+   },
+   {
+    "text": "湯鍋放奶油和橄欖油，中火炒洋蔥到軟。",
+    "minutes": 6
+   },
+   {
+    "text": "放蒜末和蘑菇，炒到出水，再炒到水分收乾。",
+    "minutes": 8
+   },
+   {
+    "text": "放百里香和高湯，煮滾後小火煮。",
+    "minutes": 15
+   },
+   {
+    "text": "離火，先撈幾片蘑菇起來，其他用調理棒打到滑順。"
+   },
+   {
+    "text": "倒鮮奶油，小火熱到冒小泡，加鹽和黑胡椒。"
+   },
+   {
+    "text": "放上留下的蘑菇，配麵包。"
+   }
+  ],
+  "tips": [
+   "蘑菇泡水會變淡，擦一擦或快速沖過就好。",
+   "想更稠，和一小塊馬鈴薯一起煮。",
+   "含奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，蘑菇濃湯",
+    "url": "https://icook.tw/recipes/476056"
+   },
+   {
+    "name": "愛料理，法式蘑菇濃湯",
+    "url": "https://icook.tw/recipes/457666"
+   }
+  ]
+ },
+ {
+  "slug": "doenjang-jjigae",
+  "title": [
+   "豆腐和櫛瓜，",
+   "韓式大醬湯"
+  ],
+  "name": "韓式大醬湯",
+  "art": "pot",
+  "photo": {
+   "src": "photos/doenjang-jjigae.jpg",
+   "by": "Koralex90",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Doenjangjiggae.JPG"
+  },
+  "lead": "比味噌湯更濃更鹹，拌飯剛好。冰箱剩的蔬菜都能丟進去。",
+  "minutes": 35,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "韓式大醬",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "豬肉絲",
+    "n": 100,
+    "unit": "克"
+   },
+   {
+    "name": "板豆腐",
+    "n": 1,
+    "unit": "塊"
+   },
+   {
+    "name": "櫛瓜",
+    "n": 0.5,
+    "unit": "條"
+   },
+   {
+    "name": "馬鈴薯",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.25,
+    "unit": "顆"
+   },
+   {
+    "name": "金針菇",
+    "n": 0.5,
+    "unit": "包"
+   },
+   {
+    "name": "蒜末",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "韓式辣椒粉",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "水",
+    "n": 700,
+    "unit": "毫升"
+   },
+   {
+    "name": "香油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "蔥、辣椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "馬鈴薯、櫛瓜、豆腐切小塊，洋蔥切片。"
+   },
+   {
+    "text": "湯鍋放香油，中火炒豬肉絲到變白。"
+   },
+   {
+    "text": "放大醬和蒜末，小火炒到有香味，不要焦。",
+    "minutes": 2
+   },
+   {
+    "text": "加水、馬鈴薯和洋蔥，煮滾後轉中小火。",
+    "minutes": 8
+   },
+   {
+    "text": "放櫛瓜和辣椒粉，煮到馬鈴薯軟。",
+    "minutes": 6
+   },
+   {
+    "text": "放豆腐和金針菇，再滾一下。",
+    "minutes": 5
+   },
+   {
+    "text": "撒蔥花和辣椒，整鍋端上桌。"
+   }
+  ],
+  "tips": [
+   "大醬很鹹，先放八成，喝過再補。",
+   "有些大醬會加海鮮粉，買之前看成分。",
+   "含大豆，部分品牌含小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韓式大醬湯",
+    "url": "https://icook.tw/recipes/494920"
+   },
+   {
+    "name": "愛料理，韓式大醬湯",
+    "url": "https://icook.tw/recipes/453422"
+   }
+  ]
+ },
+ {
+  "slug": "zhajiang-noodles",
+  "title": [
+   "一鍋肉醬，",
+   "吃三天的麵"
+  ],
+  "name": "家常炸醬麵",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/zhajiang-noodles.jpg",
+   "by": "Archon6812",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Billyzhajiang1.jpg"
+  },
+  "lead": "肉燥炒一鍋，分裝冷凍，忙的時候只要煮麵就有得吃。",
+  "minutes": 40,
+  "level": "普通",
+  "tool": "炒鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "麵條",
+    "n": 2,
+    "unit": "人份"
+   },
+   {
+    "name": "豬絞肉",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "豆乾",
+    "n": 4,
+    "unit": "片"
+   },
+   {
+    "name": "乾香菇",
+    "n": 3,
+    "unit": "朵"
+   },
+   {
+    "name": "蒜末",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "甜麵醬",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "豆瓣醬",
+    "n": 1.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "水",
+    "n": 250,
+    "unit": "毫升"
+   },
+   {
+    "name": "小黃瓜",
+    "n": 1,
+    "unit": "條"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "香菇泡軟切丁，豆乾切小丁，小黃瓜切絲。"
+   },
+   {
+    "text": "甜麵醬、豆瓣醬和醬油先調勻。"
+   },
+   {
+    "text": "炒鍋放油，中大火炒絞肉，壓散，炒到沒有血色、水分收乾。",
+    "minutes": 5
+   },
+   {
+    "text": "放蒜末和糖炒香，再放豆乾和香菇。",
+    "minutes": 3
+   },
+   {
+    "text": "倒調好的醬，小火炒一分鐘，讓肉上色。"
+   },
+   {
+    "text": "加水煮滾，蓋鍋小火煮到濃稠。",
+    "minutes": 10
+   },
+   {
+    "text": "另外煮麵，撈起來放碗裡，淋炸醬，鋪小黃瓜絲。"
+   }
+  ],
+  "tips": [
+   "醬本來就偏鹹，拌麵剛好，先別加鹽。",
+   "冷凍可以放兩週，要吃再加熱到滾。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，台式炸醬麵",
+    "url": "https://icook.tw/recipes/495066"
+   },
+   {
+    "name": "愛料理，家常炸醬麵",
+    "url": "https://icook.tw/recipes/494476"
+   }
+  ]
+ },
+ {
+  "slug": "lentil-soup",
+  "title": [
+   "中東的早餐，",
+   "紅扁豆湯"
+  ],
+  "name": "中東紅扁豆湯",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/lentil-soup.jpg",
+   "by": "Fastily",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lentil_soup_1_2024-02-02.jpg",
+   "note": "旁邊是餅和檸檬"
+  },
+  "lead": "一杯扁豆就能煮一大鍋。喝之前擠檸檬，味道會整個亮起來。",
+  "minutes": 40,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "紅扁豆",
+    "n": 150,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 3,
+    "unit": "瓣"
+   },
+   {
+    "name": "番茄醬",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "孜然粉",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "薑黃粉",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "橄欖油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 1000,
+    "unit": "毫升"
+   },
+   {
+    "name": "檸檬",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "香菜",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "扁豆放濾網裡沖乾淨。洋蔥切絲，蒜頭切末。"
+   },
+   {
+    "text": "湯鍋放油，中火把洋蔥和蒜末炒到有點焦黃。",
+    "minutes": 6
+   },
+   {
+    "text": "放扁豆和番茄醬，翻炒一下。"
+   },
+   {
+    "text": "倒水，放孜然粉、薑黃粉和黑胡椒，煮滾。"
+   },
+   {
+    "text": "轉小火煮到扁豆化開，中間攪幾次。",
+    "minutes": 25
+   },
+   {
+    "text": "用調理棒打到滑順，太濃就加熱水，再加鹽。"
+   },
+   {
+    "text": "盛碗，淋一點橄欖油，撒香菜，擠檸檬汁。"
+   }
+  ],
+  "tips": [
+   "扁豆容易黏鍋底，後半段要常攪。",
+   "熱湯打的時候會噴，先離火再打。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，中東扁豆湯",
+    "url": "https://icook.tw/recipes/475129"
+   },
+   {
+    "name": "愛料理，土耳其新娘湯",
+    "url": "https://icook.tw/recipes/447975"
+   }
+  ]
+ },
+ {
+  "slug": "jiaozi",
+  "title": [
+   "全家一起包，",
+   "韭菜水餃"
+  ],
+  "name": "韭菜豬肉水餃",
+  "art": "plate",
+  "photo": {
+   "src": "photos/jiaozi.jpg",
+   "by": "Yeepunchmen",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou,_Taiwan_Caotun_dumplings.jpg"
+  },
+  "lead": "包五十顆，今天吃一半，另一半冷凍起來。下次十分鐘就能開飯。",
+  "minutes": 70,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "水餃皮",
+    "n": 50,
+    "unit": "張"
+   },
+   {
+    "name": "豬絞肉",
+    "n": 600,
+    "unit": "克"
+   },
+   {
+    "name": "韭菜",
+    "n": 150,
+    "unit": "克"
+   },
+   {
+    "name": "蔥",
+    "n": 2,
+    "unit": "根"
+   },
+   {
+    "name": "薑泥",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "雞蛋",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "水",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "香油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "白胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "韭菜和蔥洗乾淨，水一定要瀝乾，切細。"
+   },
+   {
+    "text": "絞肉加鹽、蛋和水，往同一個方向攪到黏。"
+   },
+   {
+    "text": "放薑泥、醬油、香油、白胡椒，最後才拌韭菜和蔥。"
+   },
+   {
+    "text": "皮中間放一匙餡，邊緣抹水，對折後捏緊。",
+    "minutes": 30
+   },
+   {
+    "text": "一大鍋水煮滾，放水餃，用勺子輕推，不要黏底。"
+   },
+   {
+    "text": "蓋鍋煮滾，加一碗冷水，再開蓋煮到浮起來、餡全熟。",
+    "minutes": 4
+   },
+   {
+    "text": "撈起來，沾醬油、醋和辣椒。"
+   }
+  ],
+  "tips": [
+   "冷凍水餃不用退冰，煮的時間多兩三分鐘。",
+   "先煮一顆切開看熟了沒，順便試鹹淡。",
+   "含蛋、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韭菜水餃",
+    "url": "https://icook.tw/recipes/494859"
+   },
+   {
+    "name": "愛料理，包水餃",
+    "url": "https://icook.tw/recipes/496663"
+   }
+  ]
+ },
+ {
+  "slug": "chili-con-carne",
+  "title": [
+   "一鍋煮到底，",
+   "墨西哥辣肉醬"
+  ],
+  "name": "墨西哥辣肉醬",
+  "art": "pot",
+  "photo": {
+   "src": "photos/chili-con-carne.jpg",
+   "by": "FiveRings",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pot-o-chili.jpg",
+   "note": "照片多放了整根青辣椒"
+  },
+  "lead": "牛絞肉和豆子一起燉，配飯、配麵包、夾餅都好。做多一點可以冷凍。",
+  "minutes": 50,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛絞肉",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "綜合豆罐頭",
+    "n": 1,
+    "unit": "罐"
+   },
+   {
+    "name": "切丁番茄罐頭",
+    "n": 1,
+    "unit": "罐"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 3,
+    "unit": "瓣"
+   },
+   {
+    "name": "番茄糊",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "孜然粉",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "紅椒粉",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "辣椒粉",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、糖、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "香菜",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "洋蔥切碎，蒜頭切末，豆子沖水瀝乾。"
+   },
+   {
+    "text": "湯鍋放油，中火炒洋蔥到透明，再放蒜末。",
+    "minutes": 4
+   },
+   {
+    "text": "放牛絞肉，用鍋鏟壓散，炒到完全沒有血色。",
+    "minutes": 5
+   },
+   {
+    "text": "撒孜然粉、紅椒粉和辣椒粉，炒出香味。"
+   },
+   {
+    "text": "倒番茄罐頭、番茄糊和豆子，加半罐水，煮滾。"
+   },
+   {
+    "text": "轉小火，不蓋緊，燉到濃稠，中間攪幾次。",
+    "minutes": 30
+   },
+   {
+    "text": "加鹽、一點糖和黑胡椒，撒香菜。"
+   }
+  ],
+  "tips": [
+   "原本的做法會加紅酒，這裡省略，小孩也能吃。",
+   "怕辣就先不放辣椒粉，上桌再各自加。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，墨西哥辣肉醬",
+    "url": "https://icook.tw/recipes/437628"
+   },
+   {
+    "name": "愛料理，起司薯泥墨西哥辣肉醬",
+    "url": "https://icook.tw/recipes/425413"
+   }
+  ]
+ },
+ {
+  "slug": "sweet-potato-rice",
+  "title": [
+   "阿嬤的味道，",
+   "黃澄澄地瓜飯"
+  ],
+  "name": "地瓜飯",
+  "art": "steamer",
+  "photo": {
+   "src": "photos/sweet-potato-rice.jpg",
+   "by": "pelican",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rice_with_sweet_potato_(6226314366).jpg"
+  },
+  "lead": "白米加地瓜，一起按下去就好。不用調味，配什麼菜都合。",
+  "minutes": 60,
+  "level": "簡單",
+  "tool": "電子鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "白米",
+    "n": 1.5,
+    "unit": "米杯"
+   },
+   {
+    "name": "黃肉地瓜",
+    "n": 1,
+    "unit": "條，約 250 克"
+   },
+   {
+    "name": "水",
+    "n": 1.6,
+    "unit": "米杯"
+   },
+   {
+    "name": "黑芝麻",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "米洗兩三次，瀝乾，加水泡一下。",
+    "minutes": 15
+   },
+   {
+    "text": "地瓜洗乾淨削皮，切成兩公分的塊。"
+   },
+   {
+    "text": "地瓜泡水，把表面的粉洗掉，瀝乾。"
+   },
+   {
+    "text": "鋪在米上面，不要攪，按煮飯鍵。",
+    "minutes": 35
+   },
+   {
+    "text": "跳起來先別開，燜一下。",
+    "minutes": 10
+   },
+   {
+    "text": "從底部輕輕翻鬆，地瓜才不會全碎，撒芝麻。"
+   }
+  ],
+  "tips": [
+   "地瓜切太小會化在飯裡，喜歡綿綿的就切小。",
+   "黃肉的鬆，紅肉的甜又濕，選自己喜歡的。",
+   "發芽的地瓜還能吃，有黑斑或苦味就要丟。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，地瓜飯",
+    "url": "https://icook.tw/recipes/448562"
+   },
+   {
+    "name": "愛料理，地瓜麥飯",
+    "url": "https://icook.tw/recipes/458547"
+   }
+  ]
+ },
+ {
+  "slug": "caprese-salad",
+  "title": [
+   "不用開火，",
+   "番茄起司沙拉"
+  ],
+  "name": "卡布里沙拉",
+  "art": "plate",
+  "photo": {
+   "src": "photos/caprese-salad.jpg",
+   "by": "Rainer Zenz",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Caprese-1_(tigher_crop).jpg"
+  },
+  "lead": "紅白綠三色，切一切排一排就好。番茄熟透的時候最值得做。",
+  "minutes": 10,
+  "level": "簡單",
+  "tool": "刀和砧板",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛番茄",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "新鮮莫札瑞拉起司",
+    "n": 1,
+    "unit": "球，約 125 克"
+   },
+   {
+    "name": "九層塔或羅勒",
+    "n": 1,
+    "unit": "小把"
+   },
+   {
+    "name": "初榨橄欖油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽",
+    "n": 0.25,
+    "unit": "小匙"
+   },
+   {
+    "name": "黑胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "巴薩米克醋",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "番茄洗乾淨擦乾，切成一公分厚片。"
+   },
+   {
+    "text": "起司用紙巾吸掉水，切成一樣厚。"
+   },
+   {
+    "text": "番茄和起司輪流疊著，在盤子上排一圈。"
+   },
+   {
+    "text": "中間塞九層塔葉。"
+   },
+   {
+    "text": "撒鹽和黑胡椒，淋橄欖油，馬上吃。"
+   }
+  ],
+  "tips": [
+   "番茄放室溫，不要冰，味道比較甜。",
+   "新鮮起司開封後兩天內吃完。",
+   "含奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，義式卡布里沙拉",
+    "url": "https://icook.tw/recipes/439046"
+   },
+   {
+    "name": "愛料理，卡布里沙拉",
+    "url": "https://icook.tw/recipes/429652"
+   }
+  ]
+ },
+ {
+  "slug": "lion-head",
+  "title": [
+   "白菜燉肉丸，",
+   "紅燒獅子頭"
+  ],
+  "name": "紅燒獅子頭",
+  "art": "pot",
+  "photo": {
+   "src": "photos/lion-head.jpg",
+   "by": "Jpatokal",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lions_head_meatballs_in_brown_sauce.jpg"
+  },
+  "lead": "肉丸裡加豆腐或吐司，咬起來很軟。白菜燉到化，湯汁最好喝。",
+  "minutes": 70,
+  "level": "有點難",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豬絞肉",
+    "n": 400,
+    "unit": "克"
+   },
+   {
+    "name": "大白菜",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "吐司",
+    "n": 1,
+    "unit": "片"
+   },
+   {
+    "name": "牛奶",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "雞蛋",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "薑末、蔥末",
+    "n": 1,
+    "unit": "大匙，各"
+   },
+   {
+    "name": "醬油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "米酒",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "乾香菇",
+    "n": 4,
+    "unit": "朵"
+   },
+   {
+    "name": "太白粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽、白胡椒、五香粉",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "吐司去邊，泡牛奶抓成泥。香菇泡軟切片，白菜切大片。"
+   },
+   {
+    "text": "絞肉加吐司泥、蛋、薑蔥末、一大匙醬油、太白粉和香料，攪到有黏性。"
+   },
+   {
+    "text": "分成六顆，在兩手之間來回丟幾下，把空氣拍出來。"
+   },
+   {
+    "text": "平底鍋放油，中火把肉丸外面煎到焦香。",
+    "minutes": 6
+   },
+   {
+    "text": "湯鍋炒香菇和白菜梗，放醬油、米酒、糖和一碗水。"
+   },
+   {
+    "text": "肉丸放上面，再蓋白菜葉，煮滾後小火燉。",
+    "minutes": 40
+   },
+   {
+    "text": "切開一顆看，中間沒有粉紅色就好了。"
+   }
+  ],
+  "tips": [
+   "攪肉要同一個方向，才會有彈性。",
+   "多做幾顆，煎好後冷凍，下次直接燉。",
+   "含蛋、奶、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，紅燒獅子頭",
+    "url": "https://icook.tw/recipes/496356"
+   },
+   {
+    "name": "愛料理，清燉獅子頭",
+    "url": "https://icook.tw/recipes/491116"
+   }
+  ]
+ },
+ {
+  "slug": "hayashi-rice",
+  "title": [
+   "不用燴飯塊，",
+   "牛肉燴飯"
+  ],
+  "name": "日式牛肉燴飯",
+  "art": "plate",
+  "photo": {
+   "src": "photos/hayashi-rice.jpg",
+   "by": "midorisyu",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hayashi_rice_by_midorisyu_in_Ueno_Park,_Tokyo.jpg"
+  },
+  "lead": "番茄、紅酒和奶油煮出的深紅色醬汁，和咖哩飯長得像，味道更圓。",
+  "minutes": 40,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛肉片",
+    "n": 250,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蘑菇",
+    "n": 8,
+    "unit": "朵"
+   },
+   {
+    "name": "麵粉",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "紅酒",
+    "n": 100,
+    "unit": "毫升",
+    "swap": "用高湯代替"
+   },
+   {
+    "name": "番茄汁",
+    "n": 200,
+    "unit": "毫升"
+   },
+   {
+    "name": "水",
+    "n": 100,
+    "unit": "毫升"
+   },
+   {
+    "name": "番茄醬",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "烏斯特醬",
+    "n": 1,
+    "unit": "大匙，選素的"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "奶油",
+    "n": 20,
+    "unit": "克"
+   },
+   {
+    "name": "熱白飯",
+    "n": 2,
+    "unit": "碗"
+   }
+  ],
+  "steps": [
+   {
+    "text": "洋蔥切絲，蘑菇切片。牛肉撒一點鹽和黑胡椒。"
+   },
+   {
+    "text": "平底鍋放一半的奶油，炒洋蔥到軟、有點焦黃。",
+    "minutes": 8
+   },
+   {
+    "text": "放牛肉炒到變色，再放蘑菇。",
+    "minutes": 3
+   },
+   {
+    "text": "撒麵粉，快速炒到看不見白粉。"
+   },
+   {
+    "text": "倒紅酒、番茄汁和水，煮滾後小火煮，中間攪幾次。",
+    "minutes": 15
+   },
+   {
+    "text": "加番茄醬、烏斯特醬和醬油，再煮一下。",
+    "minutes": 5
+   },
+   {
+    "text": "關火，拌進剩下的奶油，淋在飯上。"
+   }
+  ],
+  "tips": [
+   "酒精不會完全揮發，孕婦和小孩改用高湯。",
+   "醬會越放越濃，加熱時補一點水。",
+   "含奶、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，日式紅酒牛肉燴飯",
+    "url": "https://icook.tw/recipes/339394"
+   },
+   {
+    "name": "Just One Cookbook，Hayashi Rice",
+    "url": "https://www.justonecookbook.com/hayashi-rice/"
+   }
+  ]
+ },
+ {
+  "slug": "cacciatora",
+  "title": [
+   "番茄蘑菇燉雞，",
+   "獵人的晚餐"
+  ],
+  "name": "義式獵人燉雞",
+  "art": "pot",
+  "photo": {
+   "src": "photos/cacciatora.jpg",
+   "by": "Evan Joshua Swigart",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg"
+  },
+  "lead": "義大利鄉下的家常菜，雞腿和番茄一鍋燉。醬汁拿來拌麵也很好。",
+  "minutes": 60,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "去骨雞腿排",
+    "n": 2,
+    "unit": "片"
+   },
+   {
+    "name": "切丁番茄罐頭",
+    "n": 1,
+    "unit": "罐"
+   },
+   {
+    "name": "彩椒",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "蘑菇",
+    "n": 8,
+    "unit": "朵"
+   },
+   {
+    "name": "蒜頭",
+    "n": 3,
+    "unit": "瓣"
+   },
+   {
+    "name": "白酒",
+    "n": 2,
+    "unit": "大匙",
+    "swap": "用水代替"
+   },
+   {
+    "name": "番茄醬",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "義大利香料",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "橄欖油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "九層塔",
+    "n": 1,
+    "unit": "把"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "雞腿擦乾，撒鹽和黑胡椒。彩椒、洋蔥切條，蘑菇切半。"
+   },
+   {
+    "text": "湯鍋放油，雞皮朝下煎到金黃，翻面煎一下，盛起來切塊。",
+    "minutes": 7
+   },
+   {
+    "text": "同一鍋炒洋蔥、蒜片、彩椒和蘑菇，炒到軟。",
+    "minutes": 8
+   },
+   {
+    "text": "沿鍋邊倒白酒，把鍋底的焦香刮起來。"
+   },
+   {
+    "text": "放番茄罐頭、番茄醬、香料和半杯水，小火燉。",
+    "minutes": 15
+   },
+   {
+    "text": "雞肉放回去，燉到最厚的地方沒有血水。",
+    "minutes": 15
+   },
+   {
+    "text": "放九層塔，拌兩下關火。"
+   }
+  ],
+  "tips": [
+   "番茄太酸，可以加一小匙糖。",
+   "九層塔最後才放，煮久會變黑。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，獵人燉雞",
+    "url": "https://icook.tw/recipes/471174"
+   },
+   {
+    "name": "愛料理，義式獵人燉雞",
+    "url": "https://icook.tw/recipes/460822"
+   }
+  ]
+ },
+ {
+  "slug": "carbonara",
+  "title": [
+   "不用鮮奶油，",
+   "羅馬培根蛋麵"
+  ],
+  "name": "培根蛋黃義大利麵",
+  "art": "plate",
+  "photo": {
+   "src": "photos/carbonara.jpg",
+   "by": "Mattes Boch",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_alla_Carbonara_(cropped).jpg"
+  },
+  "lead": "靠蛋黃、起司和煮麵水變濃稠。最重要的是先關火。",
+  "minutes": 20,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "義大利麵",
+    "n": 200,
+    "unit": "克"
+   },
+   {
+    "name": "培根",
+    "n": 4,
+    "unit": "片"
+   },
+   {
+    "name": "蛋黃",
+    "n": 3,
+    "unit": "顆"
+   },
+   {
+    "name": "全蛋",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "起司粉",
+    "n": 40,
+    "unit": "克"
+   },
+   {
+    "name": "蒜頭",
+    "n": 1,
+    "unit": "瓣"
+   },
+   {
+    "name": "黑胡椒",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽",
+    "n": 1,
+    "unit": "大匙，煮麵用"
+   }
+  ],
+  "steps": [
+   {
+    "text": "蛋黃、全蛋、起司粉和黑胡椒攪成濃濃的醬。"
+   },
+   {
+    "text": "滾水加鹽煮麵，留一碗煮麵水。",
+    "minutes": 9
+   },
+   {
+    "text": "平底鍋不放油，中小火把培根煎到出油、邊緣脆，放蒜頭一起煎香。",
+    "minutes": 5
+   },
+   {
+    "text": "蒜頭拿掉，麵放進去裹滿培根油，然後關火。"
+   },
+   {
+    "text": "等半分鐘，倒蛋醬，加兩三大匙煮麵水，快速拌到滑順。"
+   },
+   {
+    "text": "太乾就再加一點煮麵水，撒黑胡椒，馬上吃。"
+   }
+  ],
+  "tips": [
+   "蛋靠餘溫半熟，孕婦、小孩、長輩和免疫力較弱的人不要吃。",
+   "鍋子太燙會變炒蛋，先關火再倒。",
+   "含蛋、奶和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，義式培根蛋麵",
+    "url": "https://icook.tw/recipes/453615"
+   },
+   {
+    "name": "愛料理，培根蛋奶麵",
+    "url": "https://icook.tw/recipes/468638"
+   }
+  ]
+ },
+ {
+  "slug": "chickpea-curry",
+  "title": [
+   "一罐豆子，",
+   "番茄鷹嘴豆咖哩"
+  ],
+  "name": "番茄鷹嘴豆咖哩",
+  "art": "pot",
+  "photo": {
+   "src": "photos/chickpea-curry.jpg",
+   "by": "Simon Law (sfllaw)",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chana_masala.jpg"
+  },
+  "lead": "罐頭打開就能煮，半小時上桌。沒有肉也很飽。",
+  "minutes": 35,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "鷹嘴豆罐頭",
+    "n": 1,
+    "unit": "罐"
+   },
+   {
+    "name": "牛番茄",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蘑菇",
+    "n": 6,
+    "unit": "朵"
+   },
+   {
+    "name": "蒜頭",
+    "n": 4,
+    "unit": "瓣"
+   },
+   {
+    "name": "薑末",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "咖哩粉",
+    "n": 1.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "紅椒粉",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "椰漿",
+    "n": 60,
+    "unit": "毫升"
+   },
+   {
+    "name": "水",
+    "n": 200,
+    "unit": "毫升"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、香菜",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "鷹嘴豆沖水瀝乾。洋蔥、番茄切丁，蘑菇切片，蒜頭切碎。"
+   },
+   {
+    "text": "湯鍋放油，中火炒洋蔥、蒜末和薑末到有點焦黃。",
+    "minutes": 6
+   },
+   {
+    "text": "放蘑菇，炒到縮小。",
+    "minutes": 3
+   },
+   {
+    "text": "轉小火，放咖哩粉和紅椒粉炒香，再放番茄，壓成泥。",
+    "minutes": 4
+   },
+   {
+    "text": "倒鷹嘴豆和水，煮到湯汁變濃。",
+    "minutes": 12
+   },
+   {
+    "text": "加椰漿和鹽，煮滾就關火，撒香菜。"
+   }
+  ],
+  "tips": [
+   "壓碎幾顆豆子，醬會更稠。",
+   "用乾的鷹嘴豆，要先泡一晚再煮軟。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，蕃茄鷹嘴豆咖喱",
+    "url": "https://icook.tw/recipes/414736"
+   },
+   {
+    "name": "愛料理，蔬菜鷹嘴豆燉咖哩",
+    "url": "https://icook.tw/recipes/427479"
+   }
+  ]
+ },
+ {
+  "slug": "century-egg-congee",
+  "title": [
+   "胃想休息，",
+   "皮蛋瘦肉粥"
+  ],
+  "name": "皮蛋瘦肉粥",
+  "art": "steamer",
+  "photo": {
+   "src": "photos/century-egg-congee.jpg",
+   "by": "Pokman817",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pork_preserved_duck_egg_congee.jpg"
+  },
+  "lead": "生米直接用電子鍋煮，不用一直攪。早上按下去，起床就有。",
+  "minutes": 60,
+  "level": "簡單",
+  "tool": "電子鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "白米",
+    "n": 0.75,
+    "unit": "米杯"
+   },
+   {
+    "name": "水",
+    "n": 1200,
+    "unit": "毫升"
+   },
+   {
+    "name": "皮蛋",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "豬里肌肉絲",
+    "n": 150,
+    "unit": "克"
+   },
+   {
+    "name": "薑絲",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "太白粉",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "油蔥酥",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、白胡椒",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "蔥花或香菜",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "米洗乾淨，和水一起放電子鍋，按稀飯鍵。",
+    "minutes": 50
+   },
+   {
+    "text": "肉絲用醬油、太白粉和一點白胡椒抓勻。"
+   },
+   {
+    "text": "皮蛋剝殼切小塊，刀子沾水就不會黏。"
+   },
+   {
+    "text": "粥煮好後倒進湯鍋，中火煮滾，太稠就加熱水。"
+   },
+   {
+    "text": "放薑絲和一半的皮蛋，攪一攪。",
+    "minutes": 3
+   },
+   {
+    "text": "肉絲撥散放進去，煮到完全變白。",
+    "minutes": 3
+   },
+   {
+    "text": "放剩下的皮蛋、鹽和油蔥酥，撒蔥花。"
+   }
+  ],
+  "tips": [
+   "電子鍋沒有稀飯鍵，就全部用湯鍋小火煮四十分鐘，記得攪。",
+   "含蛋、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，皮蛋瘦肉粥",
+    "url": "https://icook.tw/recipes/496806"
+   },
+   {
+    "name": "愛料理，皮蛋瘦肉粥，簡易版",
+    "url": "https://icook.tw/recipes/496324"
+   }
+  ]
+ },
+ {
+  "slug": "goulash",
+  "title": [
+   "紅椒粉是主角，",
+   "匈牙利燉牛肉"
+  ],
+  "name": "匈牙利燉牛肉",
+  "art": "pot",
+  "photo": {
+   "src": "photos/goulash.jpg",
+   "by": "RitaE",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Goulash_hungarian.jpg"
+  },
+  "lead": "整鍋紅通通卻不辣，香氣都從紅椒粉來。配麵包或白飯都行。",
+  "minutes": 120,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛肋條",
+    "n": 400,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "牛番茄",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 1,
+    "unit": "條"
+   },
+   {
+    "name": "馬鈴薯",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "彩椒",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 3,
+    "unit": "瓣"
+   },
+   {
+    "name": "匈牙利紅椒粉",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "月桂葉",
+    "n": 2,
+    "unit": "片"
+   },
+   {
+    "name": "水",
+    "n": 600,
+    "unit": "毫升"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "適量"
+   }
+  ],
+  "steps": [
+   {
+    "text": "牛肋條切大塊，撒鹽和黑胡椒。蔬菜全部切塊，蒜頭切末。"
+   },
+   {
+    "text": "湯鍋放油，中大火把牛肉煎上色，先盛起來。",
+    "minutes": 6
+   },
+   {
+    "text": "同一鍋炒洋蔥到透明，放蒜末炒香。",
+    "minutes": 5
+   },
+   {
+    "text": "關小火，放紅椒粉快速拌勻，馬上放番茄，才不會焦。"
+   },
+   {
+    "text": "牛肉放回去，加水和月桂葉，煮滾後蓋鍋小火燉。",
+    "minutes": 60
+   },
+   {
+    "text": "放紅蘿蔔和馬鈴薯，燉到都軟、牛肉一壓就開。",
+    "minutes": 30
+   },
+   {
+    "text": "放彩椒再煮一下，加鹽調味。",
+    "minutes": 5
+   }
+  ],
+  "tips": [
+   "紅椒粉很容易焦，焦了會發苦。",
+   "煙燻紅椒粉味道比較重，用一半就好。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，匈牙利燉牛肉",
+    "url": "https://icook.tw/recipes/466385"
+   },
+   {
+    "name": "愛料理，匈牙利燉牛肉，無酒版",
+    "url": "https://icook.tw/recipes/462984"
+   }
+  ]
+ },
+ {
+  "slug": "sweet-sour-pork",
+  "title": [
+   "酸酸甜甜，",
+   "糖醋里肌"
+  ],
+  "name": "糖醋里肌",
+  "art": "plate",
+  "photo": {
+   "src": "photos/sweet-sour-pork.jpg",
+   "by": "ProjectManhattan",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweet_and_sour_pork.jpg"
+  },
+  "lead": "用半煎的方式代替油炸，一樣有脆邊。醬汁三樣東西一比一就好記。",
+  "minutes": 35,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豬小里肌",
+    "n": 260,
+    "unit": "克"
+   },
+   {
+    "name": "彩椒",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "番茄醬",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "白醋",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "雞蛋",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "太白粉",
+    "n": 4,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 4,
+    "unit": "大匙"
+   },
+   {
+    "name": "油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "白胡椒、白芝麻",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "里肌切長條，用醬油、白胡椒和一半的水抓到水分吸進肉裡，再加蛋抓勻。"
+   },
+   {
+    "text": "放冰箱冷藏醃一下。",
+    "minutes": 20
+   },
+   {
+    "text": "彩椒和洋蔥切塊。番茄醬、白醋、糖和剩下的水先調好。"
+   },
+   {
+    "text": "肉條裹上太白粉，放著等表面有點濕。"
+   },
+   {
+    "text": "平底鍋放油，中火把肉條每一面煎到金黃，最厚的地方沒有血水，先盛起來。",
+    "minutes": 8
+   },
+   {
+    "text": "鍋裡留一點油，炒洋蔥和彩椒，倒醬汁煮到起小泡。",
+    "minutes": 3
+   },
+   {
+    "text": "肉放回去快速翻勻，撒芝麻，馬上起鍋。"
+   }
+  ],
+  "tips": [
+   "醬汁變稠才放肉，外皮比較不會軟掉。",
+   "含蛋和大豆。喜歡更酸，起鍋前再補一點醋。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，糖醋里肌",
+    "url": "https://icook.tw/recipes/493675"
+   },
+   {
+    "name": "愛料理，糖醋里肌",
+    "url": "https://icook.tw/recipes/493655"
+   }
+  ]
+ },
+ {
+  "slug": "ratatouille",
+  "title": [
+   "切片排一圈，",
+   "普羅旺斯燉菜"
+  ],
+  "name": "普羅旺斯燉菜",
+  "art": "pan",
+  "photo": {
+   "src": "photos/ratatouille.jpg",
+   "by": "Jack145945",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ratatouille_home_cooked.jpg"
+  },
+  "lead": "全是蔬菜，放涼也好吃。用平底鍋蓋著燜，不必開烤箱。",
+  "minutes": 50,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "櫛瓜",
+    "n": 1,
+    "unit": "條"
+   },
+   {
+    "name": "茄子",
+    "n": 1,
+    "unit": "條"
+   },
+   {
+    "name": "牛番茄",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "彩椒",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 2,
+    "unit": "瓣"
+   },
+   {
+    "name": "番茄糊",
+    "n": 4,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 80,
+    "unit": "毫升"
+   },
+   {
+    "name": "橄欖油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "義大利香料",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "櫛瓜、茄子、番茄切成一樣厚的圓片。彩椒、洋蔥切丁，蒜頭切末。"
+   },
+   {
+    "text": "平底鍋放一半的油，炒洋蔥、彩椒和蒜末到軟。",
+    "minutes": 5
+   },
+   {
+    "text": "放番茄糊、水和一半的香料拌勻，抹平，關火。"
+   },
+   {
+    "text": "三種蔬菜輪流疊著，從外圈往裡面排。"
+   },
+   {
+    "text": "淋剩下的油，撒鹽、黑胡椒和香料。"
+   },
+   {
+    "text": "蓋鍋小火燜到茄子一插就軟。",
+    "minutes": 25
+   },
+   {
+    "text": "開蓋收掉多的湯汁。",
+    "minutes": 5
+   }
+  ],
+  "tips": [
+   "懶得排，全部切塊一起燉，味道一樣。",
+   "剩下的隔天可以拌麵或鋪在吐司上。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，蘋果普羅旺斯燉菜",
+    "url": "https://icook.tw/recipes/471822"
+   },
+   {
+    "name": "愛料理，普羅旺斯燉菜，電鍋版",
+    "url": "https://icook.tw/recipes/462391"
+   }
+  ]
+ },
+ {
+  "slug": "pasta-alla-norma",
+  "title": [
+   "茄子煎軟，",
+   "西西里義大利麵"
+  ],
+  "name": "茄子番茄義大利麵",
+  "art": "plate",
+  "photo": {
+   "src": "photos/pasta-alla-norma.jpg",
+   "by": "Paoletta S",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pasta_alla_Norma_(2563876877).jpg"
+  },
+  "lead": "茄子吸飽番茄醬汁，比肉還滿足。這是西西里島的家常麵。",
+  "minutes": 35,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "義大利麵",
+    "n": 200,
+    "unit": "克"
+   },
+   {
+    "name": "茄子",
+    "n": 2,
+    "unit": "條"
+   },
+   {
+    "name": "切丁番茄罐頭",
+    "n": 1,
+    "unit": "罐"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.25,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 2,
+    "unit": "瓣"
+   },
+   {
+    "name": "橄欖油",
+    "n": 4,
+    "unit": "大匙"
+   },
+   {
+    "name": "九層塔",
+    "n": 1,
+    "unit": "把"
+   },
+   {
+    "name": "起司",
+    "n": 30,
+    "unit": "克"
+   },
+   {
+    "name": "鹽、黑胡椒、義大利香料",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "茄子切厚片，撒一點鹽，放十分鐘，把水擦乾。",
+    "minutes": 10
+   },
+   {
+    "text": "平底鍋放三大匙油，中火把茄子兩面煎到金黃變軟，盛起來。",
+    "minutes": 8
+   },
+   {
+    "text": "補一點油，炒洋蔥和蒜末到透明。",
+    "minutes": 3
+   },
+   {
+    "text": "放番茄罐頭和香料，小火煮到濃稠。",
+    "minutes": 10
+   },
+   {
+    "text": "滾水加鹽煮麵，時間比包裝少一分鐘。"
+   },
+   {
+    "text": "麵和茄子放進醬裡，加兩匙煮麵水，拌到醬都巴在麵上。",
+    "minutes": 2
+   },
+   {
+    "text": "撒九層塔和刨成絲的起司。"
+   }
+  ],
+  "tips": [
+   "茄子很會吸油，鍋子夠熱再下，會吸得少一點。",
+   "含小麥和奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，茄子義大利麵",
+    "url": "https://icook.tw/recipes/472415"
+   },
+   {
+    "name": "愛料理，茄子舞菇南瓜義大利麵",
+    "url": "https://icook.tw/recipes/447394"
+   }
+  ]
+ },
+ {
+  "slug": "cabbage-rolls",
+  "title": [
+   "包一個小枕頭，",
+   "日式高麗菜捲"
+  ],
+  "name": "日式高麗菜捲",
+  "art": "pot",
+  "photo": {
+   "src": "photos/cabbage-rolls.jpg",
+   "by": "Syced",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84.jpg",
+   "note": "照片多放了四季豆"
+  },
+  "lead": "冬天的高麗菜又甜又便宜。整鍋排得滿滿的，煮到葉子透明。",
+  "minutes": 60,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "高麗菜葉",
+    "n": 8,
+    "unit": "片"
+   },
+   {
+    "name": "豬絞肉",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.25,
+    "unit": "條"
+   },
+   {
+    "name": "雞蛋",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "薑末",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "太白粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "雞高湯",
+    "n": 600,
+    "unit": "毫升"
+   },
+   {
+    "name": "番茄醬",
+    "n": 2,
+    "unit": "大匙，看喜好"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "高麗菜葉燙軟，放涼，把粗的梗削薄，梗切碎。",
+    "minutes": 3
+   },
+   {
+    "text": "洋蔥、紅蘿蔔切末。絞肉加鹽攪到黏，再拌進全部餡料。"
+   },
+   {
+    "text": "菜葉攤開，放一份餡，先折下面，再折兩邊，捲緊。"
+   },
+   {
+    "text": "收口朝下，一顆挨一顆排進鍋子，不要留空隙。"
+   },
+   {
+    "text": "倒高湯和番茄醬，差不多蓋過菜捲，煮滾。"
+   },
+   {
+    "text": "蓋鍋小火煮，切開看，餡沒有粉紅色就好。",
+    "minutes": 30
+   },
+   {
+    "text": "連湯盛碗，撒黑胡椒。"
+   }
+  ],
+  "tips": [
+   "鍋子有空隙，就塞剩下的菜，菜捲才不會散。",
+   "菜心挖掉再泡熱水，葉子比較好剝。",
+   "含蛋、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，日式高麗菜捲",
+    "url": "https://icook.tw/recipes/495197"
+   },
+   {
+    "name": "愛料理，黎巴嫩高麗菜捲",
+    "url": "https://icook.tw/recipes/482933"
+   }
+  ]
+ },
+ {
+  "slug": "scallion-pancake",
+  "title": [
+   "蔥要給很多，",
+   "手工蔥油餅"
+  ],
+  "name": "蔥油餅",
+  "art": "pan",
+  "photo": {
+   "src": "photos/scallion-pancake.jpg",
+   "by": "bryan",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_%E8%94%A5%E6%B2%B9%E9%A4%85,_%E6%9D%B1%E9%96%80%E9%A4%83%E5%AD%90%E9%A4%A8,_%E5%8F%B0%E5%8C%97_(14293598550).jpg"
+  },
+  "lead": "材料只有麵粉、水、蔥和油。麵糰休息夠久，就很好擀。",
+  "minutes": 80,
+  "level": "有點難",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "中筋麵粉",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "溫水，約 70 度",
+    "n": 200,
+    "unit": "毫升"
+   },
+   {
+    "name": "蔥",
+    "n": 100,
+    "unit": "克"
+   },
+   {
+    "name": "鹽",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "五香粉",
+    "n": 0.25,
+    "unit": "小匙"
+   },
+   {
+    "name": "白胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "麵粉放大碗，溫水繞圈倒進去，用筷子攪成絮狀。"
+   },
+   {
+    "text": "不燙手時揉成糰，蓋起來休息，再揉到光滑。",
+    "minutes": 30
+   },
+   {
+    "text": "蔥切花，水要擦乾。一大匙麵粉、兩大匙油、鹽和香料調成油酥。"
+   },
+   {
+    "text": "麵糰分成四份，各擀成薄薄的長方形，抹油酥，撒蔥花。"
+   },
+   {
+    "text": "從長邊捲起來，再盤成蝸牛的樣子，蓋著休息。",
+    "minutes": 15
+   },
+   {
+    "text": "壓扁擀開，平底鍋放一點油，中小火煎。"
+   },
+   {
+    "text": "兩面都煎到金黃，起鍋前用鍋鏟往中間擠，層次會鬆開。",
+    "minutes": 6
+   }
+  ],
+  "tips": [
+   "擀的時候會縮，就再休息五分鐘。",
+   "生餅可以用烘焙紙隔開冷凍，煎之前不用退冰。",
+   "含小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，手作蔥油餅",
+    "url": "https://icook.tw/recipes/489327"
+   },
+   {
+    "name": "愛料理，蔥油餅",
+    "url": "https://icook.tw/recipes/486602"
+   }
+  ]
+ },
+ {
+  "slug": "tomato-soup",
+  "title": [
+   "罐頭番茄就行，",
+   "番茄羅勒濃湯"
+  ],
+  "name": "番茄羅勒濃湯",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/tomato-soup.jpg",
+   "by": "SirNico",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Basil_and_Organic_Tomato_Soup.jpg"
+  },
+  "lead": "家裡常備兩罐番茄罐頭，隨時能煮。烤片麵包沾著吃，就是一餐。",
+  "minutes": 30,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "番茄罐頭",
+    "n": 2,
+    "unit": "罐"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 2,
+    "unit": "瓣"
+   },
+   {
+    "name": "蔬菜高湯",
+    "n": 400,
+    "unit": "毫升"
+   },
+   {
+    "name": "奶油",
+    "n": 20,
+    "unit": "克"
+   },
+   {
+    "name": "羅勒或九層塔",
+    "n": 10,
+    "unit": "克"
+   },
+   {
+    "name": "鮮奶油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "麵包",
+    "n": 2,
+    "unit": "片"
+   }
+  ],
+  "steps": [
+   {
+    "text": "洋蔥和蒜頭切碎。"
+   },
+   {
+    "text": "湯鍋放奶油，小火把洋蔥和蒜頭炒軟，不要焦。",
+    "minutes": 6
+   },
+   {
+    "text": "倒番茄罐頭，用鍋鏟壓碎，煮滾。",
+    "minutes": 3
+   },
+   {
+    "text": "加高湯，再煮滾，轉小火煮。",
+    "minutes": 10
+   },
+   {
+    "text": "關火，放羅勒葉，用調理棒打到滑順。"
+   },
+   {
+    "text": "重新加熱，加糖、鹽和黑胡椒調味。"
+   },
+   {
+    "text": "盛碗，淋鮮奶油，配烤過的麵包。"
+   }
+  ],
+  "tips": [
+   "熱湯放進果汁機會噴，要先放涼，或用調理棒。",
+   "太酸就多一點糖，不要一直加鹽。",
+   "含奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，番茄羅勒濃湯",
+    "url": "https://icook.tw/recipes/488156"
+   },
+   {
+    "name": "愛料理，蕃茄濃湯",
+    "url": "https://icook.tw/recipes/495061"
+   }
+  ]
+ },
+ {
+  "slug": "chawanmushi",
+  "title": [
+   "滑得像布丁，",
+   "日式茶碗蒸"
+  ],
+  "name": "日式茶碗蒸",
+  "art": "steamer",
+  "photo": {
+   "src": "photos/chawanmushi.jpg",
+   "by": "Ocdp",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chawan-mushi_001.jpg"
+  },
+  "lead": "蛋和高湯一比二點五，記住這個比例就不會失敗。用電子鍋蒸。",
+  "minutes": 35,
+  "level": "普通",
+  "tool": "電子鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "雞蛋",
+    "n": 3,
+    "unit": "顆"
+   },
+   {
+    "name": "香菇水或雞高湯",
+    "n": 375,
+    "unit": "毫升，放涼"
+   },
+   {
+    "name": "雞胸肉",
+    "n": 80,
+    "unit": "克"
+   },
+   {
+    "name": "鮮香菇",
+    "n": 2,
+    "unit": "朵"
+   },
+   {
+    "name": "鴻喜菇",
+    "n": 30,
+    "unit": "克"
+   },
+   {
+    "name": "熟毛豆",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "味醂",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "米酒",
+    "n": 1,
+    "unit": "小匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "雞肉切小丁，用米酒抓一下。香菇切片，鴻喜菇剝開。"
+   },
+   {
+    "text": "蛋打散，加放涼的高湯、醬油、味醂和鹽，攪勻不要起泡。"
+   },
+   {
+    "text": "蛋液過濾兩次。"
+   },
+   {
+    "text": "雞肉和菇放進四個耐熱杯，倒蛋液到八分滿，蓋上鋁箔紙。"
+   },
+   {
+    "text": "電子鍋內鍋放兩公分高的熱水和蒸架，杯子放進去，按蒸煮。",
+    "minutes": 20
+   },
+   {
+    "text": "搖一搖，中間不會流動，雞肉也變白就好了，放上毛豆。"
+   }
+  ],
+  "tips": [
+   "高湯太熱會先變成蛋花，一定要放涼。",
+   "蒸氣很燙，開蓋時往外掀。",
+   "含蛋、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "Just One Cookbook，Chawanmushi",
+    "url": "https://www.justonecookbook.com/chawanmushi-savory-steamed-egg-custard/"
+   },
+   {
+    "name": "愛料理，茶碗蒸",
+    "url": "https://icook.tw/recipes/487959"
+   }
+  ]
+ },
+ {
+  "slug": "pesto-pasta",
+  "title": [
+   "九層塔打一打，",
+   "青醬義大利麵"
+  ],
+  "name": "青醬義大利麵",
+  "art": "plate",
+  "photo": {
+   "src": "photos/pesto-pasta.jpg",
+   "by": "Ɱ",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:PastaWithPesto.JPG"
+  },
+  "lead": "九層塔便宜又容易買，打成醬只要三分鐘，醬不用下鍋煮。",
+  "minutes": 20,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "義大利麵",
+    "n": 200,
+    "unit": "克"
+   },
+   {
+    "name": "九層塔葉",
+    "n": 60,
+    "unit": "克"
+   },
+   {
+    "name": "松子或核桃",
+    "n": 20,
+    "unit": "克"
+   },
+   {
+    "name": "蒜頭",
+    "n": 1,
+    "unit": "瓣"
+   },
+   {
+    "name": "橄欖油",
+    "n": 80,
+    "unit": "毫升"
+   },
+   {
+    "name": "起司粉",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "檸檬汁",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "適量"
+   }
+  ],
+  "steps": [
+   {
+    "text": "九層塔只留葉子，洗好後把水擦乾。"
+   },
+   {
+    "text": "堅果用小火乾煎到有香味，放涼。",
+    "minutes": 3
+   },
+   {
+    "text": "九層塔、堅果、蒜頭、橄欖油、檸檬汁和半小匙鹽，用調理機打成醬。"
+   },
+   {
+    "text": "醬裡拌入起司粉。"
+   },
+   {
+    "text": "滾水加一大匙鹽，照包裝時間煮麵，留半碗煮麵水。",
+    "minutes": 9
+   },
+   {
+    "text": "麵撈到大碗，放青醬和兩三大匙煮麵水，拌到每根麵都裹上。"
+   },
+   {
+    "text": "撒黑胡椒和起司粉，趁熱吃。"
+   }
+  ],
+  "tips": [
+   "九層塔有水，醬會變黑，也放不久。",
+   "醬不要回鍋加熱，顏色才會綠。",
+   "含堅果和奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，青醬義大利麵",
+    "url": "https://icook.tw/recipes/491844"
+   },
+   {
+    "name": "愛料理，鼠尾草核桃青醬義大利麵",
+    "url": "https://icook.tw/recipes/478267"
+   }
+  ]
+ },
+ {
+  "slug": "samgyetang",
+  "title": [
+   "糯米藏在裡面，",
+   "韓式人蔘雞湯"
+  ],
+  "name": "韓式人蔘雞湯",
+  "art": "pot",
+  "photo": {
+   "src": "photos/samgyetang.jpg",
+   "by": "wizdata",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Samgye-tang_2.jpg",
+   "note": "店家用整隻雞，家裡用腿肉或小雞都可以"
+  },
+  "lead": "韓國人夏天喝，臺灣人冬天喝也很舒服。雞肚子裡的糯米會煮成粥。",
+  "minutes": 100,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "小土雞",
+    "n": 1,
+    "unit": "隻，約 1 公斤"
+   },
+   {
+    "name": "圓糯米",
+    "n": 50,
+    "unit": "克"
+   },
+   {
+    "name": "蒜頭",
+    "n": 8,
+    "unit": "瓣"
+   },
+   {
+    "name": "紅棗",
+    "n": 5,
+    "unit": "顆"
+   },
+   {
+    "name": "蔘鬚",
+    "n": 10,
+    "unit": "克",
+    "swap": "用現成人蔘雞藥材包"
+   },
+   {
+    "name": "薑",
+    "n": 3,
+    "unit": "片"
+   },
+   {
+    "name": "米酒",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "蔥花、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "糯米洗過，泡水後瀝乾。",
+    "minutes": 30
+   },
+   {
+    "text": "雞的內臟和肥油拿掉，沖乾淨，裡外擦乾。"
+   },
+   {
+    "text": "雞肚子塞糯米、幾顆蒜頭和紅棗，八分滿就好，用牙籤封口。"
+   },
+   {
+    "text": "放進湯鍋，加剩下的蒜頭、紅棗、蔘鬚、薑和米酒，水蓋過雞。"
+   },
+   {
+    "text": "大火煮滾，撈掉浮沫，轉小火蓋鍋燉。",
+    "minutes": 60
+   },
+   {
+    "text": "筷子插進雞腿最厚的地方，流出來的汁是清的才算熟。"
+   },
+   {
+    "text": "整隻盛碗，撒蔥花，鹽和黑胡椒另外沾。"
+   }
+  ],
+  "tips": [
+   "糯米不要塞滿，煮了會脹。",
+   "有慢性病或正在吃藥的人，吃人蔘前先問醫師。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韓式人蔘雞湯",
+    "url": "https://icook.tw/recipes/453259"
+   },
+   {
+    "name": "愛料理，韓式人蔘雞湯，電鍋版",
+    "url": "https://icook.tw/recipes/479672"
+   }
+  ]
+ },
+ {
+  "slug": "pad-krapao",
+  "title": [
+   "九層塔打拋豬，",
+   "飯會不夠"
+  ],
+  "name": "泰式打拋豬",
+  "art": "pan",
+  "photo": {
+   "src": "photos/pad-krapao.jpg",
+   "by": "Takeaway",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kraphao_mu_khai_dao.jpg"
+  },
+  "lead": "不用魚露也能做，用醬油和檸檬調味。大火快炒，十分鐘上桌。",
+  "minutes": 20,
+  "level": "簡單",
+  "tool": "炒鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豬絞肉",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "小番茄",
+    "n": 10,
+    "unit": "顆"
+   },
+   {
+    "name": "九層塔",
+    "n": 1,
+    "unit": "大把"
+   },
+   {
+    "name": "蒜頭",
+    "n": 4,
+    "unit": "瓣"
+   },
+   {
+    "name": "辣椒",
+    "n": 1,
+    "unit": "根"
+   },
+   {
+    "name": "醬油",
+    "n": 1.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "檸檬汁",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "白胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "雞蛋",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "熱白飯",
+    "n": 2,
+    "unit": "碗"
+   }
+  ],
+  "steps": [
+   {
+    "text": "蒜頭和辣椒切末，小番茄切半，九層塔摘葉子。"
+   },
+   {
+    "text": "先煎兩顆荷包蛋，盛起來。"
+   },
+   {
+    "text": "原鍋放油，絞肉鋪平，中火先煎不要翻，煎出焦香再壓散。",
+    "minutes": 4
+   },
+   {
+    "text": "炒到完全沒有血色，放蒜末和辣椒炒香。"
+   },
+   {
+    "text": "加醬油、糖和白胡椒，放小番茄炒到微軟。",
+    "minutes": 2
+   },
+   {
+    "text": "關火，放九層塔和檸檬汁，用餘溫拌軟。"
+   },
+   {
+    "text": "鋪在飯上，放荷包蛋。"
+   }
+  ],
+  "tips": [
+   "九層塔關火才放，香氣最足。",
+   "孕婦、小孩和長輩的荷包蛋要煎全熟。",
+   "含大豆、小麥和蛋。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，打拋豬肉",
+    "url": "https://icook.tw/recipes/492012"
+   },
+   {
+    "name": "愛料理，家常打拋豬",
+    "url": "https://icook.tw/recipes/493603"
+   }
+  ]
+ },
+ {
+  "slug": "kimchi-fried-rice",
+  "title": [
+   "隔夜飯的救星，",
+   "泡菜炒飯"
+  ],
+  "name": "韓式泡菜炒飯",
+  "art": "pan",
+  "photo": {
+   "src": "photos/kimchi-fried-rice.jpg",
+   "by": "Sharon Ang",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kimchi_fried_rice.jpg"
+  },
+  "lead": "泡菜先炒到出油，酸味會變香。冰箱有剩飯，十五分鐘就能吃。",
+  "minutes": 15,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "冷飯",
+    "n": 2,
+    "unit": "碗"
+   },
+   {
+    "name": "素泡菜",
+    "n": 150,
+    "unit": "克"
+   },
+   {
+    "name": "豬肉片",
+    "n": 100,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "雞蛋",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "韓式辣椒醬",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "蔥花、白芝麻",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "泡菜切小塊，泡菜汁留著。洋蔥切丁，豬肉切小片。"
+   },
+   {
+    "text": "平底鍋放油，中火炒豬肉，炒到完全沒有血色。"
+   },
+   {
+    "text": "放洋蔥炒軟，再放泡菜炒到邊緣有點焦。",
+    "minutes": 4
+   },
+   {
+    "text": "辣椒醬、醬油和兩大匙泡菜汁倒進去，炒勻。"
+   },
+   {
+    "text": "放冷飯，用鍋鏟壓散，炒到每一粒都裹上紅色。",
+    "minutes": 3
+   },
+   {
+    "text": "另外煎兩顆蛋，放在飯上，撒蔥花和芝麻。"
+   }
+  ],
+  "tips": [
+   "一般泡菜會加海鮮調味，買之前看成分，選素的。",
+   "蛋想吃半熟，要用新鮮的蛋。孕婦、小孩和長輩請煎全熟。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韓式泡菜炒飯",
+    "url": "https://icook.tw/recipes/490803"
+   },
+   {
+    "name": "愛料理，泡菜豬肉洋蔥炒飯",
+    "url": "https://icook.tw/recipes/496980"
+   }
+  ]
+ },
+ {
+  "slug": "fried-rice-noodles",
+  "title": [
+   "拜拜辦桌都有，",
+   "台式炒米粉"
+  ],
+  "name": "台式炒米粉",
+  "art": "plate",
+  "photo": {
+   "src": "photos/fried-rice-noodles.jpg",
+   "by": "bryan",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Food_%E7%82%92%E7%B1%B3%E7%B2%89,_%E4%B8%AD%E5%B4%99%E8%9A%B5%E4%BB%94%E7%85%8E,_%E5%A4%A9%E4%B8%8B%E7%AC%AC%E4%B8%80%E6%94%A4,_%E4%B8%AD%E5%B4%99%E5%B8%82%E5%A0%B4,_%E5%8F%B0%E5%8C%97_(13476577823).jpg",
+   "note": "店家的版本，上面淋肉燥"
+  },
+  "lead": "料先炒，再用湯汁把米粉煮軟，不會一團一團。",
+  "minutes": 40,
+  "level": "普通",
+  "tool": "炒鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "米粉",
+    "n": 200,
+    "unit": "克"
+   },
+   {
+    "name": "豬肉絲",
+    "n": 200,
+    "unit": "克"
+   },
+   {
+    "name": "高麗菜",
+    "n": 0.25,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.5,
+    "unit": "條"
+   },
+   {
+    "name": "乾香菇",
+    "n": 4,
+    "unit": "朵"
+   },
+   {
+    "name": "豆芽菜",
+    "n": 100,
+    "unit": "克"
+   },
+   {
+    "name": "油蔥酥",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "烏醋",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 500,
+    "unit": "毫升"
+   },
+   {
+    "name": "油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "白胡椒、鹽",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "香菇泡軟切絲，泡香菇的水留著。高麗菜、紅蘿蔔切絲。"
+   },
+   {
+    "text": "米粉照包裝泡軟或燙一分鐘，瀝乾，用剪刀剪短。"
+   },
+   {
+    "text": "炒鍋放油，炒香菇和肉絲，肉完全變白。",
+    "minutes": 3
+   },
+   {
+    "text": "放紅蘿蔔、高麗菜炒軟，加醬油和白胡椒。",
+    "minutes": 4
+   },
+   {
+    "text": "倒香菇水和水，煮滾，先把一半的料盛起來。"
+   },
+   {
+    "text": "放米粉，用筷子拌開，煮到湯汁快收乾。",
+    "minutes": 5
+   },
+   {
+    "text": "料放回去，加豆芽菜和油蔥酥拌一拌，淋烏醋。",
+    "minutes": 2
+   }
+  ],
+  "tips": [
+   "拌米粉用筷子，用鍋鏟會斷掉。",
+   "先試一口，不夠鹹再加鹽。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，炒米粉",
+    "url": "https://icook.tw/recipes/488052"
+   },
+   {
+    "name": "愛料理，金沙炒米粉",
+    "url": "https://icook.tw/recipes/489551"
+   }
+  ]
+ },
+ {
+  "slug": "french-toast",
+  "title": [
+   "吐司泡一泡，",
+   "早餐像假日"
+  ],
+  "name": "法式吐司",
+  "art": "plate",
+  "photo": {
+   "src": "photos/french-toast.jpg",
+   "by": "Jonathunder",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG"
+  },
+  "lead": "放了一兩天的吐司更適合，會吸更多蛋奶液，煎起來外脆內軟。",
+  "minutes": 15,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "厚片吐司",
+    "n": 2,
+    "unit": "片"
+   },
+   {
+    "name": "雞蛋",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "牛奶",
+    "n": 90,
+    "unit": "毫升"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "奶油",
+    "n": 15,
+    "unit": "克"
+   },
+   {
+    "name": "莓果",
+    "n": null,
+    "unit": "看喜好"
+   },
+   {
+    "name": "糖粉或蜂蜜",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "蛋打散，加牛奶和糖攪勻，攪到看不見蛋白。"
+   },
+   {
+    "text": "吐司放進淺盤，兩面都泡到吸飽蛋液。",
+    "minutes": 4
+   },
+   {
+    "text": "平底鍋開小火，放奶油融化。"
+   },
+   {
+    "text": "吐司放下去慢慢煎，底部金黃再翻面。",
+    "minutes": 3
+   },
+   {
+    "text": "另一面也煎到金黃，用鍋鏟壓一下，沒有蛋液流出來就熟了。",
+    "minutes": 3
+   },
+   {
+    "text": "盛盤，撒糖粉或淋蜂蜜，放上莓果。"
+   }
+  ],
+  "tips": [
+   "火太大會外面焦、裡面濕，全程用小火。",
+   "一歲以下的寶寶不能吃蜂蜜。",
+   "含蛋、奶和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，法式吐司",
+    "url": "https://icook.tw/recipes/494095"
+   },
+   {
+    "name": "愛料理，法式吐司",
+    "url": "https://icook.tw/recipes/493058"
+   }
+  ]
+ },
+ {
+  "slug": "butadon",
+  "title": [
+   "帶廣的豬肉飯，",
+   "焦糖醬油香"
+  ],
+  "name": "帶廣豚丼",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/butadon.jpg",
+   "by": "くろふね",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E8%B1%9A%E4%B8%BC(%E5%A4%A7)%EF%BC%88%E8%B1%9A%E5%A4%A7%E5%AD%A6%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8TOKYO-BAY%E6%A0%A1%E8%88%8E%EF%BC%8920231112-P1033395.jpg"
+  },
+  "lead": "北海道帶廣的名物。糖先煮成焦糖再加醬油，豬肉就有烤過的香氣。",
+  "minutes": 20,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豬里肌薄片",
+    "n": 250,
+    "unit": "克"
+   },
+   {
+    "name": "糖",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "清酒",
+    "n": 2,
+    "unit": "大匙",
+    "swap": "用米酒代替"
+   },
+   {
+    "name": "熱水",
+    "n": 4,
+    "unit": "大匙"
+   },
+   {
+    "name": "蔥白",
+    "n": 1,
+    "unit": "根"
+   },
+   {
+    "name": "熱白飯",
+    "n": 2,
+    "unit": "碗"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "小鍋放糖和一大匙水，中火煮到變成琥珀色，中間不要攪。",
+    "minutes": 4
+   },
+   {
+    "text": "關火，慢慢倒熱水，會噴，站遠一點，再攪到糖化開。"
+   },
+   {
+    "text": "加醬油和清酒，小火煮到有點稠。",
+    "minutes": 3
+   },
+   {
+    "text": "平底鍋放油，中大火把豬肉片兩面煎到上色、沒有粉紅色。",
+    "minutes": 4
+   },
+   {
+    "text": "倒醬汁，讓每一片都裹到，煮到發亮。",
+    "minutes": 1
+   },
+   {
+    "text": "飯上鋪滿豬肉，淋醬，放蔥白絲，撒黑胡椒。"
+   }
+  ],
+  "tips": [
+   "焦糖溫度很高，小孩不要靠近。",
+   "顏色太深會苦，看到琥珀色就關火。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "Just One Cookbook，Butadon",
+    "url": "https://www.justonecookbook.com/butadon-pork-donburi/"
+   },
+   {
+    "name": "愛料理，北海道帶廣豚丼",
+    "url": "https://icook.tw/recipes/327129"
+   }
+  ]
+ },
+ {
+  "slug": "chicken-adobo",
+  "title": [
+   "醋煮過不酸，",
+   "菲律賓醋燒雞"
+  ],
+  "name": "菲律賓醋燒雞",
+  "art": "pan",
+  "photo": {
+   "src": "photos/chicken-adobo.jpg",
+   "by": "jeffreyw",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_adobo_(Philippines)_2.jpg",
+   "note": "旁邊的花椰菜是配菜"
+  },
+  "lead": "醬油、醋、蒜頭、月桂葉，四樣東西煮出菲律賓的國民菜。",
+  "minutes": 40,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "去骨雞腿肉",
+    "n": 400,
+    "unit": "克"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜頭",
+    "n": 5,
+    "unit": "瓣"
+   },
+   {
+    "name": "白醋",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "黑糖",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "月桂葉",
+    "n": 3,
+    "unit": "片"
+   },
+   {
+    "name": "黑胡椒粒",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "水",
+    "n": 200,
+    "unit": "毫升"
+   },
+   {
+    "name": "熱白飯",
+    "n": 2,
+    "unit": "碗"
+   }
+  ],
+  "steps": [
+   {
+    "text": "雞肉切大塊擦乾，洋蔥切絲，蒜頭拍過。"
+   },
+   {
+    "text": "鍋裡不放油，雞皮朝下煎到金黃，盛起來。",
+    "minutes": 6
+   },
+   {
+    "text": "用雞油炒洋蔥和蒜頭，炒到變軟。",
+    "minutes": 4
+   },
+   {
+    "text": "雞肉放回去，放醬油、醋、黑糖、月桂葉、黑胡椒粒和水。"
+   },
+   {
+    "text": "煮滾，先不要攪，讓醋的嗆味散掉。",
+    "minutes": 3
+   },
+   {
+    "text": "蓋鍋小火燉，雞肉煮到沒有血水。",
+    "minutes": 15
+   },
+   {
+    "text": "開蓋收到醬汁發亮，淋在飯上。",
+    "minutes": 4
+   }
+  ],
+  "tips": [
+   "月桂葉不能吃，盛盤前挑掉。",
+   "放到隔天更入味。含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，菲律賓醋烹雞",
+    "url": "https://icook.tw/recipes/460142"
+   },
+   {
+    "name": "愛料理，菲律賓醋燒雞",
+    "url": "https://icook.tw/recipes/389741"
+   }
+  ]
+ },
+ {
+  "slug": "beef-bourguignon",
+  "title": [
+   "一瓶紅酒，",
+   "慢慢燉牛肉"
+  ],
+  "name": "紅酒燉牛肉",
+  "art": "pot",
+  "photo": {
+   "src": "photos/beef-bourguignon.jpg",
+   "by": "Slayschips",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beef_bourguignon_NYT.jpg"
+  },
+  "lead": "週末適合做的菜。前面忙半小時，後面交給小火，家裡會很香。",
+  "minutes": 130,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛肋條",
+    "n": 400,
+    "unit": "克"
+   },
+   {
+    "name": "紅酒",
+    "n": 250,
+    "unit": "毫升"
+   },
+   {
+    "name": "雞高湯",
+    "n": 250,
+    "unit": "毫升",
+    "swap": "用水也可以"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 1,
+    "unit": "條"
+   },
+   {
+    "name": "蘑菇",
+    "n": 8,
+    "unit": "朵"
+   },
+   {
+    "name": "番茄糊",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "麵粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "蒜頭",
+    "n": 3,
+    "unit": "瓣"
+   },
+   {
+    "name": "月桂葉",
+    "n": 2,
+    "unit": "片"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "牛肋條切大塊，擦乾，撒鹽和黑胡椒，再拍一層薄麵粉。"
+   },
+   {
+    "text": "湯鍋放油，中大火把牛肉每一面煎到金黃，先夾出來。"
+   },
+   {
+    "text": "同一鍋炒洋蔥，炒到有點焦黃，再放蒜頭和紅蘿蔔。",
+    "minutes": 4
+   },
+   {
+    "text": "牛肉放回去，倒紅酒、高湯，加番茄糊和月桂葉，煮滾。"
+   },
+   {
+    "text": "轉小火，蓋鍋燉到筷子能輕鬆穿過牛肉。",
+    "minutes": 80
+   },
+   {
+    "text": "放蘑菇一起煮，最後開蓋收到喜歡的濃度，試鹹淡。",
+    "minutes": 15
+   }
+  ],
+  "tips": [
+   "紅酒選喝得下去的平價款就好。",
+   "酒精燉過也不會完全不見，孕婦和小孩請換成高湯。",
+   "隔天再熱更入味。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，紅酒燉牛肉",
+    "url": "https://icook.tw/recipes/492750"
+   },
+   {
+    "name": "愛料理，紅酒燉牛肉（醃過的做法）",
+    "url": "https://icook.tw/recipes/490634"
+   }
+  ]
+ },
+ {
+  "slug": "twice-cooked-pork",
+  "title": [
+   "水煮再下鍋，",
+   "回鍋肉配飯"
+  ],
+  "name": "回鍋肉",
+  "art": "pan",
+  "photo": {
+   "src": "photos/twice-cooked-pork.jpg",
+   "by": "Alpha",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Twice-cooked_Pork_%E5%9B%9E%E9%94%85%E8%82%89_(1648213963).jpg",
+   "note": "店家的版本"
+  },
+  "lead": "先煮再炒，肉片邊緣會捲起來，油也逼出來了。蒜苗是冬天最香的時候。",
+  "minutes": 40,
+  "level": "普通",
+  "tool": "炒鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豬五花肉",
+    "n": 350,
+    "unit": "克"
+   },
+   {
+    "name": "蒜苗",
+    "n": 2,
+    "unit": "根"
+   },
+   {
+    "name": "蒜頭",
+    "n": 4,
+    "unit": "瓣"
+   },
+   {
+    "name": "薑",
+    "n": 3,
+    "unit": "片"
+   },
+   {
+    "name": "辣豆瓣醬",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "甜麵醬",
+    "n": 0.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "辣椒",
+    "n": 1,
+    "unit": "根，看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "整塊五花肉放冷水裡煮滾，蓋鍋轉小火煮。",
+    "minutes": 15
+   },
+   {
+    "text": "撈起來放涼，切薄片。蒜苗斜切，蒜白和蒜綠分開。"
+   },
+   {
+    "text": "炒鍋不放油，中火煸肉片，煸到出油、邊緣微焦，完全熟透。",
+    "minutes": 4
+   },
+   {
+    "text": "把多的油倒掉，放薑片、蒜末和辣豆瓣醬，小火炒出紅油。"
+   },
+   {
+    "text": "加甜麵醬、醬油和糖炒勻，先放蒜白。"
+   },
+   {
+    "text": "開大火，放蒜綠和辣椒，翻兩下就起鍋。"
+   }
+  ],
+  "tips": [
+   "肉放涼再切，才切得薄。",
+   "豆瓣醬和甜麵醬都鹹，不用再加鹽。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，回鍋肉",
+    "url": "https://icook.tw/recipes/480484"
+   },
+   {
+    "name": "愛料理，回鍋肉",
+    "url": "https://icook.tw/recipes/483643"
+   }
+  ]
+ },
+ {
+  "slug": "grilled-cheese",
+  "title": [
+   "奶油煎到金黃，",
+   "起司三明治"
+  ],
+  "name": "熱煎起司三明治",
+  "art": "plate",
+  "photo": {
+   "src": "photos/grilled-cheese.jpg",
+   "by": "Willis Lam",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Classic_Grilled_Cheese_Sandwich_(25791331763)_(cropped).jpg"
+  },
+  "lead": "吐司外面抹奶油，裡面夾起司，小火慢慢煎。一個人的午餐剛剛好。",
+  "minutes": 10,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "吐司",
+    "n": 4,
+    "unit": "片"
+   },
+   {
+    "name": "切達起司",
+    "n": 4,
+    "unit": "片"
+   },
+   {
+    "name": "奶油",
+    "n": 20,
+    "unit": "克"
+   },
+   {
+    "name": "蘑菇或鴻喜菇",
+    "n": 80,
+    "unit": "克，看喜好"
+   },
+   {
+    "name": "黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "奶油先放軟，抹在吐司的一面，抹滿到邊邊。"
+   },
+   {
+    "text": "菇用乾鍋炒到水分收乾，撒黑胡椒。",
+    "minutes": 3
+   },
+   {
+    "text": "平底鍋開中小火，放一片吐司，抹奶油的那面朝下。"
+   },
+   {
+    "text": "依序放起司、菇、起司，蓋上另一片，奶油面朝外。"
+   },
+   {
+    "text": "用鍋鏟輕輕壓著煎，底部金黃再翻面。",
+    "minutes": 3
+   },
+   {
+    "text": "另一面也煎到金黃，起司融化就好。",
+    "minutes": 2
+   }
+  ],
+  "tips": [
+   "火大了麵包先焦，起司還是硬的。",
+   "剛起鍋的起司很燙，切開放一分鐘再吃。",
+   "含奶和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，煎起司三明治",
+    "url": "https://icook.tw/recipes/463836"
+   },
+   {
+    "name": "愛料理，野菇起司熱壓三明治",
+    "url": "https://icook.tw/recipes/478535"
+   }
+  ]
+ },
+ {
+  "slug": "mushroom-rice",
+  "title": [
+   "按一個鍵，",
+   "滿鍋菇菇飯"
+  ],
+  "name": "日式菇菇炊飯",
+  "art": "steamer",
+  "photo": {
+   "src": "photos/mushroom-rice.jpg",
+   "by": "pelican",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maitake_rice_(4348648458).jpg"
+  },
+  "lead": "菇先乾煎一下，飯就會很香。其他都交給電子鍋。",
+  "minutes": 60,
+  "level": "簡單",
+  "tool": "電子鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "白米",
+    "n": 1,
+    "unit": "米杯"
+   },
+   {
+    "name": "糯米",
+    "n": 1,
+    "unit": "米杯",
+    "swap": "全用白米也行"
+   },
+   {
+    "name": "鴻喜菇",
+    "n": 1,
+    "unit": "包"
+   },
+   {
+    "name": "鮮香菇",
+    "n": 3,
+    "unit": "朵"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.25,
+    "unit": "條"
+   },
+   {
+    "name": "醬油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "味醂",
+    "n": 1.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 280,
+    "unit": "毫升"
+   },
+   {
+    "name": "奶油",
+    "n": 10,
+    "unit": "克"
+   },
+   {
+    "name": "熟毛豆、蔥花",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "兩種米一起洗乾淨，瀝乾。"
+   },
+   {
+    "text": "鴻喜菇剝開，香菇切片，紅蘿蔔切絲。"
+   },
+   {
+    "text": "平底鍋不放油，中火把菇煎到縮小、邊緣有點焦。",
+    "minutes": 3
+   },
+   {
+    "text": "米放進電子鍋，倒醬油、味醂和水，攪一下抹平。"
+   },
+   {
+    "text": "菇和紅蘿蔔鋪在米上面，不要再攪，按煮飯鍵。",
+    "minutes": 45
+   },
+   {
+    "text": "跳起來先燜一下，放奶油、毛豆和蔥花，從底部往上翻鬆。",
+    "minutes": 10
+   }
+  ],
+  "tips": [
+   "菇會出水，水比平常少一點，飯才不會太濕。",
+   "底下的鍋巴很香，記得一起翻起來。",
+   "含大豆、小麥和奶。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，日式菇菇炊飯",
+    "url": "https://icook.tw/recipes/494495"
+   },
+   {
+    "name": "愛料理，日式鮮菇炊飯",
+    "url": "https://icook.tw/recipes/494668"
+   }
+  ]
+ },
+ {
+  "slug": "andong-jjimdak",
+  "title": [
+   "冬粉吸飽醬汁，",
+   "安東燉雞"
+  ],
+  "name": "韓式安東燉雞",
+  "art": "pot",
+  "photo": {
+   "src": "photos/andong-jjimdak.jpg",
+   "by": "Korean Culture and Information Service",
+   "license": "KOGL 第 1 類",
+   "page": "https://commons.wikimedia.org/wiki/File:Andong-jjimdak.jpg"
+  },
+  "lead": "不辣的韓式燉雞，醬油味很下飯。冬粉最後放，吸滿湯汁最好吃。",
+  "minutes": 45,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "去骨雞腿肉",
+    "n": 600,
+    "unit": "克"
+   },
+   {
+    "name": "馬鈴薯",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 1,
+    "unit": "條"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "韓式冬粉",
+    "n": 60,
+    "unit": "克"
+   },
+   {
+    "name": "蒜末",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "米酒",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "黑糖",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "水",
+    "n": 400,
+    "unit": "毫升"
+   },
+   {
+    "name": "黑胡椒",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "蔥、白芝麻、辣椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "冬粉泡水。雞肉切塊擦乾，馬鈴薯和紅蘿蔔切塊，洋蔥切大片。"
+   },
+   {
+    "text": "湯鍋不用放油，雞皮朝下煎到金黃。",
+    "minutes": 5
+   },
+   {
+    "text": "放蒜末、洋蔥和辣椒炒香。"
+   },
+   {
+    "text": "放馬鈴薯、紅蘿蔔、醬油、米酒、黑糖、黑胡椒和水，煮滾。"
+   },
+   {
+    "text": "蓋鍋轉中小火，煮到馬鈴薯變軟，雞肉沒有血水。",
+    "minutes": 18
+   },
+   {
+    "text": "放冬粉和蔥段，開大火收汁，冬粉變透明就好。",
+    "minutes": 4
+   },
+   {
+    "text": "盛盤，撒白芝麻。"
+   }
+  ],
+  "tips": [
+   "冬粉很會吸水，太乾就補一點熱水。",
+   "醬油每牌鹹度不同，先放兩大匙，最後再補。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韓式梅酒安東燉雞",
+    "url": "https://icook.tw/recipes/493561"
+   },
+   {
+    "name": "愛料理，安東燉雞",
+    "url": "https://icook.tw/recipes/493650"
+   }
+  ]
+ },
+ {
+  "slug": "yakisoba",
+  "title": [
+   "鐵板的味道，",
+   "日式炒麵"
+  ],
+  "name": "日式炒麵",
+  "art": "pan",
+  "photo": {
+   "src": "photos/yakisoba.jpg",
+   "by": "毒島みるく",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sauce_fried_noodles_of_Gyoza-no-Manshu.jpg"
+  },
+  "lead": "高麗菜、豬肉和一點醬。用油麵就能做，不必找日本麵。",
+  "minutes": 25,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "油麵",
+    "n": 400,
+    "unit": "克"
+   },
+   {
+    "name": "豬五花肉片",
+    "n": 150,
+    "unit": "克"
+   },
+   {
+    "name": "高麗菜",
+    "n": 0.25,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.25,
+    "unit": "條"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.25,
+    "unit": "顆"
+   },
+   {
+    "name": "烏斯特醬",
+    "n": 3,
+    "unit": "大匙，選素的"
+   },
+   {
+    "name": "番茄醬",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 2,
+    "unit": "小匙"
+   },
+   {
+    "name": "糖",
+    "n": 2,
+    "unit": "小匙"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "紅薑絲、蔥花",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "烏斯特醬、番茄醬、醬油和糖調勻。"
+   },
+   {
+    "text": "高麗菜切小片，紅蘿蔔、洋蔥切絲，豬肉切段。"
+   },
+   {
+    "text": "油麵用熱水沖一下，撥散瀝乾。"
+   },
+   {
+    "text": "平底鍋放油，中大火炒豬肉到邊緣微焦、沒有血色。",
+    "minutes": 3
+   },
+   {
+    "text": "放洋蔥、紅蘿蔔和高麗菜，炒到軟但還有脆度。",
+    "minutes": 3
+   },
+   {
+    "text": "放麵，加一大匙水，翻炒到麵熱。",
+    "minutes": 2
+   },
+   {
+    "text": "倒醬汁，大火炒到每根麵都上色，放紅薑絲。",
+    "minutes": 2
+   }
+  ],
+  "tips": [
+   "醬不要一次倒完，留一點最後補。",
+   "豬肉出油多，油可以少放。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "Just One Cookbook，Yakisoba",
+    "url": "https://www.justonecookbook.com/yakisoba/"
+   },
+   {
+    "name": "愛料理，日式炒麵",
+    "url": "https://icook.tw/recipes/474357"
+   }
+  ]
+ },
+ {
+  "slug": "hot-sour-soup",
+  "title": [
+   "冷的時候，",
+   "喝碗酸辣湯"
+  ],
+  "name": "酸辣湯",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/hot-sour-soup.jpg",
+   "by": "Mojmir Churavy",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pekingska_Polevka_Zlaty_Klas_2025.jpg"
+  },
+  "lead": "料切成絲，煮起來很快。胡椒和醋最後才放，香氣才留得住。",
+  "minutes": 35,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豆腐",
+    "n": 0.5,
+    "unit": "盒"
+   },
+   {
+    "name": "豬肉絲",
+    "n": 100,
+    "unit": "克"
+   },
+   {
+    "name": "黑木耳",
+    "n": 80,
+    "unit": "克"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.5,
+    "unit": "條"
+   },
+   {
+    "name": "熟竹筍",
+    "n": 100,
+    "unit": "克"
+   },
+   {
+    "name": "乾香菇",
+    "n": 3,
+    "unit": "朵"
+   },
+   {
+    "name": "雞蛋",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "水",
+    "n": 1200,
+    "unit": "毫升"
+   },
+   {
+    "name": "白醋和烏醋",
+    "n": 2,
+    "unit": "大匙，各"
+   },
+   {
+    "name": "醬油、米酒",
+    "n": 1,
+    "unit": "大匙，各"
+   },
+   {
+    "name": "太白粉",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "白胡椒粉、鹽、香油、蔥花",
+    "n": null,
+    "unit": "適量"
+   }
+  ],
+  "steps": [
+   {
+    "text": "香菇泡軟。香菇、木耳、紅蘿蔔、竹筍和豆腐都切絲。"
+   },
+   {
+    "text": "豬肉絲用醬油和米酒抓一抓。",
+    "minutes": 10
+   },
+   {
+    "text": "湯鍋放一點油，炒香菇和肉絲，肉變白就先盛起來。"
+   },
+   {
+    "text": "原鍋炒紅蘿蔔、竹筍和木耳，加水煮滾，肉絲放回去。",
+    "minutes": 6
+   },
+   {
+    "text": "放豆腐絲，加鹽，太白粉加水調開，慢慢倒進去，邊倒邊攪。"
+   },
+   {
+    "text": "蛋打散，湯微滾時細細淋下去，等十秒再推開。"
+   },
+   {
+    "text": "關火，加兩種醋和白胡椒粉，滴香油，撒蔥花。"
+   }
+  ],
+  "tips": [
+   "醋和胡椒從少的加起，邊喝邊補。",
+   "豆腐下鍋後輕輕推，不要用力攪。",
+   "含蛋、大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，台式酸辣湯",
+    "url": "https://icook.tw/recipes/495858"
+   },
+   {
+    "name": "愛料理，酸辣湯",
+    "url": "https://icook.tw/recipes/492345"
+   }
+  ]
+ },
+ {
+  "slug": "butter-chicken",
+  "title": [
+   "番茄加優格，",
+   "印度奶油雞"
+  ],
+  "name": "印度奶油雞",
+  "art": "pot",
+  "photo": {
+   "src": "photos/butter-chicken.jpg",
+   "by": "Yuvraj Singh 97",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg",
+   "note": "後面那盤是烤餅"
+  },
+  "lead": "味道濃但不太辣，番茄和奶油的比例剛好，拿餅或白飯沾都好吃。",
+  "minutes": 60,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "去骨雞腿肉",
+    "n": 400,
+    "unit": "克"
+   },
+   {
+    "name": "原味優格",
+    "n": 150,
+    "unit": "克"
+   },
+   {
+    "name": "牛番茄",
+    "n": 3,
+    "unit": "顆"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "蒜泥、薑泥",
+    "n": 1,
+    "unit": "大匙，各"
+   },
+   {
+    "name": "紅椒粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "薑黃粉",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "咖哩粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "奶油",
+    "n": 20,
+    "unit": "克"
+   },
+   {
+    "name": "鮮奶油",
+    "n": 50,
+    "unit": "毫升",
+    "swap": "用優格代替"
+   },
+   {
+    "name": "鹽、糖",
+    "n": 1,
+    "unit": "小匙，各"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "雞肉切大塊，用優格、蒜泥、薑黃粉和一半的紅椒粉抓勻，冷藏醃。",
+    "minutes": 30
+   },
+   {
+    "text": "洋蔥切丁，番茄切塊。"
+   },
+   {
+    "text": "平底鍋放油，中大火煎雞肉，煎到表面金黃，先盛起來。",
+    "minutes": 6
+   },
+   {
+    "text": "同一鍋炒洋蔥到焦黃，放薑泥、咖哩粉和剩下的紅椒粉炒香。",
+    "minutes": 6
+   },
+   {
+    "text": "放番茄、鹽和糖，煮到軟爛，想要滑順就用調理棒打過。",
+    "minutes": 8
+   },
+   {
+    "text": "雞肉放回去，小火煮到最厚的地方沒有血水。",
+    "minutes": 8
+   },
+   {
+    "text": "關火前拌進奶油和鮮奶油。"
+   }
+  ],
+  "tips": [
+   "醃過生肉的優格一定要煮滾，不能直接吃。",
+   "含奶。怕辣的話，咖哩粉選甜味的。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，印度奶油咖哩雞",
+    "url": "https://icook.tw/recipes/433535"
+   },
+   {
+    "name": "愛料理，印度咖喱雞肉",
+    "url": "https://icook.tw/recipes/474746"
+   }
+  ]
+ },
+ {
+  "slug": "tamagoyaki",
+  "title": [
+   "捲三次就好，",
+   "甜甜玉子燒"
+  ],
+  "name": "日式玉子燒",
+  "art": "plate",
+  "photo": {
+   "src": "photos/tamagoyaki.jpg",
+   "by": "極地狐",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%B3%A5%E7%84%BC%E3%81%8D%E5%B1%85%E9%85%92%E5%B1%8B_(39394233682).jpg",
+   "note": "旁邊的白蘿蔔泥是配菜"
+  },
+  "lead": "三顆蛋就能做，當早餐或便當菜都好。捲歪了也沒關係，切開都漂亮。",
+  "minutes": 15,
+  "level": "普通",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "雞蛋",
+    "n": 3,
+    "unit": "顆"
+   },
+   {
+    "name": "糖",
+    "n": 0.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "醬油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "水",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽",
+    "n": 1,
+    "unit": "小撮"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "蛋打進碗裡，加糖、醬油、水和鹽，用筷子左右劃開，不要打出泡泡。"
+   },
+   {
+    "text": "蛋液過濾一次，煎起來會更細。"
+   },
+   {
+    "text": "平底鍋開中小火，抹一層薄油，倒三分之一蛋液，鋪滿鍋底。"
+   },
+   {
+    "text": "表面還有一點濕，就從一邊往另一邊捲起來。"
+   },
+   {
+    "text": "空出來的地方再抹油，倒蛋液，也讓它流到蛋捲底下，再捲一次。"
+   },
+   {
+    "text": "重複到蛋液用完，最後小火把每一面煎熟。",
+    "minutes": 2
+   },
+   {
+    "text": "放涼一下再切，切口才會整齊。"
+   }
+  ],
+  "tips": [
+   "火太大會起泡變老，寧可小火慢慢來。",
+   "小孩和長輩吃的，中間要煎到沒有流動的蛋液。"
+  ],
+  "sources": [
+   {
+    "name": "Just One Cookbook，Tamagoyaki",
+    "url": "https://www.justonecookbook.com/tamagoyaki/"
+   },
+   {
+    "name": "愛料理，平底鍋玉子燒",
+    "url": "https://icook.tw/recipes/491838"
+   }
+  ]
+ },
+ {
+  "slug": "hummus",
+  "title": [
+   "打一打就好，",
+   "鷹嘴豆泥"
+  ],
+  "name": "中東鷹嘴豆泥",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/hummus.jpg",
+   "by": "TorbeyCharbel",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hummus_and_olive_oil.jpg"
+  },
+  "lead": "罐頭豆子加芝麻醬，調理機三分鐘。沾麵包、小黃瓜都很搭。",
+  "minutes": 15,
+  "level": "簡單",
+  "tool": "調理機",
+  "serves": 2,
+  "items": [
+   {
+    "name": "鷹嘴豆罐頭",
+    "n": 1,
+    "unit": "罐"
+   },
+   {
+    "name": "白芝麻醬",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "檸檬汁",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "蒜頭",
+    "n": 1,
+    "unit": "瓣"
+   },
+   {
+    "name": "橄欖油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "冰水",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "孜然粉",
+    "n": 0.25,
+    "unit": "小匙"
+   },
+   {
+    "name": "鹽",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "紅椒粉",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "麵包、小黃瓜",
+    "n": null,
+    "unit": "沾著吃"
+   }
+  ],
+  "steps": [
+   {
+    "text": "鷹嘴豆沖水瀝乾，留十幾顆裝飾。"
+   },
+   {
+    "text": "檸檬汁、芝麻醬、蒜頭和鹽先打成滑滑的醬。",
+    "minutes": 1
+   },
+   {
+    "text": "放鷹嘴豆、孜然粉和一大匙橄欖油，繼續打。",
+    "minutes": 3
+   },
+   {
+    "text": "太稠就慢慢加冰水，打到很細。"
+   },
+   {
+    "text": "盛到碗裡，用湯匙背畫一個圈。"
+   },
+   {
+    "text": "淋橄欖油，撒紅椒粉和留下的豆子。"
+   }
+  ],
+  "tips": [
+   "把豆子的皮搓掉，打出來會更細。",
+   "冷藏可以放三天，表面淋一點油。",
+   "含芝麻。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，鷹嘴豆泥",
+    "url": "https://icook.tw/recipes/481341"
+   },
+   {
+    "name": "愛料理，鷹嘴豆泥",
+    "url": "https://icook.tw/recipes/458559"
+   }
+  ]
+ },
+ {
+  "slug": "kung-pao-chicken",
+  "title": [
+   "花生最後放，",
+   "宮保雞丁"
+  ],
+  "name": "宮保雞丁",
+  "art": "pan",
+  "photo": {
+   "src": "photos/kung-pao-chicken.jpg",
+   "by": "John Thompson",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken_-_Jadeland_Restaurant,_Ottawa_(6453176819).jpg"
+  },
+  "lead": "花椒和乾辣椒先爆香，雞丁大火快炒。花生起鍋前才放，才會脆。",
+  "minutes": 25,
+  "level": "普通",
+  "tool": "炒鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "去骨雞腿肉",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "乾辣椒",
+    "n": 8,
+    "unit": "根"
+   },
+   {
+    "name": "花椒粒",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "蒜頭",
+    "n": 3,
+    "unit": "瓣"
+   },
+   {
+    "name": "蔥",
+    "n": 2,
+    "unit": "根"
+   },
+   {
+    "name": "熟花生",
+    "n": 40,
+    "unit": "克"
+   },
+   {
+    "name": "醬油",
+    "n": 2.5,
+    "unit": "大匙"
+   },
+   {
+    "name": "米酒",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "烏醋",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "太白粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "油",
+    "n": 2,
+    "unit": "大匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "雞肉切丁，用一大匙醬油、米酒和太白粉抓勻。",
+    "minutes": 15
+   },
+   {
+    "text": "剩下的醬油、烏醋、糖和兩大匙水調成醬汁。"
+   },
+   {
+    "text": "炒鍋放油，中火煎雞丁到表面金黃，先盛起來。",
+    "minutes": 5
+   },
+   {
+    "text": "原鍋小火炒花椒粒，有香味就撈掉，再放乾辣椒和蒜片。"
+   },
+   {
+    "text": "雞丁放回去，倒醬汁，大火炒到濃稠，雞肉沒有血水。",
+    "minutes": 3
+   },
+   {
+    "text": "放蔥段和花生，翻兩下就起鍋。"
+   }
+  ],
+  "tips": [
+   "乾辣椒焦了會嗆，火一定要小。",
+   "含花生，對花生過敏的人請換成炒過的蓮藕丁。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，宮保雞丁",
+    "url": "https://icook.tw/recipes/483784"
+   },
+   {
+    "name": "愛料理，宮保雞丁",
+    "url": "https://icook.tw/recipes/476502"
+   }
+  ]
+ },
+ {
+  "slug": "bossam",
+  "title": [
+   "電鍋蒸好，",
+   "韓式菜包肉"
+  ],
+  "name": "韓式菜包肉",
+  "art": "steamer",
+  "photo": {
+   "src": "photos/bossam.jpg",
+   "by": "Junho Jung",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Korea-Gangneung-Suyuk-Steamed_pork-01.jpg",
+   "note": "韓國餐廳的擺盤"
+  },
+  "lead": "整塊肉放進去蒸，不用顧火。切片後大家自己包，很適合聚餐。",
+  "minutes": 60,
+  "level": "簡單",
+  "tool": "電子鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "豬五花肉",
+    "n": 600,
+    "unit": "克"
+   },
+   {
+    "name": "蔥",
+    "n": 3,
+    "unit": "根"
+   },
+   {
+    "name": "薑",
+    "n": 5,
+    "unit": "片"
+   },
+   {
+    "name": "蒜頭",
+    "n": 6,
+    "unit": "瓣"
+   },
+   {
+    "name": "米酒",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "八角",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "鹽",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "素泡菜",
+    "n": 150,
+    "unit": "克"
+   },
+   {
+    "name": "生菜",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "韓式辣椒醬",
+    "n": 2,
+    "unit": "大匙"
+   }
+  ],
+  "steps": [
+   {
+    "text": "五花肉切成兩三大條，擦乾，抹鹽和米酒。"
+   },
+   {
+    "text": "電子鍋內鍋鋪蔥段、薑片、四瓣蒜頭和八角，肉放上面。"
+   },
+   {
+    "text": "加水到肉的一半高，按煮飯鍵。",
+    "minutes": 45
+   },
+   {
+    "text": "跳起來後，筷子能插到底、沒有血水就好，還不夠就再按一次。"
+   },
+   {
+    "text": "泡在湯裡放到不燙手，肉才不會乾。",
+    "minutes": 10
+   },
+   {
+    "text": "切成半公分厚片，剩下的蒜頭也切片。"
+   },
+   {
+    "text": "生菜包肉、泡菜、蒜片和一點辣椒醬。"
+   }
+  ],
+  "tips": [
+   "一般泡菜會加海鮮調味，看成分，選素的。",
+   "生菜用飲用水沖乾淨。",
+   "煮肉的湯撈掉油，可以拿來煮蘿蔔。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韓式菜包肉",
+    "url": "https://icook.tw/recipes/329434"
+   },
+   {
+    "name": "愛料理，韓式菜包肉，壓力鍋版",
+    "url": "https://icook.tw/recipes/334898"
+   }
+  ]
+ },
+ {
+  "slug": "dal-spinach",
+  "title": [
+   "不用咖哩塊，",
+   "扁豆菠菜咖哩"
+  ],
+  "name": "印度扁豆菠菜咖哩",
+  "art": "pot",
+  "photo": {
+   "src": "photos/dal-spinach.jpg",
+   "by": "Vis M",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dal_Palak.jpg"
+  },
+  "lead": "扁豆不用泡太久就會軟，吃素的人也能吃得很飽。",
+  "minutes": 45,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "紅扁豆",
+    "n": 1,
+    "unit": "米杯"
+   },
+   {
+    "name": "菠菜",
+    "n": 1,
+    "unit": "把"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "牛番茄",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "薑泥",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "蒜泥",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "薑黃粉",
+    "n": 0.25,
+    "unit": "小匙"
+   },
+   {
+    "name": "香菜籽粉",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "馬薩拉綜合香料",
+    "n": 0.5,
+    "unit": "小匙",
+    "swap": "用咖哩粉代替"
+   },
+   {
+    "name": "油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "檸檬汁",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、辣椒粉",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "扁豆洗乾淨，加三倍的水煮滾，轉小火煮到一壓就碎。",
+    "minutes": 25
+   },
+   {
+    "text": "菠菜用鹽水燙一分鐘，撈起來擠乾，切小段。"
+   },
+   {
+    "text": "另一鍋放油，中火把洋蔥丁炒到微微焦黃。",
+    "minutes": 6
+   },
+   {
+    "text": "轉小火，放薑黃粉、香菜籽粉、辣椒粉，再放薑泥和蒜泥炒香。"
+   },
+   {
+    "text": "番茄切丁放進去，炒到軟爛出汁。",
+    "minutes": 4
+   },
+   {
+    "text": "倒進扁豆和煮豆水，放菠菜，蓋鍋燜一下，加鹽調味。",
+    "minutes": 10
+   },
+   {
+    "text": "關火，撒綜合香料，擠檸檬汁，配飯或餅吃。"
+   }
+  ],
+  "tips": [
+   "扁豆煮的時候會起泡，鍋蓋留一條縫。",
+   "香料下鍋要用小火，焦了會苦。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，印度扁豆咖哩",
+    "url": "https://icook.tw/recipes/418977"
+   },
+   {
+    "name": "愛料理，中東扁豆湯",
+    "url": "https://icook.tw/recipes/475129"
+   }
+  ]
+ },
+ {
+  "slug": "corn-potage",
+  "title": [
+   "金黃色的，",
+   "玉米濃湯"
+  ],
+  "name": "玉米濃湯",
+  "art": "bowl",
+  "photo": {
+   "src": "photos/corn-potage.jpg",
+   "by": "Fumikas Sagisavas",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Corn_cream_soup.jpg"
+  },
+  "lead": "不用湯粉，玉米自己打成泥就很甜。小孩大人都會多喝一碗。",
+  "minutes": 30,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "玉米粒罐頭",
+    "n": 2,
+    "unit": "罐"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.25,
+    "unit": "條"
+   },
+   {
+    "name": "牛奶",
+    "n": 250,
+    "unit": "毫升"
+   },
+   {
+    "name": "水",
+    "n": 400,
+    "unit": "毫升"
+   },
+   {
+    "name": "雞蛋",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "奶油",
+    "n": 15,
+    "unit": "克"
+   },
+   {
+    "name": "太白粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "一罐玉米加一點水打成泥，另一罐瀝乾。洋蔥和紅蘿蔔切小丁。"
+   },
+   {
+    "text": "湯鍋小火融化奶油，炒洋蔥和紅蘿蔔到軟。",
+    "minutes": 5
+   },
+   {
+    "text": "倒玉米泥和水，煮滾後轉小火煮。",
+    "minutes": 12
+   },
+   {
+    "text": "放玉米粒和牛奶，加熱到鍋邊起小泡，不要大滾。"
+   },
+   {
+    "text": "太白粉加兩大匙冷水調開，慢慢倒進去，攪到變稠。"
+   },
+   {
+    "text": "蛋打散，細細淋下去，蛋花完全凝固再關火。"
+   },
+   {
+    "text": "加鹽和黑胡椒。"
+   }
+  ],
+  "tips": [
+   "牛奶大滾會結塊，放了牛奶就用小火。",
+   "想要像西餐廳，撒幾塊烤過的吐司丁。",
+   "含奶和蛋。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，玉米濃湯",
+    "url": "https://icook.tw/recipes/495959"
+   },
+   {
+    "name": "愛料理，玉米濃湯",
+    "url": "https://icook.tw/recipes/496427"
+   }
+  ]
+ },
+ {
+  "slug": "coq-au-vin",
+  "title": [
+   "雞肉泡進紅酒，",
+   "法國鄉村味"
+  ],
+  "name": "法式紅酒燉雞",
+  "art": "pot",
+  "photo": {
+   "src": "photos/coq-au-vin.jpg",
+   "by": "Ewan Munro",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coq_au_vin_at_The_Swan_at_the_Globe,_London.jpg"
+  },
+  "lead": "比紅酒燉牛肉快一半。最後放一小塊黑巧克力，醬汁會更深更亮。",
+  "minutes": 75,
+  "level": "普通",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "去骨雞腿排",
+    "n": 2,
+    "unit": "片"
+   },
+   {
+    "name": "紅酒",
+    "n": 375,
+    "unit": "毫升"
+   },
+   {
+    "name": "高湯",
+    "n": 200,
+    "unit": "毫升"
+   },
+   {
+    "name": "蘑菇",
+    "n": 8,
+    "unit": "朵"
+   },
+   {
+    "name": "洋蔥",
+    "n": 1,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 0.5,
+    "unit": "條"
+   },
+   {
+    "name": "西洋芹",
+    "n": 0.5,
+    "unit": "根"
+   },
+   {
+    "name": "蒜頭",
+    "n": 2,
+    "unit": "瓣"
+   },
+   {
+    "name": "麵粉",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "番茄糊",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "奶油、黑巧克力",
+    "n": 10,
+    "unit": "克，各"
+   },
+   {
+    "name": "月桂葉、百里香、鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "雞腿切大塊，撒鹽和黑胡椒，拍一層薄麵粉。"
+   },
+   {
+    "text": "湯鍋放一點油和蒜頭，雞皮朝下煎到金黃，先盛起來。",
+    "minutes": 6
+   },
+   {
+    "text": "洋蔥、紅蘿蔔、西洋芹切小丁，中小火炒軟。",
+    "minutes": 6
+   },
+   {
+    "text": "放番茄糊炒一下，雞肉放回去，倒紅酒和高湯，放香草，煮滾。"
+   },
+   {
+    "text": "轉小火燉，雞肉要煮到沒有血水。",
+    "minutes": 30
+   },
+   {
+    "text": "放蘑菇再煮。",
+    "minutes": 10
+   },
+   {
+    "text": "雞肉先撈起來，醬汁收濃，拌進奶油和巧克力，再淋回去。"
+   }
+  ],
+  "tips": [
+   "酒精不會完全揮發，孕婦和小孩不要吃。",
+   "配薯泥或麵包，醬汁才不會浪費。",
+   "含奶和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，法式紅酒燉雞腿排",
+    "url": "https://icook.tw/recipes/491299"
+   },
+   {
+    "name": "愛料理，蕃茄紅酒燉雞",
+    "url": "https://icook.tw/recipes/357445"
+   }
+  ]
+ },
+ {
+  "slug": "potstickers",
+  "title": [
+   "底部脆，上面軟，",
+   "抱蛋煎餃"
+  ],
+  "name": "抱蛋煎餃",
+  "art": "pan",
+  "photo": {
+   "src": "photos/potstickers.jpg",
+   "by": "David Pursehouse",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gyouza_(2731408211).jpg"
+  },
+  "lead": "冷凍水餃的另一種吃法。蛋液把煎餃連成一大片，很有氣勢。",
+  "minutes": 20,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "冷凍水餃",
+    "n": 16,
+    "unit": "顆，選豬肉或素的"
+   },
+   {
+    "name": "雞蛋",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "水",
+    "n": 100,
+    "unit": "毫升"
+   },
+   {
+    "name": "油",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "白胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "蔥花、黑芝麻",
+    "n": null,
+    "unit": "適量"
+   },
+   {
+    "name": "醬油和醋",
+    "n": null,
+    "unit": "沾著吃"
+   }
+  ],
+  "steps": [
+   {
+    "text": "平底鍋抹油，冷凍水餃不用退冰，排進鍋裡，中間留一點空隙。"
+   },
+   {
+    "text": "開中小火，煎到底部有點上色。",
+    "minutes": 2
+   },
+   {
+    "text": "倒水，蓋鍋燜煎，餡要熟透。",
+    "minutes": 8
+   },
+   {
+    "text": "開蓋，讓水氣收乾，聽到滋滋聲。",
+    "minutes": 2
+   },
+   {
+    "text": "蛋打散，加白胡椒，從空隙倒進去。"
+   },
+   {
+    "text": "撒蔥花和黑芝麻，蓋鍋小火燜到蛋全凝固。",
+    "minutes": 2
+   },
+   {
+    "text": "用鍋鏟沿邊鬆開，整片滑到盤子上。"
+   }
+  ],
+  "tips": [
+   "倒水時會噴油，鍋蓋先拿在手上。",
+   "換大一點的水餃，就多燜兩分鐘。",
+   "含蛋和小麥，內餡成分看包裝。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，抱蛋煎餃",
+    "url": "https://icook.tw/recipes/492887"
+   },
+   {
+    "name": "愛料理，虎皮煎餃",
+    "url": "https://icook.tw/recipes/493759"
+   }
+  ]
+ },
+ {
+  "slug": "chicken-teriyaki",
+  "title": [
+   "雞皮先煎脆，",
+   "照燒雞腿排"
+  ],
+  "name": "照燒雞腿排",
+  "art": "pan",
+  "photo": {
+   "src": "photos/chicken-teriyaki.jpg",
+   "by": "Blue Lotus",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_teriyaki.jpg",
+   "note": "店家的做法，切好再淋醬"
+  },
+  "lead": "醬油、味醂、清酒一樣多，不用買現成醬。雞皮的油就夠煎了。",
+  "minutes": 25,
+  "level": "簡單",
+  "tool": "平底鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "去骨雞腿排",
+    "n": 2,
+    "unit": "片"
+   },
+   {
+    "name": "醬油",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "味醂",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "清酒",
+    "n": 2,
+    "unit": "大匙",
+    "swap": "可以換成米酒"
+   },
+   {
+    "name": "糖",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "少許"
+   },
+   {
+    "name": "熱白飯",
+    "n": 2,
+    "unit": "碗"
+   },
+   {
+    "name": "青菜",
+    "n": null,
+    "unit": "看喜好"
+   }
+  ],
+  "steps": [
+   {
+    "text": "雞腿排擦乾，厚的地方劃幾刀，撒一點鹽和黑胡椒。"
+   },
+   {
+    "text": "醬油、味醂、清酒和糖先調勻，攪到糖化開。"
+   },
+   {
+    "text": "冷鍋放雞腿，雞皮朝下，開中小火慢慢煎到金黃。",
+    "minutes": 8
+   },
+   {
+    "text": "翻面再煎，煎到最厚的地方沒有血水。",
+    "minutes": 5
+   },
+   {
+    "text": "用紙巾吸掉多的油，倒醬汁，小火煮滾。"
+   },
+   {
+    "text": "一邊煮一邊把醬舀到雞肉上，煮到濃稠發亮。",
+    "minutes": 3
+   },
+   {
+    "text": "切片放在飯上，旁邊放燙青菜，淋剩下的醬。"
+   }
+  ],
+  "tips": [
+   "醬汁含糖，收汁時人不要離開，很快就焦。",
+   "含大豆和小麥。"
+  ],
+  "sources": [
+   {
+    "name": "Just One Cookbook，Chicken Teriyaki",
+    "url": "https://www.justonecookbook.com/chicken-teriyaki/"
+   },
+   {
+    "name": "愛料理，蔥燒照燒醬雞腿排",
+    "url": "https://icook.tw/recipes/493313"
+   }
+  ]
+ },
+ {
+  "slug": "gyeran-jjim",
+  "title": [
+   "蓬成一座小山，",
+   "韓式蒸蛋"
+  ],
+  "name": "韓式石鍋蒸蛋",
+  "art": "pot",
+  "photo": {
+   "src": "photos/gyeran-jjim.jpg",
+   "by": "stuart_spivack",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Korean.Banchan-Gyeran.jjim-01.jpg"
+  },
+  "lead": "韓國烤肉店一定有的那一碗。小湯鍋也做得出來，端上桌還在冒泡。",
+  "minutes": 15,
+  "level": "普通",
+  "tool": "小湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "雞蛋",
+    "n": 4,
+    "unit": "顆"
+   },
+   {
+    "name": "水",
+    "n": 130,
+    "unit": "毫升"
+   },
+   {
+    "name": "蔥花",
+    "n": 2,
+    "unit": "大匙"
+   },
+   {
+    "name": "紅蘿蔔末",
+    "n": 1,
+    "unit": "大匙"
+   },
+   {
+    "name": "鹽",
+    "n": 0.5,
+    "unit": "小匙"
+   },
+   {
+    "name": "香油",
+    "n": 1,
+    "unit": "小匙"
+   },
+   {
+    "name": "白芝麻",
+    "n": null,
+    "unit": "少許"
+   }
+  ],
+  "steps": [
+   {
+    "text": "蛋加鹽和水打散，過濾一次，放紅蘿蔔末。"
+   },
+   {
+    "text": "小湯鍋或石鍋抹一層香油，倒蛋液，八分滿。"
+   },
+   {
+    "text": "開中小火，用湯匙沿著鍋底慢慢畫圈。",
+    "minutes": 4
+   },
+   {
+    "text": "變成濕濕的碎蛋時，撒蔥花，不要再攪。"
+   },
+   {
+    "text": "轉最小火，蓋一個有深度的碗，讓蛋往上膨。",
+    "minutes": 3
+   },
+   {
+    "text": "打開看，流出來的水是透明的就熟了，撒芝麻。"
+   }
+  ],
+  "tips": [
+   "鍋子很燙，用隔熱手套端，下面墊東西。",
+   "離火幾分鐘就會消下去，趁熱吃。",
+   "含蛋和芝麻。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，韓式蒸蛋",
+    "url": "https://icook.tw/recipes/480696"
+   },
+   {
+    "name": "愛料理，韓式石鍋蒸蛋",
+    "url": "https://icook.tw/recipes/446966"
+   }
+  ]
+ },
+ {
+  "slug": "borscht",
+  "title": [
+   "一整鍋紅色，",
+   "羅宋湯"
+  ],
+  "name": "家常羅宋湯",
+  "art": "pot",
+  "photo": {
+   "src": "photos/borscht.jpg",
+   "by": "Ji-Elle",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Borscht_(Kostroma).jpg"
+  },
+  "lead": "臺灣習慣用番茄煮出紅色。蔬菜切一切全放進去，煮久就甜。",
+  "minutes": 90,
+  "level": "簡單",
+  "tool": "湯鍋",
+  "serves": 2,
+  "items": [
+   {
+    "name": "牛肋條",
+    "n": 300,
+    "unit": "克"
+   },
+   {
+    "name": "牛番茄",
+    "n": 4,
+    "unit": "顆"
+   },
+   {
+    "name": "高麗菜",
+    "n": 0.25,
+    "unit": "顆"
+   },
+   {
+    "name": "馬鈴薯",
+    "n": 2,
+    "unit": "顆"
+   },
+   {
+    "name": "紅蘿蔔",
+    "n": 1,
+    "unit": "條"
+   },
+   {
+    "name": "洋蔥",
+    "n": 0.5,
+    "unit": "顆"
+   },
+   {
+    "name": "西洋芹",
+    "n": 1,
+    "unit": "根"
+   },
+   {
+    "name": "番茄醬",
+    "n": 3,
+    "unit": "大匙"
+   },
+   {
+    "name": "蒜頭",
+    "n": 3,
+    "unit": "瓣"
+   },
+   {
+    "name": "水",
+    "n": 1200,
+    "unit": "毫升"
+   },
+   {
+    "name": "鹽、黑胡椒",
+    "n": null,
+    "unit": "適量"
+   }
+  ],
+  "steps": [
+   {
+    "text": "牛肋條切塊，蔬菜都切成一口大小，蒜頭切末。"
+   },
+   {
+    "text": "湯鍋先煎牛肉，煎到每一面都上色，盛起來。",
+    "minutes": 5
+   },
+   {
+    "text": "用牛油炒蒜末、洋蔥、西洋芹和紅蘿蔔。",
+    "minutes": 4
+   },
+   {
+    "text": "放番茄和番茄醬，炒到出汁。",
+    "minutes": 4
+   },
+   {
+    "text": "牛肉放回去，放高麗菜和水，煮滾後轉小火蓋鍋。",
+    "minutes": 45
+   },
+   {
+    "text": "放馬鈴薯，煮到馬鈴薯和牛肉都軟。",
+    "minutes": 20
+   },
+   {
+    "text": "加鹽和黑胡椒。"
+   }
+  ],
+  "tips": [
+   "東歐的做法會放甜菜根，顏色更深，買得到可以加半顆。",
+   "番茄醬炒過，酸味比較圓。"
+  ],
+  "sources": [
+   {
+    "name": "愛料理，羅宋湯",
+    "url": "https://icook.tw/recipes/494494"
+   },
+   {
+    "name": "愛料理，羅宋湯，雞肉版",
+    "url": "https://icook.tw/recipes/494044"
+   }
+  ]
  }
 ]
