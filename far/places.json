@@ -1,0 +1,4236 @@
+[
+ {
+  "slug": "coober-pedy",
+  "name": "庫柏佩迪",
+  "title": [
+   "整個小鎮，",
+   "住在地底下"
+  ],
+  "lead": "地面熱到受不了，大家乾脆把家挖進山裡，連冷氣都省了。",
+  "where": "澳洲南澳州",
+  "fact": [
+   {
+    "k": "離阿德雷德",
+    "v": "846 公里"
+   },
+   {
+    "k": "夏天常超過",
+    "v": "40 度"
+   },
+   {
+    "k": "小鎮開始",
+    "v": "1915 年"
+   }
+  ],
+  "story": "1915 年，有人在這裡找到第一顆蛋白石，小鎮就跟著出現。沙漠裡的夏天常常超過四十度，礦工發現往地下挖出來的洞，一年四季溫度都差不多，就把洞當成家。",
+  "see": [
+   "地名據說來自原住民語，意思是「白人的洞」。",
+   "高爾夫球場一根草都沒有，大家帶一小塊草皮去開球。",
+   "白天太熱，打球要等到晚上，用會發光的球。"
+  ],
+  "go": "從阿德雷德沿著公路往北開 846 公里就到。",
+  "lat": -29.01,
+  "lon": 134.76,
+  "art": "lamp",
+  "photo": {
+   "src": "photos/coober-pedy.jpg",
+   "by": "Frans-Banja Mulder",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coober_Pedy%2C_Umoona_Opal_Mine_-_panoramio.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Coober_Pedy"
+   }
+  ]
+ },
+ {
+  "slug": "setenil",
+  "name": "塞特尼爾",
+  "title": [
+   "抬頭一看，",
+   "屋頂是一塊大石頭"
+  ],
+  "lead": "小鎮的房子直接塞在大岩石底下，石頭就是天花板。",
+  "where": "西班牙安達盧西亞",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "2,638 人"
+   },
+   {
+    "k": "名字的由來",
+    "v": "酒窖"
+   },
+   {
+    "k": "葡萄園沒了",
+    "v": "1860 年代"
+   }
+  ],
+  "story": "這裡的人沒有先把石頭搬走，而是沿著岩壁往裡面蓋。岩石擋住太陽，房子也不用另外做屋頂。附近早在兩萬五千年前就有人住在山洞裡。",
+  "see": [
+   "鎮名的後半段是「酒窖」，十五世紀這裡開始種葡萄。",
+   "1860 年代一場蟲害，把葡萄園全毀了，橄欖和杏仁留到今天。",
+   "有人說地名來自拉丁文「七次都沒有」。"
+  ],
+  "go": "現在還是一般人住的小鎮，走在街上，頭頂就是岩石。",
+  "lat": 36.86,
+  "lon": -5.18,
+  "art": "house",
+  "photo": {
+   "src": "photos/setenil.jpg",
+   "by": "El Pantera",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SetenilDeLasBodegas-P1050114.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Setenil_de_las_Bodegas"
+   }
+  ]
+ },
+ {
+  "slug": "uyuni",
+  "name": "烏尤尼鹽沼",
+  "title": [
+   "下過雨以後，",
+   "天空掉在地上"
+  ],
+  "lead": "世界最大的鹽沼，下過雨就變成一面 129 公里寬的鏡子。",
+  "where": "玻利維亞",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "10,582 平方公里"
+   },
+   {
+    "k": "海拔",
+    "v": "3,656 公尺"
+   },
+   {
+    "k": "鹽層厚",
+    "v": "約 8 公尺"
+   }
+  ],
+  "story": "幾萬年前這裡是好幾座大湖，湖水慢慢乾掉，留下厚厚一層鹽。整片鹽沼非常平，高低差不到一公尺，積了一點水就能把整個天空照出來。",
+  "see": [
+   "鹽層底下藏著很多鋰，做電池會用到。",
+   "1990 年代，有人在鹽沼中間用鹽蓋了一間旅館。",
+   "附近的小鎮，以前靠鐵路和採礦過日子。"
+  ],
+  "go": "想看鏡子要等下雨的季節，乾季看到的是白色大地。",
+  "lat": -20.13,
+  "lon": -67.49,
+  "art": "crystal",
+  "photo": {
+   "src": "photos/uyuni.jpg",
+   "by": "Otávio Nogueira",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni-5_%2853641294827%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+   }
+  ]
+ },
+ {
+  "slug": "moeraki",
+  "name": "摩拉基大圓石",
+  "title": [
+   "海灘上，",
+   "一顆顆大石球"
+  ],
+  "lead": "圓得像有人磨過的大石頭，散在沙灘上，最大的比人還高。",
+  "where": "紐西蘭奧塔哥",
+  "fact": [
+   {
+    "k": "大的直徑",
+    "v": "約 2 公尺"
+   },
+   {
+    "k": "長大要花",
+    "v": "400 萬年以上"
+   },
+   {
+    "k": "地點",
+    "v": "寇寇赫海灘"
+   }
+  ],
+  "story": "這些石頭在海底的泥巴裡慢慢長大，一層一層越包越厚。兩公尺大的，要花四百萬到五百五十萬年。後來海浪把泥岩沖掉，石球才滾到沙灘上。",
+  "see": [
+   "毛利人說，那是一艘大獨木舟沉了以後，沖上岸的鰻魚簍和地瓜。",
+   "石頭上像網子的花紋，傳說是船上的漁網。",
+   "有三分之一的石頭比較小，大約半公尺到一公尺。"
+  ],
+  "go": "就在海灘上，那一段是受保護的保留區。",
+  "lat": -45.35,
+  "lon": 170.83,
+  "art": "globe",
+  "photo": {
+   "src": "photos/moeraki.jpg",
+   "by": "Beast",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moeraki_Boulders.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Moeraki_Boulders"
+   }
+  ]
+ },
+ {
+  "slug": "whittier",
+  "name": "惠蒂爾",
+  "title": [
+   "全鎮的人，",
+   "住在同一棟樓"
+  ],
+  "lead": "幾乎全鎮的人都住在同一棟十四層樓裡，上學還有地道可以走。",
+  "where": "美國阿拉斯加",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "272 人"
+   },
+   {
+    "k": "大樓",
+    "v": "14 層"
+   },
+   {
+    "k": "一年下雨",
+    "v": "約 5,000 毫米"
+   }
+  ],
+  "story": "這裡以前是美軍的港口，這棟樓在 1957 年蓋好。這裡雨雪很多，一年下五千毫米，大家就乾脆都住進同一棟，外號叫「一個屋頂下的小鎮」。",
+  "see": [
+   "學校和大樓之間有地道，天氣再壞也不怕。",
+   "2000 年隧道開放以前，只能坐船、坐飛機或坐火車來。",
+   "全校從幼兒園到高中，大約四十八個學生。"
+  ],
+  "go": "從安克拉治過來要穿過一條長隧道，也可以坐火車。",
+  "lat": 60.77,
+  "lon": -148.68,
+  "art": "lamp",
+  "photo": {
+   "src": "photos/whittier.jpg",
+   "by": "sf-dvs",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Begich_Towers%2C_2019.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Whittier,_Alaska"
+   }
+  ]
+ },
+ {
+  "slug": "socotra",
+  "name": "索科特拉島",
+  "title": [
+   "像外星球的，",
+   "雨傘樹"
+  ],
+  "lead": "島上的樹長得像翻過來的雨傘，砍一刀會流出紅色的汁。",
+  "where": "葉門",
+  "fact": [
+   {
+    "k": "長",
+    "v": "132 公里"
+   },
+   {
+    "k": "特有植物",
+    "v": "三分之一"
+   },
+   {
+    "k": "離半島",
+    "v": "380 公里"
+   }
+  ],
+  "story": "這座島離大陸很遠，植物自己長了很久，三分之一的種類別的地方都沒有。最有名的是龍血樹，名字就來自它紅色的樹汁。",
+  "see": [
+   "有一種樹是黃瓜的親戚，是那一科唯一長成樹的。",
+   "島上的人說阿拉伯語，也說自己的索科特拉語。",
+   "它常被說是「地球上最像外星的地方」。"
+  ],
+  "go": "葉門局勢不穩，要去一定先看外交部的旅遊警示。",
+  "lat": 12.51,
+  "lon": 53.92,
+  "art": "umbrella",
+  "photo": {
+   "src": "photos/socotra.jpg",
+   "by": "Boris Khvostichenko",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Socotra_dragon_tree.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Socotra"
+   }
+  ]
+ },
+ {
+  "slug": "kolmanskop",
+  "name": "柯曼斯科",
+  "title": [
+   "沙子走進房子，",
+   "人走了"
+  ],
+  "lead": "曾經很有錢的礦工小鎮，現在每個房間都堆滿沙子。",
+  "where": "納米比亞",
+  "fact": [
+   {
+    "k": "發現鑽石",
+    "v": "1908 年"
+   },
+   {
+    "k": "離海港",
+    "v": "10 公里"
+   },
+   {
+    "k": "有電",
+    "v": "1911 年起"
+   }
+  ],
+  "story": "1908 年，一位鐵路工人在這裡撿到鑽石，德國人趕來挖礦，蓋起戲院、醫院、賭場和做冰塊的工廠。後來礦挖得差不多了，人搬走，沙漠就把房子收回去。",
+  "see": [
+   "小鎮的名字，來自一位在沙暴裡丟下牛車的車夫。",
+   "這裡空氣很乾，百年前的房子保存得還不錯。",
+   "現在走進去，沙子有時候到膝蓋那麼高。"
+  ],
+  "go": "1956 年最後的人也搬走了，現在可以買票進去看。",
+  "lat": -26.7,
+  "lon": 15.23,
+  "art": "hourglass",
+  "photo": {
+   "src": "photos/kolmanskop.jpg",
+   "by": "James Kerwin Photographic",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Abandoned_building%2C_Kolmannskuppe%2C_Namibia.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Kolmanskop"
+   }
+  ]
+ },
+ {
+  "slug": "pamukkale",
+  "name": "棉堡",
+  "title": [
+   "像結冰的山，",
+   "其實是溫泉"
+  ],
+  "lead": "遠遠看像積雪，走近才發現是一層一層裝著溫泉的水池。",
+  "where": "土耳其",
+  "fact": [
+   {
+    "k": "長",
+    "v": "2,700 公尺"
+   },
+   {
+    "k": "高",
+    "v": "160 公尺"
+   },
+   {
+    "k": "名字的意思",
+    "v": "棉花城堡"
+   }
+  ],
+  "story": "溫泉水裡有很多碳酸鈣，從山上慢慢流下來，一路留下白色的石頭，變成一階一階的水池。古希臘人在上面蓋了一座城，叫希拉波利斯。",
+  "see": [
+   "土耳其文的意思就是「棉花城堡」。",
+   "從古代開始，大家就來這裡泡溫泉。",
+   "「克麗奧佩脫拉池」的水底，躺著古代的大理石柱。"
+  ],
+  "go": "可以在指定的池子裡泡溫泉。",
+  "lat": 37.92,
+  "lon": 29.12,
+  "art": "balloon",
+  "photo": {
+   "src": "photos/pamukkale.jpg",
+   "by": "Antoine Taveneaux",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_32.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Pamukkale"
+   }
+  ]
+ },
+ {
+  "slug": "fly-geyser",
+  "name": "飛翔噴泉",
+  "title": [
+   "不小心挖出來的，",
+   "彩色噴泉"
+  ],
+  "lead": "彩色的石頭會噴水，而且是人不小心弄出來的。",
+  "where": "美國內華達州",
+  "fact": [
+   {
+    "k": "噴泉出現",
+    "v": "1964 年"
+   },
+   {
+    "k": "高度",
+    "v": "約 1.5 公尺"
+   },
+   {
+    "k": "開放參觀",
+    "v": "2018 年"
+   }
+  ],
+  "story": "1964 年，一家公司來鑽井找地熱，溫度不夠高就把洞封起來，結果沒封好，熱水一直噴到現在。水裡的礦物越堆越高，變成幾座小尖塔。",
+  "see": [
+   "紅色和綠色，是喜歡熱水的微生物。",
+   "更早在 1916 年，有人為了種田鑽井，也鑽出熱水。",
+   "2016 年，火人祭的主辦單位買下這塊地。"
+  ],
+  "go": "這裡是私人土地，要先預約導覽才能看。",
+  "lat": 40.86,
+  "lon": -119.33,
+  "art": "flask",
+  "photo": {
+   "src": "photos/fly-geyser.jpg",
+   "by": "Jeremy C. Munns",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Fly_geyser.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Fly_Geyser"
+   }
+  ]
+ },
+ {
+  "slug": "fairy-circles",
+  "name": "仙女圈",
+  "title": [
+   "沙漠裡的圓圈，",
+   "沒人說得準"
+  ],
+  "lead": "草原上有好多沒長草的圓圈，像被人畫上去的。",
+  "where": "納米比亞",
+  "fact": [
+   {
+    "k": "直徑",
+    "v": "2 到 12 公尺"
+   },
+   {
+    "k": "地點",
+    "v": "納米比沙漠"
+   },
+   {
+    "k": "另一處",
+    "v": "西澳洲"
+   }
+  ],
+  "story": "圓圈裡面光禿禿，外圍的草反而長得特別好。有人說是白蟻，有人說是草在搶水，研究了很久，到現在還沒有定論。",
+  "see": [
+   "當地的辛巴人說，那是神的腳印。",
+   "也有導遊說，地底下有一條會噴毒氣的龍。",
+   "2014 年以前，大家以為只有非洲有，後來在澳洲也找到了。"
+  ],
+  "go": "在很偏遠的草原上，從空中看最清楚。",
+  "lat": -24.14,
+  "lon": 15.69,
+  "art": "lens",
+  "photo": {
+   "src": "photos/fairy-circles.jpg",
+   "by": "B 897",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fairy_circles%2C_Newhaven_Wildlife_Sanctuary.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Fairy_circle_(arid_grass_formation)"
+   }
+  ]
+ },
+ {
+  "slug": "djenne",
+  "name": "傑內大清真寺",
+  "title": [
+   "用泥巴蓋的，",
+   "最大的房子"
+  ],
+  "lead": "全世界最大的泥磚建築，每年全鎮的人都來替它補牆。",
+  "where": "馬利",
+  "fact": [
+   {
+    "k": "現在這棟",
+    "v": "1907 年"
+   },
+   {
+    "k": "入世界遺產",
+    "v": "1988 年"
+   },
+   {
+    "k": "木棍長",
+    "v": "約 60 公分"
+   }
+  ],
+  "story": "泥巴怕雨，所以每年都要補一次。那天全鎮的人一起來，有人提泥巴，有人爬上去塗。牆上伸出來的木棍，就是用來踩的。",
+  "see": [
+   "第一座清真寺大約在十三世紀就有了。",
+   "尖塔的頂端，放的是鴕鳥蛋。",
+   "補牆那天會先比賽，看誰最快把泥巴送到。"
+  ],
+  "go": "馬利局勢不穩，要去一定先看外交部的旅遊警示。",
+  "lat": 13.91,
+  "lon": -4.56,
+  "art": "house",
+  "photo": {
+   "src": "photos/djenne.jpg",
+   "by": "Ruud Zwart",
+   "license": "CC BY-SA 2.5 nl",
+   "page": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"
+   }
+  ]
+ },
+ {
+  "slug": "giants-causeway",
+  "name": "巨人堤道",
+  "title": [
+   "四萬根，",
+   "六角形石柱"
+  ],
+  "lead": "海邊的石柱整整齊齊，像有人拼好的拼圖。",
+  "where": "英國北愛爾蘭",
+  "fact": [
+   {
+    "k": "石柱",
+    "v": "約 40,000 根"
+   },
+   {
+    "k": "入世界遺產",
+    "v": "1986 年"
+   },
+   {
+    "k": "一年遊客",
+    "v": "近 100 萬人"
+   }
+  ],
+  "story": "很久以前火山噴出來的熔岩，冷卻的時候一起裂開，就裂成一根一根，大部分剛好是六角形。",
+  "see": [
+   "傳說愛爾蘭的巨人要跟蘇格蘭的巨人打架，才鋪了這條路。",
+   "1739 年有人畫了這裡的水彩，大家才開始注意它。",
+   "石柱一直延伸到海裡，像走下去的階梯。"
+  ],
+  "go": "可以自己走到石柱上，那裡也有遊客中心。",
+  "lat": 55.24,
+  "lon": -6.51,
+  "art": "chess",
+  "photo": {
+   "src": "photos/giants-causeway.jpg",
+   "by": "code poet",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Giant's_Causeway"
+   }
+  ]
+ },
+ {
+  "slug": "jellyfish-lake",
+  "name": "水母湖",
+  "title": [
+   "幾百萬隻水母，",
+   "每天搬家"
+  ],
+  "lead": "金色的水母每天早上往東邊游，跟著太陽一起搬家。",
+  "where": "帛琉",
+  "fact": [
+   {
+    "k": "湖深",
+    "v": "約 30 公尺"
+   },
+   {
+    "k": "毒氣層",
+    "v": "15 公尺以下"
+   },
+   {
+    "k": "所在",
+    "v": "埃爾馬爾克島"
+   }
+  ],
+  "story": "湖和海之間只有石頭的縫隙，水母關在裡面很久，慢慢變成跟外面不一樣的樣子。牠們身體裡有藻類，需要曬太陽，所以每天跟著光游。",
+  "see": [
+   "牠們一邊游一邊轉圈，讓全身都曬得到。",
+   "十五公尺以下沒有氧氣，還有毒，不能潛下去。",
+   "2000 年前後，成年的水母消失了一陣子，後來又回來。"
+  ],
+  "go": "可以在水面浮潛，不要往深的地方去。",
+  "lat": 7.16,
+  "lon": 134.38,
+  "art": "umbrella",
+  "photo": {
+   "src": "photos/jellyfish-lake.jpg",
+   "by": "Shinji",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Field_of_floating_jellies.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Jellyfish_Lake"
+   }
+  ]
+ },
+ {
+  "slug": "derinkuyu",
+  "name": "代林庫尤",
+  "title": [
+   "地下八十五公尺，",
+   "住得下兩萬人"
+  ],
+  "lead": "有人拆牆整修房子，後面居然是一座地下城市。",
+  "where": "土耳其",
+  "fact": [
+   {
+    "k": "深",
+    "v": "約 85 公尺"
+   },
+   {
+    "k": "最多",
+    "v": "約 20,000 人"
+   },
+   {
+    "k": "重新發現",
+    "v": "1963 年"
+   }
+  ],
+  "story": "卡帕多奇亞的石頭很軟，挖起來容易。人們躲避打仗的時候，帶著牲口和糧食住到地下，有學校、禮拜堂，也有榨酒的地方。",
+  "see": [
+   "入口用一塊圓圓的大石頭從裡面堵住。",
+   "一條條通風井，把空氣送到最深的地方。",
+   "名字的意思是「深井」。"
+  ],
+  "go": "現在有一部分開放參觀，走道很窄，怕擠的人要小心。",
+  "lat": 38.37,
+  "lon": 34.74,
+  "art": "key",
+  "photo": {
+   "src": "photos/derinkuyu.jpg",
+   "by": "Nevit Dilmen",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9910_Nevit.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+   }
+  ]
+ },
+ {
+  "slug": "tristan",
+  "name": "特里斯坦",
+  "title": [
+   "最遠的小島，",
+   "只有船到得了"
+  ],
+  "lead": "南大西洋中間的一座火山島，島上只有一個小鎮。",
+  "where": "南大西洋",
+  "fact": [
+   {
+    "k": "屬於",
+    "v": "英國"
+   },
+   {
+    "k": "第一次看到",
+    "v": "1506 年"
+   },
+   {
+    "k": "有網路",
+    "v": "1998 年"
+   }
+  ],
+  "story": "1506 年葡萄牙人看到它，風浪太大上不了岸。1961 年火山爆發，全島 264 個人都撤到英國。兩年後，大部分的人又搬回來。",
+  "see": [
+   "小鎮的名字叫「七海的愛丁堡」。",
+   "回來的時候，有四位島民帶著英國丈夫一起回來。",
+   "島的周圍海域是大西洋最大的禁捕區。"
+  ],
+  "go": "沒有機場，要從南非開普敦坐船過去。",
+  "lat": -37.12,
+  "lon": -12.29,
+  "art": "boat",
+  "photo": {
+   "src": "photos/tristan.jpg",
+   "by": "michael clarke stuff",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_of_the_Seven_Seas_01.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha"
+   }
+  ]
+ },
+ {
+  "slug": "racetrack-playa",
+  "name": "賽馬場乾湖",
+  "title": [
+   "石頭會走路，",
+   "背後拖出痕跡"
+  ],
+  "lead": "沙漠裡的大石頭自己移動，背後拖出長長的一條線。",
+  "where": "美國加州",
+  "fact": [
+   {
+    "k": "長",
+    "v": "約 4.8 公里"
+   },
+   {
+    "k": "一年下雨",
+    "v": "不到 8 公分"
+   },
+   {
+    "k": "所在",
+    "v": "死亡谷"
+   }
+  ],
+  "story": "大家猜了很久，最後裝上定位器才抓到答案：晚上結了一層薄薄的冰，白天冰融化裂開，風一吹，冰就推著石頭慢慢走。",
+  "see": [
+   "石頭一分鐘走二到五公尺，一次最多走十六分鐘。",
+   "湖底非常平，北邊只比南邊高不到四公分。",
+   "下雨或結冰的機會很少，所以很難親眼看到。"
+  ],
+  "go": "路很顛，要開底盤高的四輪傳動車，那裡也沒有手機訊號。",
+  "lat": 36.68,
+  "lon": -117.56,
+  "art": "hourglass",
+  "photo": {
+   "src": "photos/racetrack-playa.jpg",
+   "by": "Tahoenathan",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Runningrock2.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Racetrack_Playa"
+   }
+  ]
+ },
+ {
+  "slug": "tsingy",
+  "name": "黥基石林",
+  "title": [
+   "石頭像刀子，",
+   "不能光腳走"
+  ],
+  "lead": "一整片尖尖的石頭，連鞋子都可能被割破。",
+  "where": "馬達加斯加",
+  "fact": [
+   {
+    "k": "入世界遺產",
+    "v": "1990 年"
+   },
+   {
+    "k": "名字的意思",
+    "v": "不能赤腳走"
+   },
+   {
+    "k": "另外還有",
+    "v": "狐猴"
+   }
+  ],
+  "story": "雨水慢慢把石灰岩溶掉，溶出一根一根像刀子的石頭。當地話的意思，就是「不能光腳走的地方」。",
+  "see": [
+   "保護區裡有紅樹林，住著狐猴和鳥。",
+   "石林旁邊就是馬南布盧河的懸崖。",
+   "爬的時候連裝備都可能被劃破。"
+  ],
+  "go": "南邊是國家公園，北邊是保留區。",
+  "lat": -18.67,
+  "lon": 44.75,
+  "art": "sword",
+  "photo": {
+   "src": "photos/tsingy.jpg",
+   "by": "ASMaloney",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Tsingy_de_Bemaraha_Strict_Nature_Reserve"
+   }
+  ]
+ },
+ {
+  "slug": "chand-baori",
+  "name": "月亮水井",
+  "title": [
+   "三千五百級階梯，",
+   "往下走去打水"
+  ],
+  "lead": "一口井做成倒過來的金字塔，四面都是往下走的階梯。",
+  "where": "印度拉賈斯坦",
+  "fact": [
+   {
+    "k": "深",
+    "v": "約 30 公尺"
+   },
+   {
+    "k": "樓層",
+    "v": "13 層"
+   },
+   {
+    "k": "年代",
+    "v": "8 到 9 世紀起"
+   }
+  ],
+  "story": "這裡很乾，井要挖得很深才有水。階梯讓很多人可以同時走下去打水，走到最底下，會比地面涼五、六度，熱天大家都來這裡乘涼。",
+  "see": [
+   "據說蓋井的國王叫錢達，井就用他的名字。",
+   "電影《黑暗騎士：黎明昇起》有一個場景，靈感就來自這裡。",
+   "井底有一個大水池，走下去要很多層。"
+  ],
+  "go": "在阿巴內里村，旁邊還有一座老神廟。",
+  "lat": 27.01,
+  "lon": 76.61,
+  "art": "ladder",
+  "photo": {
+   "src": "photos/chand-baori.jpg",
+   "by": "Chainwit.",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chand_Baori_perspective_panorama_%28July_2022%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Chand_Baori"
+   }
+  ]
+ },
+ {
+  "slug": "darvaza",
+  "name": "達瓦札火坑",
+  "title": [
+   "燒了幾十年，",
+   "還沒有熄"
+  ],
+  "lead": "沙漠中間一個大火坑，晚上遠遠就看得到紅光。",
+  "where": "土庫曼",
+  "fact": [
+   {
+    "k": "直徑",
+    "v": "60 到 70 公尺"
+   },
+   {
+    "k": "深",
+    "v": "約 30 公尺"
+   },
+   {
+    "k": "離首都",
+    "v": "260 公里"
+   }
+  ],
+  "story": "常見的說法是鑽井挖到天然氣，地面塌下去，有人點火想把氣燒完，結果一直燒到現在。真正的年代還在爭論，2026 年的研究說可能是 1980 年代才燒起來。",
+  "see": [
+   "2013 年，有一位探險家穿著防熱衣走到坑底。",
+   "近年火小了很多，政府在旁邊鑽井，把天然氣抽走。",
+   "官方的名字叫「卡拉庫姆的光芒」。"
+  ],
+  "go": "在沙漠正中央，已經是當地最有名的景點。",
+  "lat": 40.25,
+  "lon": 58.44,
+  "art": "torch",
+  "photo": {
+   "src": "photos/darvaza.jpg",
+   "by": "Tormod Sandtorv",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Darvaza_gas_crater"
+   }
+  ]
+ },
+ {
+  "slug": "marble-caves",
+  "name": "大理石洞",
+  "title": [
+   "大理石被水，",
+   "磨出一座教堂"
+  ],
+  "lead": "湖水是青綠色的，照得整個石洞都是藍色。",
+  "where": "智利巴塔哥尼亞",
+  "fact": [
+   {
+    "k": "湖的盡頭",
+    "v": "分給智利和阿根廷"
+   },
+   {
+    "k": "形成要",
+    "v": "6,200 年"
+   },
+   {
+    "k": "湖名的意思",
+    "v": "暴風之水"
+   }
+  ],
+  "story": "湖邊有一塊一塊的大理石，浪打了六千多年，打出柱子、洞和隧道，大家替它們取名叫教堂和禮拜堂。",
+  "see": [
+   "這座湖很深，最早是冰河挖出來的。",
+   "智利和阿根廷各替這座湖取了一個名字。",
+   "原住民的名字，意思是「會起風浪的水」。"
+  ],
+  "go": "要坐小船才能靠近。",
+  "lat": -46.44,
+  "lon": -71.72,
+  "art": "crystal",
+  "photo": {
+   "src": "photos/marble-caves.jpg",
+   "by": "Dentren",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Catedraldemarmol.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/General_Carrera_Lake"
+   }
+  ]
+ },
+ {
+  "slug": "giethoorn",
+  "name": "羊角村",
+  "title": [
+   "出門不開車，",
+   "要先找船"
+  ],
+  "lead": "老村子沒有馬路，去鄰居家要划船過橋。",
+  "where": "荷蘭",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "2,795 人"
+   },
+   {
+    "k": "別名",
+    "v": "荷蘭的威尼斯"
+   },
+   {
+    "k": "出名的電影",
+    "v": "1958 年"
+   }
+  ],
+  "story": "這裡的水道，是以前挖泥炭當燃料留下來的。一戶一戶的房子蓋在小島上，靠木橋連在一起。",
+  "see": [
+   "1958 年在這裡拍了一部喜劇片，村子才出名。",
+   "後來加了腳踏車道，現在有些地方車子也能進去。",
+   "村子裡一共有 176 座橋。"
+  ],
+  "go": "坐船慢慢逛，就會經過一座又一座的小橋。",
+  "lat": 52.74,
+  "lon": 6.08,
+  "art": "boat",
+  "photo": {
+   "src": "photos/giethoorn.jpg",
+   "by": "PhotoBobil",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Giethoorn_Netherlands_flckr05.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Giethoorn"
+   }
+  ]
+ },
+ {
+  "slug": "crooked-forest",
+  "name": "彎曲森林",
+  "title": [
+   "一百多棵松樹，",
+   "都朝北彎"
+  ],
+  "lead": "一小片松樹的樹幹都在底下拐了個彎，像魚鉤。",
+  "where": "波蘭",
+  "fact": [
+   {
+    "k": "樹的數量",
+    "v": "105 棵"
+   },
+   {
+    "k": "種下",
+    "v": "大約 1934 年"
+   },
+   {
+    "k": "樹高",
+    "v": "約 15 公尺"
+   }
+  ],
+  "story": "這些樹大約在 1934 年種下，剛離地就往北邊彎過去，再轉回來往上長。旁邊的樹卻都長得直直的，到現在沒人確定為什麼。",
+  "see": [
+   "樹幹上還有切過的痕跡，有人猜是故意弄彎，拿來做家具或船。",
+   "也有人說是雪壓的，可是找不到什麼證據。",
+   "彎出去的部分有一公尺到三公尺。"
+  ],
+  "go": "在格雷菲諾附近的村子旁，走進樹林就看得到。",
+  "lat": 53.21,
+  "lon": 14.47,
+  "art": "ladder",
+  "photo": {
+   "src": "photos/crooked-forest.jpg",
+   "by": "Michał Słupczewski",
+   "license": "Attribution",
+   "page": "https://commons.wikimedia.org/wiki/File:Crooked_Forest.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Crooked_Forest"
+   }
+  ]
+ },
+ {
+  "slug": "waitomo",
+  "name": "懷托摩螢火蟲洞",
+  "title": [
+   "抬頭看星星，",
+   "其實是蟲"
+  ],
+  "lead": "坐在小船上，頭頂一片藍色的光點，像滿天的星星。",
+  "where": "紐西蘭北島",
+  "fact": [
+   {
+    "k": "洞的年紀",
+    "v": "約 3,000 萬年"
+   },
+   {
+    "k": "第一次探險",
+    "v": "1887 年"
+   },
+   {
+    "k": "只住在",
+    "v": "紐西蘭"
+   }
+  ],
+  "story": "光點是一種紐西蘭才有的蟲。牠們在洞頂吐絲垂下來，靠發光騙小蟲過來，再把牠們吃掉。",
+  "see": [
+   "1887 年，毛利人塔內．提諾勞和一位英國測量員，拿著蠟燭划木筏進去。",
+   "第一年半就來了五百多位遊客。",
+   "1989 年，土地和洞穴還給原來的毛利家族，很多員工就是他們的後代。"
+  ],
+  "go": "跟著導覽坐船進去，船在水上安安靜靜地滑。",
+  "lat": -38.26,
+  "lon": 175.1,
+  "art": "lamp",
+  "photo": {
+   "src": "photos/waitomo.jpg",
+   "by": "Michael Willison",
+   "license": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Glowworm_Grotto%2C_Waitomo_Glowworm_Cave.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Waitomo_Glowworm_Caves"
+   }
+  ]
+ },
+ {
+  "slug": "supai",
+  "name": "蘇派村",
+  "title": [
+   "信要坐騾子，",
+   "才能送到"
+  ],
+  "lead": "大峽谷底下的小村子，是美國唯一還用騾子送信的地方。",
+  "where": "美國亞利桑那",
+  "fact": [
+   {
+    "k": "離馬路",
+    "v": "13 公里"
+   },
+   {
+    "k": "居民",
+    "v": "208 人"
+   },
+   {
+    "k": "一年遊客",
+    "v": "約 20,000 人"
+   }
+  ],
+  "story": "村子離最近的馬路有十三公里，村裡沒有汽車。郵差把信開車送到登山口，再交給騾子馱下去。",
+  "see": [
+   "這裡是哈瓦蘇派族的家，也是他們的首府。",
+   "附近的瀑布是藍綠色的，很多人專程走來看。",
+   "2018 年一場大水，用直升機接走兩百位遊客。"
+  ],
+  "go": "只能走路、騎騾子，或坐直升機進去。",
+  "lat": 36.23,
+  "lon": -112.69,
+  "art": "mailbox",
+  "photo": {
+   "src": "photos/supai.jpg",
+   "by": "Elf",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SupaiMarket.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Supai,_Arizona"
+   }
+  ]
+ },
+ {
+  "slug": "hashima",
+  "name": "軍艦島",
+  "title": [
+   "海上的小島，",
+   "擠滿大樓"
+  ],
+  "lead": "遠遠看像一艘軍艦，其實是一座住滿礦工的島。",
+  "where": "日本長崎",
+  "fact": [
+   {
+    "k": "島的大小",
+    "v": "6.3 公頃"
+   },
+   {
+    "k": "人口最多",
+    "v": "5,259 人"
+   },
+   {
+    "k": "礦坑關門",
+    "v": "1974 年"
+   }
+  ],
+  "story": "島底下有煤礦，1887 年開始挖。1916 年蓋起日本第一棟大型鋼筋混凝土公寓，後來島上有學校、醫院、電影院、柏青哥店，什麼都有。1974 年煤挖完，大家很快就搬走。",
+  "see": [
+   "人最多的時候，一公頃住了八百多人。",
+   "戰爭時也有很多人被強迫來這裡工作。",
+   "電影《007：空降危機》拍過這座島的外觀。"
+  ],
+  "go": "從長崎坐船去，風浪大就上不了岸。",
+  "lat": 32.63,
+  "lon": 129.74,
+  "art": "anchor",
+  "photo": {
+   "src": "photos/hashima.jpg",
+   "by": "kntrty",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Battle-Ship_Island_Nagasaki_Japan.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Hashima_Island"
+   }
+  ]
+ },
+ {
+  "slug": "richat",
+  "name": "撒哈拉之眼",
+  "title": [
+   "從太空看，",
+   "沙漠有隻眼睛"
+  ],
+  "lead": "在沙漠裡走看不出來，飛到太空才發現是一個大圓圈。",
+  "where": "茅利塔尼亞",
+  "fact": [
+   {
+    "k": "直徑",
+    "v": "約 40 公里"
+   },
+   {
+    "k": "核心岩石",
+    "v": "約 9,900 萬年"
+   },
+   {
+    "k": "當地的意思",
+    "v": "羽毛"
+   }
+  ],
+  "story": "以前以為是隕石撞出來的，後來發現不是。那是地底下的岩漿把地面推高，風沙再一層一層磨掉，剩下一圈一圈的石頭。",
+  "see": [
+   "太空人常用它來認地方。",
+   "有人說這裡是傳說中的亞特蘭提斯，專家不同意。",
+   "在 1930 到 1940 年代才有人第一次把它記下來。"
+  ],
+  "go": "從太空或飛機上看最漂亮，在地面看不出是圓的。",
+  "lat": 21.11,
+  "lon": -11.39,
+  "art": "lens",
+  "photo": {
+   "src": "photos/richat.jpg",
+   "by": "NASA，ASTER 團隊",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:ASTER_Richat.jpg",
+   "note": "從太空拍的"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Richat_Structure"
+   }
+  ]
+ },
+ {
+  "slug": "lencois",
+  "name": "倫索斯沙丘",
+  "title": [
+   "沙漠裡面，",
+   "一池一池的水"
+  ],
+  "lead": "白色的沙丘中間，藏著一個又一個可以游泳的藍色湖。",
+  "where": "巴西馬拉尼昂",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "約 1,550 平方公里"
+   },
+   {
+    "k": "一年下雨",
+    "v": "約 1,200 毫米"
+   },
+   {
+    "k": "入世界遺產",
+    "v": "2024 年"
+   }
+  ],
+  "story": "看起來像沙漠，其實雨下得很多。沙子底下的岩石不會漏水，雨季一來，沙丘之間就積出許多湖。",
+  "see": [
+   "七成的雨，下在一月到五月。",
+   "湖水大概二十七到三十二度，剛好可以泡。",
+   "湖跟湖之間常常連在一起，也連到河。"
+  ],
+  "go": "雨季在一月到六月，湖就是那時候積起來的。",
+  "lat": -2.53,
+  "lon": -43.12,
+  "art": "crystal",
+  "photo": {
+   "src": "photos/lencois.jpg",
+   "by": "Paulo Cattelan",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_dos_Len%C3%A7%C3%B3is_Maranhenses_Paulo_Cattelan_%2803%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park"
+   }
+  ]
+ },
+ {
+  "slug": "civita",
+  "name": "白露里治奧",
+  "title": [
+   "一直在往下掉，",
+   "的小鎮"
+  ],
+  "lead": "蓋在山頂上的老鎮，周圍的山坡一直在崩，只剩一條橋可以走。",
+  "where": "義大利",
+  "fact": [
+   {
+    "k": "住的人",
+    "v": "16 人"
+   },
+   {
+    "k": "建城",
+    "v": "2,500 多年前"
+   },
+   {
+    "k": "步道蓋好",
+    "v": "1965 年"
+   }
+  ],
+  "story": "兩千五百多年前，伊特拉斯坎人在這裡蓋城。下面是很軟的黏土，被溪水和風雨一直沖走，山崩一次，鎮就小一點。",
+  "see": [
+   "進去只有一條行人走的橋。",
+   "從 2013 年起，進去要買票。",
+   "古羅馬人也在這裡蓋過水溝，想擋住土石。"
+  ],
+  "go": "從對面的小鎮走橋過去，開車進不去。",
+  "lat": 42.63,
+  "lon": 12.11,
+  "art": "house",
+  "photo": {
+   "src": "photos/civita.jpg",
+   "by": "New2022",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Civita_%28Bagnoregio%29_-_Panorama.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Civita_di_Bagnoregio"
+   }
+  ]
+ },
+ {
+  "slug": "meteora",
+  "name": "梅提歐拉",
+  "title": [
+   "修道院，",
+   "蓋在石柱上"
+  ],
+  "lead": "修士把房子蓋在光禿禿的石柱頂端，上去要靠繩子。",
+  "where": "希臘",
+  "fact": [
+   {
+    "k": "最早的修道院",
+    "v": "約 14 世紀"
+   },
+   {
+    "k": "原本",
+    "v": "24 座"
+   },
+   {
+    "k": "岩石高",
+    "v": "20 公尺以上"
+   }
+  ],
+  "story": "修士想找安靜又安全的地方，就爬上這些高高的石頭。以前上去要用長梯子，或坐在網子裡讓人慢慢拉上去。",
+  "see": [
+   "1920 年代在石頭上開了階梯，才比較好走。",
+   "原本有二十四座修道院，現在還有幾座住著修士和修女。",
+   "1954 年的大地震，這些石柱都沒倒。"
+  ],
+  "go": "開放的修道院可以進去參觀。",
+  "lat": 39.71,
+  "lon": 21.63,
+  "art": "key",
+  "photo": {
+   "src": "photos/meteora.jpg",
+   "by": "Stathis floros",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meteora%27s_monastery_2.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Meteora"
+   }
+  ]
+ },
+ {
+  "slug": "jigokudani",
+  "name": "地獄谷野猿公苑",
+  "title": [
+   "野生的猴子，",
+   "坐著泡溫泉"
+  ],
+  "lead": "野生的猴子坐在溫泉裡，頭上還頂著雪。",
+  "where": "日本長野",
+  "fact": [
+   {
+    "k": "離東京",
+    "v": "約 3.5 小時"
+   },
+   {
+    "k": "下雪",
+    "v": "一年四個月"
+   },
+   {
+    "k": "名字的意思",
+    "v": "地獄谷"
+   }
+  ],
+  "story": "1950 年代，山上開始蓋滑雪場，猴子沒地方去，跑到村子裡偷東西吃。後來公園餵牠們，牠們就天天來泡溫泉。",
+  "see": [
+   "地上會冒蒸氣和熱水，才叫做「地獄谷」。",
+   "紀錄片《天地玄黃》拍過以後，全世界都知道了。",
+   "晚上猴子會回到樹林裡睡覺。"
+  ],
+  "go": "一年四季都看得到猴子，要走兩公里的小路進去。",
+  "lat": 36.73,
+  "lon": 138.46,
+  "art": "ticket",
+  "photo": {
+   "src": "photos/jigokudani.jpg",
+   "by": "猿蔵",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Baby_snowmonkey.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Jigokudani_Monkey_Park"
+   }
+  ]
+ },
+ {
+  "slug": "hillier",
+  "name": "希利爾湖",
+  "title": [
+   "粉紅色的湖，",
+   "旁邊是藍海"
+  ],
+  "lead": "從天上看，像有人把草莓牛奶倒進小島裡。",
+  "where": "西澳洲",
+  "fact": [
+   {
+    "k": "長",
+    "v": "約 600 公尺"
+   },
+   {
+    "k": "所在",
+    "v": "中間島"
+   },
+   {
+    "k": "名字的由來",
+    "v": "一位船員"
+   }
+  ],
+  "story": "1802 年，探險家佛林德斯的隊伍發現這座湖。湖水很鹹，跟死海差不多，粉紅色跟裡面的微生物有關。",
+  "see": [
+   "湖以一位船員的名字命名，他在島附近病死。",
+   "以前有人在這裡採鹽，做了幾年就放棄。",
+   "近年雨下得多，湖水變淡，粉紅色也淡了很多。"
+  ],
+  "go": "在離岸的小島上，從天上看最漂亮。",
+  "lat": -34.1,
+  "lon": 123.2,
+  "art": "paint",
+  "photo": {
+   "src": "photos/hillier.jpg",
+   "by": "Aussie Oc",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Hillier_2_Middle_Island_Recherche_Archipelago_NR_IV-2011.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Lake_Hillier"
+   }
+  ]
+ },
+ {
+  "slug": "spotted-lake",
+  "name": "斑點湖",
+  "title": [
+   "夏天一到，",
+   "湖變成圓點"
+  ],
+  "lead": "夏天水乾掉以後，湖面剩下一個一個彩色的圓點。",
+  "where": "加拿大卑詩省",
+  "fact": [
+   {
+    "k": "位置",
+    "v": "奧索尤斯附近"
+   },
+   {
+    "k": "買回",
+    "v": "2001 年"
+   },
+   {
+    "k": "面積",
+    "v": "22 公頃"
+   }
+  ],
+  "story": "湖裡有很多礦物質，太陽一曬，水變少，就在一個個小水坑裡結成不同的顏色。",
+  "see": [
+   "原住民把它當成治病的湖，叫做 Kłlil'xᵂ。",
+   "第一次世界大戰時，湖裡的礦物拿去做彈藥。",
+   "2001 年，原住民用七十二萬元把湖買回來。"
+  ],
+  "go": "這裡是神聖的地方，只能在圍籬外面看。",
+  "lat": 49.08,
+  "lon": -119.57,
+  "art": "flask",
+  "photo": {
+   "src": "photos/spotted-lake.jpg",
+   "by": "Jack Borno",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Spotted_Lake_-_panoramio.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Spotted_Lake"
+   }
+  ]
+ },
+ {
+  "slug": "root-bridges",
+  "name": "活樹根橋",
+  "title": [
+   "用樹根，",
+   "慢慢種出一座橋"
+  ],
+  "lead": "這裡的橋不是蓋的，是用樹根一年一年養出來的。",
+  "where": "印度梅加拉亞",
+  "fact": [
+   {
+    "k": "最長",
+    "v": "超過 50 公尺"
+   },
+   {
+    "k": "一次能過",
+    "v": "50 多人"
+   },
+   {
+    "k": "雙層橋",
+    "v": "約 200 年"
+   }
+  ],
+  "story": "卡西族的人把橡膠樹的根牽到河對岸，等它抓緊土再一直長粗，最久要十五年才能走人。",
+  "see": [
+   "有些樹根會先穿過挖空的檳榔樹幹，幫它找到方向。",
+   "最有名的是諾格里亞特村的雙層橋。",
+   "橋是活的，越用越粗，可以用好幾百年。"
+  ],
+  "go": "在山裡的村子之間，當地人每天都在走。",
+  "lat": 25.25,
+  "lon": 91.67,
+  "art": "ladder",
+  "photo": {
+   "src": "photos/root-bridges.jpg",
+   "by": "Arshiya Urveeja Bose",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Living_root_bridges%2C_Nongriat_village%2C_Meghalaya2.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Living_root_bridge"
+   }
+  ]
+ },
+ {
+  "slug": "nan-madol",
+  "name": "南馬都爾",
+  "title": [
+   "海上的石頭城，",
+   "用船走路"
+  ],
+  "lead": "用巨大的石柱在海上堆出九十多座小島，中間是水道。",
+  "where": "密克羅尼西亞",
+  "fact": [
+   {
+    "k": "小島",
+    "v": "92 座"
+   },
+   {
+    "k": "王朝結束",
+    "v": "約 1628 年"
+   },
+   {
+    "k": "石柱開始搬來",
+    "v": "約 1180 年"
+   }
+  ],
+  "story": "一位統治者把整座城蓋在淺淺的海裡，當成首都。石頭是從島的另一邊搬來的，很重，到現在還沒人確定當時怎麼運。",
+  "see": [
+   "當地傳說，兩兄弟靠一條會飛的龍，把石頭抬過來。",
+   "名字的意思，就是「中間的空隙」。",
+   "有人叫它「太平洋的威尼斯」。"
+  ],
+  "go": "在波納佩島的東邊，水道會跟著潮水漲退。",
+  "lat": 6.84,
+  "lon": 158.33,
+  "art": "boat",
+  "photo": {
+   "src": "photos/nan-madol.jpg",
+   "by": "Uhooep",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nan_Madol_and_surroundings.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Nan_Madol"
+   }
+  ]
+ },
+ {
+  "slug": "catatumbo",
+  "name": "卡塔通博閃電",
+  "title": [
+   "一年有一百多天，",
+   "整晚打雷"
+  ],
+  "lead": "河口上面的雲，每到晚上就一直閃，一閃就是九個小時。",
+  "where": "委內瑞拉",
+  "fact": [
+   {
+    "k": "一年閃電",
+    "v": "140 到 160 夜"
+   },
+   {
+    "k": "每分鐘",
+    "v": "16 到 40 次"
+   },
+   {
+    "k": "一晚",
+    "v": "約 9 小時"
+   }
+  ],
+  "story": "風吹過湖面和沼澤，帶著又熱又濕的空氣，撞上三面的高山，就變成雷雨雲。這裡是全世界閃電最密的地方。",
+  "see": [
+   "早期的水手叫它「馬拉開波的燈塔」。",
+   "2010 年乾旱，閃電停了好幾個月，大家還以為不會再來。",
+   "美國太空總署用衛星一次一次地數。"
+  ],
+  "go": "委內瑞拉局勢不穩，要去一定先看外交部的旅遊警示。",
+  "lat": 9.34,
+  "lon": -71.71,
+  "art": "torch",
+  "photo": {
+   "src": "photos/catatumbo.jpg",
+   "by": "Fernando Flores",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Catatumbo_Lightning_%28141677107%29.jpeg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Catatumbo_lightning"
+   }
+  ]
+ },
+ {
+  "slug": "baobabs",
+  "name": "猴麵包樹大道",
+  "title": [
+   "一條土路，",
+   "兩排大樹"
+  ],
+  "lead": "樹幹粗得像柱子，樹枝全擠在最上面。",
+  "where": "馬達加斯加",
+  "fact": [
+   {
+    "k": "一整段",
+    "v": "約 260 公尺"
+   },
+   {
+    "k": "樹",
+    "v": "20 到 25 棵"
+   },
+   {
+    "k": "保護",
+    "v": "2015 年起"
+   }
+  ],
+  "story": "這裡以前是一大片森林。後來人越來越多，樹被砍來種田，大家只留下這種樹，因為果子可以吃，樹皮還能做材料。",
+  "see": [
+   "當地人叫它「森林的母親」。",
+   "這種樹只有馬達加斯加才有。",
+   "旁邊的水田和草地上，還有二十幾棵。"
+  ],
+  "go": "在穆龍達瓦附近的土路上，停車要付一點錢。",
+  "lat": -20.25,
+  "lon": 44.42,
+  "art": "signpost",
+  "photo": {
+   "src": "photos/baobabs.jpg",
+   "by": "Gavinevans",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Walking_the_Avenue_of_the_Baobabs.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Avenue_of_the_Baobabs"
+   }
+  ]
+ },
+ {
+  "slug": "longyearbyen",
+  "name": "朗伊爾城",
+  "title": [
+   "四個月都是，",
+   "白天或晚上"
+  ],
+  "lead": "在世界很北邊的小鎮，冬天太陽下山，好幾個月不出來。",
+  "where": "挪威斯瓦巴",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "超過 2,400 人"
+   },
+   {
+    "k": "永晝",
+    "v": "128 天"
+   },
+   {
+    "k": "開始挖煤",
+    "v": "1906 年"
+   }
+  ],
+  "story": "1906 年美國人隆伊爾來挖煤，小鎮就用他的名字。現在煤礦越來越少，靠科學研究和觀光。",
+  "see": [
+   "夏天太陽一直不下山，冬天一整天都是黑的。",
+   "等太陽再照到鎮上，要到三月八日左右。",
+   "北邊山裡有一座種子庫，替全世界保存種子。"
+  ],
+  "go": "這是斯瓦巴最大的鎮，很多人來觀光和做研究。",
+  "lat": 78.22,
+  "lon": 15.65,
+  "art": "lamp",
+  "photo": {
+   "src": "photos/longyearbyen.jpg",
+   "by": "Bjørn Christian Tørrissen",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Longyearbyen-spisshus-2022.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Longyearbyen"
+   }
+  ]
+ },
+ {
+  "slug": "skellig",
+  "name": "斯凱利格島",
+  "title": [
+   "修士在海上，",
+   "蓋了石屋"
+  ],
+  "lead": "一塊尖尖的岩石立在大西洋，修士在上面住了好幾百年。",
+  "where": "愛爾蘭",
+  "fact": [
+   {
+    "k": "最高",
+    "v": "218 公尺"
+   },
+   {
+    "k": "離岸",
+    "v": "11.6 公里"
+   },
+   {
+    "k": "修道院",
+    "v": "6 到 8 世紀"
+   }
+  ],
+  "story": "修士想躲開熱鬧，就到海上最荒涼的地方。他們一階一階在石頭上鑿出路，再用石頭疊成像蜂窩的小屋。",
+  "see": [
+   "最高的小屋有五公尺高。",
+   "島上住著海鸚、刀嘴海雀，還有海豹。",
+   "有些階梯是後來蓋燈塔的人開的。"
+  ],
+  "go": "海浪很大，天氣好的時候船才靠得了岸。",
+  "lat": 51.77,
+  "lon": -10.54,
+  "art": "bell",
+  "photo": {
+   "src": "photos/skellig.jpg",
+   "by": "Jerzy Strzelecki",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skellig_Michael03%28js%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Skellig_Michael"
+   }
+  ]
+ },
+ {
+  "slug": "yehliu",
+  "name": "野柳",
+  "title": [
+   "海浪刻出來的，",
+   "女王頭"
+  ],
+  "lead": "野柳的石頭一層硬、一層軟，海浪一打，就刻成一個一個蘑菇。",
+  "where": "台灣新北",
+  "fact": [
+   {
+    "k": "海岬長",
+    "v": "約 1,700 公尺"
+   },
+   {
+    "k": "女王頭脖子",
+    "v": "125 公分"
+   },
+   {
+    "k": "女王頭年紀",
+    "v": "超過 4,000 年"
+   }
+  ],
+  "story": "六百萬年前，兩塊板塊撞在一起，把海底的石頭推出海面。海浪把軟的先沖掉，留下硬的在上面，就變成蕈狀的石頭。",
+  "see": [
+   "女王頭的脖子越來越細，大家一直想辦法保護它。",
+   "2010 年多了一顆「俏皮公主」，分散遊客。",
+   "還有像仙女鞋和蠟燭的石頭。"
+  ],
+  "go": "在北海岸，石頭不能摸，也不要踩過白線。",
+  "lat": 25.21,
+  "lon": 121.7,
+  "art": "crown",
+  "photo": {
+   "src": "photos/yehliu.jpg",
+   "by": "Alton Thompson",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_wanli_queenshead_altonthompson.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Yehliu"
+   }
+  ]
+ },
+ {
+  "slug": "kelimutu",
+  "name": "克里穆圖",
+  "title": [
+   "三個湖，",
+   "三種顏色"
+  ],
+  "lead": "同一座火山上有三個湖，顏色還會自己換。",
+  "where": "印尼佛羅勒斯",
+  "fact": [
+   {
+    "k": "海拔",
+    "v": "1,639 公尺"
+   },
+   {
+    "k": "離恩德",
+    "v": "約 50 公里"
+   },
+   {
+    "k": "供奉的日子",
+    "v": "8 月 14 日"
+   }
+  ],
+  "story": "火山底下的氣體跑進湖裡，水裡的礦物跟著變，湖的顏色就會跟著換。",
+  "see": [
+   "當地人說，老人的靈魂住藍色的湖。",
+   "年輕人住中間的湖，做壞事的去第三個。",
+   "每年 8 月 14 日，大家帶豬肉和米飯來祭拜祖先。"
+  ],
+  "go": "很多人天還沒亮就上山，等太陽照在湖上。",
+  "lat": -8.77,
+  "lon": 121.82,
+  "art": "paint",
+  "photo": {
+   "src": "photos/kelimutu.jpg",
+   "by": "LukeTriton",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kelimutu_Crater_Lake.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Kelimutu"
+   }
+  ]
+ },
+ {
+  "slug": "wieliczka",
+  "name": "維利奇卡鹽礦",
+  "title": [
+   "地下的鹽，",
+   "刻成一座教堂"
+  ],
+  "lead": "礦工在地底下，用鹽刻出教堂和雕像。",
+  "where": "波蘭",
+  "fact": [
+   {
+    "k": "最深",
+    "v": "327 公尺"
+   },
+   {
+    "k": "通道",
+    "v": "超過 287 公里"
+   },
+   {
+    "k": "一年遊客",
+    "v": "約 120 萬人"
+   }
+  ],
+  "story": "從十三世紀開始，人們就在這裡挖鹽，一直挖到 1996 年。礦工信教，就在地底下鑿出禮拜堂，把聖人和聖經的故事刻在牆上。",
+  "see": [
+   "礦工的守護神叫聖金加，有一座禮拜堂用她的名字。",
+   "地底下還有鹹水湖，會放蕭邦的音樂。",
+   "以前用馬把鹽從地下拉上來。"
+  ],
+  "go": "離克拉科夫很近，參觀的路只有整個礦坑的一小部分。",
+  "lat": 49.98,
+  "lon": 20.06,
+  "art": "chest",
+  "photo": {
+   "src": "photos/wieliczka.jpg",
+   "by": "C messier",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Wieliczka_Salt_Mine"
+   }
+  ]
+ },
+ {
+  "slug": "monowi",
+  "name": "莫諾威",
+  "title": [
+   "全村只有，",
+   "一個人"
+  ],
+  "lead": "整個村子只有一位老太太，她自己當村長、圖書館員和酒吧老闆。",
+  "where": "美國內布拉斯加",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "1 人"
+   },
+   {
+    "k": "人最多",
+    "v": "約 150 人"
+   },
+   {
+    "k": "圖書館",
+    "v": "約 5,000 本書"
+   }
+  ],
+  "story": "1930 年代這裡還有一百五十個人，後來大家一個一個搬走。2004 年，艾爾西．艾勒的先生過世，村裡就只剩她一個。",
+  "see": [
+   "她當村長，替自己發了一張賣酒的執照。",
+   "她用先生的名字開了一間圖書館。",
+   "2020 年普查寫有兩個人，其實是故意加的保護資料。"
+  ],
+  "go": "路過的人可以去她的酒吧坐一坐。",
+  "lat": 42.83,
+  "lon": -98.33,
+  "art": "bell",
+  "photo": {
+   "src": "photos/monowi.jpg",
+   "by": "Bkell",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Population_sign%2C_Monowi%2C_Nebraska%2C_USA.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Monowi,_Nebraska"
+   }
+  ]
+ },
+ {
+  "slug": "dallol",
+  "name": "達洛爾",
+  "title": [
+   "黃綠色的地，",
+   "像另一個星球"
+  ],
+  "lead": "地上冒著黃綠色的酸水，像把調色盤倒在沙漠裡。",
+  "where": "衣索比亞",
+  "fact": [
+   {
+    "k": "低於海平面",
+    "v": "最深約 120 公尺"
+   },
+   {
+    "k": "酸鹼值",
+    "v": "小於 0"
+   },
+   {
+    "k": "名字的意思",
+    "v": "分解"
+   }
+  ],
+  "story": "熱水從很深的地方上來，帶著鹽、硫磺和鐵，一碰到空氣，就變成黃色、橘色和綠色。",
+  "see": [
+   "這裡的水比檸檬汁還酸，比海水鹹將近十倍。",
+   "2019 年，科學家說在熱泉裡找到生命的痕跡。",
+   "紅海的水以前淹過這裡，留下厚厚的鹽。"
+  ],
+  "go": "非常熱，也在偏遠地區，要跟著當地導遊，先看外交部的旅遊警示。",
+  "lat": 14.24,
+  "lon": 40.3,
+  "art": "flask",
+  "photo": {
+   "src": "photos/dallol.jpg",
+   "by": "A.Savin",
+   "license": "FAL 自由藝術授權",
+   "page": "https://commons.wikimedia.org/wiki/File:ET_Afar_asv2018-01_img36_Dallol.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Dallol_(hydrothermal_system)"
+   }
+  ]
+ },
+ {
+  "slug": "grand-prismatic",
+  "name": "大稜鏡溫泉",
+  "title": [
+   "最大的溫泉，",
+   "顏色像彩虹"
+  ],
+  "lead": "中間深藍，外圍一圈綠、黃、橘、紅，像彩虹躺在地上。",
+  "where": "美國黃石公園",
+  "fact": [
+   {
+    "k": "排名",
+    "v": "全世界第三大"
+   },
+   {
+    "k": "最早記錄",
+    "v": "1839 年"
+   },
+   {
+    "k": "命名",
+    "v": "1871 年"
+   }
+  ],
+  "story": "中間的水最熱，越往外面越涼。邊緣住著喜歡熱水的微生物，不同的溫度長出不同的顏色，就變成一圈一圈的。",
+  "see": [
+   "夏天顏色偏橘紅，冬天變成深綠。",
+   "1839 年，幾位獵人經過，說看到一座「滾燙的湖」。",
+   "比它大的溫泉，一個在紐西蘭，一個在多米尼克。"
+  ],
+  "go": "在黃石公園的中途間歇泉盆地，從高處看最完整。",
+  "lat": 44.52,
+  "lon": -110.84,
+  "art": "paint",
+  "photo": {
+   "src": "photos/grand-prismatic.jpg",
+   "by": "Carsten Steger",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Grand_Prismatic_Spring"
+   }
+  ]
+ },
+ {
+  "slug": "matmata",
+  "name": "馬特馬塔",
+  "title": [
+   "往地下挖，",
+   "挖出一個家"
+  ],
+  "lead": "地面上什麼都沒有，走近才看到一個大坑，坑邊全是房間。",
+  "where": "突尼西亞",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "2,116 人"
+   },
+   {
+    "k": "拍電影",
+    "v": "1976 年"
+   },
+   {
+    "k": "住的人",
+    "v": "柏柏人"
+   }
+  ],
+  "story": "先在地上挖一個大坑當院子，再往旁邊挖洞當房間。地面上幾乎看不出來有村子。",
+  "see": [
+   "有的家不只一個坑，中間用溝相連。",
+   "《星際大戰》裡路克的家，就是在這裡一間旅館拍的。",
+   "2002 年的續集又回來拍了一次。"
+  ],
+  "go": "在突尼西亞的南部，影迷會專程來看。",
+  "lat": 33.54,
+  "lon": 9.97,
+  "art": "house",
+  "photo": {
+   "src": "photos/matmata.jpg",
+   "by": "Leon petrosyan",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Matmata%2C_cave_dwelling.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Matmata,_Tunisia"
+   }
+  ]
+ },
+ {
+  "slug": "sigiriya",
+  "name": "獅子岩",
+  "title": [
+   "國王把家，",
+   "搬到大石頭上"
+  ],
+  "lead": "平地突然立著一塊巨石，一千五百年前的國王把皇宮蓋在頂上。",
+  "where": "斯里蘭卡",
+  "fact": [
+   {
+    "k": "石頭高",
+    "v": "約 180 公尺"
+   },
+   {
+    "k": "國王在位",
+    "v": "477 到 495 年"
+   },
+   {
+    "k": "壁畫",
+    "v": "剩 22 幅"
+   }
+  ],
+  "story": "國王卡夏帕選這塊大石頭當首都，山腰做了一隻大獅子，人要從獅子那裡走進去。他過世後，皇宮就沒人住了。",
+  "see": [
+   "岩壁上畫著許多女子，顏色這些年一直在褪。",
+   "有一面磨得很亮的牆，留著一千五百多首古人寫的詩。",
+   "1831 年，一位英國軍官騎馬經過，才又有人注意到。"
+  ],
+  "go": "可以沿著樓梯爬到頂，早一點去比較不熱。",
+  "lat": 7.96,
+  "lon": 80.76,
+  "art": "crown",
+  "photo": {
+   "src": "photos/sigiriya.jpg",
+   "by": "Binuka poojan",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beauty_of_Sigiriya_by_Binuka.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Sigiriya"
+   }
+  ]
+ },
+ {
+  "slug": "chocolate-hills",
+  "name": "巧克力山",
+  "title": [
+   "一千多座小山，",
+   "一到旱季變咖啡色"
+  ],
+  "lead": "綠油油的小山，乾季一到全變成咖啡色，像一盒巧克力。",
+  "where": "菲律賓薄荷島",
+  "fact": [
+   {
+    "k": "小山",
+    "v": "至少 1,260 座"
+   },
+   {
+    "k": "高度",
+    "v": "30 到 50 公尺"
+   },
+   {
+    "k": "最高",
+    "v": "120 公尺"
+   }
+  ],
+  "story": "這些山是石灰岩，雨水慢慢把它磨成圓圓的樣子。山上只長草，旱季草枯掉，就像灑了可可粉。",
+  "see": [
+   "傳說是兩個巨人互相丟泥巴，丟完沒收拾。",
+   "岩石裡找得到珊瑚和貝殼的化石。",
+   "2013 年的大地震，震垮了一座小山的一角，也震壞了觀景台。"
+  ],
+  "go": "乾季的時候來，才看得到咖啡色。",
+  "lat": 9.92,
+  "lon": 124.17,
+  "art": "dish",
+  "photo": {
+   "src": "photos/chocolate-hills.jpg",
+   "by": "P199",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_overview.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Chocolate_Hills"
+   }
+  ]
+ },
+ {
+  "slug": "pitch-lake",
+  "name": "瀝青湖",
+  "title": [
+   "湖裡裝的，",
+   "是柏油"
+  ],
+  "lead": "這座湖沒有水，裝滿了黑黑黏黏的柏油，有些地方還能走上去。",
+  "where": "千里達及托巴哥",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "約 40 公頃"
+   },
+   {
+    "k": "深",
+    "v": "約 76 公尺"
+   },
+   {
+    "k": "存量",
+    "v": "約 1,000 萬噸"
+   }
+  ],
+  "story": "地底下的油慢慢冒上來，輕的跑掉，剩下黏黏的瀝青。1595 年，英國探險家羅利來到這裡，拿它來補船。",
+  "see": [
+   "紐約和華盛頓最早的柏油路，用的就是這裡的瀝青。",
+   "傳說有一村人吃了神聖的蜂鳥，整個村子被湖吞下去。",
+   "瀝青裡真的挖出過古人的東西。"
+  ],
+  "go": "有官方的導遊帶大家走過去，旁邊還有小博物館。",
+  "lat": 10.23,
+  "lon": -61.63,
+  "art": "car",
+  "photo": {
+   "src": "photos/pitch-lake.jpg",
+   "by": "Grueslayer",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:STAPP_114_La_Brea_Pitch_Lake.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Pitch_Lake"
+   }
+  ]
+ },
+ {
+  "slug": "reynisfjara",
+  "name": "冰島黑沙灘",
+  "title": [
+   "黑色的沙，",
+   "浪會突然撲上來"
+  ],
+  "lead": "沙子是黑的，石柱排得很整齊，海浪卻非常危險。",
+  "where": "冰島",
+  "fact": [
+   {
+    "k": "所在",
+    "v": "維克鎮附近"
+   },
+   {
+    "k": "石柱塌了一部分",
+    "v": "2026 年 2 月"
+   },
+   {
+    "k": "旁邊的岬角",
+    "v": "迪霍拉里"
+   }
+  ],
+  "story": "火山的熔岩碰到海水，碎成黑色的沙。旁邊有一根一根的玄武岩柱子，2026 年初浪太大，塌了一部分。",
+  "see": [
+   "這裡有一種浪，看起來很平靜，忽然就衝得很遠。",
+   "海灘有警告系統，最危險的時候會封起來。",
+   "石柱旁邊有一個洞，已經有好幾個人在那裡被浪捲走。"
+  ],
+  "go": "看浪要站遠一點，千萬不要背對大海。",
+  "lat": 63.4,
+  "lon": -19.05,
+  "art": "sword",
+  "photo": {
+   "src": "photos/reynisfjara.jpg",
+   "by": "Strwiki2017",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A1lsanefshellir_Cave_at_Reynisfjara_Beach.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Reynisfjara"
+   }
+  ]
+ },
+ {
+  "slug": "perito-moreno",
+  "name": "莫雷諾冰河",
+  "title": [
+   "冰走過來，",
+   "自己把路堵住"
+  ],
+  "lead": "冰河慢慢往前走，走到對岸，把湖切成兩半。",
+  "where": "阿根廷",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "250 平方公里"
+   },
+   {
+    "k": "長",
+    "v": "30 公里"
+   },
+   {
+    "k": "堵住水面會漲",
+    "v": "約 30 公尺"
+   }
+  ],
+  "story": "冰把水道堵住以後，水沒地方去，一邊越漲越高，最後把冰挖出一個洞，整片冰橋就垮下來。",
+  "see": [
+   "這種事快的一年一次，慢的十年還沒一次。",
+   "很多冰河都在縮小，它有一陣子一直維持差不多大。",
+   "名字來自一位研究這裡的探險家。"
+  ],
+  "go": "離卡拉法特鎮 78 公里，是當地最熱門的景點之一。",
+  "lat": -50.5,
+  "lon": -73.13,
+  "art": "crystal",
+  "photo": {
+   "src": "photos/perito-moreno.jpg",
+   "by": "Martin St-Amant",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:153_-_Glacier_Perito_Moreno_-_Grotte_glaciaire_-_Janvier_2010.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier"
+   }
+  ]
+ },
+ {
+  "slug": "lalibela",
+  "name": "拉利貝拉",
+  "title": [
+   "從石頭上，",
+   "往下挖出教堂"
+  ],
+  "lead": "這些教堂不是往上蓋的，是從地面往下挖出來的。",
+  "where": "衣索比亞",
+  "fact": [
+   {
+    "k": "教堂",
+    "v": "11 座"
+   },
+   {
+    "k": "海拔",
+    "v": "約 2,500 公尺"
+   },
+   {
+    "k": "入世界遺產",
+    "v": "1978 年"
+   }
+  ],
+  "story": "八百多年前，國王拉利貝拉想造一個新的耶路撒冷。工人先在岩石挖一圈深溝，再把中間那塊刻成教堂。",
+  "see": [
+   "傳說有些教堂是天使蓋的。",
+   "聖喬治教堂從上面看，是一個大十字。",
+   "現在還是真正在用的教堂，節日有很多人來。"
+  ],
+  "go": "出發前先看外交部的旅遊警示。",
+  "lat": 12.03,
+  "lon": 39.04,
+  "art": "key",
+  "photo": {
+   "src": "photos/lalibela.jpg",
+   "by": "Sailko",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lalibela%2C_san_giorgio%2C_esterno_24.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Lalibela"
+   }
+  ]
+ },
+ {
+  "slug": "monsanto",
+  "name": "蒙桑圖",
+  "title": [
+   "石頭太大，",
+   "就當牆壁"
+  ],
+  "lead": "村子裡的大石頭有房子那麼大，乾脆把屋頂架在上面。",
+  "where": "葡萄牙",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "828 人"
+   },
+   {
+    "k": "海拔",
+    "v": "758 公尺"
+   },
+   {
+    "k": "得獎",
+    "v": "1938 年"
+   }
+  ],
+  "story": "這裡的山全是花崗岩，石頭搬不走，大家就把房子塞在石頭之間，有的石頭當牆，有的當屋頂。",
+  "see": [
+   "1938 年比賽選出「最葡萄牙的村莊」，它拿下第一。",
+   "獎品是一隻銀色的公雞，現在掛在鐘樓上。",
+   "山頂的城堡，十九世紀因為火藥庫爆炸毀了。"
+  ],
+  "go": "慢慢走到山頂，看得到城堡剩下的牆。",
+  "lat": 40.04,
+  "lon": -7.11,
+  "art": "house",
+  "photo": {
+   "src": "photos/monsanto.jpg",
+   "by": "Perigrinator",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boulder_Houses_Monsanto_Portugal.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Monsanto_(Idanha-a-Nova)"
+   }
+  ]
+ },
+ {
+  "slug": "huacachina",
+  "name": "瓦卡奇納",
+  "title": [
+   "沙漠中間，",
+   "一座綠洲小村"
+  ],
+  "lead": "四周都是高高的沙丘，中間卻有一個小湖和棕櫚樹。",
+  "where": "秘魯",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "約 100 人"
+   },
+   {
+    "k": "沙丘高",
+    "v": "最高約 500 公尺"
+   },
+   {
+    "k": "離伊卡",
+    "v": "約 5 公里"
+   }
+  ],
+  "story": "湖水從地底下冒出來。後來附近一直抽地下水，湖越來越小，2015 年起改用水管把水補進去。",
+  "see": [
+   "它的圖案印在秘魯的五十索爾鈔票上。",
+   "當地人說，湖裡的泥巴可以治關節痛。",
+   "名字的意思，大概是「藏起來的湖」。"
+  ],
+  "go": "可以帶一塊板子，從沙丘上滑下來。",
+  "lat": -14.09,
+  "lon": -75.76,
+  "art": "balloon",
+  "photo": {
+   "src": "photos/huacachina.jpg",
+   "by": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oasis_de_Huacachina%2C_Ica%2C_Per%C3%BA%2C_2015-07-29%2C_DD_18.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Huacachina"
+   }
+  ]
+ },
+ {
+  "slug": "white-desert",
+  "name": "白色沙漠",
+  "title": [
+   "白石頭，",
+   "被風吹成香菇"
+  ],
+  "lead": "沙漠裡站著一顆一顆白色的石頭，有的像香菇，有的像動物。",
+  "where": "埃及",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "約 300 平方公里"
+   },
+   {
+    "k": "成立保護區",
+    "v": "2002 年"
+   },
+   {
+    "k": "石頭",
+    "v": "白堊"
+   }
+  ],
+  "story": "這些石頭是白堊，風帶著沙一直磨，下面磨得快，上面磨得慢，就變成頭重腳輕的樣子。",
+  "see": [
+   "從遠處看，整片地像剛下過雪。",
+   "阿拉伯文的名字，意思就是「白色的沙漠」。",
+   "2002 年起，這裡是保護區。"
+  ],
+  "go": "是國家公園，在埃及的西部沙漠裡。",
+  "lat": 27.28,
+  "lon": 28.2,
+  "art": "sword",
+  "photo": {
+   "src": "photos/white-desert.jpg",
+   "by": "Michael Hoefner",
+   "license": "CC BY-SA 1.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kalksteinfelsen-limestonerock.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/White_Desert"
+   }
+  ]
+ },
+ {
+  "slug": "fingal",
+  "name": "芬格爾岩洞",
+  "title": [
+   "海浪在洞裡，",
+   "唱成一首曲子"
+  ],
+  "lead": "整個海蝕洞都是六角形的石柱，海浪打進去，聲音會在裡面繞。",
+  "where": "英國蘇格蘭",
+  "fact": [
+   {
+    "k": "所在",
+    "v": "斯塔法島"
+   },
+   {
+    "k": "島上",
+    "v": "沒有人住"
+   },
+   {
+    "k": "孟德爾頌來過",
+    "v": "1829 年"
+   }
+  ],
+  "story": "它跟北愛爾蘭的巨人堤道一樣，是熔岩冷掉時裂開的石柱。名字來自一首史詩裡的英雄。",
+  "see": [
+   "1829 年孟德爾頌來過，寫成《芬格爾岩洞》序曲。",
+   "維多利亞女王也來過，凡爾納把它寫進小說。",
+   "平克．佛洛伊德早期有一首歌，就用這個名字。"
+  ],
+  "go": "天氣好的時候坐船過去，可以踩著石柱走進洞裡。",
+  "lat": 56.43,
+  "lon": -6.34,
+  "art": "trumpet",
+  "photo": {
+   "src": "photos/fingal.jpg",
+   "by": "Hartmut Josi Bennöhr",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Staffa_Fingal%27s_Cave_14712.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Fingal's_Cave"
+   }
+  ]
+ },
+ {
+  "slug": "zipaquira",
+  "name": "錫帕基拉鹽礦教堂",
+  "title": [
+   "地底兩百公尺，",
+   "的教堂"
+  ],
+  "lead": "一座真正的教堂，藏在鹽礦的隧道裡面。",
+  "where": "哥倫比亞",
+  "fact": [
+   {
+    "k": "深",
+    "v": "約 200 公尺"
+   },
+   {
+    "k": "離波哥大",
+    "v": "49 公里"
+   },
+   {
+    "k": "海拔",
+    "v": "2,652 公尺"
+   }
+  ],
+  "story": "礦工每天下去工作前先禱告，後來就在鹽礦裡挖出一座教堂。裡面分成三段，說的是耶穌的出生、一生和死亡。",
+  "see": [
+   "裡面的十字架和雕像，多半是直接從鹽岩刻出來的。",
+   "現在這一座，是 1995 年重新啟用的。",
+   "有一面浮雕，模仿米開朗基羅的《創造亞當》。"
+  ],
+  "go": "可以從波哥大坐觀光火車過去。",
+  "lat": 5.02,
+  "lon": -74.01,
+  "art": "bell",
+  "photo": {
+   "src": "photos/zipaquira.jpg",
+   "by": "Nidya Rincón",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Altar_catedral_de_sal.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Salt_Cathedral_of_Zipaquir%C3%A1"
+   }
+  ]
+ },
+ {
+  "slug": "rai",
+  "name": "雅浦石幣",
+  "title": [
+   "比人還高的，",
+   "石頭錢"
+  ],
+  "lead": "石頭錢太大搬不動，那就不搬，大家記得是誰的就好。",
+  "where": "密克羅尼西亞",
+  "fact": [
+   {
+    "k": "最大",
+    "v": "直徑 3.6 公尺"
+   },
+   {
+    "k": "最重",
+    "v": "約 4,000 公斤"
+   },
+   {
+    "k": "現在還有",
+    "v": "約 6,000 個"
+   }
+  ],
+  "story": "雅浦島的人到帛琉挖石灰岩，中間鑿一個洞，再從海上運回來。付錢的時候石頭不動，大家口頭說好，這塊以後換人擁有。",
+  "see": [
+   "最小的只有三公分多，可以放在手掌上。",
+   "1871 年，一位美國船長漂流到這裡，後來用船替他們運石頭。",
+   "經濟學家很喜歡拿它來講「什麼是錢」。"
+  ],
+  "go": "在雅浦島上看得到，有些收在世界各地的博物館。",
+  "lat": 9.54,
+  "lon": 138.1,
+  "art": "coins",
+  "photo": {
+   "src": "photos/rai.jpg",
+   "by": "Eric Guinther",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Yap_Stone_Money.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Rai_stones"
+   }
+  ]
+ },
+ {
+  "slug": "son-doong",
+  "name": "韓松洞",
+  "title": [
+   "洞裡面，",
+   "有一片森林"
+  ],
+  "lead": "全世界最大的洞，裡面有河、有樹林，還能停一架飛機。",
+  "where": "越南",
+  "fact": [
+   {
+    "k": "長",
+    "v": "約 9 公里"
+   },
+   {
+    "k": "高",
+    "v": "約 200 公尺"
+   },
+   {
+    "k": "發現",
+    "v": "1990 年"
+   }
+  ],
+  "story": "1990 年，一個叫胡慶的人上山找沉香，聽到洞裡水聲和風聲太大，沒敢進去。後來英國探險隊請他帶路，才找回入口。",
+  "see": [
+   "洞頂塌了兩個大洞，陽光照進來，底下就長出樹。",
+   "裡面大到放得下一整條紐約的街，連高樓都算進去。",
+   "有一面六十公尺高的石牆，隊員叫它「越南長城」。"
+  ],
+  "go": "只有一家公司能帶隊進去，要很早就預約。",
+  "lat": 17.46,
+  "lon": 106.29,
+  "art": "flask",
+  "photo": {
+   "src": "photos/son-doong.jpg",
+   "by": "Linhcandng",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Son_Doong_Cave_Doline_with_Scale.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/S%C6%A1n_%C4%90o%C3%B2ng_cave"
+   }
+  ]
+ },
+ {
+  "slug": "eisriesenwelt",
+  "name": "冰巨人世界",
+  "title": [
+   "夏天走進去，",
+   "還是冰"
+  ],
+  "lead": "全世界最大的冰洞，外面大太陽，裡面還是冰柱和冰牆。",
+  "where": "奧地利",
+  "fact": [
+   {
+    "k": "長",
+    "v": "超過 42 公里"
+   },
+   {
+    "k": "有冰的部分",
+    "v": "前 1 公里"
+   },
+   {
+    "k": "一年遊客",
+    "v": "約 20 萬人"
+   }
+  ],
+  "story": "冬天冷風灌進洞裡，把融化的雪水凍起來。夏天洞裡吹出冷風，剛好擋住外面的熱氣，冰就不會化掉。",
+  "see": [
+   "以前附近的人說這裡是地獄的入口，沒人敢進去。",
+   "1879 年，一位科學家才第一次走進去兩百公尺。",
+   "最裡面的冰宮，離洞口一公里。"
+  ],
+  "go": "離薩爾茲堡約四十公里，進去要穿厚外套。",
+  "lat": 47.5,
+  "lon": 13.19,
+  "art": "lamp",
+  "photo": {
+   "src": "photos/eisriesenwelt.jpg",
+   "by": "MatthiasKabel，Wildfeuer 修圖",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eisriesenwelt_Werfen_Austria_02.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Eisriesenwelt"
+   }
+  ]
+ },
+ {
+  "slug": "chefchaouen",
+  "name": "舍夫沙萬",
+  "title": [
+   "整座山城，",
+   "刷成藍色"
+  ],
+  "lead": "藍色的牆、藍色的門、藍色的樓梯，走在裡面像在水底。",
+  "where": "摩洛哥",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "約 46,000 人"
+   },
+   {
+    "k": "建城",
+    "v": "1471 年"
+   },
+   {
+    "k": "海拔",
+    "v": "約 600 公尺"
+   }
+  ],
+  "story": "1471 年，有人在山上蓋了一座小城堡，防備葡萄牙人。城慢慢長大，房子漆上各種藍色，變成「藍色小城」。",
+  "see": [
+   "舊城邊有一條從山上流下來的小溪。",
+   "裡面還有當年的城堡和一座廣場。",
+   "齋戒月的一個晚上，大人會讓小女孩試著禁食。"
+  ],
+  "go": "在得土安和瓦贊之間的山上。",
+  "lat": 35.17,
+  "lon": -5.27,
+  "art": "paint",
+  "photo": {
+   "src": "photos/chefchaouen.jpg",
+   "by": "Adrian Farwell",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Alley_at_Chefchaouen_-_panoramio.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Chefchaouen"
+   }
+  ]
+ },
+ {
+  "slug": "hormuz",
+  "name": "荷姆茲島",
+  "title": [
+   "紅色的沙灘，",
+   "還能做菜"
+  ],
+  "lead": "沙灘是紅的，那種紅土還可以拿來做菜。",
+  "where": "伊朗",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "42 平方公里"
+   },
+   {
+    "k": "離岸",
+    "v": "約 8 公里"
+   },
+   {
+    "k": "紅土叫",
+    "v": "戈拉克"
+   }
+  ],
+  "story": "島上有很多赭石，把沙子染成紅色。當地人拿來畫畫，也拿來做菜。這座島從海裡露出來，大約只有五萬年。",
+  "see": [
+   "1507 年葡萄牙人攻下這裡，蓋了城堡。",
+   "島上岩石的年紀，大約有六億年。",
+   "島上有一間小美術館，2009 年成立。"
+  ],
+  "go": "當地局勢不穩，要去一定先看外交部的旅遊警示。",
+  "lat": 27.07,
+  "lon": 56.46,
+  "art": "dish",
+  "photo": {
+   "src": "photos/hormuz.jpg",
+   "by": "Ninara",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hormoz%2C_Iran.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Hormuz_Island"
+   }
+  ]
+ },
+ {
+  "slug": "mono-lake",
+  "name": "莫諾湖",
+  "title": [
+   "湖裡長出，",
+   "石頭塔"
+  ],
+  "lead": "湖邊站著一根一根白色的石塔，像沒融完的蠟燭。",
+  "where": "美國加州",
+  "fact": [
+   {
+    "k": "年紀",
+    "v": "至少 76 萬年"
+   },
+   {
+    "k": "一年候鳥",
+    "v": "約 200 萬隻"
+   },
+   {
+    "k": "特別",
+    "v": "很鹹很鹼"
+   }
+  ],
+  "story": "這座湖沒有出口，水只能曬掉，鹽越來越多。湖底有泉水冒出來，跟湖水混在一起，慢慢結成石塔。",
+  "see": [
+   "湖裡有很多小蝦和蒼蠅，候鳥專程飛來吃。",
+   "原住民以前把蒼蠅的蛹拿來吃。",
+   "1982 年水太少，湖水比平常鹹了一倍。"
+  ],
+  "go": "石塔原本都在水底下，水位降低才露出來。",
+  "lat": 38.02,
+  "lon": -119.01,
+  "art": "flask",
+  "photo": {
+   "src": "photos/mono-lake.jpg",
+   "by": "Dicklyon",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mono_Lake_aerial.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Mono_Lake"
+   }
+  ]
+ },
+ {
+  "slug": "pinnacles",
+  "name": "尖峰石陣",
+  "title": [
+   "沙漠裡，",
+   "站著幾千根石頭"
+  ],
+  "lead": "黃沙裡面站著幾千根石頭，像一群人停在原地。",
+  "where": "西澳洲",
+  "fact": [
+   {
+    "k": "最高",
+    "v": "3.5 公尺"
+   },
+   {
+    "k": "材料",
+    "v": "貝殼"
+   },
+   {
+    "k": "變成保護區",
+    "v": "1967 年"
+   }
+  ],
+  "story": "很久以前這裡的海有很多貝殼，碎掉以後變成沙，被風吹到陸地上。怎麼變成一根一根，科學家還在爭論。",
+  "see": [
+   "有的像香菇，有的像墓碑。",
+   "以前很多澳洲人都不知道，1967 年才成立保護區。",
+   "斜斜的紋路，是當年風向改變留下來的。"
+  ],
+  "go": "在塞萬提斯鎮附近，那裡有一間介紹館。",
+  "lat": -30.61,
+  "lon": 115.16,
+  "art": "sword",
+  "photo": {
+   "src": "photos/pinnacles.jpg",
+   "by": "Neilcreek",
+   "license": "CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Pinnacles_pano_2005-08-26.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/The_Pinnacles_(Western_Australia)"
+   }
+  ]
+ },
+ {
+  "slug": "juzcar",
+  "name": "胡斯卡爾",
+  "title": [
+   "為了一部電影，",
+   "全村變藍"
+  ],
+  "lead": "電影公司來把村子漆成藍色，拍完以後，大家決定不改了。",
+  "where": "西班牙安達盧西亞",
+  "fact": [
+   {
+    "k": "用掉油漆",
+    "v": "約 4,000 公升"
+   },
+   {
+    "k": "半年遊客",
+    "v": "約 95,000 人"
+   },
+   {
+    "k": "漆藍",
+    "v": "2011 年"
+   }
+  ],
+  "story": "2011 年，《藍色小精靈》要上映，電影公司花了四千公升的油漆，把房子和教堂都漆成藍色。本來說好要漆回白色，結果半年來了九萬多人，村民投票決定留下。",
+  "see": [
+   "原本一年只有九千個人來。",
+   "2019 年又重新漆了一次。",
+   "這裡本來是有名的「白色小鎮」之一。"
+  ],
+  "go": "秋天栗子樹變色，山上特別漂亮。",
+  "lat": 36.63,
+  "lon": -5.17,
+  "art": "paint",
+  "photo": {
+   "src": "photos/juzcar.jpg",
+   "by": "manuelfloresv",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%BAzcar_M%C3%A1laga_Andalusia_Spain_smurf_town.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/J%C3%BAzcar"
+   }
+  ]
+ },
+ {
+  "slug": "ganvie",
+  "name": "岡維埃",
+  "title": [
+   "整個鎮，",
+   "都站在水上"
+  ],
+  "lead": "為了躲抓人去賣的人，大家搬到湖中央，一住就是幾百年。",
+  "where": "貝南",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "約 20,000 人"
+   },
+   {
+    "k": "年代",
+    "v": "16 或 17 世紀"
+   },
+   {
+    "k": "名字的意思",
+    "v": "我們得救了"
+   }
+  ],
+  "story": "那時候有人專門抓村民，賣給歐洲的奴隸商。托菲努族的人逃到湖上蓋房子，把湖當成避難的地方。",
+  "see": [
+   "有人叫它「非洲的威尼斯」。",
+   "大家叫他們「水上的人」。",
+   "以前種田，後來改成養魚和打魚。"
+  ],
+  "go": "在科托努附近的諾奎湖上，要坐船進去。",
+  "lat": 6.47,
+  "lon": 2.42,
+  "art": "boat",
+  "photo": {
+   "src": "photos/ganvie.jpg",
+   "by": "Manu25",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ganvie1.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Ganvie"
+   }
+  ]
+ },
+ {
+  "slug": "roraima",
+  "name": "羅賴馬山",
+  "title": [
+   "雲上面，",
+   "有一張桌子"
+  ],
+  "lead": "山頂是平的，四面都是懸崖，像一張放在雲裡的大桌子。",
+  "where": "委內瑞拉",
+  "fact": [
+   {
+    "k": "最高",
+    "v": "2,810 公尺"
+   },
+   {
+    "k": "懸崖",
+    "v": "400 到 1,000 公尺"
+   },
+   {
+    "k": "第一次登頂",
+    "v": "1884 年"
+   }
+  ],
+  "story": "這裡的石頭有十七億到二十億年，是地球上最老的石頭之一。因為跟下面隔開很久，山頂的植物很多別的地方找不到。",
+  "see": [
+   "雨下得很多，土都沖走了，留下奇怪的石頭。",
+   "山上有一座很大的石英洞。",
+   "三個國家在這裡碰頭：委內瑞拉、巴西和蓋亞那。"
+  ],
+  "go": "每個月只讓兩百人上去，出發前先看外交部的旅遊警示。",
+  "lat": 5.14,
+  "lon": -60.76,
+  "art": "paperplane",
+  "photo": {
+   "src": "photos/roraima.jpg",
+   "by": "Paolo Costa Baldi",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roraima3_%2879%29.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Mount_Roraima"
+   }
+  ]
+ },
+ {
+  "slug": "rio-tinto",
+  "name": "力拓河",
+  "title": [
+   "紅色的河，",
+   "酸得不能喝"
+  ],
+  "lead": "河水紅得像葡萄酒，西班牙文的名字也剛好有紅酒的意思。",
+  "where": "西班牙安達盧西亞",
+  "fact": [
+   {
+    "k": "酸度",
+    "v": "pH 2 左右"
+   },
+   {
+    "k": "紅色一直到",
+    "v": "約 50 公里"
+   },
+   {
+    "k": "採礦",
+    "v": "約 5,000 年"
+   }
+  ],
+  "story": "這裡挖了五千年的銅、銀和金，礦裡的鐵溶到水裡，河就變成紅色。水裡只有不怕酸的細菌能活。",
+  "see": [
+   "科學家來這裡，想知道火星上會不會有生命。",
+   "1873 年成立的力拓公司，名字就是這條河。",
+   "礦場以前最多有兩萬個人工作。"
+  ],
+  "go": "看看就好，不要碰水，裡面有重金屬。",
+  "lat": 37.21,
+  "lon": -6.94,
+  "art": "flask",
+  "photo": {
+   "src": "photos/rio-tinto.jpg",
+   "by": "Riotinto2006",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Riotintoagua.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Rio_Tinto_(river)"
+   }
+  ]
+ },
+ {
+  "slug": "manjanggul",
+  "name": "萬丈窟",
+  "title": [
+   "熔岩流過，",
+   "留下一條隧道"
+  ],
+  "lead": "很久以前熔岩從這裡流過去，流完以後，剩下一條空的隧道。",
+  "where": "韓國濟州",
+  "fact": [
+   {
+    "k": "長",
+    "v": "約 8.9 公里"
+   },
+   {
+    "k": "高",
+    "v": "最高約 30 公尺"
+   },
+   {
+    "k": "熔岩柱",
+    "v": "7.6 公尺"
+   }
+  ],
+  "story": "熔岩外面先冷掉變硬，裡面還在流，流光以後就變成一條長長的洞。最裡面有一根 7.6 公尺高的熔岩柱，是全世界最大的。",
+  "see": [
+   "洞裡住著三萬多隻蝙蝠，是韓國最大的一群。",
+   "洞壁上有熔岩流過的一道一道線。",
+   "它是世界自然遺產的一部分。"
+  ],
+  "go": "只開放一公里，裡面又冷又濕，要穿防滑的鞋。",
+  "lat": 33.53,
+  "lon": 126.77,
+  "art": "hourglass",
+  "photo": {
+   "src": "photos/manjanggul.jpg",
+   "by": "Marcella Astrid",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%EC%A0%9C%EC%A3%BC_%EB%A7%8C%EC%9E%A5%EA%B5%B4_%28Jeju_Manjanggul_Cave%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Manjanggul"
+   }
+  ]
+ },
+ {
+  "slug": "blue-pond",
+  "name": "青池",
+  "title": [
+   "人挖的水池，",
+   "意外變成藍色"
+  ],
+  "lead": "為了擋火山的泥巴蓋的水池，後來居然藍得像假的。",
+  "where": "日本北海道",
+  "fact": [
+   {
+    "k": "位置",
+    "v": "美瑛町"
+   },
+   {
+    "k": "原本要",
+    "v": "擋火山泥流"
+   },
+   {
+    "k": "火山爆發",
+    "v": "1988 年"
+   }
+  ],
+  "story": "1988 年十勝岳火山爆發，為了保護小鎮，工人在河邊蓋了擋土牆。水積在裡面，因為有很細的鋁，看起來就是藍色。",
+  "see": [
+   "池子裡站著枯掉的樹，那是水漲起來以前就在的。",
+   "2016 年颱風過後，有一陣子變成咖啡色。",
+   "讓水變藍的東西，是剛好混進去的，沒有人特地放。"
+  ],
+  "go": "在北海道的美瑛町，走到池邊就看得到。",
+  "lat": 43.49,
+  "lon": 142.61,
+  "art": "lens",
+  "photo": {
+   "src": "photos/blue-pond.jpg",
+   "by": "MaedaAkihiko",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Blue_Pond_(Biei)"
+   }
+  ]
+ },
+ {
+  "slug": "shibam",
+  "name": "希巴姆",
+  "title": [
+   "泥巴做的，",
+   "摩天大樓"
+  ],
+  "lead": "沙漠裡擠著一堆十一層樓的大樓，全部都是泥磚做的。",
+  "where": "葉門",
+  "fact": [
+   {
+    "k": "樓高",
+    "v": "5 到 11 層"
+   },
+   {
+    "k": "高樓",
+    "v": "約 500 棟"
+   },
+   {
+    "k": "別名",
+    "v": "沙漠裡的曼哈頓"
+   }
+  ],
+  "story": "因為怕被外面的人攻打，大家把房子往上蓋，一層只有一兩個房間。泥牆怕雨，要一直重新抹一層新泥。",
+  "see": [
+   "也有人叫它「沙漠裡的芝加哥」。",
+   "最早的記錄，在西元三世紀。",
+   "2008 年的大水沖壞了不少房子。"
+  ],
+  "go": "葉門局勢不穩，要去一定先看外交部的旅遊警示。",
+  "lat": 15.93,
+  "lon": 48.63,
+  "art": "house",
+  "photo": {
+   "src": "photos/shibam.jpg",
+   "by": "Maria Gropa",
+   "license": "CC BY-SA 3.0 igo",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Walled_City_of_Shibam-109041.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Shibam"
+   }
+  ]
+ },
+ {
+  "slug": "nemrut",
+  "name": "內姆魯特山",
+  "title": [
+   "石頭國王的頭，",
+   "滾到地上"
+  ],
+  "lead": "山頂上一排坐著的石像，頭都掉下來，站在自己腳邊。",
+  "where": "土耳其",
+  "fact": [
+   {
+    "k": "海拔",
+    "v": "2,150 公尺"
+   },
+   {
+    "k": "雕像原高",
+    "v": "8 到 9 公尺"
+   },
+   {
+    "k": "蓋的時間",
+    "v": "西元前 62 年"
+   }
+  ],
+  "story": "國王安條克一世想跟神坐在一起，就在山頂蓋墳墓，旁邊擺上自己、神明、獅子和老鷹的大雕像。後來不知道是誰，把頭都弄了下來。",
+  "see": [
+   "雕像的鼻子都被打壞，看起來是故意的。",
+   "後面那座碎石堆成的小山，有四十九公尺高。",
+   "一位美國學者來了一次，就把一輩子給了這裡。"
+  ],
+  "go": "多半在日出或日落時上山，山頂很冷。",
+  "lat": 37.98,
+  "lon": 38.74,
+  "art": "crown",
+  "photo": {
+   "src": "photos/nemrut.jpg",
+   "by": "Klearchos Kapoutsis",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_East_Terrace_%284961323529%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Mount_Nemrut"
+   }
+  ]
+ },
+ {
+  "slug": "champagne-pool",
+  "name": "香檳池",
+  "title": [
+   "一直冒泡泡，",
+   "的橘色溫泉"
+  ],
+  "lead": "水裡一直往上冒小泡泡，像剛倒的香檳，邊邊一圈是橘色的。",
+  "where": "紐西蘭",
+  "fact": [
+   {
+    "k": "水溫",
+    "v": "73 到 75 度"
+   },
+   {
+    "k": "直徑",
+    "v": "約 65 公尺"
+   },
+   {
+    "k": "年紀",
+    "v": "約 900 年"
+   }
+  ],
+  "story": "九百年前地底下的熱水衝出來，炸出這個坑。泡泡是二氧化碳，橘色是砷和銻結成的東西。",
+  "see": [
+   "水面大約是 74 度，不能碰。",
+   "池底下一直往下，最深有六十二公尺。",
+   "裡面住著一種新發現的細菌，不怕砷。"
+  ],
+  "go": "在懷奧塔普的地熱區裡，照著步道走，不要離開。",
+  "lat": -38.36,
+  "lon": 176.37,
+  "art": "cups",
+  "photo": {
+   "src": "photos/champagne-pool.jpg",
+   "by": "Christian Mehlführer",
+   "license": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:ChampagnePool-Wai-O-Tapu_rotated_MC.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Champagne_Pool"
+   }
+  ]
+ },
+ {
+  "slug": "great-blue-hole",
+  "name": "大藍洞",
+  "title": [
+   "海中間，",
+   "一個深藍的圓"
+  ],
+  "lead": "淺淺的海中間，有一個圓得像用圓規畫的深洞。",
+  "where": "貝里斯",
+  "fact": [
+   {
+    "k": "直徑",
+    "v": "318 公尺"
+   },
+   {
+    "k": "深",
+    "v": "124 公尺"
+   },
+   {
+    "k": "離岸",
+    "v": "約 70 公里"
+   }
+  ],
+  "story": "很久以前海水比較低，這裡是一個石灰岩洞，洞頂塌掉以後，海水再漲上來，就變成一個大洞。洞裡還有鐘乳石。",
+  "see": [
+   "1971 年庫斯托來潛水，說這是世界最好的潛點之一。",
+   "洞邊緣住著珊瑚和礁鯊。",
+   "2018 年有人坐潛水艇下去，一路探到最底。"
+  ],
+  "go": "要會潛水才能下去，也可以坐小飛機從天上看。",
+  "lat": 17.32,
+  "lon": -87.53,
+  "art": "lens",
+  "photo": {
+   "src": "photos/great-blue-hole.jpg",
+   "by": "USGS",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Great_Blue_Hole"
+   }
+  ]
+ },
+ {
+  "slug": "las-lajas",
+  "name": "拉斯拉哈斯聖堂",
+  "title": [
+   "教堂蓋在，",
+   "峽谷的橋上"
+  ],
+  "lead": "一座教堂直接架在河谷上，後面靠著岩壁，前面是一座橋。",
+  "where": "哥倫比亞",
+  "fact": [
+   {
+    "k": "蓋的時間",
+    "v": "1916 到 1953 年"
+   },
+   {
+    "k": "所在",
+    "v": "伊皮亞萊斯"
+   },
+   {
+    "k": "傳說",
+    "v": "1754 年"
+   }
+  ],
+  "story": "傳說 1754 年，一位母親和她聽不到、不會說話的女兒在這裡看到聖母。人們先蓋了草屋，越蓋越大，最後變成現在的教堂。",
+  "see": [
+   "教堂裡面有一面牆，就是原本的岩壁。",
+   "信徒相信岩壁上有聖母的圖像。",
+   "1954 年，教宗把這裡升格成次級聖殿。"
+  ],
+  "go": "在伊皮亞萊斯的峽谷裡，離厄瓜多邊境不到十一公里。",
+  "lat": 0.81,
+  "lon": -77.59,
+  "art": "bell",
+  "photo": {
+   "src": "photos/las-lajas.jpg",
+   "by": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Santuario_de_Las_Lajas%2C_Ipiales%2C_Colombia%2C_2015-07-21%2C_DD_21-23_HDR.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Las_Lajas_Shrine"
+   }
+  ]
+ },
+ {
+  "slug": "oymyakon",
+  "name": "奧伊米亞康",
+  "title": [
+   "冷到零下五十，",
+   "還要上學"
+  ],
+  "lead": "全世界最冷的村子，要冷到零下五十五度才會停課。",
+  "where": "俄羅斯薩哈",
+  "fact": [
+   {
+    "k": "最冷的一個月",
+    "v": "平均零下 54 度"
+   },
+   {
+    "k": "停課",
+    "v": "低於零下 55 度"
+   },
+   {
+    "k": "所在",
+    "v": "薩哈共和國"
+   }
+  ],
+  "story": "旁邊都是高山，冷空氣沉在谷底出不去。冬天一月的早上，常常比零下五十度還冷。",
+  "see": [
+   "名字的意思，據說是「不結冰的水」。",
+   "夏天倒是很溫和，有時候還會熱。",
+   "比這裡更冷的，只有南極和格陵蘭。"
+  ],
+  "go": "在薩哈共和國的高地，靠近科力馬公路。",
+  "lat": 63.46,
+  "lon": 142.79,
+  "art": "flask",
+  "photo": {
+   "src": "photos/oymyakon.jpg",
+   "by": "Ilya Varlamov",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oymyakon_-_190228_DSC_5642.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Oymyakon"
+   }
+  ]
+ },
+ {
+  "slug": "dry-valleys",
+  "name": "南極乾谷",
+  "title": [
+   "南極裡，",
+   "沒有雪的地方"
+  ],
+  "lead": "南極到處是冰，這幾個山谷卻光禿禿的，像火星。",
+  "where": "南極洲",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "約 4,500 平方公里"
+   },
+   {
+    "k": "一年下雪",
+    "v": "約 100 毫米"
+   },
+   {
+    "k": "周圍的山",
+    "v": "約 3,000 公尺"
+   }
+  ],
+  "story": "高山擋住冰河，乾冷的風又把雪吹走，雪還沒融化就蒸發了，所以地上只剩石頭。",
+  "see": [
+   "科學家常來這裡研究，因為它最像火星。",
+   "這裡是南極最大一塊沒有冰的地方。",
+   "整片加起來，只佔南極洲的千分之三。"
+  ],
+  "go": "這裡受到保護，會去的多半是科學家。",
+  "lat": -77.47,
+  "lon": 162.52,
+  "art": "hourglass",
+  "photo": {
+   "src": "photos/dry-valleys.jpg",
+   "by": "NASA，Robert Simmon",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Landsat7_dry_valley_lrg.jpg",
+   "note": "從太空拍的"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+   }
+  ]
+ },
+ {
+  "slug": "deadvlei",
+  "name": "死亡谷地",
+  "title": [
+   "枯了六百年，",
+   "還站著的樹"
+  ],
+  "lead": "白色的地上站著黑色的樹，它們已經死了六百多年。",
+  "where": "納米比亞",
+  "fact": [
+   {
+    "k": "樹死掉",
+    "v": "約 600 到 700 年前"
+   },
+   {
+    "k": "沙丘高",
+    "v": "約 300 到 400 公尺"
+   },
+   {
+    "k": "名字的意思",
+    "v": "死掉的沼澤"
+   }
+  ],
+  "story": "以前河水淹過來，這裡長出樹。後來沙丘把河擋住，沒有水，樹就慢慢死掉。因為太乾，連腐爛都不會。",
+  "see": [
+   "樹被太陽曬成黑色。",
+   "旁邊的沙丘叫「大爸爸」，是世界最高的沙丘之一。",
+   "很多電影在這裡拍過。"
+  ],
+  "go": "從索蘇斯鹽沼走過去，要走一段沙地，早上比較不熱。",
+  "lat": -24.76,
+  "lon": 15.29,
+  "art": "signpost",
+  "photo": {
+   "src": "photos/deadvlei.jpg",
+   "by": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dead_Vlei%2C_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_086.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Deadvlei"
+   }
+  ]
+ },
+ {
+  "slug": "alberobello",
+  "name": "阿爾貝羅貝洛",
+  "title": [
+   "不用水泥，",
+   "躲稅的房子"
+  ],
+  "lead": "白色的小屋戴著尖尖的石帽子，像童話裡的村子。",
+  "where": "義大利普利亞",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "約 10,200 人"
+   },
+   {
+    "k": "入世界遺產",
+    "v": "1996 年"
+   },
+   {
+    "k": "升格成鎮",
+    "v": "1797 年"
+   }
+  ],
+  "story": "以前蓋新房子要繳稅給國王。伯爵就叫大家用石頭乾疊，不用水泥，國王的人一來，馬上可以拆掉，就不算房子。",
+  "see": [
+   "這種房子叫做「圖利」。",
+   "1797 年國王把這裡升格成鎮，大家才不用再拆房子。",
+   "「圖利」這個名字，來自古希臘文。"
+  ],
+  "go": "這裡還是一般人住的小鎮，走在街上就看得到。",
+  "lat": 40.78,
+  "lon": 17.23,
+  "art": "house",
+  "photo": {
+   "src": "photos/alberobello.jpg",
+   "by": "Berthold Werner",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alberobello_BW_2016-10-16_13-43-03.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Alberobello"
+   }
+  ]
+ },
+ {
+  "slug": "hill-of-crosses",
+  "name": "十字架山",
+  "title": [
+   "十萬支十字架，",
+   "堆成一座山"
+  ],
+  "lead": "一座小山丘插滿了十字架，大的小的，堆到走不過去。",
+  "where": "立陶宛",
+  "fact": [
+   {
+    "k": "十字架",
+    "v": "約 10 萬支"
+   },
+   {
+    "k": "離希奧利艾",
+    "v": "12 公里"
+   },
+   {
+    "k": "開始",
+    "v": "1831 年後"
+   }
+  ],
+  "story": "1831 年起，家人找不到戰死的人，就在這裡插一支十字架。後來政府拆了好幾次，晚上又有人偷偷插回來。",
+  "see": [
+   "1990 年有五萬多支，2006 年大約十萬支。",
+   "也有人掛上聖母像和小念珠。",
+   "不到三公尺的十字架，誰都可以自己帶來插。"
+  ],
+  "go": "免費參觀，也可以自己帶一支放上去。",
+  "lat": 56.02,
+  "lon": 23.42,
+  "art": "key",
+  "photo": {
+   "src": "photos/hill-of-crosses.jpg",
+   "by": "Alet123",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IHill_of_Crosses_in_LT.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Hill_of_Crosses"
+   }
+  ]
+ },
+ {
+  "slug": "kandovan",
+  "name": "坎多萬",
+  "title": [
+   "住在石頭帽子，",
+   "裡面的人"
+  ],
+  "lead": "火山灰堆成的尖石頭，被挖成房子，現在還有人住在裡面。",
+  "where": "伊朗",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "約 450 人"
+   },
+   {
+    "k": "石頭的來源",
+    "v": "火山灰"
+   },
+   {
+    "k": "別的地方也有",
+    "v": "卡帕多奇亞"
+   }
+  ],
+  "story": "薩漢德火山噴發以後，厚厚的火山灰變成軟石頭，又被風雨磨成尖尖的錐子。人們在裡面挖出房間，當地人叫它「卡蘭」。",
+  "see": [
+   "跟土耳其的卡帕多奇亞很像，都是挖火山灰做的房子。",
+   "村子裡也有旅館。",
+   "2016 年有一百五十一戶人家。"
+  ],
+  "go": "當地局勢不穩，要去一定先看外交部的旅遊警示。",
+  "lat": 37.8,
+  "lon": 46.25,
+  "art": "house",
+  "photo": {
+   "src": "photos/kandovan.jpg",
+   "by": "Fabienkhan",
+   "license": "CC BY-SA 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Village_troglodyte_kandovan_iran.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Kandovan,_Osku"
+   }
+  ]
+ },
+ {
+  "slug": "kawah-ijen",
+  "name": "伊真火山",
+  "title": [
+   "晚上的火，",
+   "是藍色的"
+  ],
+  "lead": "半夜走進火山，可以看到藍色的火在地上流。",
+  "where": "印尼東爪哇",
+  "fact": [
+   {
+    "k": "火焰高",
+    "v": "最高約 5 公尺"
+   },
+   {
+    "k": "挑的硫磺",
+    "v": "75 到 90 公斤"
+   },
+   {
+    "k": "湖水酸度",
+    "v": "小於 0.5"
+   }
+  ],
+  "story": "火山裡冒出來的硫磺氣體，遇到空氣就燒起來，變成藍色的火。旁邊的火口湖漂亮，卻是很酸的水。",
+  "see": [
+   "礦工挑著七、八十公斤的硫磺走上山。",
+   "他們通常沒有戴好面罩，非常辛苦。",
+   "2008 年，有人坐橡皮艇到湖中間量酸度。"
+  ],
+  "go": "半夜出發才看得到藍火，要戴防毒面具，也要聽導遊的。",
+  "lat": -8.06,
+  "lon": 114.26,
+  "art": "torch",
+  "photo": {
+   "src": "photos/kawah-ijen.jpg",
+   "by": "Candra Firmansyah",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bergelut_dengan_asap_nan_beracun.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Ijen"
+   }
+  ]
+ },
+ {
+  "slug": "retba",
+  "name": "玫瑰湖",
+  "title": [
+   "粉紅色的湖，",
+   "在海旁邊"
+  ],
+  "lead": "一到乾季湖水就變粉紅色，跟大海只隔著一排沙丘。",
+  "where": "塞內加爾",
+  "fact": [
+   {
+    "k": "離達卡",
+    "v": "約 35 公里"
+   },
+   {
+    "k": "鹽分",
+    "v": "最高約 40%"
+   },
+   {
+    "k": "失去顏色",
+    "v": "2022 年"
+   }
+  ],
+  "story": "湖水很鹹，裡面有一種藻類會做出紅色的色素來吸收陽光，湖就變粉紅。大家在湖裡撈鹽，拿來醃魚。",
+  "see": [
+   "2022 年大水沖進來，顏色全沒了。",
+   "到 2025 年，顏色才慢慢回來一點。",
+   "醃魚用在當地的國民料理，一種魚飯。"
+  ],
+  "go": "一月底到三月初顏色最深。",
+  "lat": 14.84,
+  "lon": -17.24,
+  "art": "crystal",
+  "photo": {
+   "src": "photos/retba.jpg",
+   "by": "林戈亮",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lake_Retba_%28Lac_Rose%29%2C_worker_is_digging_the_salt_in_the_lake.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Lake_Retba"
+   }
+  ]
+ },
+ {
+  "slug": "uros",
+  "name": "烏羅斯蘆葦島",
+  "title": [
+   "草編的島，",
+   "會漂的家"
+  ],
+  "lead": "整座島都是用蘆葦鋪的，走上去軟軟的，還會動。",
+  "where": "秘魯",
+  "fact": [
+   {
+    "k": "用的材料",
+    "v": "托托拉蘆葦"
+   },
+   {
+    "k": "一座島用",
+    "v": "約 25 年"
+   },
+   {
+    "k": "在水上住",
+    "v": "幾百人"
+   }
+  ],
+  "story": "烏魯人把蘆葦根綁在一起當底，上面再鋪好幾層蘆葦，房子和船也用蘆葦做。底下的蘆葦一直爛掉，要一直補新的。",
+  "see": [
+   "蘆葦也可以吃，也拿來當藥。",
+   "一座島用久了，就讓它沉到湖底，再做一座。",
+   "很多人搬到岸上，現在只剩幾百人還住在島上。"
+  ],
+  "go": "在的的喀喀湖上，島上的人會介紹島是怎麼做的。",
+  "lat": -15.82,
+  "lon": -69.97,
+  "art": "boat",
+  "photo": {
+   "src": "photos/uros.jpg",
+   "by": "Cmunozjugo",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Uros3.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Uros"
+   }
+  ]
+ },
+ {
+  "slug": "plain-of-jars",
+  "name": "石缸平原",
+  "title": [
+   "幾千個石頭缸，",
+   "不知道裝什麼"
+  ],
+  "lead": "草原上散著幾千個大石缸，到現在還說不準是做什麼的。",
+  "where": "寮國",
+  "fact": [
+   {
+    "k": "高",
+    "v": "1 到 3 公尺"
+   },
+   {
+    "k": "最重",
+    "v": "約 14 噸"
+   },
+   {
+    "k": "地點",
+    "v": "川壙高原"
+   }
+  ],
+  "story": "1930 年，一位法國學者研究以後，認為跟埋葬有關。後來在一個石缸裡，真的找到了人骨。",
+  "see": [
+   "當地傳說，巨人用這些缸裝米酒慶祝打贏仗。",
+   "石頭很重，要很多人一起搬過山。",
+   "1964 到 1969 年這裡被炸得很慘，現在還有沒爆的炸彈。"
+  ],
+  "go": "只能走在清過炸彈的路上，沿著標記走。",
+  "lat": 19.43,
+  "lon": 103.15,
+  "art": "chest",
+  "photo": {
+   "src": "photos/plain-of-jars.jpg",
+   "by": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_Site_1_Laos_2521_DxO.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Plain_of_Jars"
+   }
+  ]
+ },
+ {
+  "slug": "burano",
+  "name": "布拉諾島",
+  "title": [
+   "每一家，",
+   "都不同顏色"
+  ],
+  "lead": "每棟房子都是不同顏色，連要換油漆都得先問過政府。",
+  "where": "義大利威尼斯",
+  "fact": [
+   {
+    "k": "所在",
+    "v": "威尼斯潟湖"
+   },
+   {
+    "k": "出名的手藝",
+    "v": "蕾絲"
+   },
+   {
+    "k": "鐘樓",
+    "v": "是歪的"
+   }
+  ],
+  "story": "島上的人想改顏色，要先申請，政府會回信說這塊地能用哪些顏色。",
+  "see": [
+   "十六世紀起，島上的女人用針做蕾絲，很有名。",
+   "教堂的鐘樓是歪的。",
+   "島上有一間蕾絲博物館。"
+  ],
+  "go": "從威尼斯坐水上巴士過去。",
+  "lat": 45.49,
+  "lon": 12.42,
+  "art": "paint",
+  "photo": {
+   "src": "photos/burano.jpg",
+   "by": "Marco Ober",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Giudecca_in_Burano.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Burano"
+   }
+  ]
+ },
+ {
+  "slug": "cano-cristales",
+  "name": "水晶河",
+  "title": [
+   "七月到十一月，",
+   "河變成彩虹"
+  ],
+  "lead": "一年只有幾個月，這條河會變成紅、黃、綠、藍、黑五種顏色。",
+  "where": "哥倫比亞",
+  "fact": [
+   {
+    "k": "變色的月份",
+    "v": "7 月底到 11 月"
+   },
+   {
+    "k": "發現",
+    "v": "1969 年"
+   },
+   {
+    "k": "別名",
+    "v": "五色河"
+   }
+  ],
+  "story": "河底長著一種水草，到了季節就變成鮮紅色。水裡很少泥沙，非常清澈，一眼就看到底。",
+  "see": [
+   "1969 年，一群養牛的人找到這條河。",
+   "河裡有很多圓圓的石坑，是石頭在裡面一直轉磨出來的。",
+   "它常被叫做「流動的彩虹」。"
+  ],
+  "go": "在馬卡雷納山區，2016 年有一萬六千多人來看。",
+  "lat": 2.26,
+  "lon": -73.79,
+  "art": "flower",
+  "photo": {
+   "src": "photos/cano-cristales.jpg",
+   "by": "Peter Fitzgerald",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Clavigera_Macarena.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Ca%C3%B1o_Cristales"
+   }
+  ]
+ },
+ {
+  "slug": "wave-rock",
+  "name": "波浪岩",
+  "title": [
+   "石頭做的，",
+   "大浪"
+  ],
+  "lead": "一面十五公尺高的石頭牆，彎得跟快打下來的海浪一樣。",
+  "where": "西澳洲",
+  "fact": [
+   {
+    "k": "高",
+    "v": "約 15 公尺"
+   },
+   {
+    "k": "長",
+    "v": "約 110 公尺"
+   },
+   {
+    "k": "石頭的年紀",
+    "v": "約 26 億年"
+   }
+  ],
+  "story": "很久以前石頭埋在土裡，底部被水慢慢泡爛，後來土被沖走，就露出彎彎的樣子。",
+  "see": [
+   "牆上一條一條的黑色和橘色，是水流過去留下的。",
+   "1928 年，為了收雨水，在石頭上面蓋了一道牆。",
+   "一年有十萬多人來拍「衝浪」的照片。"
+  ],
+  "go": "從伯斯開車大約三百公里，可以走到石頭底下。",
+  "lat": -32.44,
+  "lon": 118.9,
+  "art": "sword",
+  "photo": {
+   "src": "photos/wave-rock.jpg",
+   "by": "Kaliumfredrik",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wave_rock_%282005%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Wave_Rock"
+   }
+  ]
+ },
+ {
+  "slug": "green-bank",
+  "name": "格林班克",
+  "title": [
+   "整個鎮，",
+   "不准用 Wi-Fi"
+  ],
+  "lead": "因為有一座超級靈敏的望遠鏡，這裡不能有手機訊號。",
+  "where": "美國西維吉尼亞",
+  "fact": [
+   {
+    "k": "人口",
+    "v": "141 人"
+   },
+   {
+    "k": "望遠鏡",
+    "v": "全世界最大能轉動的"
+   },
+   {
+    "k": "限制",
+    "v": "無線電"
+   }
+  ],
+  "story": "這裡的電波望遠鏡，聽的是太空很小很小的聲音，手機和無線網路都會吵到它，所以附近不准用。",
+  "see": [
+   "有人開車巡邏，專門抓偷用無線電的人。",
+   "有些覺得電波讓自己不舒服的人，特地搬來住。",
+   "2025 年有一部紀錄片，拍的就是這裡。"
+  ],
+  "go": "在西維吉尼亞的山裡，天文台就在鎮上。",
+  "lat": 38.42,
+  "lon": -79.83,
+  "art": "phone",
+  "photo": {
+   "src": "photos/green-bank.jpg",
+   "by": "NRAO/AUI/NSF",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_Bank_Telescope_NRAO_%28cropped%29.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Green_Bank,_West_Virginia"
+   }
+  ]
+ },
+ {
+  "slug": "naica",
+  "name": "奈卡水晶洞",
+  "title": [
+   "水晶比人，",
+   "還大好幾倍"
+  ],
+  "lead": "地底下有一間房間，裡面長滿比公車還長的水晶。",
+  "where": "墨西哥",
+  "fact": [
+   {
+    "k": "最長",
+    "v": "11.4 公尺"
+   },
+   {
+    "k": "深",
+    "v": "地下 300 公尺"
+   },
+   {
+    "k": "溫度",
+    "v": "最高 58 度"
+   }
+  ],
+  "story": "洞裡裝滿熱水，水晶很慢很慢地長，長了五十萬年以上。2000 年，礦工挖隧道的時候打通了它。",
+  "see": [
+   "裡面又熱又濕，沒穿特別的衣服，十分鐘就要出來。",
+   "2015 年礦場停止抽水，洞又被水淹滿。",
+   "泡在水裡，水晶才能繼續長。"
+  ],
+  "go": "現在進不去，看照片就好。",
+  "lat": 27.85,
+  "lon": -105.5,
+  "art": "crystal",
+  "photo": {
+   "src": "photos/naica.jpg",
+   "by": "Alexander Van Driessche",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Cave_of_the_Crystals"
+   }
+  ]
+ },
+ {
+  "slug": "aoshima",
+  "name": "青島貓島",
+  "title": [
+   "四個人，",
+   "八十隻貓"
+  ],
+  "lead": "島上的人越來越少，貓一直比人多。",
+  "where": "日本愛媛",
+  "fact": [
+   {
+    "k": "住的人",
+    "v": "4 人"
+   },
+   {
+    "k": "貓",
+    "v": "約 80 隻"
+   },
+   {
+    "k": "島長",
+    "v": "約 1.6 公里"
+   }
+  ],
+  "story": "以前漁船養貓抓老鼠，貓就在島上住下來。後來捕不到沙丁魚，年輕人搬到城裡，剩下老人和貓。",
+  "see": [
+   "2018 年起貓都結紮了，現在最年輕的也超過七歲。",
+   "2019 年還有六個人，2024 年底剩四個。",
+   "這個村子是 1639 年，十六戶人家一起搬來的。"
+  ],
+  "go": "從港口坐渡輪過去，要三十五分鐘。",
+  "lat": 33.74,
+  "lon": 132.48,
+  "art": "bell",
+  "photo": {
+   "src": "photos/aoshima.jpg",
+   "by": "暇・カキコ",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cats_in_aoshima_island_2.JPG"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Aoshima,_Ehime"
+   }
+  ]
+ },
+ {
+  "slug": "purnululu",
+  "name": "普努盧盧",
+  "title": [
+   "條紋的山，",
+   "像一個個蜂窩"
+  ],
+  "lead": "圓圓的山一條黑一條橘，遠看像一群大蜂窩。",
+  "where": "西澳洲",
+  "fact": [
+   {
+    "k": "面積",
+    "v": "約 2,400 平方公里"
+   },
+   {
+    "k": "入世界遺產",
+    "v": "2003 年"
+   },
+   {
+    "k": "山高",
+    "v": "約 250 公尺"
+   }
+  ],
+  "story": "橘色的部分是鐵生鏽，黑色的部分是藍綠菌。藍綠菌貼在石頭表面，反而保護它不被雨沖掉。",
+  "see": [
+   "這裡本來是一整片高原，後來才被切成一顆一顆。",
+   "只能開四輪傳動車，走五十三公里的土路。",
+   "一年只有四月到十二月開放。"
+  ],
+  "go": "石頭表面很脆弱，靠一層硬殼保護。",
+  "lat": -17.46,
+  "lon": 128.56,
+  "art": "balloon",
+  "photo": {
+   "src": "photos/purnululu.jpg",
+   "by": "Graeme Churchard",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Domes_Walk%2C_Purnululu_National_Park.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Purnululu_National_Park"
+   }
+  ]
+ },
+ {
+  "slug": "alishan",
+  "name": "阿里山林業鐵路",
+  "title": [
+   "火車倒著走，",
+   "爬上山"
+  ],
+  "lead": "為了爬上山，火車一下往前開，一下往後退。",
+  "where": "台灣嘉義",
+  "fact": [
+   {
+    "k": "終點高度",
+    "v": "2,216 公尺"
+   },
+   {
+    "k": "隧道",
+    "v": "50 多座"
+   },
+   {
+    "k": "木橋",
+    "v": "77 座"
+   }
+  ],
+  "story": "日本時代要運檜木，才蓋了這條鐵路。山太陡，火車沒辦法直直往上，就用「之」字形，前進一段再倒退一段。",
+  "see": [
+   "第一次蓋的時候因為日俄戰爭停工，1906 年又重新開始。",
+   "1982 年公路開通以後，坐火車的多半是觀光客。",
+   "以前有人坐到終點站，再走路去爬玉山。"
+  ],
+  "go": "從嘉義車站出發，一路爬到兩千公尺以上。",
+  "lat": 23.51,
+  "lon": 120.8,
+  "art": "car",
+  "photo": {
+   "src": "photos/alishan.jpg",
+   "by": "阿里山林業鐵路及文化資產管理處",
+   "license": "Attribution",
+   "page": "https://commons.wikimedia.org/wiki/File:Train_near_Heesiana_Station.jpg"
+  },
+  "sources": [
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Alishan_Forest_Railway"
+   }
+  ]
+ }
+]

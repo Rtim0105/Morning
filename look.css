@@ -2,7 +2,7 @@
    蓋在 page.css 和各頁自己的樣式上面，要調外觀改這裡。
    Noto Sans TC 只載 900，大標用它；內文用 Chiron Hei HK */
 html.big{--hei:"Chiron Hei HK","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--sign:"Noto Sans TC","Noto Sans CJK TC",sans-serif;--ming:"Noto Sans TC","Noto Sans CJK TC",sans-serif;--ink:#0d0d0d;--cream:#fff;--paper:#fff;--red:var(--ink);--gold:#ffd400;--worn:none;--on:var(--ink);--band:var(--ink);--bandink:#fff;--bg:#ffd400}
-html.big[data-col=music]{--bg:#ff8fb0}html.big[data-col=beast]{--bg:#ff5a1f}html.big[data-col=play]{--bg:#5cc8ff}html.big[data-col=case]{--bg:#e4e4e0}html.big[data-col=care]{--bg:#e4d6f0;--ink:#3b2a52}html.big[data-col=food]{--bg:#ff4a3d}html.big[data-col=puzzle]{--bg:#b8e600}
+html.big[data-col=music]{--bg:#ff8fb0}html.big[data-col=beast]{--bg:#ff5a1f}html.big[data-col=play]{--bg:#5cc8ff}html.big[data-col=case]{--bg:#e4e4e0}html.big[data-col=care]{--bg:#e4d6f0;--ink:#3b2a52}html.big[data-col=then]{--bg:#ffb37a}html.big[data-col=far]{--bg:#2fd0c0}html.big[data-col=food]{--bg:#ff4a3d}html.big[data-col=puzzle]{--bg:#b8e600}
 html.big .paper{background-image:none}html.big body{font-weight:500}
 html.big :focus-visible{outline-color:var(--ink)}
 /* 首頁：一條一個專欄 */
@@ -17,7 +17,7 @@ html.big[data-col=home],html.big[data-col=home] body{background:var(--ink);color
 .big .cv b{position:static;flex:none;font:900 min(94cqh,18.6cqw)/1 var(--sign);letter-spacing:-.05em;padding-bottom:.06em}
 .big .cv q{position:static;height:auto;background:none;color:inherit;padding:0;flex:1;display:block;font:900 clamp(14px,4.15cqw,26px)/1.32 var(--hei);z-index:3}
 .big .cv img{position:absolute;right:42px;top:8cqh;bottom:auto;width:16.5cqw;height:130cqh;object-position:50% 0;filter:none}
-@media(min-aspect-ratio:1/1){.big #rack{display:grid;grid-template:repeat(9,minmax(0,1fr))/minmax(0,.62fr) 1fr}.big #rack h1{grid-row:1/-1;height:auto;font-size:min(44vh,28vw);flex-direction:column;justify-content:center;gap:2vh;padding:0}.big .mag{grid-column:2!important;grid-row:auto!important}.big .cv{gap:3cqw;padding-left:2vw}.big .cv b{font-size:min(94cqh,16cqw)}.big .cv q{font-size:clamp(15px,30cqh,28px)}.big .cv img{width:22cqw;height:170cqh}}
+@media(min-aspect-ratio:1/1){.big #rack{display:grid;grid-template:repeat(11,minmax(0,1fr))/minmax(0,.62fr) 1fr}.big #rack h1{grid-row:1/-1;height:auto;font-size:min(44vh,28vw);flex-direction:column;justify-content:center;gap:2vh;padding:0}.big .mag{grid-column:2!important;grid-row:auto!important}.big .cv{gap:3cqw;padding-left:2vw}.big .cv b{font-size:min(94cqh,16cqw)}.big .cv q{font-size:clamp(15px,30cqh,28px)}.big .cv img{width:22cqw;height:170cqh}}
 /* 封面 */
 .big .cover .cv{display:block;position:relative;padding:0;container-type:normal}.big .cover .cv .tabs{position:relative;z-index:4}
 .big .tabs{gap:16px}.big .tabs>*,.big .tabs>b{box-shadow:none;background:none;color:var(--ink);padding:0;margin:0;font-size:17px;font-weight:900}
@@ -38,7 +38,7 @@ html.big:not(.one) .cover:not(.wide) .band{left:auto;right:0}
 .big :is(.shot,.serve,.rec)>div>h2{color:var(--nm,var(--bg));font-size:max(1.4em,min(46*var(--q),86*var(--q)/var(--n,4)));line-height:1;margin:clamp(-.62em,(var(--n,4) - 5)*.6em,.08em) 0 .14em -.04em;letter-spacing:-.04em}
 .big :is(.pic,.gap img,.odd .fig img,.it header img,.file .pic img,.qa,.bye img){filter:none!important}
 /* 淺色專欄的名字用黑字，才看得清楚 */
-html.big:is([data-col=music],[data-col=case],[data-col=play]){--nm:var(--ink)}
+html.big:is([data-col=music],[data-col=case],[data-col=play],[data-col=then],[data-col=far]){--nm:var(--ink)}
 .big .wk .now b{color:inherit}
 .big .it h2{font-size:min(1.62em,60*var(--q)/7.6);line-height:1.2}.big .tone .use{background:#fff;color:var(--ink)}.big .lab,.big .tone .lab{background:none;color:inherit;padding:0;font-weight:900}
 /* 號外、週讀：版型是另外寫的，這裡只換字體、顏色，把撕紙、膠帶、網點拿掉 */
@@ -63,7 +63,7 @@ html.big[data-col=books]{--bg:#1fae6b;--blue:var(--ink);--olive:var(--ink)}html.
 .big .a,.big .a:is(.red,.blue,.gold){--c:var(--bg);background-color:var(--bg);--wash:var(--bg);color:var(--ink)}.big .a .hook{font-family:var(--hei);font-weight:700}.big .bk{box-shadow:none}
 .big .b h3{font-weight:900;letter-spacing:-.01em;color:var(--ink)}.big :is(.t-red,.t-blue,.t-gold){color:var(--ink)}.big .b .warn{background:var(--ink);color:#fff}.big .toc li b,.big .toc .h{font-weight:900}
 .big .v2 .art .fr{background:#ffd400}
-html.big:is([data-col=music],[data-col=case],[data-col=play]) :is(.shot,.serve,.rec)>div>h2{margin-top:.05em}
+html.big:is([data-col=music],[data-col=case],[data-col=play],[data-col=then],[data-col=far]) :is(.shot,.serve,.rec)>div>h2{margin-top:.05em}
 /* 「昱報」按鈕一律黑底白字，和專欄名分開 */
 .big .tabs>a,.big .cover .in>.tabs>a{background:var(--ink);color:#fff;padding:0 .5em;height:30px;align-self:center}.big .foot .hm,.big .foot .hm:hover{background:var(--ink);color:#fff;padding:0 .5em;height:28px;line-height:28px}
 .big h2:not(:is(.shot,.serve,.rec) h2){padding-bottom:.1em}

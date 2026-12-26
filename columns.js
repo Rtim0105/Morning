@@ -18,9 +18,11 @@
     { kind: 'jugs', title: ['沒有量杯，', '怎麼分得剛好'], art: 'cups' },
     { kind: 'lock4', title: ['週末加一碼，', '四位數的鎖'], art: 'lock' }
   ];
-  // 唱盤、開飯、異獸、開機、懸案：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
+  // 唱盤、開飯、異獸、開機、懸案、遠方：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
   const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
-  window.TODAY = { iso, label, dow, WEEK, pick };
+  // 那天：照今天的月和日挑，slug 是「月-日」。今天沒有的話，用清單裡最近過去的那一天
+  const md = list => { const t = iso.slice(5), i = list.findIndex(x => x.slug === t); if (i >= 0) return i; const back = s => (Date.UTC(2000, t.slice(0, 2) - 1, +t.slice(3)) - Date.UTC(2000, s.slice(0, 2) - 1, +s.slice(3)) + 366 * 864e5) % (366 * 864e5); return list.reduce((b, x, k) => back(x.slug) < back(list[b].slug) ? k : b, 0) };
+  window.TODAY = { iso, label, dow, WEEK, pick, md };
   window.COLUMNS = [
     { dir: 'daily', name: '號外', when: '每天早上換新', tint: '#ffd400', ink: '#0d0d0d' },
     { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: '#ff8fb0', ink: '#0d0d0d', feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
@@ -29,6 +31,8 @@
     { dir: 'play', name: '開機', when: '每天一款遊戲', tint: '#5cc8ff', ink: '#0d0d0d', feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'case', name: '懸案', when: '每天一個謎團', tint: '#e4e4e0', ink: '#0d0d0d', feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'care', name: '記得', when: '每週一換新', tint: '#e4d6f0', ink: '#3b2a52', feed: 'care/issues.json', pick: l => ({ date: l[0].slug, title: l[0].title, art: `daily/art/${l[0].art}.webp` }) },
+    { dir: 'then', name: '那天', when: '每天一件舊事', tint: '#ffb37a', ink: '#0d0d0d', feed: 'then/days.json', pick: l => { const x = l[TODAY.md(l)]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'far', name: '遠方', when: '每天一個怪地方', tint: '#2fd0c0', ink: '#0d0d0d', feed: 'far/places.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#ff4a3d', ink: '#0d0d0d', feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
     { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: '#b8e600', ink: '#0d0d0d', today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
   ];
