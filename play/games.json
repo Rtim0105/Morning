@@ -1282,5 +1282,2453 @@
    "1956040/ss_611e0f0f9bb3a1a24d37a6cd3f01fd637a59a6ce.jpg",
    "1956040/ss_bc6966e431559f21e8b46b9131a74fecfa6476cb.jpg"
   ]
+ },
+ {
+  "slug": "beastie-bay-dx",
+  "title": [
+   "無人島上，",
+   "先養隻怪獸"
+  ],
+  "name": "Beastie Bay DX",
+  "zh": "開拓神秘島DX",
+  "art": "boat",
+  "kind": "生存建造",
+  "year": 2022,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "漂到一座無人島，先開田、蓋房子，再抓怪獸當夥伴，坐船去探索旁邊的島。",
+  "good": [
+   "島上慢慢變熱鬧，最後連觀光客都會來。",
+   "怪獸有不同屬性，可以一起出門冒險。",
+   "畫面可愛，節奏輕鬆。"
+  ],
+  "hour": "種下第一塊田，蓋間小屋，帶第一隻怪獸去森林探路。",
+  "note": [
+   "戰鬥和抓怪獸要看運氣，會重複。",
+   "從手機遊戲搬來，畫面比較簡單。"
+  ],
+  "mood": "躺在沙發上的假日",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2072420/"
+   }
+  ],
+  "cover": "2072420/header.jpg",
+  "shots": [
+   "2072420/ss_a72497b52442c048095b76935fee880e218feb92.jpg",
+   "2072420/ss_c8546985bc55f9f91d2ab06563a1bcfd529a3744.jpg",
+   "2072420/ss_29e20687811d6a42a1534e99d160106db0570df5.jpg"
+  ]
+ },
+ {
+  "slug": "potions-a-curious-tale",
+  "title": [
+   "小女巫打架",
+   "靠一瓶藥"
+  ],
+  "name": "Potions: A Curious Tale",
+  "zh": "魔藥奇譚",
+  "art": "flask",
+  "kind": "探索",
+  "year": 2024,
+  "maker": "Stumbling Cat",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "年輕女巫露娜不太會打架，只會熬藥。遇到怪物要丟哪一瓶，還是乾脆繞路走，自己決定。",
+  "good": [
+   "一百多種魔藥，材料自己找、自己配。",
+   "戰鬥常常不是最好的辦法。",
+   "貓咪會跟在身邊，奶奶會教你配方。"
+  ],
+  "hour": "採幾樣草藥，跟奶奶學煮第一鍋藥，帶著貓出門試試看。",
+  "note": [
+   "魔藥會用完，出門前要準備。",
+   "畫面和動作比較樸素。"
+  ],
+  "mood": "想當小女巫的午後",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/378690/"
+   }
+  ],
+  "cover": "378690/842efb166fe19ad47ea56bfb95324634f359ddd4/header_2x.jpg",
+  "shots": [
+   "378690/ss_d27c292be94c8ec57edd55fc9a746ccb4c5af597.jpg",
+   "378690/ss_1ab455a6c6d0e3a8af5f94f337b7b14b45cbe361.jpg",
+   "378690/ss_14fe6de861a735c5c4982eda35688edf55ea04d2.jpg"
+  ]
+ },
+ {
+  "slug": "mini-metro",
+  "title": [
+   "在白紙上",
+   "畫一座捷運"
+  ],
+  "name": "Mini Metro",
+  "zh": "",
+  "art": "map",
+  "kind": "解謎",
+  "year": 2015,
+  "maker": "Dinosaur Polo Club",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "車站是圓形、三角形、方形，你拉幾條彩色的線把它們串起來，別讓月台擠爆。",
+  "good": [
+   "畫面就像真的捷運路線圖，很漂亮。",
+   "將近三十座真實城市，河流都不一樣。",
+   "有無盡模式，不想緊張也能玩。"
+  ],
+  "hour": "把三個車站連成第一條線，看列車開始載客，再加第二條。",
+  "note": [
+   "車站越冒越多，最後一定會擠爆。",
+   "每週只能選一樣新資源，會很掙扎。"
+  ],
+  "mood": "等車的時候也想畫路線的人",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/287980/"
+   },
+   {
+    "name": "維基百科（英文），Mini Metro",
+    "url": "https://en.wikipedia.org/wiki/Mini_Metro_(video_game)"
+   }
+  ],
+  "cover": "287980/header_tchinese.jpg",
+  "shots": [
+   "287980/ss_0555b7f4caa0d6a08ddcdc53484fcaa669e76c06.jpg",
+   "287980/ss_48e2f9d7fbccc5a81dd337f10010614fe648ba56.jpg",
+   "287980/ss_1ba88dd71325bdd556a1a710a1e8f6c0b7d79f0d.jpg"
+  ]
+ },
+ {
+  "slug": "wall-world-2",
+  "title": [
+   "騎機械蜘蛛",
+   "爬一面牆"
+  ],
+  "name": "Wall World 2",
+  "zh": "牆世界2",
+  "art": "robot",
+  "kind": "生存建造",
+  "year": 2025,
+  "maker": "Alawar",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "世界是一面看不到盡頭的牆。你把機械蜘蛛停在牆上，鑽進洞裡挖礦，聽到警報就趕快回來。",
+  "good": [
+   "挖礦和防守輪流來，節奏分明。",
+   "洞穴每次都不一樣，還有異常現象等你發現。",
+   "蜘蛛和外骨骼都能一路升級。"
+  ],
+  "hour": "鑽進第一個礦洞挖材料，趕在怪物靠近前回到蜘蛛上迎戰。",
+  "note": [
+   "這一代洞裡也有怪物，比前作緊張。",
+   "評價比第一代低，沒玩過可以先玩前作。"
+  ],
+  "mood": "想玩快節奏一局的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/3467710/"
+   }
+  ],
+  "cover": "3467710/fe9ff9300787e69760cfb5d471764017a6fa85f0/header_tchinese_2x.jpg",
+  "shots": [
+   "3467710/b03c18ad0e31a2784e059db5c547e6661204d715/ss_b03c18ad0e31a2784e059db5c547e6661204d715.jpg",
+   "3467710/42055a5953f0be0cd7b5769655831e437b23f71e/ss_42055a5953f0be0cd7b5769655831e437b23f71e.jpg",
+   "3467710/72937781664624752dd42959c4d6df10957823ef/ss_72937781664624752dd42959c4d6df10957823ef.jpg"
+  ]
+ },
+ {
+  "slug": "cube-escape-collection",
+  "title": [
+   "九個房間，",
+   "同一個謎"
+  ],
+  "name": "Cube Escape Collection",
+  "zh": "",
+  "art": "hourglass",
+  "kind": "解謎",
+  "year": 2020,
+  "maker": "Rusty Lake",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "在一個房間裡轉四面牆，開抽屜、調時鐘、收線索。九個短篇，慢慢拼成同一個故事。",
+  "good": [
+   "一篇不長，適合一次玩一個。",
+   "其中一篇走進梵谷的房間。",
+   "線索藏在不同篇裡，拼起來很有趣。"
+  ],
+  "hour": "在第一個房間裡打開抽屜，調一調時鐘，發現季節變了。",
+  "note": [
+   "風格詭異，有命案、血和嚇人的畫面。",
+   "有些謎題要亂試才解得開。"
+  ],
+  "mood": "喜歡懸疑影集的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1292940/"
+   }
+  ],
+  "cover": "1292940/header.jpg",
+  "shots": [
+   "1292940/ss_03f1af262483777a793018742f15390d35232958.jpg",
+   "1292940/ss_19defcbefe6181c90a0a838565e733c6c1e4abc0.jpg",
+   "1292940/ss_4b5a9927780c4134e849edc1670062dbc3bb3d53.jpg"
+  ]
+ },
+ {
+  "slug": "ratropolis",
+  "title": [
+   "老鼠守城，",
+   "全靠手上牌"
+  ],
+  "name": "Ratropolis",
+  "zh": "鼠之城邦",
+  "art": "cards",
+  "kind": "生存建造",
+  "year": 2020,
+  "maker": "Cassel Games",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "你是老鼠族的首領，蓋房子、徵兵、收稅全都用卡片打出來，敵人從左右兩邊過來。",
+  "good": [
+   "五百多張卡，每局組出來的城都不一樣。",
+   "六位領導人，各有不同的打法。",
+   "輸了也會解鎖新卡，下一局更好玩。"
+  ],
+  "hour": "打出住宅和稅收卡存錢，買幾張士兵卡，擋住第一波敵人。",
+  "note": [
+   "不是回合制，時間一直在走，要快點決定。",
+   "畫面偏暗，卡片上的字比較多。"
+  ],
+  "mood": "想玩牌又想蓋城的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1108370/"
+   }
+  ],
+  "cover": "1108370/header.jpg",
+  "shots": [
+   "1108370/ss_acfd6acce29af247127075a3f577fc3c2baa5762.jpg",
+   "1108370/ss_0ceaa57c0044fa671e924daf7fe81f3551f4bc1e.jpg",
+   "1108370/ss_f3973287ea371dd469ff067062e570acf0e930c9.jpg"
+  ]
+ },
+ {
+  "slug": "doraemon-dorayaki",
+  "title": [
+   "哆啦A夢的",
+   "銅鑼燒生意"
+  ],
+  "name": "Doraemon Dorayaki Shop Story",
+  "zh": "哆啦A夢的銅鑼燒店物語",
+  "art": "fan",
+  "kind": "溫馨經營",
+  "year": 2024,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "跟哆啦A夢和大雄他們一起開店，烤銅鑼燒、擺蛋糕櫃，祕密道具隨時可以幫忙。",
+  "good": [
+   "五位主角都會當店員，各有擅長的事。",
+   "藤子．F．不二雄其他作品的角色也會來當客人。",
+   "出門找食材的小冒險，會帶回新口味。"
+  ],
+  "hour": "做出第一種銅鑼燒，擺好桌椅和展示櫃，開門迎接客人。",
+  "note": [
+   "玩法跟同公司的其他遊戲很像。",
+   "漫畫看得越多，驚喜越多。"
+  ],
+  "mood": "想吃甜點的下午",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2934180/"
+   }
+  ],
+  "cover": "2934180/header.jpg",
+  "shots": [
+   "2934180/ss_736a137a6609376593655974b4e3f1d2bfbf1eb9.jpg",
+   "2934180/ss_f5f0fea239f82ced0f46c767b8302dcdb5cf170c.jpg",
+   "2934180/ss_430b8166b689888789e0a2d02584439f72d3f014.jpg"
+  ]
+ },
+ {
+  "slug": "craftomation-101",
+  "title": [
+   "教小機器人",
+   "自己過日子"
+  ],
+  "name": "Craftomation 101",
+  "zh": "",
+  "art": "chip",
+  "kind": "生存建造",
+  "year": 2026,
+  "maker": "Luden.io",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "冰封的星球上只有一台肚子餓的機器人。你用積木拼出程式，教他採集、做東西、生火。",
+  "good": [
+   "不用會寫程式，拖拉方塊就能排流程。",
+   "機器人會自己找燃料，還能做出更多機器人。",
+   "冰會慢慢退掉，看得到星球變綠。"
+  ],
+  "hour": "連好第一串積木，讓機器人自己撿材料、做東西、補燃料。",
+  "note": [
+   "後面會用到變數和陣列，要動腦。",
+   "流程出錯要自己找原因，需要耐心。"
+  ],
+  "mood": "想學一點程式的假日",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1724140/"
+   }
+  ],
+  "cover": "1724140/3d1530e1203c694edb80321b268e3dc82c456f1d/header_alt_assets_1_2x.jpg",
+  "shots": [
+   "1724140/8f0c6abf0c6bb4d73773b7ade0de03b67b33af04/ss_8f0c6abf0c6bb4d73773b7ade0de03b67b33af04.jpg",
+   "1724140/aad8211c973d5e6a58e3f20accc88a0941289cce/ss_aad8211c973d5e6a58e3f20accc88a0941289cce.jpg",
+   "1724140/5a621024bad13eaa5e7df5716cc2de3428c5eaab/ss_5a621024bad13eaa5e7df5716cc2de3428c5eaab.jpg"
+  ]
+ },
+ {
+  "slug": "strange-antiquities",
+  "title": [
+   "顧一間",
+   "怪東西的店"
+  ],
+  "name": "Strange Antiquities",
+  "zh": "",
+  "art": "crystal",
+  "kind": "解謎",
+  "year": 2025,
+  "maker": "Bad Viking",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "師傅出門，古物店交給你顧。客人說出煩惱，你查書、看紋路，找出該給他的那件東西。",
+  "good": [
+   "摸重量、看顏色、翻圖鑑，像在當偵探。",
+   "同一件東西給誰，會影響故事。",
+   "店裡有貓，隨時可以摸。"
+  ],
+  "hour": "接待第一位客人，翻書比對架上的古物，找出正確的那一件。",
+  "note": [
+   "要讀不少文字，還要自己記線索。",
+   "猜錯太多次，氣氛會變得不太妙。"
+  ],
+  "mood": "點一盞燈的雨夜",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2885870/"
+   }
+  ],
+  "cover": "2885870/7ae4a67e90472e7324a7c32ad2ac1dad14bea103/header_2x.jpg",
+  "shots": [
+   "2885870/97e01678e90e067e1442528b7b70b195f7e7ce6e/ss_97e01678e90e067e1442528b7b70b195f7e7ce6e.jpg",
+   "2885870/8ffa1b93046d65532c6f379011d77fb7b23cf813/ss_8ffa1b93046d65532c6f379011d77fb7b23cf813.jpg",
+   "2885870/f684bad67cfc690369e1fcbda76e4698e5f014c2/ss_f684bad67cfc690369e1fcbda76e4698e5f014c2.jpg"
+  ]
+ },
+ {
+  "slug": "gorogoa",
+  "title": [
+   "四格圖畫，",
+   "會連在一起"
+  ],
+  "name": "Gorogoa",
+  "zh": "",
+  "art": "paint",
+  "kind": "療癒解謎",
+  "year": 2017,
+  "maker": "Jason Roberts",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "畫面只有四個格子，裡面都是手繪圖。把這一格疊到那一格上，兩個地方就突然接通。",
+  "good": [
+   "幾千張圖都是一個人手繪的。",
+   "沒有文字，用眼睛就能玩。",
+   "每次接上的那一刻都像變魔術。"
+  ],
+  "hour": "放大一張圖、拉開一層框，發現門後面是另一個地方。",
+  "note": [
+   "很短，一個晚上就能玩完。",
+   "沒有提示，偶爾會亂試一陣子。"
+  ],
+  "mood": "想安靜看畫的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/557600/"
+   },
+   {
+    "name": "維基百科（英文），Gorogoa",
+    "url": "https://en.wikipedia.org/wiki/Gorogoa"
+   }
+  ],
+  "cover": "557600/header.jpg",
+  "shots": [
+   "557600/ss_ae5c2e784e2fab9b8512dd31b7e31300cf3241a6.jpg",
+   "557600/ss_9493c2549394df3f4675078b1f6eab9f4d82d3bd.jpg",
+   "557600/ss_a2c2926eaf4b50ef6a329f3964d2ef2ea39f54d9.jpg"
+  ]
+ },
+ {
+  "slug": "shelldiver",
+  "title": [
+   "老烏龜的",
+   "水母專賣店"
+  ],
+  "name": "Shelldiver",
+  "zh": "龜龜潛海記",
+  "art": "flask",
+  "kind": "動作經營",
+  "year": 2025,
+  "maker": "Gagonfe",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "一隻老烏龜背著氣泡槍下海抓水母，上岸後擺在小店裡賣，再買更好的裝備潛更深。",
+  "good": [
+   "水母有會放電的，也有靠近就爆炸的。",
+   "技能樹很大，每次都有新東西可以買。",
+   "抓、賣、升級一輪很短，很好停下來。"
+  ],
+  "hour": "下水用氣泡槍抓幾隻水母，擺上架賣掉，買第一瓶氧氣。",
+  "note": [
+   "同樣的流程會重複，數字變大是主要樂趣。",
+   "氧氣有限，要注意回程。"
+  ],
+  "mood": "想要一點小成就感的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/3862670/"
+   }
+  ],
+  "cover": "3862670/e967f8f5201f55f7b098bf3b9a54c8c8f38012b3/header_2x.jpg",
+  "shots": [
+   "3862670/95fd11033396ee6cc9f854936c0a176074b7a565/ss_95fd11033396ee6cc9f854936c0a176074b7a565.jpg",
+   "3862670/11b67ffe293afdd4daba43d66a01c7b73b6e8a47/ss_11b67ffe293afdd4daba43d66a01c7b73b6e8a47.jpg",
+   "3862670/5622ca3c164c0223672651ad1b1576d50479b766/ss_5622ca3c164c0223672651ad1b1576d50479b766.jpg"
+  ]
+ },
+ {
+  "slug": "game-dev-story",
+  "title": [
+   "從小辦公室",
+   "做到百萬套"
+  ],
+  "name": "Game Dev Story",
+  "zh": "遊戲發展國++",
+  "art": "joystick",
+  "kind": "溫馨經營",
+  "year": 2022,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "租間小辦公室，請幾個員工，挑類型和題材做遊戲。運氣好就大賣，運氣不好就被雜誌罵。",
+  "good": [
+   "類型和題材亂配，常有意外的好結果。",
+   "存夠錢可以推出自己的遊戲主機。",
+   "員工能轉職，看他們成長很有感情。"
+  ],
+  "hour": "請兩三個員工，選一種類型和題材，做完第一款遊戲送去評分。",
+  "note": [
+   "看數字和選單的時間比較多。",
+   "玩過幾輪以後，套路會有點固定。"
+  ],
+  "mood": "想當老闆的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1847240/"
+   }
+  ],
+  "cover": "1847240/header.jpg",
+  "shots": [
+   "1847240/ss_033ad618d9b6de834fd6192378be004ea24ff3d1.jpg",
+   "1847240/ss_8675d1975635dedcd0f07294b87dd92c83ed6a53.jpg",
+   "1847240/ss_c3234c4d07c840a9323c67c830dd46b47b6b79d6.jpg"
+  ]
+ },
+ {
+  "slug": "super-mining-mechs",
+  "title": [
+   "拼一台礦機",
+   "往下鑽到底"
+  ],
+  "name": "Super Mining Mechs",
+  "zh": "",
+  "art": "gears",
+  "kind": "生存建造",
+  "year": 2024,
+  "maker": "Delayed Victory",
+  "people": "單人或多人合作",
+  "view": "2D 橫向",
+  "lead": "地球的資源用完了，你開著自己組的礦機到別的星球挖。挖得越深，回家的路越長。",
+  "good": [
+   "礦機的零件可以自己挑、自己拼。",
+   "三顆行星、十幾個地點，挖到的東西能賣錢。",
+   "可以跟最多七個朋友連線一起挖。"
+  ],
+  "hour": "開著小礦機挖第一批礦，賣掉換錢，再換一支更硬的鑽頭。",
+  "note": [
+   "挖、賣、升級一直重複，喜歡的人才會上癮。",
+   "一個人玩會比較安靜。"
+  ],
+  "mood": "想聽音樂慢慢挖的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2830150/"
+   }
+  ],
+  "cover": "2830150/header.jpg",
+  "shots": [
+   "2830150/eddeec2d555b6e764b3a692f88ff1ef3ad97b6cb/ss_eddeec2d555b6e764b3a692f88ff1ef3ad97b6cb.jpg",
+   "2830150/cfa4377c544613c0ac5b559c98d02906e0c8358c/ss_cfa4377c544613c0ac5b559c98d02906e0c8358c.jpg",
+   "2830150/979b6ac4b8e051b3c2495a32a5754e10af5aaece/ss_979b6ac4b8e051b3c2495a32a5754e10af5aaece.jpg"
+  ]
+ },
+ {
+  "slug": "garden-story",
+  "title": [
+   "一顆葡萄",
+   "要重建村子"
+  ],
+  "name": "Garden Story",
+  "zh": "花園物語",
+  "art": "shield",
+  "kind": "探索",
+  "year": 2021,
+  "maker": "Picogram",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "你是一顆叫康果的葡萄，剛當上島的守護者。每天修修補補，幫蔬菜水果鄰居的忙。",
+  "good": [
+   "每天幾件小事，十幾分鐘也能玩。",
+   "四個地區，風景和鄰居都不同。",
+   "不想打架，可以在選項打開不死模式。"
+  ],
+  "hour": "離開葡萄藤，領到工作，幫村子清掉怪物、修好第一座橋。",
+  "note": [
+   "每天的任務類型不多，會重複。",
+   "操作有點慢，打怪要抓時機。"
+  ],
+  "mood": "只有一小段空檔的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1062140/"
+   },
+   {
+    "name": "維基百科（英文），Garden Story",
+    "url": "https://en.wikipedia.org/wiki/Garden_Story"
+   }
+  ],
+  "cover": "1062140/header_tchinese.jpg",
+  "shots": [
+   "1062140/ss_9d643d5db7b194146bbe2d6f233e039900e74106.jpg",
+   "1062140/ss_99b6ffd358fc0105dbe579524bb616cd1831408a.jpg",
+   "1062140/ss_ee544ac37285cf8b2e840f61e5f74c656184da00.jpg"
+  ]
+ },
+ {
+  "slug": "of-mice-and-sand",
+  "title": [
+   "老鼠們開著",
+   "沙漠戰艦"
+  ],
+  "name": "OF MICE AND SAND -REVISED-",
+  "zh": "",
+  "art": "compass",
+  "kind": "生存建造",
+  "year": 2018,
+  "maker": "ARC SYSTEM WORKS",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "一群老鼠住在會走的沙船裡，一路做東西、賣東西，往傳說中的黃金鄉前進。",
+  "good": [
+   "整艘船的剖面攤在眼前，哪間房在忙一看就懂。",
+   "蓋設施、生產道具，船就越來越強。",
+   "一路上會碰到事件、敵人和不同的荒漠。"
+  ],
+  "hour": "在沙船上放第一間工作室，做出道具，開往下一個據點。",
+  "note": [
+   "要點的選單很多，剛開始會有點亂。",
+   "你負責安排工作，老鼠們自己動手。"
+  ],
+  "mood": "想帶一群小動物旅行的午後",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/785780/"
+   }
+  ],
+  "cover": "785780/header.jpg",
+  "shots": [
+   "785780/ss_4090d41dab18eaa2a0e5c47ab68defa55d7209de.jpg",
+   "785780/ss_72354ff7afb60de576c699fbcc91a015c894fdcc.jpg",
+   "785780/ss_a0ff781fe0fd2c1f3910292cf37d31d3c0a01335.jpg"
+  ]
+ },
+ {
+  "slug": "the-captain",
+  "title": [
+   "回地球的路上",
+   "先救誰"
+  ],
+  "name": "The Captain",
+  "zh": "",
+  "art": "rocket",
+  "kind": "探索",
+  "year": 2021,
+  "maker": "Sysiac Games",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "你被丟到銀河的另一頭，地球又快出事了。一路上每顆星球都有人求救，時間卻不夠。",
+  "good": [
+   "每顆星球都是一個小故事，解法不只一種。",
+   "可以打仗，也可以從頭到尾都不打。",
+   "像素畫很漂亮，像老科幻片。"
+  ],
+  "hour": "修好太空船，降落在第一顆星球，決定要不要幫忙。",
+  "note": [
+   "沒辦法救所有人，選擇會留下後果。",
+   "繞路太多，可能來不及回地球。"
+  ],
+  "mood": "想看太空冒險片的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1721530/"
+   }
+  ],
+  "cover": "1721530/header.jpg",
+  "shots": [
+   "1721530/ss_3961022948c9735093e7883a80cb2b6aad975fa4.jpg",
+   "1721530/ss_8be1f46918ae777933ccdf3f3782a7d6d1705e15.jpg",
+   "1721530/ss_1da346b1e57dc3feb43610349f35e4c3a3373b3e.jpg"
+  ]
+ },
+ {
+  "slug": "convenience-stories",
+  "title": [
+   "超商開幕，",
+   "關東煮上架"
+  ],
+  "name": "Convenience Stories",
+  "zh": "便利商店開業日記",
+  "art": "signpost",
+  "kind": "溫馨經營",
+  "year": 2023,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "從飯糰和便當開始，擺雜誌架、放肉包機、加一鍋關東煮，把小超商開到全國。",
+  "good": [
+   "商品跟真的超商很像，看了會餓。",
+   "跟別的公司合作，能做出聯名商品。",
+   "店員各有個性，要排班顧二十四小時。"
+  ],
+  "hour": "擺好飯糰和飲料架，請第一位店員，等客人上門。",
+  "note": [
+   "開到後面會有對手搶客人。",
+   "同公司的遊戲玩過幾款，會覺得很熟悉。"
+  ],
+  "mood": "剛從超商回來的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2119650/"
+   }
+  ],
+  "cover": "2119650/header.jpg",
+  "shots": [
+   "2119650/ss_40d06a8a48b25ed3101fd34d7e6b9c70c5a17c9f.jpg",
+   "2119650/ss_0592dbbb3ee7c8b23429a8a45d2a4ed08bcb28f0.jpg",
+   "2119650/ss_f5a938af7ba88d12e1229ad889d385df67c6b4dc.jpg"
+  ]
+ },
+ {
+  "slug": "niffelheim",
+  "title": [
+   "戰死之後，",
+   "還得蓋城堡"
+  ],
+  "name": "Niffelheim",
+  "zh": "",
+  "art": "sword",
+  "kind": "生存建造",
+  "year": 2018,
+  "maker": "Ellada Games",
+  "people": "單人或多人",
+  "view": "2D 橫向",
+  "lead": "你是戰死的維京戰士，本來該去仙宮，醒來卻在又冷又暗的尼福爾海姆，得先活下來。",
+  "good": [
+   "一座橫切面的堡壘慢慢蓋大，守得住才走得遠。",
+   "獵物的骨頭、牙齒和皮都能做成武器或盔甲。",
+   "打獵、煮菜、調藥水，再下洞穴找通往仙宮的碎片。"
+  ],
+  "hour": "在荒地上撿材料、打獵，把第一間屋子和工作台架起來。",
+  "note": [
+   "氣氛陰沉，有骷髏、亡靈和大蜘蛛。",
+   "評價有好有壞，步調偏慢。"
+  ],
+  "mood": "喜歡北歐神話的冬夜",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/351100/"
+   }
+  ],
+  "cover": "351100/header.jpg",
+  "shots": [
+   "351100/ss_8be7f548661a13d5612bd83e9cfe6afb6f0744a2.jpg",
+   "351100/ss_7a5c8e740f94167ce2ab3ad2d15df46544e8ae6b.jpg",
+   "351100/ss_a5a98edf95317a13421a3ff13132f5fb113bbe6c.jpg"
+  ]
+ },
+ {
+  "slug": "usagi-shima",
+  "title": [
+   "把荒島變成",
+   "兔子的家"
+  ],
+  "name": "Usagi Shima",
+  "zh": "兔兔島",
+  "art": "hat",
+  "kind": "溫馨經營",
+  "year": 2026,
+  "maker": "studio rabbiko",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "在荒島上擺玩具、花草和小屋，兔子就會自己跑來。你可以餵牠、梳毛、幫牠戴帽子。",
+  "good": [
+   "沒有輸贏，擺好東西等兔子來就好。",
+   "有些稀有的兔子，要看時機才會出現。",
+   "拍下的照片可以貼成剪貼簿，也能當桌布。"
+  ],
+  "hour": "放幾樣玩具和植物，等第一隻兔子來玩，餵牠一點東西。",
+  "note": [
+   "屬於等待和收集的遊戲，不能一直操作。",
+   "沒有挑戰，喜歡刺激的人會無聊。"
+  ],
+  "mood": "睡前想放鬆的十分鐘",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/3144010/"
+   }
+  ],
+  "cover": "3144010/header.jpg",
+  "shots": [
+   "3144010/ss_904d77a5c1666ae4a478438b2c5d9125ab822587.jpg",
+   "3144010/ss_cd682134f780e2c53ab7329bfad35a95f1402b1e.jpg",
+   "3144010/ss_56f2359a79c44d71013e2c5dba6d41a68645d226.jpg"
+  ]
+ },
+ {
+  "slug": "theotown",
+  "title": [
+   "口袋裡的",
+   "像素大都市"
+  ],
+  "name": "TheoTown",
+  "zh": "",
+  "art": "house",
+  "kind": "生存建造",
+  "year": 2019,
+  "maker": "Lobby",
+  "people": "單人或多人",
+  "view": "2D 斜俯視",
+  "lead": "畫幾條路、拉幾根電線，小鎮就慢慢長成滿是高樓的大城市。像以前的城市模擬遊戲。",
+  "good": [
+   "住宅、商業、工業自己分區，城市自己長大。",
+   "公車、鐵路、機場、高速公路都能規劃。",
+   "還有地標和世界奇觀，以及大量玩家做的外掛。"
+  ],
+  "hour": "鋪好路、接上水電，劃出第一塊住宅區，等居民搬進來。",
+  "note": [
+   "沒有劇情，也沒有人催你，目標要自己定。",
+   "會遇到火災、疾病和天災。"
+  ],
+  "mood": "懷念老派城市遊戲的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1084020/"
+   }
+  ],
+  "cover": "1084020/498b6c8a80fc83db395b2cdfdff22f946680c726/header_2x.jpg",
+  "shots": [
+   "1084020/ss_7e241db83e4b91e1088ae075c937b862f8c24103.jpg",
+   "1084020/ss_dcd088e25a0339ebcf2f1e2d6c403a1cc1fc396b.jpg",
+   "1084020/ss_7be2b3d32051897a09a86dfdcae4acafb5eb060d.jpg"
+  ]
+ },
+ {
+  "slug": "shiny-ski-resort",
+  "title": [
+   "一間旅館，",
+   "整座雪山"
+  ],
+  "name": "Shiny Ski Resort",
+  "zh": "閃耀滑雪場物語",
+  "art": "balloon",
+  "kind": "溫馨經營",
+  "year": 2022,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "雪山上只有你的一間小旅館。鋪雪道、架纜車、蓋足浴，等滑雪的客人一批批上山。",
+  "good": [
+   "雪道越有挑戰，客人的動作越帥。",
+   "足浴、溫泉、堆雪人，雪國的東西都有。",
+   "滑雪大會拿冠軍，贊助商會給更多東西。"
+  ],
+  "hour": "收集木材蓋第一批設施，開一條雪道，等客人來住。",
+  "note": [
+   "流程和同公司的其他遊戲很像。",
+   "賽事主要看事前準備。"
+  ],
+  "mood": "不想出門吹冷風的冬天",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2072170/"
+   }
+  ],
+  "cover": "2072170/header.jpg",
+  "shots": [
+   "2072170/ss_641b69161892f4768dd063e03601f79a33381f39.jpg",
+   "2072170/ss_238fe7cca30f48e09f2989e8119a900201c101c9.jpg",
+   "2072170/ss_283a10ede8c408d51fdada623744bca0d7a8aa3f.jpg"
+  ]
+ },
+ {
+  "slug": "prison-architect",
+  "title": [
+   "蓋一座監獄，",
+   "別讓人跑掉"
+  ],
+  "name": "Prison Architect",
+  "zh": "",
+  "art": "lock",
+  "kind": "生存建造",
+  "year": 2015,
+  "maker": "Introversion Software",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "你是典獄長，從牢房、餐廳到水電都要自己畫。少一扇門，就可能有人溜出去。",
+  "good": [
+   "格子清楚，蓋房間很快就上手。",
+   "可以走嚴格路線，也可以多辦課程幫人改過。",
+   "還有逃獄模式，換你當囚犯找漏洞。"
+  ],
+  "hour": "蓋好第一間牢房、餐廳和淋浴間，迎接第一車囚犯。",
+  "note": [
+   "題材嚴肅，會有打架、暴動和死刑內容。",
+   "管理整座監獄，事情會越來越多。"
+  ],
+  "mood": "想認真規劃東西的週末",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/233450/"
+   },
+   {
+    "name": "維基百科（英文），Prison Architect",
+    "url": "https://en.wikipedia.org/wiki/Prison_Architect"
+   }
+  ],
+  "cover": "233450/header.jpg",
+  "shots": [
+   "233450/ss_0c13ec061d922fbe8ad518eb58487cff09d3fd40.jpg",
+   "233450/ss_71a9f3d9bbc42df3ed320f6072353be9dd3b65fd.jpg",
+   "233450/ss_e2192114d3722f729b54caf5ca94b9d07ebf7bd8.jpg"
+  ]
+ },
+ {
+  "slug": "baba-is-you",
+  "title": [
+   "規則寫在地上",
+   "可以推走"
+  ],
+  "name": "Baba Is You",
+  "zh": "",
+  "art": "key",
+  "kind": "解謎",
+  "year": 2019,
+  "maker": "Hempuli",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "「牆 是 擋住」這幾個字就在畫面上。把其中一個字推開，牆就再也擋不住你。",
+  "good": [
+   "點子很新，改一個字，整關就不一樣。",
+   "超過兩百關，可以玩很久。",
+   "畫面簡單可愛，沒有時間壓力。"
+  ],
+  "hour": "推動幾個字，把「Baba 是 你」變成「石頭 是 你」看看。",
+  "note": [
+   "後面非常難，卡好幾天很正常。",
+   "畫面的規則是英文單字，字很簡單。"
+  ],
+  "mood": "腦袋清醒的早上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/736260/"
+   },
+   {
+    "name": "維基百科（英文），Baba Is You",
+    "url": "https://en.wikipedia.org/wiki/Baba_Is_You"
+   }
+  ],
+  "cover": "736260/header.jpg",
+  "shots": [
+   "736260/ss_908c8a4fd0ffec9f29341eb50eb7f074c105342f.jpg",
+   "736260/ss_9eadb1cdc09f574d49d32a722d7bda5813c96a64.jpg",
+   "736260/ss_e421ba3fb93e902eb4af05564ebf3afcabaae951.jpg"
+  ]
+ },
+ {
+  "slug": "time-flies",
+  "title": [
+   "當一隻蒼蠅",
+   "只有一分多鐘"
+  ],
+  "name": "Time Flies",
+  "zh": "",
+  "art": "zoetrope",
+  "kind": "探索",
+  "year": 2025,
+  "maker": "Playables",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "你是一隻蒼蠅，壽命只有七十幾秒。清單上寫著：學樂器、看書、發大財、交朋友。",
+  "good": [
+   "一次很短，死了馬上再來。",
+   "黑白線條畫，到處都藏著小玩笑。",
+   "選哪個國家，會決定你能活幾秒。"
+  ],
+  "hour": "飛進房子裡亂撞，完成清單上第一件事，然後壽命就到了。",
+  "note": [
+   "笑點冷，還有各種死法。",
+   "全部玩完不用很久。"
+  ],
+  "mood": "想笑一下又有點感慨的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2000120/"
+   }
+  ],
+  "cover": "2000120/a00d8201122469f1a4e2ddc45b311d2e8822779c/header_2x.jpg",
+  "shots": [
+   "2000120/51c236eaab3a687577aaf249ac327b7705198070/ss_51c236eaab3a687577aaf249ac327b7705198070.jpg",
+   "2000120/f9e49496f7077a2ddc4a50c8cee4002c5c8b961f/ss_f9e49496f7077a2ddc4a50c8cee4002c5c8b961f.jpg",
+   "2000120/1b93dfb07b60571ab6bf2cd1023a497da25e1f27/ss_1b93dfb07b60571ab6bf2cd1023a497da25e1f27.jpg"
+  ]
+ },
+ {
+  "slug": "ninja-village",
+  "title": [
+   "白天賣雜貨，",
+   "晚上當忍者"
+  ],
+  "name": "Ninja Village",
+  "zh": "合戰忍者村物語",
+  "art": "mask",
+  "kind": "生存建造",
+  "year": 2022,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "村民白天種田、賣東西給旅客，其實個個都是忍者。存夠軍費，就出發一統天下。",
+  "good": [
+   "村子經營和打仗連在一起，錢很有用。",
+   "每個忍者都能學技能、換裝備。",
+   "有機會遇到歷史上的名將。"
+  ],
+  "hour": "開田、蓋工坊，賣木材給路過的旅客，訓練第一批忍者。",
+  "note": [
+   "打仗是自動的，只能靠事前準備。",
+   "流程不長，喜歡蓋很大的人會不夠。"
+  ],
+  "mood": "想看戰國小人打仗的午後",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1918520/"
+   }
+  ],
+  "cover": "1918520/header.jpg",
+  "shots": [
+   "1918520/ss_c3ce8cc3ddf4281b9c51a73193e994903c6fd96a.jpg",
+   "1918520/ss_6ae07db6ea50d05c3c3bcd4ed66f8b8eae1e058e.jpg",
+   "1918520/ss_31a924873f959d177612865b01990a564afb3d18.jpg"
+  ]
+ },
+ {
+  "slug": "discounty",
+  "title": [
+   "幫阿姨顧",
+   "折扣超市"
+  ],
+  "name": "Discounty",
+  "zh": "打骨折超市日記",
+  "art": "coins",
+  "kind": "動作經營",
+  "year": 2025,
+  "maker": "Crinkle Cut Games",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "你搬到海港小鎮幫阿姨顧超市。要補貨、結帳、擺架子，還要應付鎮上的恩怨。",
+  "good": [
+   "自己站收銀台打數字，忙起來很有趣。",
+   "貨架怎麼擺都行，走道順不順差很多。",
+   "打烊後可以逛小鎮，認識每個鎮民。"
+  ],
+  "hour": "擺好第一排貨架，開門營業，自己按收銀機幫客人結帳。",
+  "note": [
+   "一個人又補貨又結帳，忙的時候會手忙腳亂。",
+   "劇情有些選擇讓人兩難。"
+  ],
+  "mood": "想體驗開店的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2274620/"
+   }
+  ],
+  "cover": "2274620/9b765824cd2088f4d726c6a6db70ec57b171deab/header_tchinese_2x.jpg",
+  "shots": [
+   "2274620/55033664ed47622a9cfa6f60fc56f2524ad20e1f/ss_55033664ed47622a9cfa6f60fc56f2524ad20e1f.jpg",
+   "2274620/695ab8734fb0cd50e8bde11135bec9f4aa13e667/ss_695ab8734fb0cd50e8bde11135bec9f4aa13e667.jpg",
+   "2274620/20c47dc3352aff2f685ee3ec19bf034d43ef3274/ss_20c47dc3352aff2f685ee3ec19bf034d43ef3274.jpg"
+  ]
+ },
+ {
+  "slug": "a-little-to-the-left",
+  "title": [
+   "東西排整齊，",
+   "貓就來搗蛋"
+  ],
+  "name": "A Little to the Left",
+  "zh": "靠左一些些",
+  "art": "watch",
+  "kind": "療癒解謎",
+  "year": 2022,
+  "maker": "Max Inferno",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "把畫框擺正、電池歸位、湯匙照大小排好。快要完成的時候，一隻貓掌會伸進來。",
+  "good": [
+   "一百多關，每關都是家裡的小東西。",
+   "同一關常有好幾種排法。",
+   "卡住可以看提示，也可以直接跳過。"
+  ],
+  "hour": "把歪掉的畫擺正，再把一堆文具照順序排好。",
+  "note": [
+   "有些排法要猜作者的想法。",
+   "拖拉要對準，偶爾會煩。"
+  ],
+  "mood": "房間很亂又不想收的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1629520/"
+   },
+   {
+    "name": "維基百科（英文），A Little to the Left",
+    "url": "https://en.wikipedia.org/wiki/A_Little_to_the_Left"
+   }
+  ],
+  "cover": "1629520/2eead6e35fd825e0c5107bdbdd546742a0db1e9a/header_2x.jpg",
+  "shots": [
+   "1629520/ss_dfd3c87efd52db3ea48b4de22de569bd9eb42ca2.jpg",
+   "1629520/ss_503c02f55a3e873a0bd5a177aee5a07c462b27b8.jpg",
+   "1629520/ss_fd61e2eff377c9ecae9ea5ade13876d88eef9e47.jpg"
+  ]
+ },
+ {
+  "slug": "cozy-grove",
+  "title": [
+   "鬼島露營，",
+   "每天一小時"
+  ],
+  "name": "Cozy Grove",
+  "zh": "",
+  "art": "torch",
+  "kind": "溫馨經營",
+  "year": 2021,
+  "maker": "Spry Fox",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "你是靈童軍，在一座灰灰的鬧鬼島上搭帳篷。幫熊鬼魂完成心願，島就會恢復顏色。",
+  "good": [
+   "照真實時間走，每天有新的一小段。",
+   "鬼魂的故事一天說一點，很溫柔。",
+   "釣魚、做東西、佈置營地都能慢慢來。"
+  ],
+  "hour": "搭好帳篷，跟第一位鬼魂說話，看灰色的樹林亮起來。",
+  "note": [
+   "每天任務做完，就要等明天。",
+   "背包格子少，前期要常常整理。"
+  ],
+  "mood": "每天睡前半小時",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1458100/"
+   },
+   {
+    "name": "維基百科（英文），Cozy Grove",
+    "url": "https://en.wikipedia.org/wiki/Cozy_Grove"
+   }
+  ],
+  "cover": "1458100/header.jpg",
+  "shots": [
+   "1458100/ss_4e637bfdb6089d8eadd6e23d7d7868628198bad1.jpg",
+   "1458100/ss_7ccc68d4ac9698f3066995d02587b50977dace71.jpg",
+   "1458100/ss_16788e043db36362328ae8f9a4157c9937e2da5a.jpg"
+  ]
+ },
+ {
+  "slug": "atomcraft",
+  "title": [
+   "每顆像素",
+   "都會起反應"
+  ],
+  "name": "Atomcraft",
+  "zh": "",
+  "art": "flask",
+  "kind": "生存建造",
+  "year": 2026,
+  "maker": "Triplejump",
+  "people": "單人或多人合作",
+  "view": "2D 橫向",
+  "lead": "太空船墜毀了，身邊的沙、水和礦石每一點都能撿起來，加熱、混合，做成要用的東西。",
+  "good": [
+   "118 種元素都藏在這顆星球裡。",
+   "容器、加熱器、輸送帶都要自己蓋。",
+   "把元素一種一種找齊，太空船就修得好。"
+  ],
+  "hour": "挖土採礦，升級鑽頭，蓋第一座熔爐把礦石煉成金屬。",
+  "note": [
+   "有些材料處理不好會爆炸。",
+   "化學反應要自己試，不想研究的人會卡住。"
+  ],
+  "mood": "想做實驗又不想洗燒杯的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2803490/"
+   }
+  ],
+  "cover": "2803490/e940a217b5b850e4466cb22d9ac8ea226bb79fa6/header_2x.jpg",
+  "shots": [
+   "2803490/502ae59f30aa813f0c1a0054c8dfd18fec7306bb/ss_502ae59f30aa813f0c1a0054c8dfd18fec7306bb.jpg",
+   "2803490/830c486931a2642906729521c9a90d5aa3cf5a59/ss_830c486931a2642906729521c9a90d5aa3cf5a59.jpg",
+   "2803490/79a72b89a2711ed955b3d7525ba0f8fc48c8a17d/ss_79a72b89a2711ed955b3d7525ba0f8fc48c8a17d.jpg"
+  ]
+ },
+ {
+  "slug": "pixel-cafe",
+  "title": [
+   "祖母的房子，",
+   "我的咖啡店"
+  ],
+  "name": "Pixel Cafe",
+  "zh": "",
+  "art": "cups",
+  "kind": "動作經營",
+  "year": 2023,
+  "maker": "Baltoro Games",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "小鎮女孩琵薩兒到大城市打工，換過十間咖啡吧，一邊泡咖啡，一邊想起祖父母的事。",
+  "good": [
+   "十間店的飲料和餐點都不一樣。",
+   "劇情橫跨三代，像素畫很細。",
+   "賺的錢可以佈置祖母留下的老房子。"
+  ],
+  "hour": "在第一間店學會泡咖啡，照客人的單子快快出餐。",
+  "note": [
+   "出餐有時間壓力，要手快。",
+   "另外有五十個惡夢關卡，非常難，可以不玩。"
+  ],
+  "mood": "想看故事又想動手的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2409360/"
+   }
+  ],
+  "cover": "2409360/header.jpg",
+  "shots": [
+   "2409360/ss_aa2d94e719fcf4d2f71c2ca96af703264f4b305b.jpg",
+   "2409360/ss_1aaf85090d183c14295eecd6e0faf3da27d13b1d.jpg",
+   "2409360/ss_45158bf306252adcdcdf3cda8042ba294e56ee68.jpg"
+  ]
+ },
+ {
+  "slug": "dream-town-island",
+  "title": [
+   "填海造陸，",
+   "蓋一座小鎮"
+  ],
+  "name": "Dream Town Island",
+  "zh": "創造都市島物語",
+  "art": "balloon",
+  "kind": "生存建造",
+  "year": 2023,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "一座剛開墾的小島，搬來第一位居民。你蓋餐廳、商店和遊樂場，看他們結婚生子。",
+  "good": [
+   "居民會談戀愛、養寵物，連大象都能養。",
+   "可以填海，也可以改變地形高低。",
+   "店家紅了會大排長龍，看了很開心。"
+  ],
+  "hour": "幫第一位居民在家附近蓋超商和餐廳，等更多人搬進來。",
+  "note": [
+   "步調輕鬆，沒有什麼挑戰。",
+   "選單很多，要慢慢認識每種設施。"
+  ],
+  "mood": "想看別人過好日子的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2488340/"
+   }
+  ],
+  "cover": "2488340/header.jpg",
+  "shots": [
+   "2488340/ss_437bc6dce5e15280ba53dda463b6cc34d563029d.jpg",
+   "2488340/ss_a94b8ca0e0bc152ad15f4de10ff76c0c4efba6b0.jpg",
+   "2488340/ss_911135832d5b21df455e4a17af0d17551507b7c0.jpg"
+  ]
+ },
+ {
+  "slug": "arcuta",
+  "title": [
+   "狐狸打怪，",
+   "是為了烤麵包"
+  ],
+  "name": "亞路塔：狐狸狐途的麵包冒險",
+  "zh": "",
+  "art": "fan",
+  "kind": "動作經營",
+  "year": 2025,
+  "maker": "FromDawn Games",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "世界快要忘記麵包了。狐狸女孩查雅白天去冒險打材料，回來烤麵包，顧店、收錢、掃地。",
+  "good": [
+   "打架和開店輪流，兩邊都很忙。",
+   "麵包會吸引人搬來，小鎮慢慢熱鬧。",
+   "畫面像手繪動畫，角色很可愛。"
+  ],
+  "hour": "去森林打第一批材料，烤出麵包擺上架，趕快幫客人結帳。",
+  "note": [
+   "動作戰鬥有難度，需要閃躲。",
+   "店裡客人多的時候會很趕。"
+  ],
+  "mood": "肚子餓的週末下午",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2286780/"
+   }
+  ],
+  "cover": "2286780/22ecf860bd98bf8f0538cac588ee7c738aa24d41/header_tchinese_2x.jpg",
+  "shots": [
+   "2286780/97818f2e35988797e1d986110723352f9e9f4feb/ss_97818f2e35988797e1d986110723352f9e9f4feb.jpg",
+   "2286780/ce8d7af59a90550f26d6709567683d68e893e1b4/ss_ce8d7af59a90550f26d6709567683d68e893e1b4.jpg",
+   "2286780/8fd9a34bcec59c66c753e9e7737e112a4234ce74/ss_8fd9a34bcec59c66c753e9e7737e112a4234ce74.jpg"
+  ]
+ },
+ {
+  "slug": "atomicrops",
+  "title": [
+   "白天種田，",
+   "晚上躲子彈"
+  ],
+  "name": "Atomicrops",
+  "zh": "",
+  "art": "target",
+  "kind": "種田經營",
+  "year": 2020,
+  "maker": "Bird Bath Games",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "世界末日後的最後一塊田。白天出門找種子，晚上怪物來偷菜，一邊澆水一邊開槍。",
+  "good": [
+   "一局不長，種田和射擊混得很妙。",
+   "跟豬、雞、牛當朋友，牠們會幫忙種。",
+   "可以跟鎮民結婚，一起守田。"
+  ],
+  "hour": "翻土、播種、澆水，天黑後守住作物，隔天去鎮上賣。",
+  "note": [
+   "子彈很多，手腳要快，會緊張。",
+   "輸了要重來，不是慢慢過日子的農場。"
+  ],
+  "mood": "想種田又想發洩的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/757320/"
+   },
+   {
+    "name": "維基百科（英文），Atomicrops",
+    "url": "https://en.wikipedia.org/wiki/Atomicrops"
+   }
+  ],
+  "cover": "757320/header.jpg",
+  "shots": [
+   "757320/ss_b9bf4a07df58091bf4c35b139ef335e55c3c5318.jpg",
+   "757320/ss_9510907c7aadabcef6c128fcf6cde3b2f357d1b3.jpg",
+   "757320/ss_ba103d11291d2fd380c283e6c54f47baf4477379.jpg"
+  ]
+ },
+ {
+  "slug": "eventide-matter",
+  "title": [
+   "挖隕石，拼出",
+   "逃生的門"
+  ],
+  "name": "Eventide Matter",
+  "zh": "",
+  "art": "rocket",
+  "kind": "生存建造",
+  "year": 2025,
+  "maker": "Ottropi Games",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "宇宙快要塌了，你開著小船採礦，一塊一塊拼出巨大的傳送門，好讓大家逃出去。",
+  "good": [
+   "六種資源可以做成越來越厲害的零件。",
+   "雷射、無人機、護盾都是一個一個加上去的。",
+   "看著傳送門慢慢成形，很有成就感。"
+  ],
+  "hour": "開小船挖第一批礦石，買幾項升級，蓋好傳送門的第一層。",
+  "note": [
+   "敵人會一直來破壞你蓋的東西。",
+   "同樣的事情要做很多遍，變強才會快。"
+  ],
+  "mood": "想短短玩一局的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2455780/"
+   }
+  ],
+  "cover": "2455780/a812c8a9315f12b649b77ff97ccb82ee89311f0e/header_2x.jpg",
+  "shots": [
+   "2455780/393ec517c870ab6319cad8ae49b76e6e76e766ff/ss_393ec517c870ab6319cad8ae49b76e6e76e766ff.jpg",
+   "2455780/ca6c54fc3418929d34ccdfa3f36c161cce3aff51/ss_ca6c54fc3418929d34ccdfa3f36c161cce3aff51.jpg",
+   "2455780/5ac821490e8cf3b2feae1b97b280846bc1ce6bea/ss_5ac821490e8cf3b2feae1b97b280846bc1ce6bea.jpg"
+  ]
+ },
+ {
+  "slug": "wytchwood",
+  "title": [
+   "當童話裡的",
+   "老巫婆"
+  ],
+  "name": "Wytchwood",
+  "zh": "",
+  "art": "wand",
+  "kind": "探索",
+  "year": 2021,
+  "maker": "Alientrap",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "你是森林裡的老巫婆，採草藥、捉蟲子、熬咒語，去教訓童話裡那些貪心的傢伙。",
+  "good": [
+   "角色來自童話，結局常常有點壞。",
+   "畫面像立體的童話書。",
+   "材料一層接一層，清單清楚，不怕忘記。"
+  ],
+  "hour": "在屋子附近採材料，做出第一個陷阱，去找山羊要的東西。",
+  "note": [
+   "要來回跑著撿材料，跑腿比較多。",
+   "幾乎沒有戰鬥，遇到危險用道具解決。"
+  ],
+  "mood": "想聽壞心童話的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/729000/"
+   },
+   {
+    "name": "維基百科（英文），Wytchwood",
+    "url": "https://en.wikipedia.org/wiki/Wytchwood"
+   }
+  ],
+  "cover": "729000/header.jpg",
+  "shots": [
+   "729000/ss_b5c706abacf932c95851ab3c74ef5555f2151215.jpg",
+   "729000/ss_c264e26cc985b733866691fd449b50e116c5d566.jpg",
+   "729000/ss_89563c3fb8e062ca8e06159ebe54948a9f15824b.jpg"
+  ]
+ },
+ {
+  "slug": "heian-city-story",
+  "title": [
+   "平安時代的",
+   "陰陽師市長"
+  ],
+  "name": "Heian City Story",
+  "zh": "平安古都物語",
+  "art": "fan",
+  "kind": "生存建造",
+  "year": 2025,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "你是平安時代的長官，要從幾間飯館、茶館開始，蓋出一座花開滿街的都城。",
+  "good": [
+   "種樹種花能讓地價上漲，街景也更漂亮。",
+   "會有蹴鞠、曲水流觴這些古代活動。",
+   "妖怪出現時，召喚式神去打退他們。"
+  ],
+  "hour": "蓋飯館和茶館，種幾棵樹，等第一批居民搬進來。",
+  "note": [
+   "打妖怪時要安排式神站位，比前作多一點動腦。",
+   "時間久了，設施的位置要一直調整。"
+  ],
+  "mood": "喜歡和風畫面的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/3132250/"
+   }
+  ],
+  "cover": "3132250/header.jpg",
+  "shots": [
+   "3132250/ss_50ec1d4e5a9ec90dd92a9bd22532b4b3930728fd.jpg",
+   "3132250/ss_c6cd266718879380244906783a1d6ade62b59a66.jpg",
+   "3132250/ss_bd7648e8f54a5739f907527609b4a7c1cee80662.jpg"
+  ]
+ },
+ {
+  "slug": "minami-lane",
+  "title": [
+   "一條小街，",
+   "住著狸貓"
+  ],
+  "name": "Minami Lane",
+  "zh": "南之町",
+  "art": "lantern",
+  "kind": "溫馨經營",
+  "year": 2024,
+  "maker": "Doot、Blibloop",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "蓋幾間房子，開拉麵店、珍奶店和書店，讓一條小小的街道住滿開心的人。",
+  "good": [
+   "兩到四小時就能玩完，沒有壓力。",
+   "拉麵的配方和價錢可以自己調。",
+   "有狸貓和貓咪可以摸。"
+  ],
+  "hour": "蓋第一間拉麵店，看居民的意見，隔天再調整口味和價錢。",
+  "note": [
+   "內容不多，喜歡長篇經營的人會不夠玩。",
+   "每天會看報表，有一點點數字。"
+  ],
+  "mood": "下班後想看可愛東西的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2678990/"
+   }
+  ],
+  "cover": "2678990/header.jpg",
+  "shots": [
+   "2678990/ss_d6f92e4e5a4c9ff82c66b66bb4aba4b4d1f339be.jpg",
+   "2678990/ss_55a69d9d2a50b3b6cc6290c7ae0b14aa3c4e4690.jpg",
+   "2678990/ss_a38d8d3b2c78a34be5f72118d9ded64573aa915b.jpg"
+  ]
+ },
+ {
+  "slug": "loop-hero",
+  "title": [
+   "世界忘光了，",
+   "你用卡片補"
+  ],
+  "name": "Loop Hero",
+  "zh": "",
+  "art": "ring",
+  "kind": "生存建造",
+  "year": 2021,
+  "maker": "Four Quarters",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "英雄自己繞著圈走，自己打怪。你負責把山、村莊和墳場的卡片放回空白的世界裡。",
+  "good": [
+   "放什麼地形，就來什麼怪，圈子是你設計的。",
+   "帶回來的材料可以擴建營地，下次更輕鬆。",
+   "戰鬥自動進行，可以專心想下一步。"
+  ],
+  "hour": "看英雄走完第一圈，放幾張地形卡，撿裝備換上，再帶材料回營地。",
+  "note": [
+   "打怪不用操作，喜歡動手的人會覺得悶。",
+   "畫面偏暗，文字和圖示比較小。"
+  ],
+  "mood": "想動腦但不想動手的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1282730/"
+   },
+   {
+    "name": "維基百科（英文），Loop Hero",
+    "url": "https://en.wikipedia.org/wiki/Loop_Hero"
+   }
+  ],
+  "cover": "1282730/header.jpg",
+  "shots": [
+   "1282730/ss_500e7212653fa6586f7a84c89b4c60be4e425fbb.jpg",
+   "1282730/ss_d6cf090e7c644756cc66443c0740f5497e6afbba.jpg",
+   "1282730/ss_455789884ed94fd20410ac5a139e8c3bb8f6f369.jpg"
+  ]
+ },
+ {
+  "slug": "logiart-grimoire",
+  "title": [
+   "數字填完，",
+   "跑出一張圖"
+  ],
+  "name": "Logiart Grimoire",
+  "zh": "",
+  "art": "books",
+  "kind": "療癒解謎",
+  "year": 2024,
+  "maker": "Jupiter Corporation",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "照著旁邊的數字塗格子，一張小圖就慢慢浮出來。解開的圖還能合在一起，變出新題目。",
+  "good": [
+   "最多兩百八十題，從 5×5 開始慢慢變大。",
+   "有輔助功能，填錯會提醒你。",
+   "用文字線索猜哪兩張圖能合在一起。"
+  ],
+  "hour": "解開第一張小圖，再挑兩張圖合成，打開新的謎題。",
+  "note": [
+   "大題目要坐著想一陣子。",
+   "線索要讀文字，靠聯想。"
+  ],
+  "mood": "配熱茶的早晨",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2492390/"
+   }
+  ],
+  "cover": "2492390/header.jpg",
+  "shots": [
+   "2492390/ss_7748a2bee37581349c9d477e8655d82b68c7820b.jpg",
+   "2492390/ss_d51608982418aae3de75e0aeaaf398467ab04b5b.jpg",
+   "2492390/ss_58ab77a0c62dc4cb737382018a9a0d43385768b7.jpg"
+  ]
+ },
+ {
+  "slug": "paleon",
+  "title": [
+   "時光機壞了，",
+   "只好養村子"
+  ],
+  "name": "Paleon",
+  "zh": "",
+  "art": "clapper",
+  "kind": "生存建造",
+  "year": 2023,
+  "maker": "Paleodev",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "時光機在石器時代拋錨。你得帶著一群原始人過日子，一代一代做出修理用的零件。",
+  "good": [
+   "從石器時代一路發展，目標很清楚。",
+   "打獵、做工具、養動物、種田都有。",
+   "會有商隊經過，可以跟他們交易。"
+  ],
+  "hour": "分配人手撿果子、砍樹、打獵，在營火旁搭起第一批帳篷。",
+  "note": [
+   "畫面樸素，資訊大多寫在選單裡。",
+   "是管理一整個聚落，不是操作一個角色。"
+  ],
+  "mood": "想看小村子長大的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1554220/"
+   }
+  ],
+  "cover": "1554220/header.jpg",
+  "shots": [
+   "1554220/ss_29e4557b3bb0184ae38c1ac7ff62d69a5fe80bf2.jpg",
+   "1554220/ss_8961c44e1825a213166b0b32bec7bc986872f629.jpg",
+   "1554220/ss_1ece247910c32b3353e1aa56a3adb6c9a7bb948c.jpg"
+  ]
+ },
+ {
+  "slug": "magazine-mogul",
+  "title": [
+   "社區雜誌",
+   "今天截稿"
+  ],
+  "name": "Magazine Mogul",
+  "zh": "靈犀出版社物語",
+  "art": "newspaper",
+  "kind": "溫馨經營",
+  "year": 2022,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "帶一間小小的編輯部，決定題目、派人採訪、排版送印，看你的社區雜誌賣出幾本。",
+  "good": [
+   "題目和切入角度要自己搭配。",
+   "出門採訪常有意外的發現。",
+   "市長會找你幫忙，連城鎮都跟著變熱鬧。"
+  ],
+  "hour": "選第一個特輯的題目，派記者去街上採訪，印出創刊號。",
+  "note": [
+   "每一期的流程差不多，會有重複感。",
+   "選單文字多，適合慢慢看。"
+  ],
+  "mood": "喜歡看雜誌的假日早上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2054800/"
+   }
+  ],
+  "cover": "2054800/header.jpg",
+  "shots": [
+   "2054800/ss_c40ba98556b92f4de54072b78472609dbe9933fc.jpg",
+   "2054800/ss_b17cf717a915c698835be643db3c59421c674c22.jpg",
+   "2054800/ss_e730186abc463ecfc9fc9d5220b47faea6626a38.jpg"
+  ]
+ },
+ {
+  "slug": "the-last-starship",
+  "title": [
+   "太空船從管線",
+   "開始自己拉"
+  ],
+  "name": "The Last Starship",
+  "zh": "",
+  "art": "satellite",
+  "kind": "生存建造",
+  "year": 2026,
+  "maker": "Introversion Software",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "從反應爐開始，牽電線、接管子、裝引擎，把一艘空殼變成能飛的太空船。",
+  "good": [
+   "當礦工、太空巴士司機或海盜獵人都可以。",
+   "造好的船能放上工作坊，也能下載別人的船。",
+   "做《監獄建築師》的團隊新作，畫面乾淨好讀。"
+  ],
+  "hour": "幫船接好電和氧氣，讓引擎動起來，接下第一趟任務。",
+  "note": [
+   "氧氣和電要一直顧，忘了接就會出事。",
+   "評價有好有壞，介面要花時間熟悉。"
+  ],
+  "mood": "想研究管線怎麼接的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1857080/"
+   }
+  ],
+  "cover": "1857080/09be79ff70c09920fc3f8aab4a9c5696bd5e9521/header_alt_assets_0_2x.jpg",
+  "shots": [
+   "1857080/ss_4c125581cebda814c43e57f353a25daf04ea5139.jpg",
+   "1857080/ss_e69ab01e6c7ddfe118b4d7f670cd571cea2f040a.jpg",
+   "1857080/ss_76bf7e94d865252aa73fb6e3299c8bac6be54e01.jpg"
+  ]
+ },
+ {
+  "slug": "bottled-by-bears",
+  "title": [
+   "熊一家的",
+   "蜂蜜攤"
+  ],
+  "name": "Bottled by Bears",
+  "zh": "",
+  "art": "cups",
+  "kind": "溫馨經營",
+  "year": 2026,
+  "maker": "monoii studio",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "幫熊熊一家顧蜂蜜農場，拆卡包收集蜜蜂，讓花田開滿，再把蜂蜜裝罐拿去賣。",
+  "good": [
+   "拆卡包會拿到不同的蜜蜂，很期待。",
+   "關掉遊戲，花也會繼續開。",
+   "步調自己決定，沒有人催。"
+  ],
+  "hour": "拆第一包蜜蜂卡，放進蜂巢，把第一罐蜂蜜賣給客人。",
+  "note": [
+   "大多時間在等，想一直操作的人會悶。",
+   "剛推出不久，內容還在增加。"
+  ],
+  "mood": "桌上擺著點心的下午",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/4390080/"
+   }
+  ],
+  "cover": "4390080/2d72fb041335f66b827b1ec3db8191c70aab4642/header_2x.jpg",
+  "shots": [
+   "4390080/da5820ac79234f3f1bbeb450702b21e27cf3e387/ss_da5820ac79234f3f1bbeb450702b21e27cf3e387.jpg",
+   "4390080/45347d0740daaabfc3971e3b5d63e54cdf8f02ff/ss_45347d0740daaabfc3971e3b5d63e54cdf8f02ff.jpg",
+   "4390080/7b7283a438a262683ce0a4b5092ee1981b5abf56/ss_7b7283a438a262683ce0a4b5092ee1981b5abf56.jpg"
+  ]
+ },
+ {
+  "slug": "samorost-3",
+  "title": [
+   "吹一支長笛，",
+   "聽植物說話"
+  ],
+  "name": "Samorost 3",
+  "zh": "銀河歷險記3",
+  "art": "trumpet",
+  "kind": "療癒解謎",
+  "year": 2016,
+  "maker": "Amanita Design",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "天上掉下一支魔笛。小矮人靠它聽見樹根、昆蟲和石頭的聲音，開著太空船到處探險。",
+  "good": [
+   "九個星球都像長滿青苔的標本。",
+   "點到什麼就發出聲音，常變成一首歌。",
+   "幾乎不用看文字。"
+  ],
+  "hour": "撿到魔笛，在自己的小星球上到處點，想辦法造出太空船。",
+  "note": [
+   "要到處點才知道能做什麼，沒耐心會煩。",
+   "音效很重要，記得戴耳機。"
+  ],
+  "mood": "想去很遠地方的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/421120/"
+   },
+   {
+    "name": "維基百科（英文），Samorost 3",
+    "url": "https://en.wikipedia.org/wiki/Samorost_3"
+   }
+  ],
+  "cover": "421120/253b95c0cb37a1b97d0073f09091395715e19775/header_2x.jpg",
+  "shots": [
+   "421120/ss_8af0d18541132ba1b7463e8887898c46f4e9e83c.jpg",
+   "421120/ss_7f54adbeefb8537f844c0eadcdf5a689cf30363c.jpg",
+   "421120/ss_7ea1bcecc7fe86fb923602cdc46d2d0d3d43544e.jpg"
+  ]
+ },
+ {
+  "slug": "rimworld",
+  "title": [
+   "三個人墜毀，",
+   "故事就開始"
+  ],
+  "name": "RimWorld",
+  "zh": "邊緣世界",
+  "art": "satellite",
+  "kind": "生存建造",
+  "year": 2018,
+  "maker": "Ludeon Studios",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "三個陌生人掉在邊疆星球上。你幫他們蓋房子、種田，天氣和脾氣卻常常不配合。",
+  "good": [
+   "每個人都有個性，會吵架、談戀愛、鬧情緒。",
+   "可以選說故事的人，想輕鬆就選友善的那位。",
+   "每一局都長得不一樣，工作坊還有大量模組。"
+  ],
+  "hour": "撿回散落的物資，蓋一間有床的小屋，趕快種下第一塊田。",
+  "note": [
+   "有受傷、手術和戰鬥，內容偏黑暗。",
+   "要學的東西很多，很容易玩到半夜。"
+  ],
+  "mood": "連假第一天",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/294100/"
+   },
+   {
+    "name": "維基百科（英文），RimWorld",
+    "url": "https://en.wikipedia.org/wiki/RimWorld"
+   }
+  ],
+  "cover": "294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header_2x.jpg",
+  "shots": [
+   "294100/80e383ef19353058791efe17a6485849246c9c17/ss_80e383ef19353058791efe17a6485849246c9c17.jpg",
+   "294100/a6158c5cef23ac8157b37dd3eb17f3c2d2649e93/ss_a6158c5cef23ac8157b37dd3eb17f3c2d2649e93.jpg",
+   "294100/788bf7f8f71014b2be28b3dfa11405a06a7fb49e/ss_788bf7f8f71014b2be28b3dfa11405a06a7fb49e.jpg"
+  ]
+ },
+ {
+  "slug": "cafe-master-story",
+  "title": [
+   "老咖啡店的",
+   "招牌套餐"
+  ],
+  "name": "Cafe Master Story",
+  "zh": "創意咖啡店物語",
+  "art": "cups",
+  "kind": "溫馨經營",
+  "year": 2023,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "接手一間懷舊的咖啡店，擺報紙架、立燈和吧檯，再用咖啡和紅茶調出自己的飲料。",
+  "good": [
+   "咖啡、牛奶、可可自己配，會試出新飲料。",
+   "飲料和餐點搭得好，套餐就會大賣。",
+   "生意好可以搬到新城鎮，認識新客人。"
+  ],
+  "hour": "擺好吧檯和桌椅，調出第一杯自創飲料，看客人的反應。",
+  "note": [
+   "步調慢，等客人上門的時間多。",
+   "料理要拿獎，得反覆試搭配。"
+  ],
+  "mood": "配一杯咖啡的早上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2427100/"
+   }
+  ],
+  "cover": "2427100/header.jpg",
+  "shots": [
+   "2427100/ss_a6c5265bc8709aee5453a2beca92c70a0b5ef4f0.jpg",
+   "2427100/ss_69ee6969f6a8d707fff5f8ee8a89e1db9580c893.jpg",
+   "2427100/ss_43be9d79b4f4bb742e10a3827e37d40bca8590b9.jpg"
+  ]
+ },
+ {
+  "slug": "rustys-retirement",
+  "title": [
+   "螢幕底下",
+   "有一塊田"
+  ],
+  "name": "Rusty's Retirement",
+  "zh": "",
+  "art": "computer",
+  "kind": "種田經營",
+  "year": 2024,
+  "maker": "Mister Morris Games",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "退休的機器人 Rusty 在你的螢幕最下面種田。你上班打字，他澆水、收菜。",
+  "good": [
+   "只占螢幕一小條，邊工作邊看。",
+   "可以買更多小機器人來幫忙。",
+   "有專注模式，會長得慢一點，不吵你。"
+  ],
+  "hour": "種下第一排紅蘿蔔，把視窗放好，回去做你的事。",
+  "note": [
+   "大多時候自己會動，操作不多。",
+   "東西賣出去慢慢存，急不來。"
+  ],
+  "mood": "上班或寫報告的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2666510/"
+   }
+  ],
+  "cover": "2666510/48f3782d6d4dcd996abb980f6c3b2b8ddc53cd5d/header_alt_assets_4_2x.jpg",
+  "shots": [
+   "2666510/ss_f15441bfd5758bae1c69fa51a068c9869d26a200.jpg",
+   "2666510/ss_3496a84df0dbe09dd5949e2e9d6b47892a80311f.jpg",
+   "2666510/ss_19d23f2a13644dc3a1d41825562d985b2362d937.jpg"
+  ]
+ },
+ {
+  "slug": "mayday-the-survival-island",
+  "title": [
+   "墜機之後，",
+   "二十四座島"
+  ],
+  "name": "Mayday: The Survival Island",
+  "zh": "",
+  "art": "compass",
+  "kind": "生存建造",
+  "year": 2026,
+  "maker": "Pequi Studios",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "墜機後你在陌生的島上醒來，附近還有二十三座島，每座都有自己的天氣和祕密。",
+  "good": [
+   "沒有強制目標，想蓋家或去探險都行。",
+   "打獵、釣魚、種田、養動物樣樣有。",
+   "島上有符號、圖騰和廢墟，等你拼出真相。"
+  ],
+  "hour": "撿樹枝和石頭做工具，搭一個能過夜的地方，去海邊釣第一條魚。",
+  "note": [
+   "會遇到野獸和守護者，要戰鬥。",
+   "遊戲剛推出不久，評價還在累積。"
+  ],
+  "mood": "想一個人漂流的假日",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1686230/"
+   }
+  ],
+  "cover": "1686230/0af62145e9929482bc43fe15f79791b8320ae542/header_2x.jpg",
+  "shots": [
+   "1686230/684d53aaa80559a73f3ea026a47905eda1b3b167/ss_684d53aaa80559a73f3ea026a47905eda1b3b167.jpg",
+   "1686230/f41d2fb11694d40e93b2e29aad4af1324508516a/ss_f41d2fb11694d40e93b2e29aad4af1324508516a.jpg",
+   "1686230/f31a4aaead5aad295bb13fe1a3e954c8dffc0c11/ss_f31a4aaead5aad295bb13fe1a3e954c8dffc0c11.jpg"
+  ]
+ },
+ {
+  "slug": "million-depth",
+  "title": [
+   "你不動，",
+   "敵人就不動"
+  ],
+  "name": "Million Depth",
+  "zh": "",
+  "art": "ladder",
+  "kind": "探索",
+  "year": 2025,
+  "maker": "Cyber Space Biotope",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "為了找唯一的朋友，女孩一層一層往地底掉。只要她站著不動，時間就停住。",
+  "good": [
+   "可以停下來慢慢想，不靠反應快。",
+   "武器和盾牌用零件自己拼。",
+   "每次往下的選擇，會改變她的結局。"
+  ],
+  "hour": "學會停下來看敵人的攻擊，拼好第一把武器，往下一層跳。",
+  "note": [
+   "武器會壞，要抓修理的時機。",
+   "劇情有點複雜，要玩好幾輪才拼得完整。"
+  ],
+  "mood": "想慢慢思考的深夜",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2555950/"
+   }
+  ],
+  "cover": "2555950/8db98d71aa3de6c10c4fe5160fc2ac03ed1802de/header_2x.jpg",
+  "shots": [
+   "2555950/ccc1e93f759c561d0051c9239907dbac9da66128/ss_ccc1e93f759c561d0051c9239907dbac9da66128.jpg",
+   "2555950/0fa30e768776d300d449be99cb1f412f66704590/ss_0fa30e768776d300d449be99cb1f412f66704590.jpg",
+   "2555950/57c74dcf0ecf58d4578ed5e4245dada9a0b7d6af/ss_57c74dcf0ecf58d4578ed5e4245dada9a0b7d6af.jpg"
+  ]
+ },
+ {
+  "slug": "dungeon-village-2",
+  "title": [
+   "勇者來了，",
+   "記得蓋旅館"
+  ],
+  "name": "Dungeon Village 2",
+  "zh": "冒險村物語2",
+  "art": "signpost",
+  "kind": "生存建造",
+  "year": 2023,
+  "maker": "Kairosoft",
+  "people": "1 人",
+  "view": "2D 斜俯視",
+  "lead": "勇者去打怪，你負責在村子裡蓋旅館、武器店和餐廳，讓他們願意住下來。",
+  "good": [
+   "送裝備給喜歡的勇者，看他越來越強。",
+   "怪物餵點心也能變朋友，還可以騎。",
+   "草原、雪國、魔界都能開新村子。"
+  ],
+  "hour": "蓋一間旅館和武器店，等第一批冒險者上門，派他們去打怪。",
+  "note": [
+   "打怪是自動的，你主要在旁邊幫忙。",
+   "設施越來越多，後面要常常換位置。"
+  ],
+  "mood": "想看小人打怪配點心的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1983710/"
+   }
+  ],
+  "cover": "1983710/header.jpg",
+  "shots": [
+   "1983710/ss_da6197691a59298dab513568fbab96f3f81d503e.jpg",
+   "1983710/ss_42c5b47297220decf1ab8fb8f0678c14d42e2379.jpg",
+   "1983710/ss_b0ab3845874b60abaf8e56a4456c389791e42287.jpg"
+  ]
+ },
+ {
+  "slug": "budgies-bug-shop",
+  "title": [
+   "虎皮鸚鵡",
+   "開店賣蟲"
+  ],
+  "name": "Budgie's Bug Shop",
+  "zh": "",
+  "art": "magnifier",
+  "kind": "動作經營",
+  "year": 2026,
+  "maker": "Moon Lagoon",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "按住滑鼠一揮，網子就抓到一群蟲。拿回店裡，排隊的虎皮鸚鵡會買光光。",
+  "good": [
+   "大約兩小時就能玩完，很輕巧。",
+   "五十多種昆蟲、十二個地點可以抓。",
+   "塗鴉風的畫，虎皮鸚鵡店員很忙很好笑。"
+  ],
+  "hour": "在草地上揮網抓蟲，回店裡賣掉，買一張大一點的網子。",
+  "note": [
+   "主角都是蟲，畫得很簡單，但怕蟲的人要考慮。",
+   "玩法單純，就是抓、賣、升級。"
+  ],
+  "mood": "午休想放空的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/4279120/"
+   }
+  ],
+  "cover": "4279120/943feba5b9645fb1bb5a8f65c5c569c15b7b6fda/header_2x.jpg",
+  "shots": [
+   "4279120/96847029d6e3d2d224d360663ae0b694b2132fbe/ss_96847029d6e3d2d224d360663ae0b694b2132fbe.jpg",
+   "4279120/58f32f7837b6dc5323edd7957c52d85056bb656d/ss_58f32f7837b6dc5323edd7957c52d85056bb656d.jpg",
+   "4279120/16356ebda9414bd6f670a51d5d431ec76acda9e1/ss_16356ebda9414bd6f670a51d5d431ec76acda9e1.jpg"
+  ]
+ },
+ {
+  "slug": "forts",
+  "title": [
+   "蓋好堡壘，",
+   "再拆對面的"
+  ],
+  "name": "Forts",
+  "zh": "進擊要塞",
+  "art": "shield",
+  "kind": "生存建造",
+  "year": 2017,
+  "maker": "EarthWork Games",
+  "people": "單人或多人",
+  "view": "2D 橫向",
+  "lead": "兩座木頭堡壘面對面。你一邊補牆一邊架砲，打中對的那根柱子，整座就垮下來。",
+  "good": [
+   "建築照物理來，亂蓋真的會歪、會倒。",
+   "單人戰役有 28 關，可以慢慢學。",
+   "最多八個人一起玩，場面很亂很好笑。"
+  ],
+  "hour": "蓋一座小堡壘，裝上機槍和迫擊砲，打垮第一個對手。",
+  "note": [
+   "蓋和打同時進行，手要快。",
+   "跟真人對戰很激烈，建議先玩單人戰役。"
+  ],
+  "mood": "想熱鬧一下的週末",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/410900/"
+   },
+   {
+    "name": "維基百科（英文），Forts",
+    "url": "https://en.wikipedia.org/wiki/Forts_(video_game)"
+   }
+  ],
+  "cover": "410900/header.jpg",
+  "shots": [
+   "410900/ss_9a9d74dd4328d836d8a57d12896e5901e51d78b5.jpg",
+   "410900/ss_0b80e2fd2aba26da62f70b7a4f1ed6bb426c5a04.jpg",
+   "410900/ss_8e5ef34600fa1d546ca45d39e8d6793356b827fc.jpg"
+  ]
+ },
+ {
+  "slug": "ooo",
+  "title": [
+   "毛毛蟲生下",
+   "兩顆炸彈"
+  ],
+  "name": "Öoo",
+  "zh": "",
+  "art": "alarm",
+  "kind": "解謎",
+  "year": 2025,
+  "maker": "NamaTakahashi",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "你是一隻會放炸彈的毛毛蟲，不會跳，只能用爆炸把自己彈上去、彈過去。",
+  "good": [
+   "全程沒有文字，看畫面就懂。",
+   "兩三小時可以玩完，每個房間都有新想法。",
+   "同一顆炸彈，會一直發現新用法。"
+  ],
+  "hour": "學會用炸彈把自己彈高，再發現原來還能這樣用。",
+  "note": [
+   "中間有些謎題會卡住，要停下來想。",
+   "沒有提示，全靠自己試。"
+  ],
+  "mood": "想被巧思逗笑的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2721890/"
+   }
+  ],
+  "cover": "2721890/67d5ccd1a6081e0291dc73cf1c2c9ebdaf6eed34/header_2x.jpg",
+  "shots": [
+   "2721890/ed3b9fbe13a5aaa947068e2a8aa4d448dbfc6f9d/ss_ed3b9fbe13a5aaa947068e2a8aa4d448dbfc6f9d.jpg",
+   "2721890/e8b6d556597e99691dba07d82564ca4b2c86fa0d/ss_e8b6d556597e99691dba07d82564ca4b2c86fa0d.jpg",
+   "2721890/ca3736a071b4c1ce6af986cbafb7ee1d995c4c4c/ss_ca3736a071b4c1ce6af986cbafb7ee1d995c4c4c.jpg"
+  ]
+ },
+ {
+  "slug": "craft-the-world",
+  "title": [
+   "帶一群矮人",
+   "往地底挖"
+  ],
+  "name": "Craft The World",
+  "zh": "",
+  "art": "ladder",
+  "kind": "生存建造",
+  "year": 2014,
+  "maker": "Dekovir Entertainment",
+  "people": "單人或多人合作",
+  "view": "2D 橫向",
+  "lead": "一開始只有一個矮人。你點哪裡，他就挖哪裡，再慢慢蓋出一座有床有廚房的要塞。",
+  "good": [
+   "一關就是一座島，從草地一路挖到岩漿。",
+   "配方分得很清楚，家具、食物、盔甲都能做。",
+   "有白天黑夜，天氣也會變。"
+  ],
+  "hour": "找到基本工具的配方，蓋一間能睡覺、能吃飯的小屋。",
+  "note": [
+   "你是下指令的人，不是直接操作矮人走路。",
+   "部落變大以後，會有怪物找上門。"
+  ],
+  "mood": "想看小人忙進忙出的時候",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/248390/"
+   }
+  ],
+  "cover": "248390/header.jpg",
+  "shots": [
+   "248390/ss_d0d2dbc49c4c1612480c83d76c66a03228bfdef3.jpg",
+   "248390/ss_bb3f70618e611d38bf54a5d93420df1f77648683.jpg",
+   "248390/ss_042e9b793287c69141fb50f2d1704c0dc1cceae2.jpg"
+  ]
+ },
+ {
+  "slug": "creaks",
+  "title": [
+   "房間牆後面",
+   "有一座豪宅"
+  ],
+  "name": "Creaks",
+  "zh": "嘎吱作響",
+  "art": "lamp",
+  "kind": "解謎",
+  "year": 2020,
+  "maker": "Amanita Design",
+  "people": "1 人",
+  "view": "2D 橫向",
+  "lead": "撕開壁紙，牆後面是一座巨大的老房子。會咬人的狗一照到光，就變成一個櫃子。",
+  "good": [
+   "怪物遇到光會變成家具，謎題都從這裡來。",
+   "畫面全是手繪，每層樓都值得停下來看。",
+   "可以照自己的步調慢慢解。"
+  ],
+  "hour": "鑽進牆後的通道，用燈光把第一隻機械狗變成家具。",
+  "note": [
+   "畫面陰暗，氣氛有點詭異，但不血腥。",
+   "後半段謎題比較難。"
+  ],
+  "mood": "下雨又想聽音樂的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/956030/"
+   },
+   {
+    "name": "維基百科（英文），Creaks",
+    "url": "https://en.wikipedia.org/wiki/Creaks_(video_game)"
+   }
+  ],
+  "cover": "956030/header.jpg",
+  "shots": [
+   "956030/ss_99590d8a1ca6cfffc063b7306de44289d898a297.jpg",
+   "956030/ss_abb7a954a4cfb350064f986ce2da08889737d794.jpg",
+   "956030/ss_c7ede8ea7945dcb97293a715ec5820996fbf7f58.jpg"
+  ]
+ },
+ {
+  "slug": "coffee-talk",
+  "title": [
+   "半夜開店，",
+   "精靈來喝茶"
+  ],
+  "name": "Coffee Talk",
+  "zh": "",
+  "art": "cups",
+  "kind": "溫馨經營",
+  "year": 2020,
+  "maker": "Toge Productions",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "在另一個西雅圖，咖啡店半夜才開門。精靈、獸人、人魚坐下來點飲料，說說心事。",
+  "good": [
+   "端錯飲料，故事會走向不同的地方。",
+   "音樂慵懶，像深夜廣播。",
+   "可以自己拉花，拉得醜也沒關係。"
+  ],
+  "hour": "幫第一位客人泡咖啡，聽她抱怨工作，記住她喜歡的口味。",
+  "note": [
+   "大部分時間在看對話。",
+   "沒有賺錢或開店的壓力。"
+  ],
+  "mood": "睡不著的半夜",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/914800/"
+   },
+   {
+    "name": "維基百科（英文），Coffee Talk",
+    "url": "https://en.wikipedia.org/wiki/Coffee_Talk_(video_game)"
+   }
+  ],
+  "cover": "914800/header.jpg",
+  "shots": [
+   "914800/ss_fb39356fdb31c360f81598801f6398fcf83a6324.jpg",
+   "914800/ss_f0dd19b6d6ddd5649417d0cf4a367b3d39aabe0d.jpg",
+   "914800/ss_c4253cfc283c92b932286b187ab342e4580bb055.jpg"
+  ]
+ },
+ {
+  "slug": "shapehero-factory",
+  "title": [
+   "工廠出產的",
+   "是小英雄"
+  ],
+  "name": "ShapeHero Factory",
+  "zh": "塗鴉英雄工廠",
+  "art": "pencil",
+  "kind": "生存建造",
+  "year": 2025,
+  "maker": "Asobism",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "圓形、三角形、方形送上輸送帶，拼在一起就變成會打仗的小英雄。",
+  "good": [
+   "不同形狀和顏色，會拼出不同的英雄。",
+   "打贏一波就能選新設施，工廠越蓋越順。",
+   "戰鬥自動進行，你只要顧好生產線。"
+  ],
+  "hour": "把圓形和三角形接上輸送帶，做出第一批英雄，守住大門。",
+  "note": [
+   "有時間限制，線接錯會手忙腳亂。",
+   "輸了要從頭來，但會留下永久的強化。"
+  ],
+  "mood": "喜歡輸送帶又想看打仗的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/2389040/"
+   }
+  ],
+  "cover": "2389040/header_tchinese_2x.jpg",
+  "shots": [
+   "2389040/ss_2c593fc56afdcb4f39d19b728c0b511fcd010005.jpg",
+   "2389040/e4d3432ace052c6365ffad0f6c56387ec5887c2b/ss_e4d3432ace052c6365ffad0f6c56387ec5887c2b.jpg",
+   "2389040/ss_560678bbb1964e837c95f70dc739778a6af59d62.jpg"
+  ]
+ },
+ {
+  "slug": "mini-motorways",
+  "title": [
+   "城市在長大，",
+   "你來畫馬路"
+  ],
+  "name": "Mini Motorways",
+  "zh": "",
+  "art": "car",
+  "kind": "解謎",
+  "year": 2021,
+  "maker": "Dinosaur Polo Club",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "房子和大樓一間一間冒出來，你用滑鼠畫路把它們接起來，塞車了就想辦法拆掉重畫。",
+  "good": [
+   "規則簡單，拖一條線就是一條路。",
+   "地圖照世界各地的城市做。",
+   "有不會輸的無限模式，可以慢慢畫。"
+  ],
+  "hour": "把紅房子接到紅大樓，紅車開始跑，接著應付第二種顏色。",
+  "note": [
+   "車越來越多，後面會有點緊張。",
+   "每一局最後都會塞車，目標是撐久一點。"
+  ],
+  "mood": "通勤塞車回到家以後",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1127500/"
+   },
+   {
+    "name": "維基百科（英文），Mini Motorways",
+    "url": "https://en.wikipedia.org/wiki/Mini_Motorways"
+   }
+  ],
+  "cover": "1127500/cb2bf5e828d15bf9c2fc46effd248badfccb3df2/header_2x.jpg",
+  "shots": [
+   "1127500/ss_5112a7df74fb2bb00e75735bf9cfe1daaad39c7c.jpg",
+   "1127500/ss_636dac8db5caad664a478398ac15e2ff8913a0ba.jpg",
+   "1127500/e24ff73761b2f12d8d2b00aa25dc8c43d19beb31/ss_e24ff73761b2f12d8d2b00aa25dc8c43d19beb31.jpg"
+  ]
+ },
+ {
+  "slug": "odd-realm",
+  "title": [
+   "在巨人胸口",
+   "蓋一座村子"
+  ],
+  "name": "Odd Realm",
+  "zh": "",
+  "art": "map",
+  "kind": "生存建造",
+  "year": 2024,
+  "maker": "Unknown Origin Games",
+  "people": "1 人",
+  "view": "2D 俯視",
+  "lead": "大災難過後，你選一個種族、挑一塊地，從幾個人開始重建王國。地底下有什麼沒人知道。",
+  "good": [
+   "五個種族的玩法和研究項目都不一樣。",
+   "地圖隨機生成，沙漠、海島、凍土都能住。",
+   "天氣和季節會跟著地區變化。"
+  ],
+  "hour": "挑一塊有水有樹的地，讓定居者砍樹、種田、蓋出第一間房。",
+  "note": [
+   "指揮整個村子，要管的事情不少。",
+   "挖太深會挖到不該醒的東西。"
+  ],
+  "mood": "有一整個下午的假日",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/688060/"
+   }
+  ],
+  "cover": "688060/68c63a8065b8df4f02fe6cad8c9146b0f4ba6138/header_2x.jpg",
+  "shots": [
+   "688060/1ffeccb6d9b54e1252c56639d83bbfa51a4ac087/ss_1ffeccb6d9b54e1252c56639d83bbfa51a4ac087.jpg",
+   "688060/e48a9fcc171528c40bbfbda8a17015c9a95f4d02/ss_e48a9fcc171528c40bbfbda8a17015c9a95f4d02.jpg",
+   "688060/9149fa317c383c57c58fab2baba34abeaca3b42f/ss_9149fa317c383c57c58fab2baba34abeaca3b42f.jpg"
+  ]
+ },
+ {
+  "slug": "coffee-talk-2",
+  "title": [
+   "同一間店，",
+   "多了兩種花"
+  ],
+  "name": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+  "zh": "",
+  "art": "flower",
+  "kind": "溫馨經營",
+  "year": 2023,
+  "maker": "Toge Productions",
+  "people": "1 人",
+  "view": "2D 固定畫面",
+  "lead": "深夜咖啡店再次開門，老客人回來了，菜單上多了洛神花和蝶豆花，茶會變顏色。",
+  "good": [
+   "客人忘了東西，可以收好再還給他。",
+   "新飲料用了洛神花和蝶豆花，顏色很漂亮。",
+   "沒玩過第一集也看得懂。"
+  ],
+  "hour": "幫老朋友泡杯熱的，認識新客人，試試看蝶豆花茶。",
+  "note": [
+   "一樣是看故事為主，操作很少。",
+   "先玩第一集，感情會更深。"
+  ],
+  "mood": "外面下雨的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/1663220/"
+   }
+  ],
+  "cover": "1663220/header.jpg",
+  "shots": [
+   "1663220/ss_326291f6c211a54271ad972b28280d604c6b8018.jpg",
+   "1663220/ss_a58df0fb8911873d0a5379c6222a778d09a04fd3.jpg",
+   "1663220/ss_692091c94397156816974d1232d7b3628b85c636.jpg"
+  ]
+ },
+ {
+  "slug": "barotrauma",
+  "title": [
+   "冰洋底下的",
+   "破潛水艇"
+  ],
+  "name": "Barotrauma",
+  "zh": "潛淵症",
+  "art": "anchor",
+  "kind": "生存建造",
+  "year": 2023,
+  "maker": "FakeFish、Undertow Games",
+  "people": "單人或多人合作",
+  "view": "2D 橫向",
+  "lead": "在木星的衛星上，大家擠在一艘潛水艇裡。有人開船、有人修管線，外面有東西在游。",
+  "good": [
+   "每個人都有職業和工作，合作起來很熱鬧。",
+   "漏水、失火、停電會連在一起發生。",
+   "內建編輯器，可以自己設計潛水艇。"
+  ],
+  "hour": "選一個職業上船，學會看聲納、補破洞，跑完第一趟任務。",
+  "note": [
+   "氣氛恐怖，有血和怪物，會緊張。",
+   "單人也能玩，跟朋友一起比較有趣。",
+   "系統很複雜，前面要花時間學。"
+  ],
+  "mood": "朋友剛好都在線上的晚上",
+  "sources": [
+   {
+    "name": "Steam 商店頁",
+    "url": "https://store.steampowered.com/app/602960/"
+   },
+   {
+    "name": "維基百科（英文），Barotrauma",
+    "url": "https://en.wikipedia.org/wiki/Barotrauma_(video_game)"
+   }
+  ],
+  "cover": "602960/bd34b7fa12a601bbd34406856c94665bdfa84177/header_tchinese_2x.jpg",
+  "shots": [
+   "602960/ss_cdf5cbde141fb93a0b23c6adca5378f73e1beeca.jpg",
+   "602960/ss_3f76fab8878cc134ec1e0032ab91797eed96722d.jpg",
+   "602960/ss_c56f6f41ab1ec9f98bd449fa7167ec3456dcd306.jpg"
+  ]
  }
 ]
