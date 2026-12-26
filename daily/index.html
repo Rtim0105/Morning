@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="昱報">
 <meta property="og:title" content="昱報《號外》">
-<meta property="og:description" content="每天早上更新，電影、AI、動漫和電玩新聞。">
+<meta property="og:description" content="每天早上更新，AI、電影、動漫、電玩和嘻哈新聞。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/daily/">
 <meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?2">
 <meta property="og:image:width" content="1200">
@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.png?2">
 <link rel="apple-touch-icon" href="../icon.png?2">
-<meta name="claude:search" content="號外，每天早上更新的繁體中文電子雜誌，復古舊紙、撕紙拼貼和網點黑白剪貼圖，可以像翻書一樣翻頁，收錄 AI、電影、動漫與電玩新聞。手機左右滑動翻頁，電腦滿版攤開兩頁，每則附原文連結。">
+<meta name="claude:search" content="號外，每天早上更新的繁體中文電子雜誌，復古舊紙、撕紙拼貼和網點黑白剪貼圖，可以像翻書一樣翻頁，收錄 AI、電影、動漫、電玩與嘻哈新聞。手機左右滑動翻頁，電腦滿版攤開兩頁，每則附原文連結。">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@500;600;900&display=swap">
 <style>
 :root{--paper:#ece2cb;--ink:#1c1816;--red:#b43725;--blue:#1f4a7c;--gold:#d9a02a;--olive:#4a5231;--hei:"Chiron Hei HK","Noto Sans TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK",sans-serif}
@@ -265,6 +265,23 @@ data-art 可放一或兩個圖名，用空格分開。執行 node art.js 看今�
 </article>
 </div>
 </section>
+
+<section id="hiphop">
+<h2>頑童回到<br>新生橋下</h2>
+<div class="panel"><p class="topic">嘻哈</p>
+<article data-art="floppy radio">
+<p>頑童 MJ116 的新歌〈Y2K〉用饒舌細數千禧年代，寫進神奇寶貝、即時通和 MP3。MV 回到他們以前辦派對的新生橋下拍，凌晨 5 點開工，連拍 20 個小時，小春笑說能躺的他都行。</p>
+<p class="note">台北大巨蛋演唱會在明年 3 月 20、21 日，限會員購票，1 月 16 日開放所有會員購買。</p>
+<p class="src">12月24日，中央社<br><a href="https://www.cna.com.tw/news/amov/202612240215.aspx">閱讀原文</a></p>
+</article>
+<article data-art="mic">
+<h3>比杰重返賽場，<br>想唱進大巨蛋</h3>
+<p>饒舌歌手比杰回到《大嘻哈時代3》比賽。他國小迷上周杰倫的〈牛仔很忙〉，在家猛練快歌，媽媽卻說那是後面加速的。第一季報名被刷掉，第二季才入選，從此走上職業饒舌這條路。</p>
+<p class="note">節目每週六晚間 10 點在三立都會台首播，週三晚間 9 點在官方 YouTube 頻道播出。</p>
+<p class="src">12月25日，中央社<br><a href="https://www.cna.com.tw/news/amov/202612250138.aspx">閱讀原文</a></p>
+</article>
+</div>
+</section>
 </main>
 
 <!-- 固定素材：舊紙的資料很長，原樣保留，不要讀。剪貼圖放在 art 資料夾，原創 3D 算圖 -->
@@ -406,7 +423,7 @@ const wide = t => [...t].reduce((n, c) => n + (/[\u0000-\u024f]/.test(c) ? .62 :
 const most = h => Math.max(...lines(h).map(wide));
 const split = h => lines(h).map(x => `<em>${x}</em>`).join('');
 const body = a => { const c = a.cloneNode(true); $$('h3,svg.art', c).forEach(x => x.remove()); const p = $('p:not(.note):not(.src)', c); p.className = /^[\u4e00-\u9fff]/.test(p.textContent.trim()) ? 'txt cap' : 'txt'; return c.innerHTML };
-const SPARE = { lead: ['flower', 'megaphone', 'newspaper'], ai: ['chip', 'computer', 'gears', 'robot'], film: ['reel', 'projector', 'popcorn'], anime: ['tv', 'mask', 'brushes'], game: ['joystick', 'dice', 'handheld'], care: ['cups', 'radio', 'house'] };
+const SPARE = { lead: ['flower', 'megaphone', 'newspaper'], ai: ['chip', 'computer', 'gears', 'robot'], film: ['reel', 'projector', 'popcorn'], anime: ['tv', 'mask', 'brushes'], game: ['joystick', 'dice', 'handheld'], hiphop: ['mic', 'vinyl', 'headphones', 'radio'], care: ['cups', 'radio', 'house'] };
 const known = new Set([...document.styleSheets].flatMap(s => { try { return [...s.cssRules].map(r => r.selectorText || '') } catch { return [] } }).filter(x => x.startsWith('.k-')).map(x => x.slice(3)));
 const arts = (el, id, i) => { let n = (el.dataset.art || '').split(/\s+/).filter(x => known.has(x)); if (!n.length) { const s = (SPARE[id] || ['flower']).filter(x => known.has(x)); n = [s[(daySeed + i) % s.length]] } return n.slice(0, 2) };
 // 一張或兩張剪貼圖；也可以在文章裡放自己畫的 <svg class="art">

@@ -2,7 +2,7 @@
 // 用法：await Pack('檔名', [c => {...}, c => {...}])，每個函式畫一頁。座標以 1240 x 1754 為準
 {
 const K = 1.36, W = 1240, H = 1754, F = { hei: '"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif', ming: '"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif', sign: '"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif' };
-const INK = '#1c1816', NOSTART = '，。、；：？！」』）》％', NOEND = '「『（《';
+const INK = '#1c1816', NOSTART = '，。、；：？！」』）》〉％', NOEND = '「『（《〈';
 const pen = (g, seen, hot = []) => {
   const font = o => { const f = `${o.w || (o.f === 'sign' ? 400 : 600)} ${o.s}px ${F[o.f || 'hei']}`; g.font = f; g.fillStyle = o.c || INK; g.textAlign = o.a || 'left'; g.textBaseline = 'alphabetic'; return f };
   const c = {
