@@ -72,4 +72,4 @@ html.big:is([data-col=music],[data-col=case],[data-col=play],[data-col=far]) :is
 /* 讀完接下一個專欄 */
 .big .bye p.on{font-size:calc(11*var(--q));line-height:1.15;font-weight:900;text-align:center}.big .end.nxt .in{position:absolute;inset:0;padding:0!important;zoom:1}.big .nx{line-break:auto}
 /* 首頁：這一期讀過的專欄變淡，還沒讀的維持原色加「新刊」 */
-.big .mag.read .cv{background:color-mix(in srgb,var(--t) 30%,#fff)!important}.big .mag.read .cv b{opacity:.45}.big .mag.read .cv q{opacity:.75}.big .mag.read .cv img{opacity:.35}
+.big .mag.read .cv{background:color-mix(in srgb,var(--t) 48%,#fff)!important}.big .mag.read .cv b{opacity:.6}.big .mag.read .cv q{opacity:.85}.big .mag.read .cv img{opacity:.5}
