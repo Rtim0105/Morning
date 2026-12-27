@@ -2943,7 +2943,7 @@
   },
   "lead": "扁扁的鯊魚，臉邊長滿像珊瑚的鬍鬚，全身都是花紋，趴著就不見了。",
   "cm": 180,
-  "size": "最長 1.8 公尺",
+  "size": "多半約 1.2 公尺，有紀錄到 1.8 公尺",
   "home": "澳洲北部和新幾內亞的珊瑚礁",
   "eat": "魚、甲殼類和頭足類",
   "odd": "牠搖尾巴，假裝是一條小魚。",
@@ -2957,6 +2957,10 @@
    {
     "name": "維基百科（英文），Tasselled wobbegong",
     "url": "https://en.wikipedia.org/wiki/Tasselled_wobbegong"
+   },
+   {
+    "name": "佛羅里達自然史博物館",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/tasselled-wobbegong/"
    }
   ]
  },

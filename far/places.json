@@ -92,6 +92,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Setenil_de_las_Bodegas"
+   },
+   {
+    "name": "聯合新聞網旅遊",
+    "url": "https://travel.udn.com/travel/story/7168/9604724"
    }
   ]
  },
@@ -238,6 +242,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Whittier,_Alaska"
+   },
+   {
+    "name": "NPR，2015",
+    "url": "https://www.npr.org/2015/01/18/378162264/welcome-to-whittier-alaska-a-community-under-one-roof"
    }
   ]
  },
@@ -2207,6 +2215,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Matmata,_Tunisia"
+   },
+   {
+    "name": "突尼西亞文化旅遊研究，2024",
+    "url": "https://doi.org/10.21071/riturem.v8i1.17300"
    }
   ]
  },
@@ -2226,7 +2238,7 @@
    },
    {
     "k": "國王在位",
-    "v": "477 到 495 年"
+    "v": "5 世紀後半"
    },
    {
     "k": "壁畫",
@@ -2253,6 +2265,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Sigiriya"
+   },
+   {
+    "name": "美國國家醫學圖書館論文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13148252/"
    }
   ]
  },
@@ -2399,6 +2415,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Reynisfjara"
+   },
+   {
+    "name": "歐洲新聞台，2022",
+    "url": "https://www.euronews.com/2022/07/21/iceland-alarm-sounded-over-beautiful-but-deadly-black-sand-beach-and-sneaker-waves"
    }
   ]
  },
@@ -2741,6 +2761,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Salt_Cathedral_of_Zipaquir%C3%A1"
+   },
+   {
+    "name": "NPR，2019",
+    "url": "https://www.npr.org/2019/04/20/714609074/colombias-salt-cathedral-is-a-marvel-of-architecture-and-a-popular-house-of-wors"
    }
   ]
  },
@@ -3387,6 +3411,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Blue_Pond_(Biei)"
+   },
+   {
+    "name": "聯合新聞網旅遊",
+    "url": "https://travel.udn.com/travel/story/9650/9314036"
    }
   ]
  },
@@ -3483,6 +3511,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Mount_Nemrut"
+   },
+   {
+    "name": "歐洲新聞台，2026",
+    "url": "https://www.euronews.com/2026/09/15/turkiye-most-surprising-destinations"
    }
   ]
  },
@@ -3629,6 +3661,10 @@
    {
     "name": "維基百科（英文）",
     "url": "https://en.wikipedia.org/wiki/Las_Lajas_Shrine"
+   },
+   {
+    "name": "拉斯拉哈斯聖堂研究，2024",
+    "url": "https://doi.org/10.19053/uptc.01203053.v43.n77.2024.16202"
    }
   ]
  },
