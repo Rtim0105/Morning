@@ -96,8 +96,7 @@ for (const c of COLUMNS) (async () => {
   q.style.whiteSpace = 'pre-line'; q.textContent = t.title.join('\n'); q.style.setProperty('--w', Math.max(7, ...t.title.map(x => x.length))); cv.append(q);
   if (t.art) { const m = cv.querySelector('img') || cv.appendChild(new Image()); m.alt = ''; m.src = t.art }
   if (seen(c.dir) !== t.date) { const p = document.createElement('span'); p.className = 'pin'; p.textContent = '新刊'; el.prepend(p) }
-  else el.classList.add('read');
-  el.read = () => { seen(c.dir, t.date); el.classList.add('read') }; el.addEventListener('click', el.read);
+  el.read = () => seen(c.dir, t.date); el.addEventListener('click', el.read);
   const cs = getComputedStyle(el); el.sheet = { dir: c.dir, name: c.name, tint: c.tint, ink: c.ink, strip: cs.getPropertyValue('--s').trim(), sk: cs.getPropertyValue('--sk').trim(), title: t.title, art: cv.querySelector('img')?.src || '' };
 })().catch(() => {});
 }
