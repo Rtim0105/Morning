@@ -30,6 +30,10 @@
    {
     "name": "維基百科（英文），Costasiella kuroshimae",
     "url": "https://en.wikipedia.org/wiki/Costasiella_kuroshimae"
+   },
+   {
+    "name": "軟體動物研究期刊，2014",
+    "url": "https://doi.org/10.1093/mollus/eyu026"
    }
   ]
  },
@@ -65,6 +69,10 @@
    {
     "name": "維基百科（英文），Common potoo",
     "url": "https://en.wikipedia.org/wiki/Common_potoo"
+   },
+   {
+    "name": "新熱帶鳥類學期刊，2016",
+    "url": "https://doi.org/10.58843/ornneo.v27i0.47"
    }
   ],
   "tall": true
@@ -453,6 +461,10 @@
    {
     "name": "維基百科（英文），Black and rufous sengi",
     "url": "https://en.wikipedia.org/wiki/Black_and_rufous_sengi"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Rhynchocyon_petersi/"
    }
   ]
  },
@@ -725,6 +737,10 @@
    {
     "name": "維基百科（英文），Spoon-billed sandpiper",
     "url": "https://en.wikipedia.org/wiki/Spoon-billed_sandpiper"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Eurynorhynchus_pygmeus/"
    }
   ]
  },
@@ -760,6 +776,10 @@
    {
     "name": "維基百科（英文），Gharial",
     "url": "https://en.wikipedia.org/wiki/Gharial"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Gavialis_gangeticus/"
    }
   ]
  },
@@ -787,7 +807,7 @@
   "odd": "那根角是左邊的犬齒，直接穿過嘴唇長出來。",
   "why": "公的兩三歲時，左上方的牙齒會穿出嘴唇，一輩子都在長。科學家大多認為，這是用來展現地位的，就像公鹿的角。",
   "more": [
-   "可以潛到 2,370 公尺深，是潛得很深的鯨魚。",
+   "可以潛到 1,800 公尺以下，是潛得很深的鯨魚。",
    "偶爾會長出兩根角。",
    "1990 年左右發現過牠和白鯨生的混血。"
   ],
@@ -795,6 +815,10 @@
    {
     "name": "維基百科（英文），Narwhal",
     "url": "https://en.wikipedia.org/wiki/Narwhal"
+   },
+   {
+    "name": "PLoS Computational Biology，2019",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6417660/"
    }
   ]
  },
@@ -1012,7 +1036,7 @@
   "lead": "扁扁的三角形身體，四支腳似的鰭撐在海底，嘴唇紅得像剛擦口紅。",
   "cm": 40,
   "size": "最長 40 公分",
-  "home": "加拉巴哥群島附近的海底",
+  "home": "加拉巴哥群島、祕魯和厄瓜多外海",
   "eat": "小魚、蝦、蟹和螺",
   "odd": "牠不太會游泳，用鰭在海底一步一步走。",
   "why": "胸鰭、腹鰭和臀鰭都變得像腳。長大後，背鰭變成一根突起，科學家推測是用來吸引獵物靠近的。",
@@ -1025,6 +1049,10 @@
    {
     "name": "維基百科（英文），Red-lipped batfish",
     "url": "https://en.wikipedia.org/wiki/Red-lipped_batfish"
+   },
+   {
+    "name": "魚類學期刊論文，2022",
+    "url": "https://doi.org/10.3897/aiep.52.86543"
    }
   ]
  },
@@ -1137,6 +1165,10 @@
    {
     "name": "維基百科（英文），Bush dog",
     "url": "https://en.wikipedia.org/wiki/Bush_dog"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Speothos_venaticus/"
    }
   ]
  },
@@ -1405,6 +1437,10 @@
    {
     "name": "維基百科（英文），Uroplatus phantasticus",
     "url": "https://en.wikipedia.org/wiki/Uroplatus_phantasticus"
+   },
+   {
+    "name": "非洲爬蟲期刊，2012",
+    "url": "https://doi.org/10.1080/21564574.2012.729761"
    }
   ]
  },
@@ -1478,6 +1514,10 @@
    {
     "name": "維基百科（英文），Armadillo girdled lizard",
     "url": "https://en.wikipedia.org/wiki/Armadillo_girdled_lizard"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Cordylus_cataphractus/"
    }
   ]
  },
@@ -1552,6 +1592,10 @@
    {
     "name": "維基百科（英文），Marvelous spatuletail",
     "url": "https://en.wikipedia.org/wiki/Marvelous_spatuletail"
+   },
+   {
+    "name": "The Auk 論文，2009",
+    "url": "https://doi.org/10.1525/auk.2009.08216"
    }
   ]
  },
@@ -1664,6 +1708,10 @@
    {
     "name": "維基百科（英文），Markhor",
     "url": "https://en.wikipedia.org/wiki/Markhor"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Capra_falconeri/"
    }
   ],
   "tall": true
@@ -1703,6 +1751,10 @@
    {
     "name": "維基百科（英文），Seahorse",
     "url": "https://en.wikipedia.org/wiki/Seahorse"
+   },
+   {
+    "name": "海洋生態期刊論文，2011",
+    "url": "https://doi.org/10.3354/meps09471"
    }
   ]
  },
@@ -1737,6 +1789,10 @@
    {
     "name": "維基百科（英文），Southern elephant seal",
     "url": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Mirounga_leonina/"
    }
   ]
  },
@@ -2158,6 +2214,10 @@
    {
     "name": "維基百科（英文），Gerenuk",
     "url": "https://en.wikipedia.org/wiki/Gerenuk"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Litocranius_walleri/"
    }
   ],
   "tall": true
@@ -2233,6 +2293,10 @@
    {
     "name": "維基百科（英文），Pig-nosed turtle",
     "url": "https://en.wikipedia.org/wiki/Pig-nosed_turtle"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Carettochelys_insculpta/"
    }
   ]
  },
@@ -2500,6 +2564,10 @@
    {
     "name": "維基百科（英文），Roseate spoonbill",
     "url": "https://en.wikipedia.org/wiki/Roseate_spoonbill"
+   },
+   {
+    "name": "美國國家公園管理局",
+    "url": "https://www.nps.gov/ever/learn/nature/roseatespoonbill.htm"
    }
   ],
   "tall": true
@@ -2575,6 +2643,10 @@
    {
     "name": "維基百科（英文），Rhinoceros hornbill",
     "url": "https://en.wikipedia.org/wiki/Rhinoceros_hornbill"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Buceros_rhinoceros/"
    }
   ],
   "tall": true
@@ -2648,6 +2720,10 @@
    {
     "name": "維基百科（英文），Hamerkop",
     "url": "https://en.wikipedia.org/wiki/Hamerkop"
+   },
+   {
+    "name": "Ostrich 論文，1986",
+    "url": "https://doi.org/10.1080/00306525.1986.9633660"
    }
   ],
   "tall": true
@@ -2726,6 +2802,10 @@
    {
     "name": "維基百科（日文），アオアズマヤドリ",
     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%AA%E3%82%A2%E3%82%BA%E3%83%9E%E3%83%A4%E3%83%89%E3%83%AA"
+   },
+   {
+    "name": "行為生態學期刊，2008",
+    "url": "https://doi.org/10.1093/beheco/arn010"
    }
   ]
  },
@@ -2799,6 +2879,10 @@
    {
     "name": "維基百科（英文），Resplendent quetzal",
     "url": "https://en.wikipedia.org/wiki/Resplendent_quetzal"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Pharomachrus_mocinno/"
    }
   ],
   "tall": true
@@ -2834,6 +2918,10 @@
    {
     "name": "維基百科（英文），Quokka",
     "url": "https://en.wikipedia.org/wiki/Quokka"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Setonix_brachyurus/"
    }
   ],
   "tall": true
@@ -3129,7 +3217,7 @@
   "odd": "小時候沒有緞帶，四歲才會長出來。",
   "why": "牠每次換毛，有的地方變深，有的地方變淺，換了三年，到四歲花紋才清楚。公的顏色比較深，對比更強。",
   "more": [
-   "會潛到 200 公尺深找吃的。",
+   "可以潛到 600 公尺深找吃的。",
    "喜歡自己一隻，不成群。",
    "1969 年開始限制獵捕後，現在大約有 25 萬隻。"
   ],
@@ -3137,6 +3225,10 @@
    {
     "name": "維基百科（英文），Ribbon seal",
     "url": "https://en.wikipedia.org/wiki/Ribbon_seal"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Histriophoca_fasciata/"
    }
   ]
  },
@@ -3249,6 +3341,10 @@
    {
     "name": "維基百科（英文），Alligator snapping turtle",
     "url": "https://en.wikipedia.org/wiki/Alligator_snapping_turtle"
+   },
+   {
+    "name": "密西根大學動物資料庫",
+    "url": "https://animaldiversity.org/accounts/Macrochelys_temminckii/"
    }
   ]
  },
@@ -3364,6 +3460,10 @@
    {
     "name": "維基百科（英文），Kiwi (bird)",
     "url": "https://en.wikipedia.org/wiki/Kiwi_(bird)"
+   },
+   {
+    "name": "野生動物研究期刊，1999",
+    "url": "https://doi.org/10.1071/wr97091"
    }
   ],
   "tall": true
