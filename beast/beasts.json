@@ -100,6 +100,10 @@
    {
     "name": "維基百科（英文），Honduran white bat",
     "url": "https://en.wikipedia.org/wiki/Honduran_white_bat"
+   },
+   {
+    "name": "PLoS One 論文，2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34379619/"
    }
   ]
  },
@@ -125,7 +129,7 @@
   "home": "哈薩克、俄羅斯和蒙古的草原",
   "eat": "各種草，有些對其他動物有毒",
   "odd": "哈薩克的族群一度只剩兩萬多隻，後來又長回三百多萬隻。",
-  "why": "2003 年哈薩克只剩大約 2 萬 1 千隻，2015 年又因為細菌感染死了十幾萬隻。加強取締盜獵、設立保護區之後，2025 年春天的調查估計已經有 390 萬隻成體。",
+  "why": "2003 年哈薩克只剩大約 2 萬 1 千隻，2015 年又因為細菌感染死了大約二十萬隻。加強取締盜獵、設立保護區之後，2025 年春天的調查估計已經有 390 萬隻成體。",
   "more": [
    "冬天的毛比夏天長很多，顏色也變淡。",
    "只有公的有角，角是半透明的蠟色。",
@@ -135,6 +139,10 @@
    {
     "name": "維基百科（英文），Saiga antelope",
     "url": "https://en.wikipedia.org/wiki/Saiga_antelope"
+   },
+   {
+    "name": "Emerg Infect Dis 論文，2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31107235/"
    }
   ],
   "tall": true
@@ -170,6 +178,10 @@
    {
     "name": "維基百科（英文），Hoatzin",
     "url": "https://en.wikipedia.org/wiki/Hoatzin"
+   },
+   {
+    "name": "Science 論文，1989",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17747887/"
    }
   ],
   "tall": true
@@ -206,6 +218,10 @@
    {
     "name": "維基百科（英文），Lowland streaked tenrec",
     "url": "https://en.wikipedia.org/wiki/Lowland_streaked_tenrec"
+   },
+   {
+    "name": "Zoolog Sci 論文，2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20443690/"
    }
   ]
  },
@@ -240,6 +256,10 @@
    {
     "name": "維基百科（英文），Clione limacina",
     "url": "https://en.wikipedia.org/wiki/Clione_limacina"
+   },
+   {
+    "name": "J Comp Physiol A 論文，1995",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7623295/"
    }
   ],
   "tall": true
@@ -315,6 +335,10 @@
    {
     "name": "維基百科（英文），Okapi",
     "url": "https://en.wikipedia.org/wiki/Okapi"
+   },
+   {
+    "name": "J Morphol 論文，2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38825877/"
    }
   ],
   "tall": true
@@ -351,6 +375,10 @@
    {
     "name": "維基百科（英文），Leafy seadragon",
     "url": "https://en.wikipedia.org/wiki/Leafy_seadragon"
+   },
+   {
+    "name": "Sci China Life Sci 論文，2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37204606/"
    }
   ]
  },
@@ -500,6 +528,10 @@
    {
     "name": "維基百科（英文），Pink fairy armadillo",
     "url": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo"
+   },
+   {
+    "name": "Zoo Biol 論文，2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20648566/"
    }
   ]
  },
@@ -536,6 +568,10 @@
    {
     "name": "維基百科（英文），Shoebill",
     "url": "https://en.wikipedia.org/wiki/Shoebill"
+   },
+   {
+    "name": "PNAS 論文，1994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7937906/"
    }
   ]
  },
@@ -571,6 +607,10 @@
    {
     "name": "維基百科（英文），Ocean sunfish",
     "url": "https://en.wikipedia.org/wiki/Ocean_sunfish"
+   },
+   {
+    "name": "Bioinspir Biomim 論文，2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40997902/"
    }
   ]
  },
@@ -606,6 +646,10 @@
    {
     "name": "維基百科（英文），Greater bilby",
     "url": "https://en.wikipedia.org/wiki/Greater_bilby"
+   },
+   {
+    "name": "Comp Biochem Physiol A 論文，2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12443940/"
    }
   ]
  },
@@ -641,6 +685,10 @@
    {
     "name": "維基百科（英文），Macropinna",
     "url": "https://en.wikipedia.org/wiki/Macropinna"
+   },
+   {
+    "name": "Curr Biol 論文，2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35349807/"
    }
   ]
  },
@@ -781,6 +829,10 @@
    {
     "name": "維基百科（英文），Odontodactylus scyllarus",
     "url": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus"
+   },
+   {
+    "name": "J Exp Biol 論文，2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16169943/"
    }
   ]
  },
@@ -816,6 +868,10 @@
    {
     "name": "維基百科（英文），Numbat",
     "url": "https://en.wikipedia.org/wiki/Numbat"
+   },
+   {
+    "name": "Physiol Biochem Zool 論文，2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15449235/"
    }
   ]
  },
@@ -850,6 +906,10 @@
    {
     "name": "維基百科（英文），Cyclopterus",
     "url": "https://en.wikipedia.org/wiki/Cyclopterus"
+   },
+   {
+    "name": "J Fish Biol 論文，2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35781815/"
    }
   ]
  },
@@ -886,6 +946,10 @@
    {
     "name": "維基百科（英文），Southern cassowary",
     "url": "https://en.wikipedia.org/wiki/Southern_cassowary"
+   },
+   {
+    "name": "Sci Rep 論文，2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41735462/"
    }
   ]
  },
@@ -922,6 +986,10 @@
    {
     "name": "維基百科（英文），Draco volans",
     "url": "https://en.wikipedia.org/wiki/Draco_volans"
+   },
+   {
+    "name": "PLoS One 論文，2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29236777/"
    }
   ]
  },
@@ -992,6 +1060,10 @@
    {
     "name": "維基百科（英文），Emperor tamarin",
     "url": "https://en.wikipedia.org/wiki/Emperor_tamarin"
+   },
+   {
+    "name": "Am J Primatol 論文，2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12910465/"
    }
   ]
  },
@@ -1026,6 +1098,10 @@
    {
     "name": "維基百科（英文），Thorny devil",
     "url": "https://en.wikipedia.org/wiki/Thorny_devil"
+   },
+   {
+    "name": "R Soc Open Sci 論文，2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28989762/"
    }
   ]
  },
@@ -1096,6 +1172,10 @@
    {
     "name": "維基百科（英文），Sword-billed hummingbird",
     "url": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
+   },
+   {
+    "name": "Proc Biol Sci 論文，2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25274372/"
    }
   ]
  },
@@ -1131,6 +1211,10 @@
    {
     "name": "維基百科（英文），Eastern quoll",
     "url": "https://en.wikipedia.org/wiki/Eastern_quoll"
+   },
+   {
+    "name": "Zoo Biol 論文，2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23606336/"
    }
   ]
  },
@@ -1166,6 +1250,10 @@
    {
     "name": "維基百科（英文），Short-beaked echidna",
     "url": "https://en.wikipedia.org/wiki/Short-beaked_echidna"
+   },
+   {
+    "name": "Brain Behav Evol 論文，2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22179203/"
    }
   ]
  },
@@ -1193,13 +1281,17 @@
   "why": "公鳥在森林裡堆幾個圓圓的土丘當舞台，把尾巴整個張開，一邊跳舞一邊唱。學得越多，越能吸引母鳥。",
   "more": [
    "牠是世界上最大的鳴禽之一。",
-   "一年可以翻動每公頃 200 公噸的落葉和土。",
+   "一年可以翻動每公頃 大約 155 公噸的落葉和土。",
    "澳洲的 10 分錢硬幣上就是牠。"
   ],
   "sources": [
    {
     "name": "維基百科（英文），Superb lyrebird",
     "url": "https://en.wikipedia.org/wiki/Superb_lyrebird"
+   },
+   {
+    "name": "J Anim Ecol 論文，2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40038848/"
    }
   ],
   "tall": true
@@ -1225,7 +1317,7 @@
   "home": "北大西洋的浮冰",
   "eat": "魚、磷蝦和小型甲殼類",
   "odd": "寶寶只喝四天奶，是哺乳類裡最短的。",
-  "why": "媽媽的奶有六成是脂肪，寶寶一天胖 7 公斤，四天體重就變兩倍。冰會裂、會漂走，長得快才安全。",
+  "why": "媽媽的奶有六成是脂肪，寶寶一天胖 6 到 7 公斤，四天體重將近兩倍。冰會裂、會漂走，長得快才安全。",
   "more": [
    "氣囊平常垂在上唇前面，吹起來才變大。",
    "有的可以潛到 1,000 公尺以下，待 52 分鐘。",
@@ -1235,6 +1327,10 @@
    {
     "name": "維基百科（英文），Hooded seal",
     "url": "https://en.wikipedia.org/wiki/Hooded_seal"
+   },
+   {
+    "name": "J Comp Physiol B 論文，1999",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10549140/"
    }
   ]
  },
@@ -1269,6 +1365,10 @@
    {
     "name": "維基百科（英文），Patagonian mara",
     "url": "https://en.wikipedia.org/wiki/Patagonian_mara"
+   },
+   {
+    "name": "Parasitology 論文，1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9550220/"
    }
   ],
   "tall": true
@@ -1340,6 +1440,10 @@
    {
     "name": "維基百科（英文），Binturong",
     "url": "https://en.wikipedia.org/wiki/Binturong"
+   },
+   {
+    "name": "Naturwissenschaften 論文，2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27056047/"
    }
   ]
  },
@@ -1409,6 +1513,10 @@
    {
     "name": "維基百科（英文），Malayan tapir",
     "url": "https://en.wikipedia.org/wiki/Malayan_tapir"
+   },
+   {
+    "name": "Theriogenology 論文，2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34153566/"
    }
   ]
  },
@@ -1479,6 +1587,10 @@
    {
     "name": "維基百科（英文），Largetooth sawfish",
     "url": "https://en.wikipedia.org/wiki/Largetooth_sawfish"
+   },
+   {
+    "name": "PLoS One 論文，2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22848543/"
    }
   ]
  },
@@ -1514,6 +1626,10 @@
    {
     "name": "維基百科（英文），Aardvark",
     "url": "https://en.wikipedia.org/wiki/Aardvark"
+   },
+   {
+    "name": "Front Physiol 論文，2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32733261/"
    }
   ]
  },
@@ -1656,6 +1772,10 @@
    {
     "name": "維基百科（英文），Common wombat",
     "url": "https://en.wikipedia.org/wiki/Common_wombat"
+   },
+   {
+    "name": "J Morphol 論文，1989",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29865656/"
    }
   ]
  },
@@ -1691,6 +1811,10 @@
    {
     "name": "維基百科（英文），Tuatara",
     "url": "https://en.wikipedia.org/wiki/Tuatara"
+   },
+   {
+    "name": "J Evol Biol 論文，2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22905810/"
    }
   ]
  },
@@ -1726,6 +1850,10 @@
    {
     "name": "維基百科（英文），Olm",
     "url": "https://en.wikipedia.org/wiki/Olm"
+   },
+   {
+    "name": "Ann N Y Acad Sci 論文，2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34480358/"
    }
   ]
  },
@@ -1760,6 +1888,10 @@
    {
     "name": "維基百科（英文），Banded archerfish",
     "url": "https://en.wikipedia.org/wiki/Banded_archerfish"
+   },
+   {
+    "name": "Semin Cell Dev Biol 論文，2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32522409/"
    }
   ]
  },
@@ -1795,6 +1927,10 @@
    {
     "name": "維基百科（英文），Olinguito",
     "url": "https://en.wikipedia.org/wiki/Olinguito"
+   },
+   {
+    "name": "Zookeys 論文，2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24003317/"
    }
   ]
  },
@@ -1830,6 +1966,10 @@
    {
     "name": "維基百科（英文），Philippine tarsier",
     "url": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+   },
+   {
+    "name": "Biol Lett 論文，2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22319094/"
    }
   ]
  },
@@ -1865,6 +2005,10 @@
    {
     "name": "維基百科（英文），Texas horned lizard",
     "url": "https://en.wikipedia.org/wiki/Texas_horned_lizard"
+   },
+   {
+    "name": "Ecol Evol 論文，2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34026012/"
    }
   ]
  },
@@ -1899,6 +2043,10 @@
    {
     "name": "維基百科（英文），Dugong",
     "url": "https://en.wikipedia.org/wiki/Dugong"
+   },
+   {
+    "name": "J Hered 論文，2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38245832/"
    }
   ]
  },
@@ -1933,6 +2081,10 @@
    {
     "name": "維基百科（英文），Naked mole-rat",
     "url": "https://en.wikipedia.org/wiki/Naked_mole-rat"
+   },
+   {
+    "name": "Science 論文，2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28428423/"
    }
   ]
  },
@@ -1968,6 +2120,10 @@
    {
     "name": "維基百科（英文），Red handfish",
     "url": "https://en.wikipedia.org/wiki/Red_handfish"
+   },
+   {
+    "name": "J Fish Biol 論文，2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38193568/"
    }
   ]
  },
@@ -2038,6 +2194,10 @@
    {
     "name": "維基百科（英文），American paddlefish",
     "url": "https://en.wikipedia.org/wiki/American_paddlefish"
+   },
+   {
+    "name": "PLoS One 論文，2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36395118/"
    }
   ]
  },
@@ -2108,6 +2268,10 @@
    {
     "name": "維基百科（英文），Fossa (animal)",
     "url": "https://en.wikipedia.org/wiki/Fossa_(animal)"
+   },
+   {
+    "name": "PLoS One 論文，2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30875372/"
    }
   ]
  },
@@ -2142,6 +2306,10 @@
    {
     "name": "維基百科（英文），Frilled lizard",
     "url": "https://en.wikipedia.org/wiki/Frilled_lizard"
+   },
+   {
+    "name": "Oecologia 論文，1996",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28307155/"
    }
   ]
  },
@@ -2177,6 +2345,10 @@
    {
     "name": "維基百科（英文），Spotted garden eel",
     "url": "https://en.wikipedia.org/wiki/Spotted_garden_eel"
+   },
+   {
+    "name": "J Exp Biol 論文，2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35315487/"
    }
   ]
  },
@@ -2212,6 +2384,10 @@
    {
     "name": "維基百科（英文），Platypus",
     "url": "https://en.wikipedia.org/wiki/Platypus"
+   },
+   {
+    "name": "Nature 論文，1986",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3945317/"
    }
   ]
  },
@@ -2246,6 +2422,10 @@
    {
     "name": "維基百科（英文），Kagu",
     "url": "https://en.wikipedia.org/wiki/Kagu"
+   },
+   {
+    "name": "Curr Biol 論文，2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29706518/"
    }
   ],
   "tall": true
@@ -2282,6 +2462,10 @@
    {
     "name": "維基百科（英文），Babirusa",
     "url": "https://en.wikipedia.org/wiki/Babirusa"
+   },
+   {
+    "name": "C R Biol 論文，2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29802014/"
    }
   ]
  },
@@ -2346,12 +2530,16 @@
   "more": [
    "殼的上面深、下面淺，從上或從下看都不容易發現。",
    "蛋要 9 到 15 個月才孵出來。",
-   "大約 5 歲才長大。"
+   "在野外大約 15 歲才成熟，可以活超過 20 年。"
   ],
   "sources": [
    {
     "name": "維基百科（英文），Chambered nautilus",
     "url": "https://en.wikipedia.org/wiki/Chambered_nautilus"
+   },
+   {
+    "name": "PLoS One 論文，2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21347356/"
    }
   ]
  },
@@ -2422,6 +2610,10 @@
    {
     "name": "維基百科（英文），Coconut crab",
     "url": "https://en.wikipedia.org/wiki/Coconut_crab"
+   },
+   {
+    "name": "Curr Biol 論文，2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29374442/"
    }
   ]
  },
@@ -2492,6 +2684,10 @@
    {
     "name": "維基百科（英文），Star-nosed mole",
     "url": "https://en.wikipedia.org/wiki/Star-nosed_mole"
+   },
+   {
+    "name": "Phil Trans B 論文，2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21969683/"
    }
   ]
  },
@@ -2558,13 +2754,17 @@
   "why": "深海很少有東西掉下來，牠很會挨餓。那隻「一號」一直不理飼養員給的食物，撐了五年，2014 年過世，在日本變得很有名。",
   "more": [
    "牠跟花盆底下的鼠婦是親戚，也能捲起來。",
-   "一隻眼睛有將近 4,000 個小鏡面。",
+   "一隻眼睛有大約 3,500 個小鏡面。",
    "住在大約 300 到 2,500 公尺深的地方。"
   ],
   "sources": [
    {
     "name": "維基百科（英文），Giant isopod",
     "url": "https://en.wikipedia.org/wiki/Giant_isopod"
+   },
+   {
+    "name": "J Morphol 論文，1986",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3746916/"
    }
   ]
  },
@@ -2704,6 +2904,10 @@
    {
     "name": "維基百科（英文），Chelus",
     "url": "https://en.wikipedia.org/wiki/Chelus"
+   },
+   {
+    "name": "Mol Phylogenet Evol 論文，2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32278863/"
    }
   ]
  },
@@ -2738,6 +2942,10 @@
    {
     "name": "維基百科（英文），Cyclopes (genus)",
     "url": "https://en.wikipedia.org/wiki/Cyclopes_(genus)"
+   },
+   {
+    "name": "Pathogens 論文，2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40732764/"
    }
   ]
  },
@@ -2772,6 +2980,10 @@
    {
     "name": "維基百科（英文），Proboscis monkey",
     "url": "https://en.wikipedia.org/wiki/Proboscis_monkey"
+   },
+   {
+    "name": "Commun Biol 論文，2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32958853/"
    }
   ],
   "tall": true
@@ -2808,6 +3020,10 @@
    {
     "name": "維基百科（英文），Ascarosepion pfefferi",
     "url": "https://en.wikipedia.org/wiki/Ascarosepion_pfefferi"
+   },
+   {
+    "name": "PeerJ 論文，2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27231657/"
    }
   ]
  },
@@ -2843,6 +3059,10 @@
    {
     "name": "維基百科（英文），Marine iguana",
     "url": "https://en.wikipedia.org/wiki/Marine_iguana"
+   },
+   {
+    "name": "J Exp Biol 論文，2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40836906/"
    }
   ]
  },
@@ -2877,6 +3097,10 @@
    {
     "name": "維基百科（英文），Secretarybird",
     "url": "https://en.wikipedia.org/wiki/Secretarybird"
+   },
+   {
+    "name": "Curr Biol 論文，2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26811886/"
    }
   ],
   "tall": true
@@ -2948,6 +3172,10 @@
    {
     "name": "維基百科（英文），Striated frogfish",
     "url": "https://en.wikipedia.org/wiki/Striated_frogfish"
+   },
+   {
+    "name": "J Comp Neurol 論文，2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39380323/"
    }
   ]
  },
@@ -2982,6 +3210,10 @@
    {
     "name": "維基百科（英文），Sunda flying lemur",
     "url": "https://en.wikipedia.org/wiki/Sunda_flying_lemur"
+   },
+   {
+    "name": "J Exp Biol 論文，2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21795564/"
    }
   ]
  },
@@ -3052,6 +3284,10 @@
    {
     "name": "維基百科（英文），Longhorn cowfish",
     "url": "https://en.wikipedia.org/wiki/Longhorn_cowfish"
+   },
+   {
+    "name": "Acta Biomater 論文，2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26026303/"
    }
   ]
  },
@@ -3086,6 +3322,10 @@
    {
     "name": "維基百科（英文），Vampire squid",
     "url": "https://en.wikipedia.org/wiki/Vampire_squid"
+   },
+   {
+    "name": "J Exp Biol 論文，1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9679103/"
    }
   ]
  },
@@ -3159,6 +3399,10 @@
    {
     "name": "維基百科（英文），Common basilisk",
     "url": "https://en.wikipedia.org/wiki/Common_basilisk"
+   },
+   {
+    "name": "PNAS 論文，2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15550546/"
    }
   ]
  },
@@ -3194,6 +3438,10 @@
    {
     "name": "維基百科（英文），Oilbird",
     "url": "https://en.wikipedia.org/wiki/Oilbird"
+   },
+   {
+    "name": "Naturwissenschaften 論文，2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14740100/"
    }
   ]
  },
@@ -3229,6 +3477,10 @@
    {
     "name": "維基百科（英文），Ground pangolin",
     "url": "https://en.wikipedia.org/wiki/Ground_pangolin"
+   },
+   {
+    "name": "MethodsX 論文，2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34434752/"
    }
   ]
  },
@@ -3264,6 +3516,10 @@
    {
     "name": "維基百科（英文），Goblin shark",
     "url": "https://en.wikipedia.org/wiki/Goblin_shark"
+   },
+   {
+    "name": "Sci Rep 論文，2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27282933/"
    }
   ]
  },
@@ -3298,6 +3554,10 @@
    {
     "name": "維基百科（英文），Glaucus atlanticus",
     "url": "https://en.wikipedia.org/wiki/Glaucus_atlanticus"
+   },
+   {
+    "name": "An Acad Bras Cienc 論文，2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30994760/"
    }
   ]
  }
