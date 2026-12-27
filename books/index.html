@@ -16,12 +16,12 @@
 <link rel="icon" href="../icon.png?3">
 <link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="claude:search" content="週讀，每週五晚上更新的繁體中文選書雜誌，每期十本書。書店綠的復古雜誌，可以像翻書一樣翻頁，收錄熱門書、小眾懸疑推理和感動人心的故事，附書封、簡介、讀者評價和來源連結。手機左右滑動，電腦攤開兩頁。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Hei+HK:wght@450..900&family=Noto+Sans+TC:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;900&display=swap">
 <style>
-:root{--paper:#f0e8d6;--ink:#1b1f1c;--red:#a8322d;--blue:#22405c;--gold:#e0a336;--olive:#1f4a3d;--hei:"Chiron Hei HK","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK","Noto Sans CJK TC",sans-serif}
+:root{--paper:#f0e8d6;--ink:#1b1f1c;--red:#a8322d;--blue:#22405c;--gold:#e0a336;--olive:#1f4a3d;--hei:"Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Noto Sans TC","Noto Sans CJK TC",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{background:#1f4a3d}
-body{margin:0;color:var(--ink);font:500 17px/1.75 var(--ming);line-break:strict;-webkit-font-smoothing:antialiased}
+body{margin:0;color:var(--ink);font:900 17px/1.75 var(--ming);line-break:strict;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
 p{text-wrap:pretty}
 a{color:inherit}
@@ -68,7 +68,7 @@ html:not(.one) .pg.R::after{background:linear-gradient(90deg,#2b180a55,#2b180a14
 .note{margin-top:.7em;font-family:var(--hei);font-weight:450;font-size:.86em;line-height:1.65}
 .src{margin-top:.6em;font-family:var(--hei);font-weight:450;font-size:.84em;line-height:1.6}
 .src a{display:inline-block;font-size:1.12em;font-weight:800;line-height:38px;color:var(--acc,var(--red));text-decoration-thickness:2px;text-underline-offset:5px}
-.foot{position:absolute;z-index:3;left:calc(7*var(--q));right:calc(7*var(--q));bottom:4px;display:flex;justify-content:space-between;font:600 14px/40px var(--hei)}
+.foot{position:absolute;z-index:3;left:calc(7*var(--q));right:calc(7*var(--q));bottom:4px;display:flex;justify-content:space-between;font:500 14px/40px var(--hei)}
 .foot button{padding:0 14px;margin:0 -14px;font-weight:800}
 .foot nav{display:flex;align-items:center;gap:20px}.foot .hm{position:relative;display:block;font:800 14px/30px var(--hei);height:30px;padding:0 10px;background:var(--ink);color:#f6eedb;text-decoration:none;white-space:nowrap}.foot .hm::after{content:"";position:absolute;inset:-8px -6px}.foot .hm:hover{background:#b43725}html:not(.one) .R .foot .hm{display:none}
 .foot .pf{position:relative;margin:0;padding:0 9px;min-width:46px;height:30px;font:800 14px/30px var(--hei);text-align:center;white-space:nowrap;box-shadow:inset 0 0 0 2px currentColor}.foot .pf::after{content:"";position:absolute;inset:-8px -6px}.foot .pf:hover{background:#b43725;color:#f6eedb;box-shadow:none}html:not(.one) .bx:nth-child(n+3) .R .foot .pf{display:none}.foot span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -94,13 +94,13 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 /* 封面 */
 .cover .in{display:block;padding:0}.cover .in>*{position:absolute}
 .cover{background-color:#2a6150;--wash:#2a6150;color:#f6eedb}
-.mast{font:400 calc(var(--m)*var(--q))/.88 var(--sign);left:calc(5*var(--q));top:calc(9*var(--q));white-space:nowrap;letter-spacing:-.02em;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
+.mast{font:900 calc(var(--m)*var(--q))/.88 var(--sign);left:calc(5*var(--q));top:calc(9*var(--q));white-space:nowrap;letter-spacing:-.02em;-webkit-mask:var(--worn) 0 0/560px;mask:var(--worn) 0 0/560px}
 .tabs{left:calc(5*var(--q));top:calc(1*var(--q));z-index:4;display:flex}
 .tabs>*+*{margin-left:-2px}.tabs>*{display:flex;align-items:center;height:40px;padding:0 .5em;font:800 max(14px,2.7*var(--q))/1 var(--hei);text-decoration:none;color:#f6eedb}
 .tabs>b{background:#f6eedb;color:#1b1f1c}.tabs>a{box-shadow:inset 0 0 0 2px #f6eedb}.tabs>a:hover{background:#e0a336;color:#1b1f1c}
 .kin{display:flex;margin-top:calc(1.6*var(--q));background:var(--ink);color:var(--paper);font-family:var(--hei);font-weight:800}.kin a{flex:1;text-align:center;line-height:44px;text-decoration:none;white-space:nowrap}.kin a:hover{background:var(--red)}
 #sheet .tabs,#sheet .top{display:none}#sheet .line>div{padding-bottom:0}
-#book .sm{font:600 max(14px,2.6*var(--q))/1.6 var(--hei);margin-top:.8em;opacity:.8}
+#book .sm{font:500 max(14px,2.6*var(--q))/1.6 var(--hei);margin-top:.8em;opacity:.8}
 .cover .mast{margin-top:max(0px,48px - 8*var(--q))}
 .top{right:calc(5*var(--q));top:calc(1*var(--q));display:flex;flex-direction:column;align-items:flex-end;line-height:16px!important;font:800 max(14px,2.9*var(--q))/1.5 var(--hei)}
 .glow{background:radial-gradient(closest-side,#ffe7a3e6,#ffd87a80 45%,#ffd87a00);width:calc(120*var(--q));height:calc(84*var(--q))}
@@ -118,9 +118,9 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 /* 目錄 */
 .toc .h{font-family:var(--sign);font-weight:400}
 .toc ol{list-style:none;margin:calc(1.5*var(--q)) 0 0;padding:0}
-.toc li button{display:grid;grid-template-columns:3.2em 1fr auto;gap:.5em;align-items:center;width:100%;min-height:44px;padding:.34em 0;text-align:left;line-height:1.4;font-weight:600;border-top:1px solid #1b1f1c40}
+.toc li button{display:grid;grid-template-columns:3.2em 1fr auto;gap:.5em;align-items:center;width:100%;min-height:44px;padding:.34em 0;text-align:left;line-height:1.4;font-weight:500;border-top:1px solid #1b1f1c40}
 .toc li.n button{border-top:2px solid var(--ink)}
-.toc li b{font:400 1.24em/1 var(--sign)}.toc li span:last-child{font-family:var(--hei);font-weight:900}
+.toc li b{font:900 1.24em/1 var(--sign)}.toc li span:last-child{font-family:var(--hei);font-weight:900}
 .toc b,.toc span{pointer-events:none}
 .t-red{color:#a8322d}.t-blue{color:#22405c}.t-gold{color:#8a5a00}
 /* 選書說明 */
@@ -131,12 +131,12 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .a .tag{align-self:flex-start;margin-bottom:calc(2.6*var(--q))}
 .a .shelf{flex:1 1 0;min-height:calc(50*var(--q));display:flex;justify-content:center;padding-bottom:calc(5*var(--q))}
 .a .bk{--c:#f6eedb;--on:#1b1f1c}
-.a .hook{font:700 1.12em/1.65 var(--ming);margin-top:calc(2.4*var(--q))}
+.a .hook{font:900 1.12em/1.65 var(--ming);margin-top:calc(2.4*var(--q))}
 .a .by{font:500 .84em/1.6 var(--hei);margin-top:.5em}
-.b h3{font:400 1.62em/1.2 var(--sign);letter-spacing:.05em;margin:0 0 .3em;color:var(--k)}
+.b h3{font:900 1.62em/1.2 var(--sign);letter-spacing:.05em;margin:0 0 .3em;color:var(--k)}
 .b .s{padding-bottom:calc(3*var(--q))}.b .s+.s{border-top:2px solid var(--ink);padding-top:calc(2.8*var(--q))}
 .b .s p+p{margin-top:.55em}
-.b .warn{font:600 .88em/1.6 var(--hei);background:#1b1f1c;color:#f6eedb;padding:.5em .8em;margin-top:calc(.6*var(--q))}
+.b .warn{font:500 .88em/1.6 var(--hei);background:#1b1f1c;color:#f6eedb;padding:.5em .8em;margin-top:calc(.6*var(--q))}
 .b .src{display:flex;flex-wrap:wrap;gap:0 1.2em;margin-top:auto;padding-top:calc(2*var(--q))}.b .src a{color:var(--k);font-size:.98em;line-height:44px}
 .fine{font-size:.94em}
 html:not(.one) .in{font-size:calc(clamp(17px,3.5*var(--q),27px)*var(--z,1))}
@@ -366,7 +366,7 @@ const build = page => {
   one = vw < 900 || vw < vh; root.classList.toggle('one', one);
   W = one ? vw : vw / 2; H = vh; const q = Math.min(W / 100, H / (one ? 165 : 138));
   stage.style.setProperty('--q', q.toFixed(3) + 'px'); stage.style.setProperty('--h', H + 'px'); stage.style.setProperty('--m', Math.min(45, H / q * .28).toFixed(1));
-  const pages = make(one, W, H, q); N = pages.length;
+  const pages = make(one, W, H, q); if (one && window.Chain?.next) pages.push({ cls: 'end nxt', html: '' }); N = pages.length;
   book.replaceChildren(); box = []; book.style.left = (one ? 0 : W) + 'px'; B = Math.ceil(Math.hypot(W, H) * 2.4);
   els = pages.map((p, i) => {
     const d = document.createElement('div'), foot = !/cover|end/.test(p.cls);
@@ -377,6 +377,7 @@ const build = page => {
   });
   // 手機：翻過去的那張紙背，影子放在書的範圍裡
   const paper = () => { const d = document.createElement('div'); d.className = 'pg paper verso'; d.style.cssText = `width:${W}px;height:${H}px;left:0`; return d };
+  if (pages[N - 1].cls === 'end nxt') els[N - 1].querySelector('.in').append(Chain.page());
   verso = paper(); blank = frame(verso);
   const dark = document.createElement('div'); dark.className = 'dark'; dark.style.cssText = `left:${-W}px;width:${2 * W}px;height:${H}px`;
   roll = strip('roll'); under = strip('under'); ahead = strip('ahead'); dark.append(under, ahead); book.append(blank, dark);
@@ -400,7 +401,7 @@ const fitAll = (stage, q) => {
 // 靜止時前後頁先畫好放在底下，翻的時候不會閃
 const rest = () => {
   box.forEach((d, i) => { const s = spreadOf(i), n = Math.abs(s - at); d.style.visibility = n <= 1 ? 'visible' : 'hidden'; d.style.zIndex = s === at ? 3 : 1; d.inert = s !== at });
-  $('#prev').disabled = at === 0; $('#next').disabled = at === last();
+  $('#prev').disabled = at === 0 && !(window.Chain && Chain.prev); $('#next').disabled = at === last() && !(window.Chain && Chain.next); if (!mv) window.Chain?.seat(at, last(), one);
 };
 
 /* ---------- 翻頁：從右下角掀起，斜斜帶過書脊，攤平在左邊；往回翻就倒著走 ---------- */
@@ -448,13 +449,13 @@ const glide = (ok, v = 0, k = 95) => {
   const step = t => {
     if (mv !== m) return; let dt = Math.min(.034, t0 ? (t - t0) / 1000 : .016), p = m.p; t0 = t;
     for (let n = 0; n < 4; n++) { const h = dt / 4; m.v += (-(m.k) * (p - goal) - 2 * Math.sqrt(m.k) * m.v) * h; p += m.v * h }
-    if (Math.abs(p - goal) < .003 || (goal ? p >= 1 : p <= 0)) { turn(goal); raf = requestAnimationFrame(() => { if (mv !== m) return; settle(); if (wait) { const d = wait; wait = 0; flip(at + d) } }); return }
+    if (Math.abs(p - goal) < .003 || (goal ? p >= 1 : p <= 0)) { turn(goal); raf = requestAnimationFrame(() => { if (mv !== m) return; settle(); if (wait) { const d = wait; wait = 0; go(d) } }); return }
     turn(p); raf = requestAnimationFrame(step);
   };
   raf = requestAnimationFrame(step);
 };
 const flip = to => { if (to < 0 || to > last() || to === at) return; if (calm) { at = to; rest(); return } if (begin(to)) glide(true, 0, one ? 120 : 58) };
-const go = d => { if (mv) { wait = d; mv.k = 240; return } flip(at + d) };   // 翻到一半又按：先加速翻完，再接下一頁
+const go = d => { if (mv) { wait = d; mv.k = 240; return } if (d < 0 && !at) return window.Chain?.back(); if (d > 0 && at === last()) return window.Chain?.go(); flip(at + d) };   // 翻到一半又按：先加速翻完，再接下一頁
 const next = () => go(1), prev = () => go(-1);
 
 /* ---------- 手勢：畫面任何地方都能滑 ---------- */
@@ -470,7 +471,7 @@ const drop = e => {
   if (!g || e.pointerId !== g.id) return; const q = g; g = null; cancelAnimationFrame(q.q);
   if (!q.d) { if (e.type === 'pointerup' && !e.target.closest?.('a,button')) { const f = e.clientX / innerWidth; if (f > .7) next(); else if (f < .3) prev() } return }
   if (calm) return q.d > 0 ? next() : prev();
-  if (!q.on || !mv) return; if (e.timeStamp - q.lt > 90) q.v = 0;
+  if (!q.on && !mv && Math.abs(q.x - q.lx) > 40) return go(q.d); if (!q.on || !mv) return; if (e.timeStamp - q.lt > 90) q.v = 0;
   const done = cap((q.x - q.lx) * q.d / q.span), push = -q.v * q.d, ok = e.type === 'pointerup' && (push > .25 || (done > .2 && push > -.25));
   glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 200 : 90);
 };
@@ -510,7 +511,7 @@ addEventListener('beforeprint', () => { if (!sheet) prep() });
 addEventListener('afterprint', () => { document.title = title; sheet?.remove(); sheet = null });
 const pageNow = () => one ? at : at * 2;
 let rt, lw = innerWidth, lh = innerHeight; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (innerWidth === lw && Math.abs(innerHeight - lh) < (lw < 900 ? 120 : 20)) return; settle(); lw = innerWidth; lh = innerHeight; build(pageNow()) }, 220) });
-build(0); document.fonts?.ready.then(() => { settle(); build(pageNow()) });
+build(0); if (window.Chain) { at = Chain.from(last(), one); rest() } document.fonts?.ready.then(() => { settle(); build(pageNow()) });
 window.mag={prep,sheetOf:()=>sheet,jump:i=>{settle();at=spreadOf(i);rest()},flip,get n(){return N}};
 }
 </script>

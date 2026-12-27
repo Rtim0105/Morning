@@ -16,12 +16,12 @@
 <link rel="icon" href="../icon.png?3">
 <link rel="apple-touch-icon" href="../icon.png?3">
 <meta name="claude:search" content="號外，每天早上更新的繁體中文電子雜誌，復古舊紙、撕紙拼貼和網點黑白剪貼圖，可以像翻書一樣翻頁，收錄國際大事、AI、電影與動漫新聞。手機左右滑動翻頁，電腦滿版攤開兩頁，每則附原文連結。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+TC&family=Chiron+Hei+HK:wght@450..900&family=Noto+Serif+TC:wght@500;600;900&family=Noto+Sans+TC:wght@900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;900&display=swap">
 <style>
-:root{--paper:#ece2cb;--ink:#1c1816;--red:#b43725;--blue:#1f4a7c;--gold:#d9a02a;--olive:#4a5231;--hei:"Chiron Hei HK","Noto Sans TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Chiron Hei HK",sans-serif}
+:root{--paper:#ece2cb;--ink:#1c1816;--red:#b43725;--blue:#1f4a7c;--gold:#d9a02a;--olive:#4a5231;--hei:"Noto Sans TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Noto Sans TC",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{background:#2a2420}
-body{margin:0;color:var(--ink);font:500 17px/1.75 var(--ming);line-break:strict;-webkit-font-smoothing:antialiased}
+body{margin:0;color:var(--ink);font:900 17px/1.75 var(--ming);line-break:strict;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
 p{text-wrap:pretty}
 a{color:inherit}
@@ -68,7 +68,7 @@ html:not(.one) .pg.R::after{background:linear-gradient(90deg,#2b180a55,#2b180a14
 .note{margin-top:.7em;font-family:var(--hei);font-weight:450;font-size:.86em;line-height:1.65}
 .src{margin-top:.6em;font-family:var(--hei);font-weight:450;font-size:.84em;line-height:1.6}
 .src a{display:inline-block;font-size:1.12em;font-weight:800;line-height:38px;color:var(--acc,var(--red));text-decoration-thickness:2px;text-underline-offset:5px}
-.foot{position:absolute;z-index:3;left:calc(7*var(--q));right:calc(7*var(--q));bottom:4px;display:flex;justify-content:space-between;font:600 14px/40px var(--hei)}
+.foot{position:absolute;z-index:3;left:calc(7*var(--q));right:calc(7*var(--q));bottom:4px;display:flex;justify-content:space-between;font:500 14px/40px var(--hei)}
 .foot button{padding:0 14px;margin:0 -14px;font-weight:800}
 .foot nav{display:flex;align-items:center;gap:20px}.foot .hm{position:relative;display:block;font:800 14px/30px var(--hei);height:30px;padding:0 10px;background:var(--ink);color:#f6eedb;text-decoration:none;white-space:nowrap}.foot .hm::after{content:"";position:absolute;inset:-8px -6px}.foot .hm:hover{background:#b43725}html:not(.one) .R .foot .hm{display:none}
 .foot .pf{position:relative;margin:0;padding:0 9px;min-width:46px;height:30px;font:800 14px/30px var(--hei);text-align:center;white-space:nowrap;box-shadow:inset 0 0 0 2px currentColor}.foot .pf::after{content:"";position:absolute;inset:-8px -6px}.foot .pf:hover{background:#b43725;color:#f6eedb;box-shadow:none}html:not(.one) .bx:nth-child(n+3) .R .foot .pf{display:none}.foot span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -119,9 +119,9 @@ html:not(.one) .L .foot{left:70px}html:not(.one) .R .foot{right:70px}html:not(.o
 .wide .menu{right:auto;left:calc(6*var(--q));bottom:calc(8*var(--q));display:flex;gap:1.3em}
 /* 目錄 */
 .toc ol{list-style:none;margin:calc(1*var(--q)) 0 0;padding:0}
-.toc li button{display:grid;grid-template-columns:3.6em 1fr auto;gap:.5em;align-items:baseline;width:100%;padding:.32em 0;text-align:left;line-height:1.45;font-weight:600}
+.toc li button{display:grid;grid-template-columns:3.6em 1fr auto;gap:.5em;align-items:baseline;width:100%;padding:.32em 0;text-align:left;line-height:1.45;font-weight:500}
 .toc li+li button{border-top:1px solid #1c181640}.toc li.n+li.n button,.toc li.n button{border-top:2px solid var(--ink)}
-.toc li b{font:400 1.24em/1 var(--sign);color:var(--red)}.toc li span:last-child{font-family:var(--hei);font-weight:900}
+.toc li b{font:900 1.24em/1 var(--sign);color:var(--red)}.toc li span:last-child{font-family:var(--hei);font-weight:900}
 .toc b,.toc span,.toc em{pointer-events:none;font-style:normal}.toc em{display:inline-block}
 .toc .h{font-family:var(--sign);font-weight:400}
 .toc .art{min-height:0;margin:0 0 calc(-3*var(--q))}.toc .hd{display:flex;align-items:flex-end;justify-content:space-between;height:calc(30*var(--q))}
@@ -445,7 +445,7 @@ const make = (one, W, H, q) => {
   }));
   P[at] = { cls: 'toc', k: '', html: `<div class="hd"><div class="h" style="--f:19">目錄</div><div class="art">${cuts({ dataset: { art: secs.length ? ($('article', secs[0])?.dataset.art || '').split(' ')[0] : '' }, querySelector: () => null }, 'lead', 1)}</div></div><ol>${toc.map(([a, b, c]) => `<li${a ? ' class="n"' : ''}><button data-to="${c}"><b>${a.slice(0, 2)}</b><span>${b}</span><span>${c}</span></button></li>`).join('')}</ol>` };
   // 讀完最後一則就結束。電腦一次看兩頁，剛好缺右頁時才補一張圖
-  if (!one && P.length % 2) add('end v4 ' + tint(m), `<div class="sun"></div><p class="tag">明早見</p><div class="cut k-flower"></div>`);
+  if (!one && P.length % 2) add('end v4 ' + tint(m), `<div class="sun"></div><p class="tag">接著讀${window.Chain?.next?.name || ''}</p><div class="cut k-flower"></div>`);
   return P;
 };
 
@@ -464,7 +464,7 @@ const build = page => {
   one = vw < 900 || vw < vh; root.classList.toggle('one', one);
   W = one ? vw : vw / 2; H = vh; const q = Math.min(W / 100, H / (one ? 165 : 138));
   stage.style.setProperty('--q', q.toFixed(3) + 'px'); stage.style.setProperty('--h', H + 'px'); stage.style.setProperty('--m', Math.min(47, H / q * .245).toFixed(1));
-  const pages = make(one, W, H, q); N = pages.length;
+  const pages = make(one, W, H, q); if (one && window.Chain?.next) pages.push({ cls: 'end nxt', html: '' }); N = pages.length;
   book.replaceChildren(); box = []; book.style.left = (one ? 0 : W) + 'px'; B = Math.ceil(Math.hypot(W, H) * 2.4);
   els = pages.map((p, i) => {
     const d = document.createElement('div'), foot = !/cover|end/.test(p.cls);
@@ -475,6 +475,7 @@ const build = page => {
   });
   // 手機：翻過去的那張紙背，影子放在書的範圍裡
   const paper = () => { const d = document.createElement('div'); d.className = 'pg paper verso'; d.style.cssText = `width:${W}px;height:${H}px;left:0`; return d };
+  if (pages[N - 1].cls === 'end nxt') els[N - 1].querySelector('.in').append(Chain.page());
   verso = paper(); blank = frame(verso);
   const dark = document.createElement('div'); dark.className = 'dark'; dark.style.cssText = `left:${-W}px;width:${2 * W}px;height:${H}px`;
   roll = strip('roll'); under = strip('under'); ahead = strip('ahead'); dark.append(under, ahead); book.append(blank, dark);
@@ -498,7 +499,7 @@ const fitAll = (stage, q) => {
 // 靜止時前後頁先畫好放在底下，翻的時候不會閃
 const rest = () => {
   box.forEach((d, i) => { const s = spreadOf(i), n = Math.abs(s - at); d.style.visibility = n <= 1 ? 'visible' : 'hidden'; d.style.zIndex = s === at ? 3 : 1; d.inert = s !== at });
-  $('#prev').disabled = at === 0; $('#next').disabled = at === last();
+  $('#prev').disabled = at === 0 && !(window.Chain && Chain.prev); $('#next').disabled = at === last() && !(window.Chain && Chain.next); if (!mv) window.Chain?.seat(at, last(), one);
 };
 
 /* ---------- 翻頁：從右下角掀起，斜斜帶過書脊，攤平在左邊；往回翻就倒著走 ---------- */
@@ -546,13 +547,13 @@ const glide = (ok, v = 0, k = 95) => {
   const step = t => {
     if (mv !== m) return; let dt = Math.min(.034, t0 ? (t - t0) / 1000 : .016), p = m.p; t0 = t;
     for (let n = 0; n < 4; n++) { const h = dt / 4; m.v += (-(m.k) * (p - goal) - 2 * Math.sqrt(m.k) * m.v) * h; p += m.v * h }
-    if (Math.abs(p - goal) < .003 || (goal ? p >= 1 : p <= 0)) { turn(goal); raf = requestAnimationFrame(() => { if (mv !== m) return; settle(); if (wait) { const d = wait; wait = 0; flip(at + d) } }); return }
+    if (Math.abs(p - goal) < .003 || (goal ? p >= 1 : p <= 0)) { turn(goal); raf = requestAnimationFrame(() => { if (mv !== m) return; settle(); if (wait) { const d = wait; wait = 0; go(d) } }); return }
     turn(p); raf = requestAnimationFrame(step);
   };
   raf = requestAnimationFrame(step);
 };
 const flip = to => { if (to < 0 || to > last() || to === at) return; if (calm) { at = to; rest(); return } if (begin(to)) glide(true, 0, one ? 120 : 58) };
-const go = d => { if (mv) { wait = d; mv.k = 240; return } flip(at + d) };   // 翻到一半又按：先加速翻完，再接下一頁
+const go = d => { if (mv) { wait = d; mv.k = 240; return } if (d < 0 && !at) return window.Chain?.back(); if (d > 0 && at === last()) return window.Chain?.go(); flip(at + d) };   // 翻到一半又按：先加速翻完，再接下一頁
 const next = () => go(1), prev = () => go(-1);
 
 /* ---------- 手勢：畫面任何地方都能滑 ---------- */
@@ -568,7 +569,7 @@ const drop = e => {
   if (!g || e.pointerId !== g.id) return; const q = g; g = null; cancelAnimationFrame(q.q);
   if (!q.d) { if (e.type === 'pointerup' && !e.target.closest?.('a,button')) { const f = e.clientX / innerWidth; if (f > .7) next(); else if (f < .3) prev() } return }
   if (calm) return q.d > 0 ? next() : prev();
-  if (!q.on || !mv) return; if (e.timeStamp - q.lt > 90) q.v = 0;
+  if (!q.on && !mv && Math.abs(q.x - q.lx) > 40) return go(q.d); if (!q.on || !mv) return; if (e.timeStamp - q.lt > 90) q.v = 0;
   const done = cap((q.x - q.lx) * q.d / q.span), push = -q.v * q.d, ok = e.type === 'pointerup' && (push > .25 || (done > .2 && push > -.25));
   glide(ok, Math.max(-6, Math.min(6, push * 1000 / q.span)), one ? 200 : 90);
 };
@@ -613,7 +614,7 @@ addEventListener('beforeprint', () => { if (!sheet) prep() });
 addEventListener('afterprint', () => { document.title = title; sheet?.remove(); sheet = null });
 const pageNow = () => one ? at : at * 2;
 let rt, lw = innerWidth, lh = innerHeight; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (innerWidth === lw && Math.abs(innerHeight - lh) < (lw < 900 ? 120 : 20)) return; settle(); lw = innerWidth; lh = innerHeight; build(pageNow()) }, 220) });
-build(0); document.fonts?.ready.then(() => { settle(); build(pageNow()) });
+build(0); if (window.Chain) { at = Chain.from(last(), one); rest() } document.fonts?.ready.then(() => { settle(); build(pageNow()) });
 window.mag = { prep, flip, begin, turn, settle, glide, jump: i => { settle(); at = spreadOf(i); rest() }, get at() { return at }, get busy() { return !!mv }, get n() { return N }, last };
 }
 </script>

@@ -54,6 +54,21 @@
   const pass = e => store('glide', { t: Date.now(), h: e.innerHTML, css: CSS });
   // 縮到首頁那個封面的位置和大小
   const at = r => { const { W, H, w } = box(), s = Math.max(r.width / w, r.height / H); return { transform: `translate(${r.left}px,${r.top}px) scale(${s})`, clipPath: `inset(0 ${W - r.width / s}px ${H - r.height / s}px 0)` } }, full = { transform: 'translate(0px,0px) scale(1)', clipPath: 'inset(0 0 0 0)' };
+  // 一路讀到底：手機把下一個專欄的封面當成最後一頁，翻過去就接上；在封面往回翻，會回到上一個專欄的最後一頁。電腦在最後再按一次就換過去
+  // 翻頁程式（book.js、號外、週讀）只要呼叫：page(one) 拿最後那一頁、seat(at, last, one) 每次停下來時、go()、back()。順序照 COLUMNS，最後一個專欄後面沒有
+  {
+    const here = (location.pathname.match(/([a-z]+)\/(?:index\.html)?$/) || [])[1], i = COLUMNS.findIndex(c => c.dir === here), nx = i >= 0 ? COLUMNS[i + 1] : null, pv = i > 0 ? COLUMNS[i - 1] : null;
+    let gone = false, end = window.name === 'end'; if (end) window.name = '';
+    const face = c => { const o = HOST && HOST.sheet && HOST.sheet(c.dir); if (o) return Promise.resolve(o); return c.feed ? fetch('../' + c.feed).then(r => r.json()).then(c.pick).then(t => ({ ...c, title: t.title, art: new URL('../' + t.art, location.href).href })).catch(() => ({ ...c, art: '' })) : Promise.resolve(c.today ? { ...c, title: c.today().title, art: new URL('../' + c.today().art, location.href).href } : { ...c, art: c.art ? new URL('../' + c.art, location.href).href : '' }) };
+    const leave = (c, last) => { if (gone || !c) return; gone = true; if (HOST) return HOST.chain(window, c.dir, last, true); window.name = last ? 'end' : ''; face(c).then(o => { pass(lay({ name: c.name, tint: c.tint, ink: c.ink, title: o.title, art: o.art })); location.href = '../' + c.dir + '/' }) };
+    addEventListener('pageshow', e => { if (e.persisted) gone = false });
+    window.Chain = { next: nx, prev: pv,
+      page() { const e = doc.createElement('div'); e.className = 'nx'; e.style.cssText = 'position:absolute;inset:0;overflow:hidden'; e.innerHTML = html({ ...nx, art: '' }); face(nx).then(o => { e.innerHTML = html(o) }); return e },
+      // 從後面翻回來時，第一次排好版就停在最後一頁內文
+      from(last, one) { if (!end) return 0; end = false; return Math.max(0, last - (one && nx ? 1 : 0)) },
+      seat(at, last, one) { if (nx && at >= last - 1 && HOST && !gone) HOST.chain(window, nx.dir, false); if (one && nx && at === last && at) leave(nx) },
+      go() { leave(nx) }, back() { leave(pv, true) } };
+  }
   const go = u => { location.href = u }, plain = e => e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey;
   let busy = false, HOST = null; try { if (parent !== window && parent.GlideHost) HOST = parent.GlideHost } catch { }
   window.HOST = HOST; // 專欄被首頁打開時，這是首頁；單獨打開時是 null
@@ -70,18 +85,23 @@
   // 首頁的舞台。放大縮小只動 transform，外框負責裁切、內層反向縮放，手機才不會卡
   Glide.stage = rack => {
     const main = rack.closest('main'), HOME = location.href.split(/[?#]/)[0], cardOf = d => rack.querySelector(`[data-dir="${d}"]`), name = doc.title;
-    let S = null, len = 0, skip = false;
+    let S = null, N = null, len = 0, skip = false;
     const bez = x => { let lo = 0, hi = 1, u = x; const f = (u, a, b) => 3 * u * (1 - u) ** 2 * a + 3 * u * u * (1 - u) * b + u ** 3; for (let i = 0; i < 18; i++) { u = (lo + hi) / 2; f(u, .4, .05) < x ? lo = u : hi = u } return f(u, .3, 1) };
     const move = (s, open, ms) => { const { W, H, w } = box(), r = cardOf(s.dir).querySelector('.cv').getBoundingClientRect(), k = Math.max(r.width / w, r.height / H), A = [], B = [];
       for (let i = 0; i <= 36; i++) { const e = bez(i / 36), v = open ? 1 - e : e, m = (a, b) => a + (b - a) * v, sx = m(1, r.width / W), sy = m(1, r.height / H), z = m(1, k); A.push({ transform: `translate(${m(0, r.left)}px,${m(0, r.top)}px) scale(${sx},${sy})` }); B.push({ transform: `scale(${z / sx},${z / sy})` }) }
       const o = { duration: ms, fill: 'both' }; s.inner.animate(B, o); return s.box.animate(A, o) };
-    const kill = s => { if (s) { s.dead = true; clearTimeout(s.t); s.box.remove(); if (S === s) S = null } };
+    const kill = s => { if (s) { s.dead = true; clearTimeout(s.t); s.box.remove(); if (S === s) S = null; if (N === s) N = null } };
     // 先在看不到的地方載入，一次只準備一個
-    const warm = d => { if (S) { if (S.dir === d || S.open) return S; kill(S) }
+    const warm = d => { if (S) { if (S.dir === d || S.open) return S; kill(S) } return S = make(d) };
+    const make = (d, last) => {
       const el = cardOf(d), c = COLUMNS.find(x => x.dir === d), o = el.sheet || { dir: d, name: c.name, tint: c.tint, ink: c.ink }, b = doc.createElement('div'); b.style.cssText = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;visibility:hidden;will-change:transform;background:' + o.tint;
       b.innerHTML = `<div style="position:absolute;inset:0;transform-origin:0 0;will-change:transform"><iframe title="${esc(c.name)}" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe><div style="position:absolute;inset:0;will-change:opacity"></div></div>`;
-      const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = html(o); frame.src = el.href; doc.body.append(b);
-      return S = { dir: d, box: b, inner, frame, sheet, url: el.href, name: c.name } };
+      const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = html(o); if (last) frame.name = 'end'; frame.src = el.href; doc.body.append(b);
+      return { dir: d, last: !!last, box: b, inner, frame, sheet, url: el.href, name: c.name } };
+    // 專欄讀完接下一個：新的先在底下載好，再直接蓋上來。網址、標題和「新刊」標籤一起換，之後按「昱報」就縮回新的那一格
+    const pass2 = () => { const n = N, old = S; if (!n || !n.ready || !n.want || !old || old.closing) return; N = null; clearTimeout(n.t); clearTimeout(old.t); S = n; n.open = n.early = n.still = n.bared = true; n.sheet.style.pointerEvents = 'none'; n.sheet.animate([{ opacity: 0 }, { opacity: 0 }], { duration: 1, fill: 'forwards' });
+      /* 不能把 n.box 再搬一次位置，iframe 會重新載入 */ n.box.style.visibility = ''; const f = n.box.animate([{ opacity: 0 }, { opacity: 1 }], { duration: n.last ? 260 : 180, easing: 'ease-out' }), done = () => { if (!old.dead) kill(old) }; f.onfinish = done; setTimeout(done, 500);
+      history.replaceState({ dir: n.dir }, '', n.url); doc.title = '昱報《' + n.name + '》'; n.frame.contentWindow.focus(); const el = cardOf(n.dir); el.querySelector('.pin')?.remove(); el.read?.() };
     const bare = s => { if (s.dead || s.closing || !s.ready || !s.open || s.bared) return; s.bared = true; s.sheet.style.pointerEvents = 'none'; s.sheet.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, easing: 'ease-out', fill: 'forwards' }) };
     const veil = (s, ms) => { s.bared = false; s.sheet.style.pointerEvents = ''; return s.sheet.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms, easing: 'ease-out', fill: 'forwards' }) };
     const open = (d, o = {}) => { if (S && S.open) return; const s = warm(d); s.open = true; s.box.style.visibility = ''; main.inert = true;
@@ -89,7 +109,7 @@
       const end = () => { if (s.dead || s.closing) return; s.still = true; s.box.getAnimations().concat(s.inner.getAnimations()).forEach(a => a.cancel()); if (s.ready) s.frame.contentWindow.focus(); cardOf(d).querySelector('.pin')?.remove() };
       if (o.still) end(); else { s.box.firstChild.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 170 }); move(s, true, 580).onfinish = end; rack.animate([{ transform: 'scale(1)' }, { transform: 'scale(.95)' }], { duration: 580, easing: EASE }) }
       setTimeout(() => { s.early = true; bare(s) }, o.still ? 0 : 230); s.t = setTimeout(() => { if (!s.ready) location.href = s.url }, 9000) };
-    const shut = (o = {}) => { const s = S; if (!s || !s.open || s.closing) return; s.closing = true; clearTimeout(s.t); main.inert = false; doc.title = name;
+    const shut = (o = {}) => { const s = S; if (!s || !s.open || s.closing) return; s.closing = true; kill(N); clearTimeout(s.t); main.inert = false; doc.title = name;
       if (!o.popped) { if (history.length === len) { skip = true; history.back() } else history.replaceState(null, '', HOME) }
       const end = () => { kill(s); rack.focus({ preventScroll: true }); if (Glide.stale && Glide.stale()) location.reload() }; if (o.still) return end();
       veil(s, s.bared ? 170 : 1); rack.animate([{ transform: 'scale(.95)' }, { transform: 'scale(1)' }], { duration: 560, easing: EASE }); move(s, false, 560); setTimeout(() => s.box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 140, fill: 'forwards' }), 430); setTimeout(end, 590) };
@@ -102,7 +122,10 @@
     setTimeout(() => { const up = HOME.replace(/[^/]*$/, ''); for (const u of ['page.css', 'book.js?' + V, 'pack.js?' + V, ...COLUMNS.map(c => c.dir + '/')]) fetch(up + u, { priority: 'low' }).catch(() => { }); if (!S) warm('daily') }, 1800);
     window.GlideHost = {
       get open() { return !!(S && S.open) }, close: () => shut(),
-      ready(w) { if (S && S.frame.contentWindow === w) { S.ready = true; if (S.still) w.focus(); if (S.early) bare(S) } },
+      sheet: d => cardOf(d)?.sheet,
+      // want 是真的要換過去，沒有的話只是先載好
+      chain(w, d, last, want) { if (!S || !S.open || S.closing || S.frame.contentWindow !== w) return; if (!N || N.dir !== d || N.last !== !!last) { kill(N); N = make(d, last) } if (want) { N.want = true; const n = N; n.t = setTimeout(() => { if (!n.dead && N === n) location.href = n.url }, 9000); pass2() } },
+      ready(w) { if (N && N.frame.contentWindow === w) { N.ready = true; return pass2() } if (S && S.frame.contentWindow === w) { S.ready = true; if (S.still) w.focus(); if (S.early) bare(S) } },
       // 專欄要自己重新載入時：正在看就先蓋上紙
       swap(w, then) { const s = S; if (!s || s.frame.contentWindow !== w) return; s.ready = false; if (!s.bared) return then(); veil(s, 200); setTimeout(then, 210) },
       hash(h) { if (S && S.open) history.replaceState(history.state, '', S.url + h) }
