@@ -1,9 +1,9 @@
 {
-"d1225": ["marquee","popcorn","projector","pencil","lantern","globe","gavel","coins","shield","scale","robot","mic","stage","trumpet","crystal","zoetrope","chess","map","target","briefcase","calendar","cane","house"],
 "d1226": ["gift","flower","hourglass","gavel","anchor","boat","plug","eyeglasses","abacus","battery","wand","tv","chair","lens","alarm","paperplane","books"],
 "d1227": ["radio","headphones","microscope","flask","mailbox","newspaper","cups","satellite","floppy","chest","rocket","compass","ink"],
 "d1228": ["mic","spotlight","dish","umbrella","gears","typewriter","clapper","album","paint","pencil","magnifier"],
 "d1229": ["anchor","signpost","lock","scale","megaphone","ticket","reel","rocket","bell"],
 "d1230": ["house","phone","key","globe","magnet","briefcase","trophy","vinyl","sword","cups"],
-"d1231": ["flask","lantern","map","scroll","joystick","chip","ticket","tv","torch"]
+"d1231": ["flask","lantern","map","scroll","joystick","chip","ticket","tv","torch"],
+"d0101": ["car","lamp","telescope","computer","ring","moviecam","hat","crown","brushes","fan"]
 }
