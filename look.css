@@ -15,7 +15,7 @@ html.big[data-col=home],html.big[data-col=home] body{background:var(--bg);color:
 .big .mag{grid-row:2!important;grid-column:auto!important;min-height:0}
 .big .cv{display:flex;flex-direction:row;justify-content:flex-start;align-items:flex-start;writing-mode:vertical-rl;container-type:size;background:none;color:var(--ink);box-shadow:none;transition:none;padding:0;overflow:visible}
 .big .mag:hover .cv,.big .mag:focus-visible .cv{transform:none}.big .mag:hover :is(b,q){color:var(--green)}
-.big .cv b,.big .cv q{position:static;width:100%;height:auto;margin:0;padding:0;background:none;display:flex;align-items:center;justify-content:flex-start;letter-spacing:.02em;white-space:nowrap!important;font:500 min(21px,5.5cqh,64cqw)/1 var(--hei)}
+.big .cv b,.big .cv q{position:static;width:100%;height:auto;margin:0;padding:0;background:none;display:flex;align-items:center;justify-content:flex-start;letter-spacing:.02em;white-space:nowrap!important;font:500 min(34px,5cqh,62cqw)/1 var(--hei)}
 .big .cv b{flex:none;font-weight:700;color:var(--green);letter-spacing:.06em}.big .cv q{flex:none;margin-top:min(20px,4.4cqh);color:inherit}
 .big .mag .cv img{display:none}
 .big .pin{right:0;left:0;top:-22px;margin:auto;width:max-content;z-index:4;background:none;color:var(--green);opacity:.8;transform:none;box-shadow:none;font:500 12px/1 var(--hei);padding:0}
