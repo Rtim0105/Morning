@@ -27,13 +27,10 @@ html.big[data-col=home],html.big[data-col=home] body{background-color:var(--bg);
 
 /* 農曆年：羊是壓出來的紋路，沒有顏色；全站只有這張小春聯紙是紅的 */
 .big #rack .ny{position:absolute;inset:0;pointer-events:none;direction:ltr}
-.big #rack .ny div{position:absolute;left:7vw;top:13vh;width:min(56vw,34vh);aspect-ratio:1}.big #rack .ny img{display:block;width:100%;height:100%}
-/* 斗方貼在羊的圓框邊上，離專欄名遠一點，才不會像按鈕 */
-.big #rack .ny i{position:absolute;left:85.4%;top:85.4%;width:17%;height:17%;margin:-8.5%;display:grid;place-items:center;font:500 min(4.5vw,2.7vh)/1 var(--sign);font-style:normal;color:#1a0f0a;background:linear-gradient(100deg,#fff1,#0000 40%,#0001),#c4523c;box-shadow:0 1px 1px #3a301c40,1px 3px 6px -2px #3a301c40;transform:rotate(43deg)}.big #rack .ny b{position:relative;z-index:1;font-weight:500;transform:rotate(-43deg)}
-.big #rack .ny i::after{content:"";position:absolute;inset:0;background:url(paper.webp) 0 0/240px;mix-blend-mode:multiply;opacity:.9}
-@media(min-aspect-ratio:1/1){.big #rack .ny div{top:9vh;width:min(44vh,34vw)}.big #rack .ny i{font-size:min(3.5vh,2.7vw)}}
+.big #rack .ny img{position:absolute;left:0;bottom:3.5vh;width:min(88vw,43vh);height:auto}
+@media(min-aspect-ratio:1/1){.big #rack .ny img{top:4vh;bottom:auto;width:min(74vh,46vw)}}
 /* 只有專欄名附近點得到，下面的空白點了不會跳進專欄 */
-.big #rack .mag{pointer-events:none}.big #rack .mag .cv b{position:relative;pointer-events:auto}.big #rack .mag .cv b::before{content:"";position:absolute;inset:-30px -6px -44px}
+.big #rack .mag{pointer-events:none}.big #rack .mag .cv b{position:relative;pointer-events:auto}.big #rack .mag .cv b::before{content:"";position:absolute;inset:-30px -6px -18px}
 
 /* 封面：直排的專欄名和標題，左下一張小小的版畫 */
 .big .cover .cv{display:block;position:relative;padding:0;container-type:normal;writing-mode:horizontal-tb;height:var(--h)}
