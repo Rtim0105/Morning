@@ -11,7 +11,7 @@
 ## 刊名
 
 - 刊名固定是「號外」，不要改，也不要改回「今日早場」。
-- claude.ai 上的備份網頁，標題仍是「今日早場」。更新備份時 artifact_title 填 get_artifact 查到的標題，不要改名。
+- 沒有另外的備份網頁，使用者已經刪掉，只更新主要網站，不要重建。
 
 ## 每天輪一個主角主題
 
@@ -59,12 +59,11 @@ d=$(TZ=Asia/Taipei date +%F); case $(( $(date -u -d "$d" +%s) / 86400 % 4 )) in 
 1. 改完原稿，在 `daily/` 執行 `node art.js check` 和 `node art.js save`。**不用做 PDF，也不要把 PDF 放進儲存庫**，「把這一期帶走」會在讀者的裝置上直接產生，這是使用者指定的。
 2. 從封面翻到最後一頁截圖，手機 375px 和電腦 1280px 各一次。確認文字沒有超出頁面、配圖和新聞相符、日期星期正確、沒有失智症內容。
 3. 在 `daily/` 執行 `git add index.html used.json`，把原稿和用圖紀錄一起 commit、push 到 main。不要動其他檔案。
-4. 用同一個 `index.html` 更新 claude.ai 備份。用 publish_files 只傳 index.html，不要把整個檔案讀出來貼上。備份裡已經有 `art/` 的圖，會自動保留，不要用 replace 模式。
-5. 確認主要網站的內容和剛推送的相同。
+4. 確認主要網站的內容和剛推送的相同。
 
 ## 設計定案，不要自行更動
 
-- 粗黑大字、亮色塊、黑白網點剪貼圖。底色用黃、橘、天藍、萊姆綠和白，沒有紙紋、撕紙和膠帶。樣式在根目錄的 `look.css`。claude.ai 備份讀不到這個檔，會維持舊的拼貼樣子，這是正常的。
+- 粗黑大字、亮色塊、黑白網點剪貼圖。底色用黃、橘、天藍、萊姆綠和白，沒有紙紋、撕紙和膠帶。樣式在根目錄的 `look.css`。
 - 手機滿版單頁，紙直直捲過去，往回滑就捲回來，畫面不縮放。
 - 電腦滿版跨頁，右頁從角落掀起落到左邊，往回翻則相反。
 - 封面左上角的專欄標籤由程式產生，不要動。
@@ -79,10 +78,6 @@ d=$(TZ=Asia/Taipei date +%F); case $(( $(date -u -d "$d" +%s) / 86400 % 4 )) in 
 - 每則核對日期、數字、人名、片名和平台。可參考的來源：中央社、公視、聯合新聞網、科技新報、巴哈姆特 GNN、Anime News Network、Fortune、VentureBeat、TheWrap 等。
 - 不收企業宣傳稿。官方新聞稿若有收，要註明是新聞稿。匿名消息、公司自行公布的測試成績、研究限制，都要寫清楚。關於 Anthropic 的新聞和其他公司用同樣標準。
 - 每則 40 至 90 字，標題短而具體，像電影海報的片名。外文報導註明語言。需要提醒的限制放在 class=note 的那一行。
-
-## 備份網頁
-
-每天用 publish_files 把 `daily/index.html` 更新到 claude.ai 備份，slug 是 335e2f03-2194-4d96-a16f-f9e44d47acbc，檔名 as 填 index.html，不要用 replace 模式。base_version、artifact_title 和 read 值都用 get_artifact 剛查到的；read 是 public、users 或 org 時，shared_live 填相同的值，是 owner 就不用填。不要建立新網頁、不要改標題、不要更改分享設定。
 
 ## 推送後確認
 
