@@ -1,35 +1,40 @@
-/* 「安靜的書」，全站的外觀，使用者選定的：接近白的紙、接近黑的字、明體標題、直排、大量留白，只用一個深綠色點綴。
+/* 「安靜的書」，全站的外觀，使用者選定的：帶纖維紋路的米色書紙、接近黑的字、明體標題、直排、大量留白，只用一個深綠色點綴。
    蓋在 page.css 和各頁自己的樣式上面，要調外觀改這裡。紙色和綠色也寫在 columns.js 的 PAPER、GREEN 和 pack.js，改色時一起改。
-   標題用明體 Noto Serif TC 700，內文用黑體 Noto Sans TC 400 和 700，小字才好讀。不要加別的字型或粗細，檔案才小 */
-html.big{--hei:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;--sign:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--ming:var(--sign);--ink:#161a18;--green:#1f4a3a;--bg:#f7f8f6;--deep:#e9edea;--line:#161a1840;--cream:#f7f8f6;--paper:#f7f8f6;--red:var(--green);--gold:var(--deep);--blue:var(--deep);--olive:var(--deep);--worn:none;--on:var(--ink);--band:transparent;--bandink:var(--ink)}
-html.big .paper{background-image:none}html.big body{font-family:var(--hei);font-weight:400}
+   標題用明體 Noto Serif TC 500，內文用黑體 Noto Sans TC 400 和 700，小字才好讀。不要加別的字型或粗細，檔案才小 */
+html.big{--hei:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;--sign:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--ming:var(--sign);--ink:#211f1a;--green:#2b483b;--bg:#ece8dd;--deep:#e0dbcd;--line:#211f1a38;--cream:#ece8dd;--paper:#ece8dd;--red:var(--green);--gold:var(--deep);--blue:var(--deep);--olive:var(--deep);--worn:none;--on:var(--ink);--band:transparent;--bandink:var(--ink)}
+html.big,html.big *{font-synthesis:none}
+/* 紙：paper.webp 是畫好顆粒和纖維的紙，可以無縫拼接。深一階的頁面在上面疊一層淡色 */
+html.big .pg.paper,html.big[data-col=home] body,.big #desk{background-image:url(paper.webp);background-size:240px;background-position:0 0;background-blend-mode:normal}html.big .pg.paper.tone{background-image:linear-gradient(#b5a88426,#b5a88426),url(paper.webp);background-size:auto,240px}html.big .cv.paper{background-image:none}
+/* 書背：直排的書裝訂在右邊，靠右有一道壓痕 */
+.big .pg.cover::before,html.big[data-col=home] body::before{content:"";position:fixed;z-index:5;inset:0 0 0 auto;width:26px;pointer-events:none;background:linear-gradient(90deg,#3a301c00,#3a301c14 30%,#3a301c2e 42%,#fff8 50%,#fff3 60%,#3a301c0d 75%,#3a301c1f)}.big .pg.cover::before{position:absolute}html.big:not(.one) .pg.cover.L::before,html.big:not(.one) .pg.cover:not(.wide)::before{display:none}
+html.big body{font-family:var(--hei);font-weight:400}
 html.big :focus-visible{outline:2px solid var(--green);outline-offset:3px}
 .big :is(h1,h2,h3,b,strong){font-weight:700}
 
-/* 首頁：只放刊名和十個專欄名，兩排直排的字，由右往左讀。當期的標題點開才看得到 */
-html.big[data-col=home],html.big[data-col=home] body{background:var(--bg);color:var(--ink)}
+/* 首頁：像一本書的書封。右上是刊名，下面一排十個專欄名，小字、大量留白。當期的標題點開才看得到 */
+html.big[data-col=home],html.big[data-col=home] body{background-color:var(--bg);color:var(--ink)}
 .big[data-col=home] .awn{display:none}.big[data-col=home] main{width:100%}
-.big #rack{display:grid;grid-template:39% repeat(2,minmax(0,1fr))/repeat(5,minmax(0,1fr));gap:0;direction:rtl;padding:0 calc(7vw - 10px) 3vh}.big #rack>*{direction:ltr}
-.big #rack h1{grid-area:1/1/2/-1;align-self:start;justify-self:start;width:auto;height:auto;margin:5.4vh 8px 0;writing-mode:vertical-rl;font:700 min(23vw,12vh)/1 var(--sign);letter-spacing:.1em;color:var(--green);background:none;-webkit-mask:none;mask:none}.big h1 i{font-style:normal}
-.big .mag{grid-row:auto!important;grid-column:auto!important;min-height:0}
+.big #rack{display:grid;grid-template:57% minmax(0,1fr)/repeat(10,minmax(0,1fr));gap:0;direction:rtl;padding:0 34px 0 calc(7vw - 8px)}.big #rack>*{direction:ltr}
+.big #rack h1{grid-area:1/1/2/-1;align-self:start;justify-self:start;width:auto;height:auto;margin:7vh 2px 0;writing-mode:vertical-rl;font:500 min(13.5vw,7.4vh)/1 var(--sign);letter-spacing:.22em;color:var(--green);background:none;-webkit-mask:none;mask:none}.big h1 i{font-style:normal}
+.big .mag{grid-row:2!important;grid-column:auto!important;min-height:0}
 .big .mag .cv{display:flex;justify-content:flex-start;align-items:flex-start;writing-mode:vertical-rl;container-type:size;background:none;color:var(--ink);box-shadow:none;transition:none;padding:0;overflow:visible}
 .big .mag:hover .cv,.big .mag:focus-visible .cv{transform:none}.big .mag:hover b{color:var(--green)}
-.big .mag .cv b{position:static;width:100%;height:auto;margin:0;padding:0;display:flex;align-items:center;justify-content:flex-start;white-space:nowrap;letter-spacing:.1em;font:700 min(9.2vw,5.2vh)/1 var(--sign)}
+.big .mag .cv b{position:static;width:100%;height:auto;margin:0;padding:0;display:flex;align-items:center;justify-content:flex-start;white-space:nowrap;letter-spacing:.24em;font:500 clamp(17px,min(4.9vw,2.9vh),27px)/1 var(--sign)}
 .big .mag .cv img{display:none}
 /* 新刊：專欄名上方一個小綠點 */
-.big .pin{left:0;right:0;top:-15px;margin:auto;width:7px;height:7px;padding:0;border-radius:50%;background:var(--green);transform:none;box-shadow:none;z-index:4}
-@media(min-aspect-ratio:1/1){.big #rack{grid-template:repeat(2,minmax(0,1fr))/minmax(0,2.4fr) repeat(5,minmax(0,1fr));padding:0 6vw}.big #rack h1{grid-area:1/1/3/2;margin:13vh 0 0;font-size:min(25vh,14vw)}.big .mag{margin:14vh 0 0}.big .mag+.mag~.mag:nth-child(n+7){margin-top:4vh}.big .mag .cv b{font-size:min(7vh,4.4vw)}.big .pin{top:-22px;width:9px;height:9px}}
+.big .pin{left:0;right:0;top:-15px;margin:auto;width:4px;height:4px;padding:0;border-radius:50%;background:var(--green);transform:none;box-shadow:none;z-index:4}
+@media(min-aspect-ratio:1/1){.big #rack{grid-template:minmax(0,1fr)/minmax(0,1fr) repeat(10,clamp(44px,4.6vw,76px)) 5vw;padding:0 7vw 0 0}.big #rack h1{grid-area:1/1;margin:11vh 0 0;font-size:min(11vh,7vw)}.big .mag{grid-row:1!important;margin-top:62vh}.big .mag .cv b{font-size:clamp(18px,2.9vh,26px)}.big .pin{top:-20px;width:5px;height:5px}}
 
 /* 封面：直排的專欄名和標題，左下一張小小的版畫 */
 .big .cover .cv{display:block;position:relative;padding:0;container-type:normal;writing-mode:horizontal-tb;height:var(--h)}
 .big .tabs{position:absolute;z-index:4;left:calc(7*var(--q));top:calc(4.4*var(--h)/100);padding:0;gap:0}.big .tabs>*,.big .tabs>b{box-shadow:none;background:none;color:var(--green);padding:0;margin:0;font:700 17px/1 var(--hei)}.big .tabs>b{display:none}.big .tabs>a{position:relative}.big .tabs>a::after{content:"";position:absolute;inset:-4px -14px}
-.big .mast,html.big:not(.one) .mast,.big .cover .in>.mast,.big .cover.wide .in>.mast{position:absolute;left:auto;right:calc(7*var(--q));top:calc(5.4*var(--h)/100);margin:0;padding:0;width:auto;writing-mode:vertical-rl;font:700 calc(21*var(--q))/1 var(--sign)!important;letter-spacing:.1em;color:var(--green);white-space:nowrap;-webkit-mask:none;mask:none}
-.big .band,.big .cover :is(.say,.line){position:absolute;inset:calc(6.4*var(--h)/100) calc(37*var(--q)) auto auto;width:auto;height:auto;max-width:none;padding:0;transform:none;clip-path:none;background:none;color:var(--ink);writing-mode:vertical-rl}.big .band .day{display:none}
-.big .hl,.big .cover :is(.say,.line) .h{font:700 calc(7.4*var(--q))/1.55 var(--sign)!important;letter-spacing:.05em;white-space:pre-line;color:var(--ink)}
+.big .mast,html.big:not(.one) .mast,.big .cover .in>.mast,.big .cover.wide .in>.mast{position:absolute;left:auto;right:calc(7*var(--q));top:calc(5.4*var(--h)/100);margin:0;padding:0;width:auto;writing-mode:vertical-rl;font:500 calc(13*var(--q))/1 var(--sign)!important;letter-spacing:.2em;color:var(--green);white-space:nowrap;-webkit-mask:none;mask:none}
+.big .band,.big .cover :is(.say,.line){position:absolute;inset:calc(5.8*var(--h)/100) calc(28*var(--q)) auto auto;width:auto;height:auto;max-width:none;padding:0;transform:none;clip-path:none;background:none;color:var(--ink);writing-mode:vertical-rl}.big .band .day{display:none}
+.big .hl,.big .cover :is(.say,.line) .h{font:500 calc(4.9*var(--q))/1.9 var(--sign)!important;letter-spacing:.12em;white-space:pre-line;color:var(--ink)}
 .big .cover :is(.say,.line)>i{display:none}.big .cover :is(.say,.line)>div{padding:0}.big .cover :is(.say,.line) .h em{display:block;font-style:normal}
 .big .cover .art{position:static}
-.big .cover .art .pic,html.big:not(.one) .cover .art .pic,.big .cover :is(.hero,.lamp),.big .cover.wide :is(.hero,.lamp){position:absolute;inset:auto auto calc(6.5*var(--h)/100) calc(7*var(--q));width:calc(46*var(--q));height:calc(46*var(--q));transform:none;object-fit:contain;object-position:0 100%;background-position:0 100%}
-.big .cover.wide .in>.mast{right:calc(14*var(--q))}.big .cover.wide .line,.big .cover.wide .say{right:calc(46*var(--q))}.big .cover.wide :is(.hero,.lamp){left:calc(14*var(--q));width:calc(64*var(--q));height:calc(64*var(--q))}
+.big .cover .art .pic,html.big:not(.one) .cover .art .pic,.big .cover :is(.hero,.lamp),.big .cover.wide :is(.hero,.lamp){position:absolute;inset:auto auto calc(6.5*var(--h)/100) calc(7*var(--q));width:calc(34*var(--q));height:calc(34*var(--q));transform:none;object-fit:contain;object-position:0 100%;background-position:0 100%}
+.big .cover.wide .in>.mast{right:calc(14*var(--q))}.big .cover.wide .line,.big .cover.wide .say{right:calc(34*var(--q))}.big .cover.wide :is(.hero,.lamp){left:calc(14*var(--q));width:calc(44*var(--q));height:calc(44*var(--q))}
 .big :is(.cut,.lamp,.cover .pic,.gap img,.odd .fig img,.it header img,.file .pic img,.qa,.bye img,.dex img,.shot img.pic,.shot img.whole[src*=art]){filter:grayscale(1) contrast(.86) brightness(1.06)!important;mix-blend-mode:multiply}
 .big .date{position:absolute;inset:auto calc(7*var(--q)) calc(6.5*var(--h)/100) auto;width:auto;height:auto;transform:none;filter:none;color:var(--ink)}.big .date>i{display:none}.big .date>div{display:flex;gap:.3em;padding:0;font:400 16px/1.4 var(--hei)}.big .date :is(em,strong,span){display:inline;font:inherit;border:0;padding:0;margin:0;color:inherit}
 .big .date strong::after{content:"日"}.big .cover :is(.back,.menu,.top,.pile,.glow){display:none}
@@ -37,15 +42,15 @@ html.big[data-col=home],html.big[data-col=home] body{background:var(--bg);color:
 /* 內頁 */
 .big #desk{background:var(--deep)}.big .pg,.big .pg:is(.cover,.end,.a,.ny){background-color:var(--bg);--wash:var(--bg);color:var(--ink)}
 .big .pg.tone,.big .pg.v4{background-color:var(--deep);--wash:var(--deep);color:var(--ink);--tone:var(--deep);--toneink:var(--ink);--red:var(--green)}
-.big .pg::after{box-shadow:none}.big .verso{background-color:#eceeec}
+.big .pg::after{box-shadow:none}.big .verso{background-color:#e3dfd3}
 .big .roll{background:linear-gradient(90deg,#1c2a2400,#1c2a240d 35%,#1c2a2433 62%,#ffffff59 82%,#ffffff2e 90%,#1c2a2433 98%,#1c2a2459)}.big .under{background:linear-gradient(90deg,#1c2a2466,#1c2a242e 28%,#1c2a240f 62%,#1c2a2400)}.big .ahead{background:linear-gradient(270deg,#1c2a244d,#1c2a241f 35%,#1c2a2400)}
 html.big:not(.one) .pg.L::after{background:linear-gradient(270deg,#1c2a2433,#1c2a240d 4%,transparent 13%)}html.big:not(.one) .pg.R::after{background:linear-gradient(90deg,#1c2a242b,#1c2a240a 4%,transparent 11%)}
 .big .turn{background:none;color:var(--green)}.big .turn:hover{background:var(--deep)}.big .turn svg{stroke-width:2}
 /* 線一律細、框一律淡 */
 .big #book .pg *{border-width:1px;border-color:var(--line)}.big #book .jug .g{border-width:3px;border-color:var(--ink)}.big #book .spot .map i{border-width:3px;border-color:#fff}
 .big :is(.file,.card,.grid,.hold,.dg i,.step){background:none;box-shadow:inset 0 0 0 1px var(--line)}.big .say span{background:var(--deep);box-shadow:none}.big .card{border-top:0}.big .tb td,.big .jug .g,.big .ing input{background-color:#fff9}
-.big h2{font:700 min(1.75em,60*var(--q)/var(--n,4))/1.35 var(--sign);letter-spacing:.04em;color:var(--ink)}.big h2:not(:is(.shot,.serve,.rec) h2){padding-bottom:.1em}
-.big .sub{font-weight:700;font-size:1.28em;letter-spacing:.04em}.big .in .big{font:700 1.45em/1.65 var(--sign)}
+.big h2{font:500 min(1.42em,60*var(--q)/var(--n,4))/1.35 var(--sign);letter-spacing:.04em;color:var(--ink)}.big h2:not(:is(.shot,.serve,.rec) h2){padding-bottom:.1em}
+.big .sub{font-weight:700;font-size:1.28em;letter-spacing:.04em}.big .in .big{font:500 1.3em/1.75 var(--sign)}
 .big :is(.clue,.ff,.tk) li i,.big .do i,.big .one .do i{font-family:var(--sign);font-weight:400!important;color:var(--green)}
 .big :is(.clue,.ff) li i{font-size:1.9em;top:.22em}.big .do i,html.big.one .do i{font-size:2em;top:.18em}
 .big :is(.by,.ref,.call,.nx) a,.big .by a{font-weight:400;color:var(--green);text-decoration-thickness:1px}
@@ -67,11 +72,11 @@ html.big:not(.one) .pg.L::after{background:linear-gradient(270deg,#1c2a2433,#1c2
 /* 第二頁的照片：照片在左，直排的名字在右 */
 .big :is(.shot,.serve){display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr) auto;padding:calc(6*var(--q)) calc(7*var(--q)) 0;gap:calc(3*var(--q)) calc(5*var(--q))}
 .big :is(.shot,.serve)>figure{grid-area:1/1;background:none}.big :is(.shot,.serve)>div{display:contents}
-.big :is(.shot,.serve)>div>h2{grid-area:1/2;writing-mode:vertical-rl;margin:0;padding:0;font-size:min(calc(9*var(--q)),calc(44*var(--h)/100/var(--n,4)));line-height:1.25;letter-spacing:.06em;align-self:start}
+.big :is(.shot,.serve)>div>h2{grid-area:1/2;writing-mode:vertical-rl;margin:0;padding:0;font-size:min(calc(6.6*var(--q)),calc(44*var(--h)/100/var(--n,4)));line-height:1.25;letter-spacing:.06em;align-self:start}
 .big :is(.shot,.serve)>div>:not(h2){grid-column:1/-1;margin-block:0}.big :is(.shot,.serve)>div>:last-child{margin-bottom:58px}
 html.big:not(.one) :is(.shot,.serve){padding:calc(8*var(--q)) calc(10*var(--q)) 0}html.big:not(.one) :is(.shot,.serve)>div>:last-child{margin-bottom:74px}
-.big[data-col=play] .shot{grid-template:minmax(0,1fr) auto auto/minmax(0,1fr)}.big[data-col=play] .shot>div>h2{grid-area:2/1;writing-mode:horizontal-tb;font-size:min(calc(8*var(--q)),calc(80*var(--q)/var(--n,4)))}.big[data-col=play] .shot figure{background:none}
-.big .rec>figure{background:none}.big .rec>div>h2{font-size:min(calc(8*var(--q)),calc(84*var(--q)/var(--n,4)));margin:0}.big .rec .who{font-weight:400}
+.big[data-col=play] .shot{grid-template:minmax(0,1fr) auto auto/minmax(0,1fr)}.big[data-col=play] .shot>div>h2{grid-area:2/1;writing-mode:horizontal-tb;font-size:min(calc(6.4*var(--q)),calc(80*var(--q)/var(--n,4)))}.big[data-col=play] .shot figure{background:none}
+.big .rec>figure{background:none}.big .rec>div>h2{font-size:min(calc(6.4*var(--q)),calc(84*var(--q)/var(--n,4)));margin:0}.big .rec .who{font-weight:400}
 
 /* 頁尾 */
 .big .foot :is(.hm,button,.pf),.big .foot .hm:hover,.big .foot .pf:hover{background:none;color:var(--green);box-shadow:none;padding:0 8px;margin:0 -8px;min-width:0;font:400 15px/40px var(--hei);height:40px}.big .foot .hm{font-weight:700}.big .foot :is(.hm,button):hover{text-decoration:underline 1px;text-underline-offset:5px}.big .foot span{font-family:var(--hei);opacity:1}
@@ -80,7 +85,7 @@ html.big:not(.one) :is(.shot,.serve){padding:calc(8*var(--q)) calc(10*var(--q)) 
 /* 號外、週讀：版型是另外寫的，這裡只換字、顏色和大小，撕紙、膠帶、網點拿掉 */
 .big :is(.dots,.sun,.tape,.glow,.side,.fr){display:none}
 .big .scrap{filter:none;color:var(--ink);background:none}.big .scrap>i{display:none}.big .art>.scrap{display:none}
-.big .in>.h,.big .art>.h,.big .hd>.h{font-family:var(--sign);font-weight:700;letter-spacing:.03em;line-height:1.35;font-size:calc(var(--f)*.64*var(--q));color:var(--ink);-webkit-mask:none;mask:none}.big .h em{font-style:normal}
+.big .in>.h,.big .art>.h,.big .hd>.h{font-family:var(--sign);font-weight:700;letter-spacing:.03em;line-height:1.35;font-size:calc(var(--f)*.5*var(--q));color:var(--ink);-webkit-mask:none;mask:none}.big .h em{font-style:normal}
 .big .tag{font:400 16px/1.5 var(--hei);letter-spacing:.06em;color:var(--green)!important;background:none!important;padding:0}.big .arrow{clip-path:none;background:none;padding:0;margin:0;align-self:flex-start}.big .v3 .h{text-align:left}
 .big .rule{border-top:1px solid var(--line)!important;width:100%!important}
 .big .cap::first-letter{float:none;font:inherit;color:inherit;margin:0}.big .bd,.big .bd p{font-weight:400}.big .src a{font-weight:400;color:var(--green)}
@@ -89,8 +94,8 @@ html.big:not(.one) :is(.shot,.serve){padding:calc(8*var(--q)) calc(10*var(--q)) 
 .big .v5 .hd::after,.big .v2 .hd::after{background:var(--line)!important;border-color:var(--line)!important;height:1px}
 .big .note:is(p){border-style:none!important;padding:0;opacity:1}
 /* 號外每一則同一種版型：分類、標題、內文、來源，剩下的地方放小圖 */
-.big .nw .tag{font-size:1em;font-weight:700;margin:0 0 .4em}.big .nw .in>.h{font-size:calc(var(--f)*.66*var(--q));line-height:1.3;margin:0 0 .55em;text-align:left}
-.big .nw .bd{border-top:1px solid var(--line);padding-top:1em}.big .nw .bd p{margin:0}.big .nw .txt{font-size:1.14em;line-height:1.9}.big .nw .bd p.note.note{border-style:none!important;padding:0;font-size:1em;line-height:1.75;margin-top:.9em}.big .nw .bd .src{font-size:.94em;line-height:1.7;margin-top:1em}.big .nw .src a{font-weight:700}
+.big .nw .tag{font-size:1em;font-weight:700;margin:0 0 .4em}.big .nw .in>.h{font-size:calc(var(--f)*.5*var(--q));line-height:1.45;margin:0 0 .55em;text-align:left}
+.big .nw .bd{border-top:1px solid var(--line);padding-top:1em}.big .nw .bd p{margin:0}.big .nw .txt{font-size:1.06em;line-height:1.95}.big .nw .bd p.note.note{border-style:none!important;padding:0;font-size:1em;line-height:1.75;margin-top:.9em}.big .nw .bd .src{font-size:.94em;line-height:1.7;margin-top:1em}.big .nw .src a{font-weight:700}
 .big .nw .art{position:relative;flex:1 1 0;min-height:0;margin-top:1.2em}.big .nw .cut{position:absolute;inset:auto 0 0 auto;width:min(44%,calc(40*var(--q)));height:100%;max-height:calc(34*var(--q));background-position:100% 100%;transform:none!important}.big .nw .cut+.cut,.big .nw .cut:not(:last-child){display:none}.big .nw .cut:last-child{display:block}
 .big .toc ol{font-size:1.06em}.big .toc li b{font-size:1em;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.big *{transition:none!important}}

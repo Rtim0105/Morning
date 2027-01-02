@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《遠方》">
 <meta property="og:description" content="每天一個世界上很奇怪的地方，附照片和地圖。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/far/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?7">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?8">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?5">
-<link rel="apple-touch-icon" href="../icon.png?5">
+<link rel="icon" href="../icon.png?6">
+<link rel="apple-touch-icon" href="../icon.png?6">
 <meta name="description" content="每天帶你去一個世界上很奇怪的地方，附實景照片、地圖和去不去得了。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&family=Noto+Sans+TC:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500&family=Noto+Sans+TC:wght@400;700&display=swap">
 <link rel="stylesheet" href="../page.css">
 <style>
 :root{--bg:#3a322d;--on:#f6eedb;--band:#e0a336;--bandink:#1c1816}
@@ -57,10 +57,10 @@ const show = d => {
   const near = innerHeight < 600 ? 0 : 3, row = o => `<button data-d="${o.slug}"><span>${esc(o.name)}</span><span>${esc(side(o))}</span></button>`, jump = v => { const b = v.target.closest('[data-d]'); if (b) location.hash = b.dataset.d };
   const end = el(`${last}<p class="ref">資料來源：<br>${x.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join('')}</p><div class="gap"><img src="${art}" alt=""></div>${near && past.length ? `<div class="old"><h3 class="sub">去過的遠方</h3>${past.slice(0, near).map(row).join('')}</div>` : ''}`, 'tail fill'); end.onclick = jump;
   const old = [], rest = past.slice(near); for (let k = 0; k < rest.length; k += 9) { const e = el(`<h2>去過的遠方</h2>${rest.slice(k, k + 9).map(row).join('')}`, 'old'); e.onclick = jump; old.push(e) }
-  window.Take = async () => { const im = await Pic(art), map = await Pic('world.svg'), BG = '#dfe5df';
+  window.Take = async () => { const im = await Pic(art), map = await Pic('world.svg'), BG = '#e9e4d8';
     await Pack(`遠方 ${x.name}`, [c => { c.box(0, 0, 1240, 1754, '#fff'); c.box(0, 0, 1240, 640, BG); c.t('遠方', 80, 56, { f: 'sign', s: 76 }); if (shot) P.whole ? c.contain(shot, 640, 40, 520, 560) : c.cover(shot, 540, 0, 700, 640); else if (im) c.contain(im, 700, 80, 460, 480);
       const n = z => c.lines(x.name, 430, { f: 'sign', s: z }).length, z = n(88) > 2 ? 64 : 88, bar = x.fact.map(f => f.k + ' ' + f.v).join('　　'); c.p(x.name, 80, 600 - n(z) * z * 1.12, 430, { f: 'sign', s: z, lh: 1.12 }); c.box(0, 640, 1240, 76, c.INK); c.t(bar, 80, 660, { s: c.fitS(bar, 1080, { s: 32, w: 800 }), w: 800, c: '#fff' });
-      if (map) { const X = 688, Y = 760, W = 460, H = W * 174 / 360; c.box(X - 12, Y - 12, W + 24, H + 24, BG); c.contain(map, X, Y, W, H); c.box(X + px * W - 12, Y + py * H - 12, 24, 24, '#fff'); c.box(X + px * W - 8, Y + py * H - 8, 16, 16, '#2c5a48') }
+      if (map) { const X = 688, Y = 760, W = 460, H = W * 174 / 360; c.box(X - 12, Y - 12, W + 24, H + 24, BG); c.contain(map, X, Y, W, H); c.box(X + px * W - 12, Y + py * H - 12, 24, 24, '#fff'); c.box(X + px * W - 8, Y + py * H - 8, 16, 16, '#2b483b') }
       c.shrink(0, 1650, k => { const s = 29 * k; let y = c.p(x.lead, 80, 752, 570, { s: 36 * k, w: 800, lh: 1.5 }); c.t(x.where, 80, y + 14 * k, { s: 27 * k, w: 800 }); y = Math.max(y + 80 * k, 1030); y = c.p(x.story, 80, y, 1080, { s, lh: 1.7 }) + 26 * k; c.t('怪在哪裡', 80, y, { f: 'sign', s: 46 * k }); y += 68 * k;
         x.see.forEach((t, i) => { c.line(80, y, 1160, y, 1.5); c.t(i + 1, 80, y + 12 * k, { f: 'sign', s: 46 * k }); y = Math.max(c.p(t, 140, y + 12 * k, 1020, { s, lh: 1.6 }), y + 62 * k) + 12 * k });
         const h = c.lines(x.go, 1010, { s: 30 * k, w: 800 }).length * 30 * k * 1.5 + 92 * k; y += 10 * k; c.box(80, y, 1080, h, c.INK); c.t('去得了嗎', 112, y + 20 * k, { f: 'sign', s: 34 * k, c: BG }); c.p(x.go, 112, y + 66 * k, 1010, { s: 30 * k, w: 800, lh: 1.5, c: '#fff' }); return y + h }, 1.35);

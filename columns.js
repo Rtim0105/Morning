@@ -21,7 +21,7 @@
   // 唱盤、開飯、異獸、開機、懸案、遠方：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
   const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
   window.TODAY = { iso, label, dow, WEEK, pick };
-  const PAPER = '#f7f8f6', GREEN = '#1f4a3a';
+  const PAPER = '#ece8dd', GREEN = '#2b483b';
   window.COLUMNS = [
     { dir: 'daily', name: '號外', when: '每天早上換新', tint: PAPER, ink: GREEN },
     { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: PAPER, ink: GREEN, feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
@@ -43,13 +43,15 @@
 // 專欄直接打開（別人傳的連結）時照樣是獨立的網頁，按「昱報」才需要換頁：先鋪紙、存進 sessionStorage，首頁 <head> 裡 id="glide-in" 的那一小段一開頭就鋪上同一張。
 // 新專欄照抄 <head> 那一段就好。手機設定「減少動態效果」時不做動畫，直接換頁
 {
+  const UP = document.currentScript.src.replace(/[^/]*$/, '');
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, EASE = 'cubic-bezier(.4,.3,.05,1)', doc = document, esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
   const box = () => { const W = innerWidth, H = innerHeight, one = W < 900 || W < H, w = one ? W : W / 2; return { W, H, one, w, q: Math.min(w / 100, H / (one ? 165 : 138)) } };
   const store = (k, v) => { try { if (v === undefined) return JSON.parse(sessionStorage.getItem(k)); sessionStorage.setItem(k, JSON.stringify(v)) } catch { return null } };
   const on = () => doc.getElementById('glide'), off = () => doc.querySelectorAll('#glide').forEach(e => e.remove());
   // 一張和專欄封面同樣排法的紙，封面樣式在 look.css，那邊改了這裡也要跟著改。o：name 刊名、tint 底色、ink 字色、title 標題、art 主圖的完整網址
+  const SPINE = 'linear-gradient(90deg,#3a301c00,#3a301c14 30%,#3a301c2e 42%,#fff8 50%,#fff3 60%,#3a301c0d 75%,#3a301c1f)'; // 跟 look.css 的書背一樣
   const html = o => { const { H, one, q } = box(), n = x => x.toFixed(1) + 'px', F = "'Noto Serif TC','Noto Serif CJK TC',serif", P = 'position:absolute;writing-mode:vertical-rl;white-space:';
-    return `<div style="position:absolute;inset:0;background:${o.tint}"></div><div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:${o.ink}"><div style="${P}nowrap;right:${n(7 * q)};top:${n(.054 * H)};font:700 ${n(21 * q)}/1 ${F};letter-spacing:.1em">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;left:${n(7 * q)};bottom:${n(.065 * H)};width:${n(46 * q)};height:${n(46 * q)};object-fit:contain;object-position:0 100%;filter:grayscale(1) contrast(.86) brightness(1.06);mix-blend-mode:multiply">` : ''}${o.title ? `<div style="${P}pre-line;right:${n(37 * q)};top:${n(.064 * H)};color:#161a18;font:700 ${n(7.4 * q)}/1.55 ${F};letter-spacing:.05em">${esc(o.title.join('\n'))}</div>` : ''}</div>` };
+    return `<div style="position:absolute;inset:0;background:${o.tint} url(${UP}paper.webp) 0 0/240px"></div>${one ? `<div style="position:absolute;right:0;top:0;bottom:0;width:26px;background:${SPINE}"></div>` : ''}<div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:${o.ink}"><div style="${P}nowrap;right:${n(7 * q)};top:${n(.054 * H)};font:500 ${n(13 * q)}/1 ${F};letter-spacing:.2em">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;left:${n(7 * q)};bottom:${n(.065 * H)};width:${n(34 * q)};height:${n(34 * q)};object-fit:contain;object-position:0 100%;filter:grayscale(1) contrast(.86) brightness(1.06);mix-blend-mode:multiply">` : ''}${o.title ? `<div style="${P}pre-line;right:${n(28 * q)};top:${n(.058 * H)};color:#211f1a;font:500 ${n(4.9 * q)}/1.9 ${F};letter-spacing:.12em">${esc(o.title.join('\n'))}</div>` : ''}</div>` };
   const CSS = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;will-change:transform,clip-path,opacity;pointer-events:none';
   const lay = o => { off(); const e = doc.createElement('div'); e.id = 'glide'; e.style.cssText = CSS; e.innerHTML = html(o); doc.documentElement.append(e); return e };
   const pass = e => store('glide', { t: Date.now(), h: e.innerHTML, css: CSS });
@@ -95,7 +97,7 @@
     // 先在看不到的地方載入，一次只準備一個
     const warm = d => { if (S) { if (S.dir === d || S.open) return S; kill(S) } return S = make(d) };
     const make = (d, last) => {
-      const el = cardOf(d), c = COLUMNS.find(x => x.dir === d), o = el.sheet || { dir: d, name: c.name, tint: c.tint, ink: c.ink }, b = doc.createElement('div'); b.style.cssText = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;visibility:hidden;will-change:transform;background:' + o.tint;
+      const el = cardOf(d), c = COLUMNS.find(x => x.dir === d), o = el.sheet || { dir: d, name: c.name, tint: c.tint, ink: c.ink }, b = doc.createElement('div'); b.style.cssText = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;visibility:hidden;will-change:transform;background:' + o.tint + ' url(' + UP + 'paper.webp) 0 0/240px';
       b.innerHTML = `<div style="position:absolute;inset:0;transform-origin:0 0;will-change:transform"><iframe title="${esc(c.name)}" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe><div style="position:absolute;inset:0;will-change:opacity"></div></div>`;
       const inner = b.firstChild, [frame, sheet] = inner.children; sheet.innerHTML = html(o); if (last) frame.name = 'end'; frame.src = el.href; doc.body.append(b);
       return { dir: d, last: !!last, box: b, inner, frame, sheet, url: el.href, name: c.name } };
@@ -138,7 +140,7 @@
     // 專欄頁：內容、封面用到的字體和主圖都好了，才把紙收掉
     if (on() || HOST) { const t0 = performance.now(); let fonts = false; const look = () => {
       const e = on(); if (!e && !HOST) return; const pg = doc.querySelector('#book .pg'), im = pg && pg.querySelector('img'), late = performance.now() - t0 > 2500;
-      if (pg && !fonts) { fonts = true; const q = s => (doc.querySelector('#book .pg') || doc).querySelector(s), load = (f, t) => t ? doc.fonts.load(f, t) : 0; Promise.race([doc.fonts.ready, Promise.all([load('700 40px "Noto Serif TC"', mine.name + (q('.hl, .say, .line')?.textContent || ''))])]).catch(() => { }).then(() => { fonts = 2 }) }
+      if (pg && !fonts) { fonts = true; const q = s => (doc.querySelector('#book .pg') || doc).querySelector(s), load = (f, t) => t ? doc.fonts.load(f, t) : 0; Promise.race([doc.fonts.ready, Promise.all([load('500 40px "Noto Serif TC"', mine.name + (q('.hl, .say, .line')?.textContent || ''))])]).catch(() => { }).then(() => { fonts = 2 }) }
       if (late || (fonts === 2 && (!im || im.complete))) { if (HOST) { off(); return HOST.ready(window) } return requestAnimationFrame(() => { const a = e.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' }); a.onfinish = off; setTimeout(off, 500) }) }
       setTimeout(look, 40) }; look() }
     const cloak = then => { busy = true; const e = lay(store('sheet-' + dir) || { dir, name: mine.name, tint: mine.tint, ink: mine.ink }), x = e.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out', fill: 'forwards' }); let gone = false; const done = () => { if (!gone) { gone = true; pass(e); then() } }; x.onfinish = done; setTimeout(done, 350) };

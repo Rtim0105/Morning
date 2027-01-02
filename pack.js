@@ -2,9 +2,9 @@
 // 用法：await Pack('檔名', [c => {...}, c => {...}])，每個函式畫一頁。座標以 1240 x 1754 為準
 {
 const K = 1.36, W = 1240, H = 1754, F = { hei: '"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif', sign: '"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif' };
-const INK = '#161a18', NOSTART = '，。、；：？！」』）》〉％', NOEND = '「『（《〈';
+const INK = '#211f1a', NOSTART = '，。、；：？！」』）》〉％', NOEND = '「『（《〈';
 const pen = (g, seen, hot = []) => {
-  const font = o => { const big = o.f && (o.f === 'sign' || o.w >= 900), f = `${big || o.w >= 800 ? 700 : 400} ${o.s}px ${F[big ? 'sign' : 'hei']}`; g.font = f; g.fillStyle = o.c || INK; g.textAlign = o.a || 'left'; g.textBaseline = 'alphabetic'; return f };
+  const font = o => { const big = o.f && (o.f === 'sign' || o.w >= 900), f = `${big ? 500 : o.w >= 800 ? 700 : 400} ${o.s}px ${F[big ? 'sign' : 'hei']}`; g.font = f; g.fillStyle = o.c || INK; g.textAlign = o.a || 'left'; g.textBaseline = 'alphabetic'; return f };
   const c = {
     W, H, INK, g,
     // PDF 裡可以點的連結

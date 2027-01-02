@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《異獸》">
 <meta property="og:description" content="每天一種少見的怪生物，有真實照片，看過的會收進圖鑑。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/beast/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?7">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?8">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?5">
-<link rel="apple-touch-icon" href="../icon.png?5">
+<link rel="icon" href="../icon.png?6">
+<link rel="apple-touch-icon" href="../icon.png?6">
 <meta name="description" content="每天一種少見的生物，附真實照片、最怪的一件事、體型比較和圖鑑。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&family=Noto+Sans+TC:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500&family=Noto+Sans+TC:wght@400;700&display=swap">
 <link rel="stylesheet" href="../page.css">
 <style>
 :root{--bg:#76803f;--on:#f6eedb;--band:#1c1816;--bandink:#f6eedb}
@@ -65,7 +65,7 @@ const show = d => {
     size.querySelector('.cv0').innerHTML = `<svg class="cmp" viewBox="0 0 640 400" role="img" aria-label="${esc(x.name)}和${v.name}比大小" font-family="Noto Sans TC,Noto Sans CJK TC,sans-serif" font-weight="900"><image href="art/${x.art}.svg" x="${G}" y="${344 - H}" width="${W}" height="${H}"/><g fill="#1c1816">${v.d(G * 2 + W, 344 - h, w, h)}<rect y="344" width="640" height="4"/><g font-size="23" text-anchor="middle"><text x="${Math.max(90, G + W / 2)}" y="382">${esc(x.name)}</text><text x="${Math.min(550, G * 2 + W + w / 2)}" y="382">${v.name}</text></g></g></svg>`; book?.fit(size) });
   const dex = []; for (let k = 0; k < open.length; k += 9) { const e = el(`<h2>圖鑑<small>收集 ${open.filter(o => got.has(o.slug)).length} ／ ${open.length} 種</small></h2><div class="dex">${open.slice(k, k + 9).map(o => `<button data-d="${o.slug}" class="${got.has(o.slug) ? '' : 'no'}${o === x ? ' me' : ''}"><img src="art/${o.art}.svg" alt=""><span>${got.has(o.slug) ? esc(o.name) : '還沒看'}</span></button>`).join('')}${'<i></i>'.repeat(9 - open.slice(k, k + 9).length)}</div>`, 'book'); e.onclick = v => { const b = v.target.closest('[data-d]'); if (b) b.dataset.d === x.slug ? book.jump(0) : location.hash = b.dataset.d }; dex.push(e) }
   const end = dex.at(-1); end.classList.add('dx', 'fill'); end.insertAdjacentHTML('beforeend', `<p class="pkn" style="margin-top:.8em">每天多一種。漏看的會留剪影，點進去看完就會亮起來。</p>${refs(x)}<div class="gap"><img src="art/${x.art}.svg" alt=""></div>`);
-  window.Take = async () => { const OL = '#dfe5df';
+  window.Take = async () => { const OL = '#e9e4d8';
     await Pack(`異獸 ${x.name}`, [c => { c.box(0, 0, 1240, 1754, '#fff'); if (shot) c.cover(shot, 0, 0, 1240, 760); c.box(0, 760, 1240, 210, OL); c.t('異獸', 1160, 790, { f: 'sign', s: 60, a: 'right' }); const z = c.fitS(x.name, 880, { f: 'sign', s: 120 }); c.t(x.name, 80, 796 + (120 - z) / 2, { f: 'sign', s: z }); c.t(x.latin, 80, 924, { s: 26 });
       c.shrink(1010, 1640, k => { let y = 1010; y = c.p(x.odd, 80, y, art ? 760 : 1080, { f: 'ming', w: 900, s: 44 * k, lh: 1.45 }) + 14 * k; y = c.p(x.why, 80, y, 1080, { s: 28 * k }) + 18 * k; for (const [a, b] of [['體型', x.size], ['住哪裡', x.home], ['吃什麼', x.eat]]) { c.line(80, y, 1160, y, 1.5); c.t(a, 80, y + 14 * k, { s: 27 * k, w: 900 }); y = c.p(b, 210, y + 6 * k, 950, { s: 27 * k }) + 6 * k } c.line(80, y, 1160, y, 1.5); y += 12 * k; for (const t of x.more) { c.box(80, y + 18 * k, 14 * k, 14 * k, OL); y = c.p(t, 112, y, 1048, { s: 27 * k }) } return y });
       if (art) c.contain(art, 880, 985, 280, 170); c.p(`資料：${x.sources.map(s => s.name).join('；')}　攝影：${P.by}，${P.license}`, 80, 1676, 1080, { s: 20, w: 500, lh: 1.4 }) }]) };
