@@ -14,7 +14,7 @@ html.big :focus-visible{outline:2px solid var(--green);outline-offset:3px}
 /* 首頁：像一本書的書封。右上是刊名，下面一排十個專欄名，小字、大量留白。當期的標題點開才看得到 */
 html.big[data-col=home],html.big[data-col=home] body{background-color:var(--bg);color:var(--ink)}
 .big[data-col=home] .awn{display:none}.big[data-col=home] main{width:100%}
-.big #rack{display:grid;grid-template:57% minmax(0,1fr)/repeat(var(--n,10),minmax(0,1fr));gap:0;direction:rtl;padding:0 34px 0 calc(7vw - 8px)}.big #rack>*{direction:ltr}
+.big #rack{display:grid;grid-template:40% minmax(0,1fr)/repeat(var(--n,10),minmax(0,1fr));gap:0;direction:rtl;padding:0 34px 0 calc(7vw - 8px)}.big #rack>*{direction:ltr}
 .big #rack h1{grid-area:1/1/2/-1;align-self:start;justify-self:start;width:auto;height:auto;margin:7vh 2px 0;writing-mode:vertical-rl;font:500 min(13.5vw,7.4vh)/1 var(--sign);letter-spacing:.22em;color:var(--green);background:none;-webkit-mask:none;mask:none}.big h1 i{font-style:normal}
 .big .mag{grid-row:2!important;grid-column:auto!important;min-height:0}
 .big .mag .cv{display:flex;justify-content:flex-start;align-items:flex-start;writing-mode:vertical-rl;container-type:size;background:none;color:var(--ink);box-shadow:none;transition:none;padding:0;overflow:visible}
@@ -27,8 +27,8 @@ html.big[data-col=home],html.big[data-col=home] body{background-color:var(--bg);
 
 /* 農曆年：羊是壓出來的紋路，沒有顏色；全站只有這張小春聯紙是紅的 */
 .big #rack .ny{position:absolute;inset:0;pointer-events:none;direction:ltr}
-.big #rack .ny img{position:absolute;left:0;bottom:3.5vh;width:min(88vw,43vh);height:auto}
-@media(min-aspect-ratio:1/1){.big #rack .ny img{top:4vh;bottom:auto;width:min(74vh,46vw)}}
+.big #rack .ny img{position:absolute;left:0;bottom:2.5vh;width:min(91vw,49vh);height:auto}
+@media(min-aspect-ratio:1/1){.big #rack .ny img{top:1.5vh;bottom:auto;width:min(55vh,46vw)}}
 /* 只有專欄名附近點得到，下面的空白點了不會跳進專欄 */
 .big #rack .mag{pointer-events:none}.big #rack .mag .cv b{position:relative;pointer-events:auto}.big #rack .mag .cv b::before{content:"";position:absolute;inset:-30px -6px -18px}
 

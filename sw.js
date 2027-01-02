@@ -21,7 +21,7 @@ const pic = async (e, u) => { const s = await caches.open(PIC), c = await s.matc
 const font = async (e, u) => { const s = await caches.open(FONT), c = await s.match(u), get = () => fetch(u, { mode: 'cors', credentials: 'omit' }).then(async r => { if (r.ok) await s.put(u, r.clone()); return r });
   if (!c) return get(); if (u.includes('googleapis') && Date.now() - Date.parse(c.headers.get('date') || Date.now()) > 6048e5) e.waitUntil(get().catch(() => { })); return c };
 
-addEventListener('install', e => { skipWaiting(); e.waitUntil(Promise.all(['', 'look.css', 'page.css', 'columns.js', 'book.js', 'pack.js'].map(f => pull(HOME + f)).concat(['paper.webp', 'plum.webp'].map(f => fetch(HOME + f).then(r => good(r) && caches.open(PIC).then(s => s.put(HOME + f, r))).catch(() => { }))))) });
+addEventListener('install', e => { skipWaiting(); e.waitUntil(Promise.all(['', 'look.css', 'page.css', 'columns.js', 'book.js', 'pack.js'].map(f => pull(HOME + f)).concat(['paper.webp', 'spring.webp'].map(f => fetch(HOME + f).then(r => good(r) && caches.open(PIC).then(s => s.put(HOME + f, r))).catch(() => { }))))) });
 addEventListener('activate', e => e.waitUntil((async () => { for (const n of await caches.keys()) if (![PAGE, PIC, FONT].includes(n)) await caches.delete(n); await clients.claim() })()));
 addEventListener('fetch', e => {
   const q = e.request, u = q.url; if (q.method !== 'GET' || q.headers.has('range')) return;
