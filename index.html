@@ -74,8 +74,9 @@ const seen = (k, v) => { try { if (v) localStorage.setItem('seen-' + k, v); retu
 const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(Math.ceil(n.length / 2))] : [n];
 const mags = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` });
 // 直的螢幕：刊名佔一格，8 格以內兩欄，15 格以內三欄，再多四欄。橫的螢幕：第一本放大，其他排兩排，超過 9 本排三排
+// 每年 1 月 1 日到 7 日，刊名下面多一行新年祝賀，過了自己消失
 // 刊名用明體，專欄用黑體，兩種字分開，才看得出哪個是這份報的名字
-rack.innerHTML = '<h1 aria-label="昱報"><i aria-hidden="true">昱</i><i aria-hidden="true">報</i></h1>' + mags.join('');
+rack.innerHTML = '<h1 aria-label="昱報"><i aria-hidden="true">昱</i><i aria-hidden="true">報</i>' + (/^01-0[1-7]$/.test(TODAY.iso.slice(5)) ? '<small id="hny"><span lang="en">Happy New Year</span>新年快樂</small>' : '') + '</h1>' + mags.join('');
 const shape = () => { const n = mags.length, wide = innerWidth >= innerHeight, r = n > 9 ? 3 : 2, c = wide ? Math.ceil((n - 1) / r) : n < 8 ? 2 : n < 15 ? 3 : 4, left = (n + 1) % c, last = rack.lastElementChild; rack.style.setProperty('--c', c); rack.style.setProperty('--r', r); last.style.gridColumn = !wide && left ? `span ${c - left + 1}` : '' };
 shape(); addEventListener('resize', shape);
 // 點封面放大、從專欄回來縮回去，動畫都在 columns.js 的 Glide

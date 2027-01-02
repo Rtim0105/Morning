@@ -18,6 +18,9 @@ html.big[data-col=home],html.big[data-col=home] body{background:var(--ink);color
 .big .cv q{position:static;height:auto;background:none;color:inherit;padding:0;flex:1;display:block;font:900 clamp(14px,4.15cqw,26px)/1.32 var(--hei);z-index:3}
 .big .cv img{position:absolute;right:42px;top:8cqh;bottom:auto;width:16.5cqw;height:130cqh;object-position:50% 0;filter:none}
 @media(min-aspect-ratio:1/1){.big #rack{display:grid;grid-template:repeat(10,minmax(0,1fr))/minmax(0,.62fr) 1fr}.big #rack h1{grid-row:1/-1;height:auto;font-size:min(44vh,28vw);flex-direction:column;justify-content:center;gap:2vh;padding:0}.big .mag{grid-column:2!important;grid-row:auto!important}.big .cv{gap:3cqw;padding-left:2vw}.big .cv b{font-size:min(94cqh,16cqw)}.big .cv q{font-size:clamp(15px,30cqh,28px)}.big .cv img{width:22cqw;height:170cqh}}
+/* 新年祝賀：1 月 1 日到 7 日才有，刊名縮小一點讓出一行 */
+.big #rack h1:has(#hny){position:relative;font-size:min(34vw,14.5vh);padding-bottom:max(26px,4.4vh)}#hny{position:absolute;left:0;right:0;bottom:max(10px,1.5vh);display:flex;justify-content:center;gap:.6em;font:900 clamp(16px,2.5vh,20px)/1.2 var(--hei);color:#d3261a}
+@media(min-aspect-ratio:1/1){.big #rack h1:has(#hny){font-size:min(40vh,28vw);padding-bottom:9vh}#hny{bottom:3.5vh;font-size:clamp(18px,3.6vh,34px)}}
 /* 封面 */
 .big .cover .cv{display:block;position:relative;padding:0;container-type:normal}.big .cover .cv .tabs{position:relative;z-index:4}
 .big .tabs{gap:16px}.big .tabs>*,.big .tabs>b{box-shadow:none;background:none;color:var(--ink);padding:0;margin:0;font-size:17px;font-weight:900}

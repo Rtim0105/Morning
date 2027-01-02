@@ -256,6 +256,29 @@ data-art 可放一或兩個圖名，用空格分開。執行 node art.js 看今�
 </article>
 </div>
 </section>
+
+<section id="joy">
+<h2>放棄之後，<br>寶寶來了</h2>
+<div class="panel"><p class="topic">好消息</p>
+<article data-art="balloon">
+<p>一對結婚 10 年、四十多歲的夫妻備孕多年，原本已經要放棄，沒想到自然懷孕。預產期是 1 月 24 日，小男孩提早 23 天，在元旦早上 7 點 25 分於台安醫院報到，3000 公克，母子均安。</p>
+<p class="note">爸爸笑說尊重孩子的意願，讓他當元旦寶寶。媽媽只希望他平安健康。</p>
+<p class="src">1月1日，聯合新聞網<br><a href="https://udn.com/news/story/7266/9974970">閱讀原文</a></p>
+</article>
+<article data-art="gift">
+<h3>受傷的消防員，<br>能走三圈了</h3>
+<p>12 月初永和氣爆受傷的消防員，跨年前一天完成顱骨復原手術，已經轉到一般病房。他從加護病房一路撐過來，現在由治療師攙扶，可以繞著病房走道走 3 圈。</p>
+<p class="note">大隊長說這是最好的新年禮物，後面的復健還很長，團隊會陪著他。</p>
+<p class="src">1月1日，中央社<br><a href="https://www.cna.com.tw/news/aloc/202701010187.aspx">閱讀原文</a></p>
+</article>
+<article data-art="signpost">
+<h3>台中過馬路，<br>有神明陪</h3>
+<p>台中的行人號誌換上 Q 版神明，媽祖、保生大帝、財神、文昌帝君和關公，會依商圈、醫院、校園和轉運站的特色出現，等紅燈時可以找找看今天遇到誰。</p>
+<p class="note">有網友覺得很應景，也有人想念之前的史努比版。</p>
+<p class="src">1月1日，中央社<br><a href="https://www.cna.com.tw/news/aloc/202701010184.aspx">閱讀原文</a></p>
+</article>
+</div>
+</section>
 </main>
 
 <!-- 固定素材：舊紙的資料很長，原樣保留，不要讀。剪貼圖放在 art 資料夾，原創 3D 算圖 -->
@@ -397,7 +420,7 @@ const wide = t => [...t].reduce((n, c) => n + (/[\u0000-\u024f]/.test(c) ? .62 :
 const most = h => Math.max(...lines(h).map(wide));
 const split = h => lines(h).map(x => `<em>${x}</em>`).join('');
 const body = a => { const c = a.cloneNode(true); $$('h3,svg.art', c).forEach(x => x.remove()); const p = $('p:not(.note):not(.src)', c); p.className = /^[\u4e00-\u9fff]/.test(p.textContent.trim()) ? 'txt cap' : 'txt'; return c.innerHTML };
-const SPARE = { lead: ['flower', 'megaphone', 'newspaper'], ai: ['chip', 'computer', 'gears', 'robot'], film: ['reel', 'projector', 'popcorn'], anime: ['tv', 'mask', 'brushes'], world: ['globe', 'newspaper', 'satellite'] };
+const SPARE = { lead: ['flower', 'megaphone', 'newspaper'], ai: ['chip', 'computer', 'gears', 'robot'], film: ['reel', 'projector', 'popcorn'], anime: ['tv', 'mask', 'brushes'], world: ['globe', 'newspaper', 'satellite'], joy: ['balloon', 'gift', 'flower'] };
 const known = new Set([...document.styleSheets].flatMap(s => { try { return [...s.cssRules].map(r => r.selectorText || '') } catch { return [] } }).filter(x => x.startsWith('.k-')).map(x => x.slice(3)));
 const arts = (el, id, i) => { let n = (el.dataset.art || '').split(/\s+/).filter(x => known.has(x)); if (!n.length) { const s = (SPARE[id] || ['flower']).filter(x => known.has(x)); n = [s[(daySeed + i) % s.length]] } return n.slice(0, 2) };
 // 一張或兩張剪貼圖；也可以在文章裡放自己畫的 <svg class="art">
