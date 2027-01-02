@@ -21,17 +21,18 @@
   // 唱盤、開飯、異獸、開機、懸案、遠方：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
   const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
   window.TODAY = { iso, label, dow, WEEK, pick };
+  const PAPER = '#eef0ee', GREEN = '#2c5a48';
   window.COLUMNS = [
-    { dir: 'daily', name: '號外', when: '每天早上換新', tint: '#ffd400', ink: '#0d0d0d' },
-    { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: '#ff8fb0', ink: '#0d0d0d', feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'books', name: '週讀', when: '每週五換新', tint: '#1fae6b', ink: '#0d0d0d', art: 'books/art/lamp.webp' },
-    { dir: 'beast', name: '異獸', when: '每天一種怪生物', tint: '#ff5a1f', ink: '#0d0d0d', feed: 'beast/beasts.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `beast/art/${x.art}.svg` } } },
-    { dir: 'play', name: '開機', when: '每天一款遊戲', tint: '#5cc8ff', ink: '#0d0d0d', feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'case', name: '懸案', when: '每天一個謎團', tint: '#e4e4e0', ink: '#0d0d0d', feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'care', name: '記得', when: '每週一換新', tint: '#e4d6f0', ink: '#3b2a52', feed: 'care/issues.json', pick: l => ({ date: l[0].slug, title: l[0].title, art: `daily/art/${l[0].art}.webp` }) },
-    { dir: 'far', name: '遠方', when: '每天一個怪地方', tint: '#2fd0c0', ink: '#0d0d0d', feed: 'far/places.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'food', name: '開飯', when: '每天一道料理', tint: '#ff4a3d', ink: '#0d0d0d', feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
-    { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: '#b8e600', ink: '#0d0d0d', today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
+    { dir: 'daily', name: '號外', when: '每天早上換新', tint: PAPER, ink: GREEN },
+    { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: PAPER, ink: GREEN, feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'books', name: '週讀', when: '每週五換新', tint: PAPER, ink: GREEN, art: 'books/art/lamp.webp' },
+    { dir: 'beast', name: '異獸', when: '每天一種怪生物', tint: PAPER, ink: GREEN, feed: 'beast/beasts.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `beast/art/${x.art}.svg` } } },
+    { dir: 'play', name: '開機', when: '每天一款遊戲', tint: PAPER, ink: GREEN, feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'case', name: '懸案', when: '每天一個謎團', tint: PAPER, ink: GREEN, feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'care', name: '記得', when: '每週一換新', tint: PAPER, ink: GREEN, feed: 'care/issues.json', pick: l => ({ date: l[0].slug, title: l[0].title, art: `daily/art/${l[0].art}.webp` }) },
+    { dir: 'far', name: '遠方', when: '每天一個怪地方', tint: PAPER, ink: GREEN, feed: 'far/places.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'food', name: '開飯', when: '每天一道料理', tint: PAPER, ink: GREEN, feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
+    { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: PAPER, ink: GREEN, today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
   ];
   // 切換列：封面上只放「昱報」和這個專欄的名字。要看全部專欄就按「昱報」回首頁
   window.Tabs = dir => `<nav class="tabs" aria-label="專欄"><a href="../">昱報</a><b aria-current="page">${(COLUMNS.find(c => c.dir === dir) || {}).name || ''}</b></nav>`;
@@ -47,8 +48,8 @@
   const store = (k, v) => { try { if (v === undefined) return JSON.parse(sessionStorage.getItem(k)); sessionStorage.setItem(k, JSON.stringify(v)) } catch { return null } };
   const on = () => doc.getElementById('glide'), off = () => doc.querySelectorAll('#glide').forEach(e => e.remove());
   // 一張和專欄封面同樣排法的紙，封面樣式在 look.css，那邊改了這裡也要跟著改。o：name 刊名、tint 底色、ink 字色、title 標題、art 主圖的完整網址
-  const html = o => { const { H, one, q } = box(), f = Math.min(100 * q, .465 * H), n = x => x.toFixed(1) + 'px', F = "'Noto Sans TC','Noto Sans CJK TC',sans-serif";
-    return `<div style="position:absolute;inset:0;background:${o.tint}"></div><div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:${o.ink}"><div style="position:absolute;left:0;top:${n(.052 * H)};width:1em;font:900 ${n(f)}/.96 ${F};word-break:break-all">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;right:${n((one ? -2 : 2) * q)};top:${one ? 27 : 22}%;width:${n((one ? 66 : 80) * q)};height:${one ? 47 : 54}%;object-fit:contain;object-position:100% 50%;transform:rotate(6deg)">` : ''}${o.title ? `<div style="position:absolute;left:0;bottom:0;background:${o.ink};color:#fff;padding:${n(3 * q)} ${n(5 * q)} ${n(3.6 * q)}"><div style="font:800 clamp(16px,${n(2.8 * q)},20px)/1.5 sans-serif">&nbsp;</div><div style="font:900 ${n(8.6 * q)}/1.25 ${F};letter-spacing:-.02em;white-space:pre-line">${esc(o.title.join('\n'))}</div></div>` : ''}</div>` };
+  const html = o => { const { H, one, q } = box(), n = x => x.toFixed(1) + 'px', F = "'Noto Serif TC','Noto Serif CJK TC',serif", P = 'position:absolute;writing-mode:vertical-rl;white-space:';
+    return `<div style="position:absolute;inset:0;background:${o.tint}"></div><div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:${o.ink}"><div style="${P}nowrap;right:${n(7 * q)};top:${n(.054 * H)};font:700 ${n(21 * q)}/1 ${F};letter-spacing:.1em">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;left:${n(7 * q)};bottom:${n(.065 * H)};width:${n(46 * q)};height:${n(46 * q)};object-fit:contain;object-position:0 100%;filter:grayscale(1) contrast(.86) brightness(1.06);mix-blend-mode:multiply">` : ''}${o.title ? `<div style="${P}pre-line;right:${n(37 * q)};top:${n(.064 * H)};color:#26302c;font:500 ${n(7.4 * q)}/1.55 ${F};letter-spacing:.05em">${esc(o.title.join('\n'))}</div>` : ''}</div>` };
   const CSS = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;will-change:transform,clip-path,opacity;pointer-events:none';
   const lay = o => { off(); const e = doc.createElement('div'); e.id = 'glide'; e.style.cssText = CSS; e.innerHTML = html(o); doc.documentElement.append(e); return e };
   const pass = e => store('glide', { t: Date.now(), h: e.innerHTML, css: CSS });
@@ -137,7 +138,7 @@
     // 專欄頁：內容、封面用到的字體和主圖都好了，才把紙收掉
     if (on() || HOST) { const t0 = performance.now(); let fonts = false; const look = () => {
       const e = on(); if (!e && !HOST) return; const pg = doc.querySelector('#book .pg'), im = pg && pg.querySelector('img'), late = performance.now() - t0 > 2500;
-      if (pg && !fonts) { fonts = true; const q = s => (doc.querySelector('#book .pg') || doc).querySelector(s), load = (f, t) => t ? doc.fonts.load(f, t) : 0; Promise.race([doc.fonts.ready, Promise.all([load('900 40px "Noto Sans TC"', mine.name + (q('.hl, .say, .line')?.textContent || ''))])]).catch(() => { }).then(() => { fonts = 2 }) }
+      if (pg && !fonts) { fonts = true; const q = s => (doc.querySelector('#book .pg') || doc).querySelector(s), load = (f, t) => t ? doc.fonts.load(f, t) : 0; Promise.race([doc.fonts.ready, Promise.all([load('700 40px "Noto Serif TC"', mine.name + (q('.hl, .say, .line')?.textContent || ''))])]).catch(() => { }).then(() => { fonts = 2 }) }
       if (late || (fonts === 2 && (!im || im.complete))) { if (HOST) { off(); return HOST.ready(window) } return requestAnimationFrame(() => { const a = e.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, easing: 'ease-out', fill: 'forwards' }); a.onfinish = off; setTimeout(off, 500) }) }
       setTimeout(look, 40) }; look() }
     const cloak = then => { busy = true; const e = lay(store('sheet-' + dir) || { dir, name: mine.name, tint: mine.tint, ink: mine.ink }), x = e.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out', fill: 'forwards' }); let gone = false; const done = () => { if (!gone) { gone = true; pass(e); then() } }; x.onfinish = done; setTimeout(done, 350) };

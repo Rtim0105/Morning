@@ -9,15 +9,14 @@
 <meta property="og:title" content="昱報">
 <meta property="og:description" content="新聞、專輯、料理、解謎、怪生物和遊戲，每天換新，每週五再推薦十本書。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?5">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="icon.png?3">
-<link rel="apple-touch-icon" href="icon.png?3">
+<link rel="icon" href="icon.png?4">
+<link rel="apple-touch-icon" href="icon.png?4">
 <meta name="description" content="每天換新的個人期刊，週讀每週五換新。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;900&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&text=%E6%98%B1%E5%A0%B1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&display=swap">
 <style>
 :root{--hei:"Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Noto Sans TC","Noto Sans CJK TC",sans-serif;--cream:#f0e8d6;--ink:#1c1816;--red:#b43725}
 *{box-sizing:border-box;min-width:0;min-height:0}
@@ -74,9 +73,7 @@ const seen = (k, v) => { try { if (v) localStorage.setItem('seen-' + k, v); retu
 const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(Math.ceil(n.length / 2))] : [n];
 const mags = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` });
 // 直的螢幕：刊名佔一格，8 格以內兩欄，15 格以內三欄，再多四欄。橫的螢幕：第一本放大，其他排兩排，超過 9 本排三排
-// 每年 1 月 1 日到 7 日，刊名下面多一行新年祝賀，過了自己消失
-// 刊名用明體，專欄用黑體，兩種字分開，才看得出哪個是這份報的名字
-rack.innerHTML = '<h1 aria-label="昱報"><i aria-hidden="true">昱</i><i aria-hidden="true">報</i>' + (/^01-0[1-7]$/.test(TODAY.iso.slice(5)) ? '<small id="hny"><span lang="en">Happy New Year</span>新年快樂</small>' : '') + '</h1>' + mags.join('');
+rack.innerHTML = '<h1 aria-label="昱報"><i aria-hidden="true">昱</i><i aria-hidden="true">報</i>' + '</h1>' + mags.join('');
 const shape = () => { const n = mags.length, wide = innerWidth >= innerHeight, r = n > 9 ? 3 : 2, c = wide ? Math.ceil((n - 1) / r) : n < 8 ? 2 : n < 15 ? 3 : 4, left = (n + 1) % c, last = rack.lastElementChild; rack.style.setProperty('--c', c); rack.style.setProperty('--r', r); last.style.gridColumn = !wide && left ? `span ${c - left + 1}` : '' };
 shape(); addEventListener('resize', shape);
 // 點封面放大、從專欄回來縮回去，動畫都在 columns.js 的 Glide
@@ -94,7 +91,7 @@ const load = async c => {
 };
 for (const c of COLUMNS) (async () => {
   const el = rack.querySelector(`[data-dir="${c.dir}"]`), t = await load(c), cv = el.querySelector('.cv'), q = document.createElement('q');
-  q.style.whiteSpace = 'pre-line'; q.textContent = t.title.join('\n'); q.style.setProperty('--w', Math.max(7, ...t.title.map(x => x.length))); cv.append(q);
+  q.style.whiteSpace = 'pre-line'; q.textContent = t.title.join(''); q.style.setProperty('--w', Math.max(7, ...t.title.map(x => x.length))); cv.append(q);
   if (t.art) { const m = cv.querySelector('img') || cv.appendChild(new Image()); m.alt = ''; m.src = t.art }
   if (seen(c.dir) !== t.date) { const p = document.createElement('span'); p.className = 'pin'; p.textContent = '新刊'; el.prepend(p) }
   el.read = () => seen(c.dir, t.date); el.addEventListener('click', el.read);
