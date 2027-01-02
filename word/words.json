@@ -523,9 +523,10 @@
   "art": "gears",
   "photo": {
    "src": "photos/mi-sin.jpg",
-   "by": "（缺）",
-   "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Singer_sewing_machine_table.jpg"
+   "by": "Daniel Schwen",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sewingmachine04.jpg",
+   "note": "縫紉機的壓布腳和針板"
   },
   "fact": [
    {
@@ -648,7 +649,7 @@
    "by": "Haidacutlet",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:1930ssuitsinJapan.jpg",
-   "note": "1930 年代日本穿西裝的人"
+   "note": "1930 年代的西裝外套"
   },
   "fact": [
    {
@@ -707,9 +708,10 @@
   "art": "target",
   "photo": {
    "src": "photos/phah-tsiau-bo.jpg",
-   "by": "Heron",
-   "license": "CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Flat-cap.jpg"
+   "by": "Teno85",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Modelli_di_coppole.jpg",
+   "note": "燈芯絨的鳥打帽，照片有裁切"
   },
   "fact": [
    {
@@ -891,9 +893,10 @@
   "art": "mic",
   "photo": {
    "src": "photos/karaoke.jpg",
-   "by": "FoxLad",
-   "license": "CC BY 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Karaoke_Booth.jpg"
+   "by": "vintagesound",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Taipei_KTV-Eingangshalle.jpg",
+   "note": "台北一家 KTV 的大廳"
   },
   "fact": [
    {
@@ -1003,6 +1006,68 @@
    {
     "name": "維基百科",
     "url": "https://zh.wikipedia.org/zh-tw/榻榻米"
+   }
+  ]
+ },
+ {
+  "slug": "hoat-tsai-tshia",
+  "name": "發財仔車",
+  "title": [
+   "不是為了發財，",
+   "是它的名字"
+  ],
+  "from": "商品名",
+  "lead": "路上的小貨車叫發財車，因為第一台的名字，真的就叫「發財」。",
+  "art": "coins",
+  "photo": {
+   "src": "photos/hoat-tsai-tshia.jpg",
+   "by": "Kzaral",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda-TN360.jpg",
+   "note": "同一個年代的 Honda TN360 小貨車"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "huat-tsâi-á-tshia"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "一款車的名字"
+   },
+   {
+    "k": "做的公司",
+    "v": "三陽工業"
+   }
+  ],
+  "way": [
+   {
+    "k": "發財",
+    "t": "三陽和日本 Honda 合作生產小貨車，取了這個名字。"
+   },
+   {
+    "k": "發財仔車",
+    "t": "大家叫習慣了，別家的小貨車也這樣叫。"
+   },
+   {
+    "k": "發財車",
+    "t": "國語也跟著用，連路邊賣菜的車都算。"
+   }
+  ],
+  "see": [
+   "本來是一款車的名字，後來變成一整類車的名字。",
+   "辭典說的發財仔車，是平頭、後面有車斗的小型貨車。",
+   "照片裡這款 Honda，在日本從 1967 年做到 1977 年。"
+  ],
+  "now": "不管什麼牌子，後面有車斗的小貨車，大家都叫它發財車。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=發財仔車"
+   },
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Honda_TN360"
    }
   ]
  }

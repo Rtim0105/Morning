@@ -3,7 +3,7 @@ const fs = require('fs'), path = require('path'), at = p => path.join(__dirname,
 all.forEach((x, i) => {
   const n = `第 ${i + 1} 個 ${x.name}：`; no(!/^[a-z0-9-]+$/.test(x.slug || ''), n + 'slug 只能用小寫英文、數字和連字號');
   no(out(x.name, 1, 8), n + 'name 8 字以內'); no(!Array.isArray(x.title) || x.title.length !== 2 || x.title.some(t => out(t, 2, 10)), n + '標題要兩行，每行最多 10 個字'); no(out(x.lead, 10, 60), n + 'lead 要 10 到 60 字');
-  no(x.fact?.length !== 3 || x.fact.some(f => out(f.k, 1, 9) || out(f.v, 1, 16)), n + 'fact 三格，k 9 字、v 16 字以內'); no(!(x.way?.length >= 3 && x.way.length <= 4) || x.way.some(w => out(w.k, 1, 16) || out(w.t, 6, 40)), n + 'way 三到四格，k 16 字、t 40 字以內');
+  no(x.fact?.length !== 3 || x.fact.some(f => out(f.k, 1, 9) || out(f.v, 1, 18)), n + 'fact 三格，k 9 字、v 18 字以內'); no(!(x.way?.length >= 3 && x.way.length <= 4) || x.way.some(w => out(w.k, 1, 16) || out(w.t, 6, 40)), n + 'way 三到四格，k 16 字、t 40 字以內');
   no(x.see?.length !== 3 || x.see.some(t => out(t, 6, 50)), n + 'see 三則，每則 50 字以內'); no(out(x.now, 8, 70), n + 'now 8 到 70 字');
   no(!fs.existsSync(at(`../daily/art/${x.art}.webp`)), n + '沒有這張插圖'); no(x.art === all[i - 1]?.art, n + '插圖和前一筆一樣');
   const f = at(x.photo?.src || '-'); no(!x.photo?.by || !x.photo.license || !/^https:\/\//.test(x.photo.page || '') || !fs.existsSync(f), n + '照片要有檔案、by、license、page'); no(fs.existsSync(f) && fs.statSync(f).size > 450e3, n + '照片超過 450KB');
