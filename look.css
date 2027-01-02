@@ -14,7 +14,7 @@ html.big :focus-visible{outline:2px solid var(--green);outline-offset:3px}
 /* 首頁：像一本書的書封。右上是刊名，下面一排十個專欄名，小字、大量留白。當期的標題點開才看得到 */
 html.big[data-col=home],html.big[data-col=home] body{background-color:var(--bg);color:var(--ink)}
 .big[data-col=home] .awn{display:none}.big[data-col=home] main{width:100%}
-.big #rack{display:grid;grid-template:57% minmax(0,1fr)/repeat(10,minmax(0,1fr));gap:0;direction:rtl;padding:0 34px 0 calc(7vw - 8px)}.big #rack>*{direction:ltr}
+.big #rack{display:grid;grid-template:57% minmax(0,1fr)/repeat(var(--n,10),minmax(0,1fr));gap:0;direction:rtl;padding:0 34px 0 calc(7vw - 8px)}.big #rack>*{direction:ltr}
 .big #rack h1{grid-area:1/1/2/-1;align-self:start;justify-self:start;width:auto;height:auto;margin:7vh 2px 0;writing-mode:vertical-rl;font:500 min(13.5vw,7.4vh)/1 var(--sign);letter-spacing:.22em;color:var(--green);background:none;-webkit-mask:none;mask:none}.big h1 i{font-style:normal}
 .big .mag{grid-row:2!important;grid-column:auto!important;min-height:0}
 .big .mag .cv{display:flex;justify-content:flex-start;align-items:flex-start;writing-mode:vertical-rl;container-type:size;background:none;color:var(--ink);box-shadow:none;transition:none;padding:0;overflow:visible}
@@ -23,7 +23,14 @@ html.big[data-col=home],html.big[data-col=home] body{background-color:var(--bg);
 .big .mag .cv img{display:none}
 /* 新刊：專欄名上方一個小綠點 */
 .big .pin{left:0;right:0;top:-15px;margin:auto;width:4px;height:4px;padding:0;border-radius:50%;background:var(--green);transform:none;box-shadow:none;z-index:4}
-@media(min-aspect-ratio:1/1){.big #rack{grid-template:minmax(0,1fr)/minmax(0,1fr) repeat(10,clamp(44px,4.6vw,76px)) 5vw;padding:0 7vw 0 0}.big #rack h1{grid-area:1/1;margin:11vh 0 0;font-size:min(11vh,7vw)}.big .mag{grid-row:1!important;margin-top:62vh}.big .mag .cv b{font-size:clamp(18px,2.9vh,26px)}.big .pin{top:-20px;width:5px;height:5px}}
+@media(min-aspect-ratio:1/1){.big #rack{grid-template:minmax(0,1fr)/minmax(0,1fr) repeat(var(--n,10),clamp(44px,4.6vw,76px)) 5vw;padding:0 7vw 0 0}.big #rack h1{grid-area:1/1;margin:11vh 0 0;font-size:min(11vh,7vw)}.big .mag{grid-row:1!important;margin-top:62vh}.big .mag .cv b{font-size:clamp(18px,2.9vh,26px)}.big .pin{top:-20px;width:5px;height:5px}}
+
+/* 農曆年：羊是壓出來的紋路，沒有顏色；全站只有這張小春聯紙是紅的 */
+.big #rack .ny{position:absolute;inset:0;pointer-events:none;direction:ltr}
+.big #rack .ny img{position:absolute;left:7vw;top:13vh;width:min(56vw,34vh);height:auto}
+.big #rack .ny i{position:absolute;left:7vw;bottom:6.5vh;width:28px;height:84px;display:grid;place-items:center;font:500 18px/1 var(--sign);font-style:normal;color:#1a0f0a;background:linear-gradient(100deg,#fff1,#0000 40%,#0001),#c4523c;box-shadow:0 1px 1px #3a301c40,0 3px 6px -2px #3a301c40;transform:rotate(-1.4deg)}
+.big #rack .ny i::after{content:"";position:absolute;inset:0;background:url(paper.webp) 0 0/240px;mix-blend-mode:multiply;opacity:.9}
+@media(min-aspect-ratio:1/1){.big #rack .ny img{left:7vw;top:9vh;width:min(44vh,34vw)}.big #rack .ny i{left:auto;right:calc(7vw + 2px);bottom:8vh;width:30px;height:90px;font-size:19px}}
 
 /* 封面：直排的專欄名和標題，左下一張小小的版畫 */
 .big .cover .cv{display:block;position:relative;padding:0;container-type:normal;writing-mode:horizontal-tb;height:var(--h)}

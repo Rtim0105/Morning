@@ -18,8 +18,8 @@
     { kind: 'jugs', title: ['沒有量杯，', '怎麼分得剛好'], art: 'cups' },
     { kind: 'lock4', title: ['週末加一碼，', '四位數的鎖'], art: 'lock' }
   ];
-  // 唱盤、開飯、異獸、開機、懸案、遠方：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
-  const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
+  // 唱盤、開飯、異獸、開機、懸案、遠方：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪。老物、說字從 2027-01-02 起
+  const pick = (list, from = '2026-12-25') => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse(from)) / 864e5)); return { i: d % list.length, d } };
   window.TODAY = { iso, label, dow, WEEK, pick };
   const PAPER = '#ece8dd', GREEN = '#2b483b';
   window.COLUMNS = [
@@ -29,8 +29,9 @@
     { dir: 'beast', name: '異獸', when: '每天一種怪生物', tint: PAPER, ink: GREEN, feed: 'beast/beasts.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `beast/art/${x.art}.svg` } } },
     { dir: 'play', name: '開機', when: '每天一款遊戲', tint: PAPER, ink: GREEN, feed: 'play/games.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'case', name: '懸案', when: '每天一個謎團', tint: PAPER, ink: GREEN, feed: 'case/cases.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
-    { dir: 'care', name: '記得', when: '每週一換新', tint: PAPER, ink: GREEN, feed: 'care/issues.json', pick: l => ({ date: l[0].slug, title: l[0].title, art: `daily/art/${l[0].art}.webp` }) },
     { dir: 'far', name: '遠方', when: '每天一個怪地方', tint: PAPER, ink: GREEN, feed: 'far/places.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'old', name: '老物', when: '每天一件老東西', tint: PAPER, ink: GREEN, feed: 'old/things.json', pick: l => { const x = l[TODAY.pick(l, '2027-01-02').i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
+    { dir: 'word', name: '說字', when: '每天一個字的來歷', tint: PAPER, ink: GREEN, feed: 'word/words.json', pick: l => { const x = l[TODAY.pick(l, '2027-01-02').i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
     { dir: 'food', name: '開飯', when: '每天一道料理', tint: PAPER, ink: GREEN, feed: 'food/recipes.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `food/art/${x.art}.svg` } } },
     { dir: 'puzzle', name: '一題', when: '每天一道解謎', tint: PAPER, ink: GREEN, today: () => { const w = WEEK[dow(iso)]; return { date: iso, title: w.title, art: `daily/art/${w.art}.webp` } } }
   ];

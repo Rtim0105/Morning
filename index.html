@@ -9,7 +9,7 @@
 <meta property="og:title" content="昱報">
 <meta property="og:description" content="新聞、專輯、料理、解謎、怪生物和遊戲，每天換新，每週五再推薦十本書。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?8">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -62,7 +62,7 @@ h1+.mag{grid-row:1/-1}
 <body class="paper">
 <div class="awn" aria-hidden="true"><i></i></div>
 <main><div id="rack" tabindex="-1"></div></main>
-<noscript><p style="padding:0 18px"><a href="daily/">號外</a>　<a href="music/">唱盤</a>　<a href="books/">週讀</a>　<a href="beast/">異獸</a>　<a href="play/">開機</a>　<a href="case/">懸案</a>　<a href="care/">記得</a>　<a href="far/">遠方</a>　<a href="food/">開飯</a>　<a href="puzzle/">一題</a></p></noscript>
+<noscript><p style="padding:0 18px"><a href="daily/">號外</a>　<a href="music/">唱盤</a>　<a href="books/">週讀</a>　<a href="beast/">異獸</a>　<a href="play/">開機</a>　<a href="case/">懸案</a>　<a href="far/">遠方</a>　<a href="old/">老物</a>　<a href="word/">說字</a>　<a href="food/">開飯</a>　<a href="puzzle/">一題</a></p></noscript>
 <script>document.write('<script src="columns.js?'+V+'"><\/script>')</script>
 <script>
 {
@@ -74,8 +74,10 @@ const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(
 const mags = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` });
 // 直的螢幕：刊名佔一格，8 格以內兩欄，15 格以內三欄，再多四欄。橫的螢幕：第一本放大，其他排兩排，超過 9 本排三排
 rack.innerHTML = '<h1 aria-label="昱報"><i aria-hidden="true">昱</i><i aria-hidden="true">報</i>' + '</h1>' + mags.join('');
-const shape = () => { const n = mags.length, wide = innerWidth >= innerHeight, r = n > 9 ? 3 : 2, c = wide ? Math.ceil((n - 1) / r) : n < 8 ? 2 : n < 15 ? 3 : 4, left = (n + 1) % c, last = rack.lastElementChild; rack.style.setProperty('--c', c); rack.style.setProperty('--r', r); last.style.gridColumn = !wide && left ? `span ${c - left + 1}` : '' };
-shape(); addEventListener('resize', shape);
+// 農曆年：壓紋的羊和一小張春聯紙，到元宵（2027-02-20）為止，隔天自動拿掉
+if (TODAY.iso <= '2027-02-20') rack.insertAdjacentHTML('beforeend', '<div class="ny" aria-hidden="true"><img src="newyear.webp" alt=""><i>春</i></div>');
+const shape = () => { const n = mags.length, wide = innerWidth >= innerHeight, r = n > 9 ? 3 : 2, c = wide ? Math.ceil((n - 1) / r) : n < 8 ? 2 : n < 15 ? 3 : 4, left = (n + 1) % c, last = [...rack.querySelectorAll('.mag')].pop(); rack.style.setProperty('--c', c); rack.style.setProperty('--r', r); last.style.gridColumn = !wide && left ? `span ${c - left + 1}` : '' };
+rack.style.setProperty('--n', mags.length); shape(); addEventListener('resize', shape);
 // 點封面放大、從專欄回來縮回去，動畫都在 columns.js 的 Glide
 const born = TODAY.iso, stale = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date()) !== born;
 Glide.stale = stale; document.addEventListener('visibilitychange', () => { if (!document.hidden && stale() && !(window.GlideHost && GlideHost.open)) location.reload() });

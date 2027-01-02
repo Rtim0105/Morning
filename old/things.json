@@ -1,0 +1,195 @@
+[
+ {
+  "slug": "tatung-cooker",
+  "name": "大同電鍋",
+  "title": [
+   "外鍋一杯水，",
+   "煮了六十多年"
+  ],
+  "lead": "水燒乾了就跳起來，這個道理簡單到，六十多年都不用改。",
+  "art": "plug",
+  "photo": {
+   "src": "photos/tatung-cooker.jpg",
+   "by": "Thankqall",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tatung_Cooker_Green.jpg"
+  },
+  "fact": [
+   {
+    "k": "開始生產",
+    "v": "1960 年"
+   },
+   {
+    "k": "煮飯的方法",
+    "v": "兩層鍋隔水蒸"
+   },
+   {
+    "k": "2019 年賣出",
+    "v": "四十幾萬台"
+   }
+  ],
+  "way": [
+   {
+    "k": "1960",
+    "t": "大同和日本東芝技術合作，開始做電鍋。"
+   },
+   {
+    "k": "之後",
+    "t": "很多家庭買來煮飯，也拿來蒸魚、燉湯、熱便當。"
+   },
+   {
+    "k": "2011",
+    "t": "五十週年紀念款的包裝拿到美國 IDEA 設計獎金獎。"
+   },
+   {
+    "k": "2020",
+    "t": "上市滿六十年，最貴的款式賣到八、九千元。"
+   }
+  ],
+  "see": [
+   "外鍋的水蒸乾，溫度升高，開關才會跳起來。",
+   "設計簡單，零件少，壞掉的機會也就少。",
+   "沒有火也沒有螢幕，只有一個往下壓的開關。"
+  ],
+  "now": "現在還在賣，樣子和當年差不多。早年的舊機器，也還有人家裡天天在用。",
+  "sources": [
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/大同電鍋"
+   },
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/afe/202010290149.aspx"
+   }
+  ]
+ },
+ {
+  "slug": "iron-window",
+  "name": "鐵窗花",
+  "title": [
+   "防小偷的鐵條，",
+   "彎成一朵花"
+  ],
+  "lead": "本來只是擋小偷的鐵窗，師傅覺得直直的不好看，就把它彎成花。",
+  "art": "flower",
+  "photo": {
+   "src": "photos/iron-window.jpg",
+   "by": "Outlookxp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:彰化市三和大旅社鐵窗花.jpg"
+  },
+  "fact": [
+   {
+    "k": "傳進台灣",
+    "v": "1920 年代"
+   },
+   {
+    "k": "最流行",
+    "v": "1950 到 1970 年代"
+   },
+   {
+    "k": "怎麼算錢",
+    "v": "秤重量"
+   }
+  ],
+  "way": [
+   {
+    "k": "1920 年代",
+    "t": "西式建築傳進台灣，鐵窗跟著來，用途是防盜。"
+   },
+   {
+    "k": "1950 年代",
+    "t": "街上大量蓋新房子，家家戶戶找鐵工訂做。"
+   },
+   {
+    "k": "1980 年代",
+    "t": "不鏽鋼窗又快又便宜，手工的慢慢沒人做。"
+   }
+  ],
+  "see": [
+   "早期全靠手工，裁一根鐵材至少要兩個人。",
+   "最常見的是山水，一條 S 形鐵條就是雲或河流。",
+   "早期焊接的工具少，接點多半用鉚釘固定。"
+  ],
+  "now": "雲林土庫中山路上，八成的鐵窗花出自同一位老師傅，到現在還留在房子上。",
+  "sources": [
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/鐵窗花"
+   },
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/aloc/202404200050.aspx"
+   },
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/aloc/202404200042.aspx"
+   }
+  ]
+ },
+ {
+  "slug": "kaji-bag",
+  "name": "茄芷袋",
+  "title": [
+   "阿嬤的菜籃，",
+   "原本是草編的"
+  ],
+  "lead": "紅綠藍條紋的袋子大家都認得，它的上一代其實是草做的。",
+  "art": "gift",
+  "photo": {
+   "src": "photos/kaji-bag.jpg",
+   "by": "Jordan Fischer",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2007-05-12_canvas_bags_vendor_at_a_night_market_in_Tainan.jpg",
+   "note": "照片有裁切"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "ka-tsì-á"
+   },
+   {
+    "k": "最早的材料",
+    "v": "藺草"
+   },
+   {
+    "k": "改用尼龍網",
+    "v": "1970 年代"
+   }
+  ],
+  "way": [
+   {
+    "k": "早年",
+    "t": "相傳從台南後壁的菁寮開始，農家用藺草手編。"
+   },
+   {
+    "k": "1971 以後",
+    "t": "農家改種稻子，草又怕潮發霉，就換成尼龍網。"
+   },
+   {
+    "k": "近年",
+    "t": "復古風吹起，國外旅客也指定要買。"
+   }
+  ],
+  "see": [
+   "手編的草袋很花時間，一個人一天最多做五、六個。",
+   "網路傳說名字來自日文，找不到根據。",
+   "教育部辭典寫成「加薦仔」，意思是草編的提袋。"
+  ],
+  "now": "後壁還有工廠在做，翻紅之後，一個月的產量從兩萬個加到四萬個。",
+  "sources": [
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/茄芷袋"
+   },
+   {
+    "name": "NOWnews 今日新聞",
+    "url": "https://www.nownews.com/news/6422396"
+   },
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=加薦仔"
+   }
+  ]
+ }
+]

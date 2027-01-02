@@ -1,0 +1,1009 @@
+[
+ {
+  "slug": "haikara",
+  "name": "海咖拉",
+  "title": [
+   "襯衫的領子，",
+   "怎麼跑到頭上"
+  ],
+  "from": "英語",
+  "lead": "阿公說的海咖拉，一開始講的是一百多年前，西裝襯衫那片高高的領子。",
+  "art": "hat",
+  "photo": {
+   "src": "photos/haikara.jpg",
+   "by": "Charlie Huang 【遯卋山人】",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Grafton_starched-stiff_detachable_wing_collar.jpg"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "hái-kat-lá"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "英語 high collar"
+   },
+   {
+    "k": "開始流行",
+    "v": "1900 年"
+   }
+  ],
+  "way": [
+   {
+    "k": "high collar",
+    "t": "英文，硬挺的高領子。當時歐美紳士都這樣穿。"
+   },
+   {
+    "k": "ハイカラ",
+    "t": "日本記者拿來笑那些學洋人、穿高領的官員。"
+   },
+   {
+    "k": "hái-kat-lá",
+    "t": "傳進台語，變成指抹油梳整齊的西裝頭。"
+   }
+  ],
+  "see": [
+   "一開始是挖苦人，後來卻變成稱讚人時髦。",
+   "那種領子是活動的，髒了拆下來單獨洗。",
+   "領子、打扮、髮型，同一個詞搬了三次家。"
+  ],
+  "now": "教育部的台語辭典收的意思是「西裝頭」，到老理髮店還有機會聽到。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=西裝頭"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/ハイカラ"
+   },
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Detachable_collar"
+   }
+  ]
+ },
+ {
+  "slug": "sap-bun",
+  "name": "雪文",
+  "title": [
+   "阿嬤的肥皂，",
+   "說的是法文"
+  ],
+  "from": "法語",
+  "lead": "台語的肥皂叫 sap-bûn，跟法國人說的 savon，其實是同一個字。",
+  "art": "flask",
+  "photo": {
+   "src": "photos/sap-bun.jpg",
+   "by": "Arnaud 25",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Savons_de_Marseille_002.JPG"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "sap-bûn"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "法語 savon"
+   },
+   {
+    "k": "意思",
+    "v": "肥皂"
+   }
+  ],
+  "way": [
+   {
+    "k": "savon",
+    "t": "法文的肥皂。馬賽一帶做肥皂，已經六百年。"
+   },
+   {
+    "k": "雪文",
+    "t": "照著聲音選字，又有「雪」的白，寫得很漂亮。"
+   },
+   {
+    "k": "肥皂",
+    "t": "國語的說法，所以很多人不知道兩個是同一件事。"
+   }
+  ],
+  "see": [
+   "這兩個字要用台語念，用國語念就聽不出來了。",
+   "馬賽第一位留下紀錄的肥皂師傅，大約在 1370 年。",
+   "1688 年法國規定，馬賽皂只能用橄欖油做。"
+  ],
+  "now": "市場和老雜貨店還聽得到。辭典說現在多半用化學方法做，名字倒是沒變。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=雪文"
+   },
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Marseille_soap"
+   }
+  ]
+ },
+ {
+  "slug": "pang",
+  "name": "麭",
+  "title": [
+   "一個字，",
+   "坐船繞了半個地球"
+  ],
+  "from": "葡萄牙語",
+  "lead": "台語說麵包叫 pháng，這個音從葡萄牙出發，先到日本，才到台灣。",
+  "art": "boat",
+  "photo": {
+   "src": "photos/pang.jpg",
+   "by": "Ocdp",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Anpan_001.jpg",
+   "note": "日本的紅豆麵包，上面撒的是罌粟籽"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "pháng"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "葡萄牙語 pão"
+   },
+   {
+    "k": "中間經過",
+    "v": "日語"
+   }
+  ],
+  "way": [
+   {
+    "k": "pão",
+    "t": "葡萄牙文的麵包。"
+   },
+   {
+    "k": "パン",
+    "t": "葡萄牙人到日本，把麵包和名字一起帶去。"
+   },
+   {
+    "k": "麭 pháng",
+    "t": "日本人再把它帶到台灣，進了台語。"
+   }
+  ],
+  "see": [
+   "台語的「麭」和日文的パン，聽起來幾乎一樣。",
+   "日本早年還用漢字寫過，像「蒸餅」「麥餅」。",
+   "紅豆麵包是日本人想出來的，麵包包進了豆沙。"
+  ],
+  "now": "「食麭」就是吃麵包，老一輩現在還這樣說。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=麭"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/麵包"
+   }
+  ]
+ },
+ {
+  "slug": "lian-bu",
+  "name": "蓮霧",
+  "title": [
+   "水果的名字，",
+   "跟蓮花沒關係"
+  ],
+  "from": "馬來語",
+  "lead": "沒有蓮花，也沒有霧。這兩個字只是在模仿馬來人的發音。",
+  "art": "bell",
+  "photo": {
+   "src": "photos/lian-bu.jpg",
+   "by": "Taiwan7007",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lainwu_%28Wax_apple%29_WP_001223.jpg"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "lián-bū"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "馬來語 jambu"
+   },
+   {
+    "k": "老家",
+    "v": "馬來群島"
+   }
+  ],
+  "way": [
+   {
+    "k": "jambu",
+    "t": "馬來話的名字，荷蘭人把這種水果帶來台灣。"
+   },
+   {
+    "k": "暖霧、翦霧",
+    "t": "清朝的人聽音寫字，各寫各的，還有人寫「南無」。"
+   },
+   {
+    "k": "蓮霧",
+    "t": "寫法很多，最後大家都用這一個。"
+   }
+  ],
+  "see": [
+   "長得像鈴鐺，英文也有人叫它 bell fruit。",
+   "學名裡有「三寶瓏」，那是印尼的一座城市。",
+   "屏東林邊的土有鹽分，種出來小又黑亮，叫黑珍珠。"
+  ],
+  "now": "馬來西亞和印尼現在還叫它 jambu air，去旅行時可以試著說說看。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=蓮霧"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/蓮霧"
+   }
+  ]
+ },
+ {
+  "slug": "sa-te",
+  "name": "沙茶",
+  "title": [
+   "火鍋旁的沙茶，",
+   "以前是烤肉串"
+  ],
+  "from": "印尼語",
+  "lead": "沾火鍋的沙茶，和南洋的沙嗲肉串，本來是同一個詞。",
+  "art": "torch",
+  "photo": {
+   "src": "photos/sa-te.jpg",
+   "by": "Elly Suhailee",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CHICKEN_SATAY.jpg",
+   "note": "馬來西亞的雞肉沙嗲"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "sa-te"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "印尼語 satay"
+   },
+   {
+    "k": "台灣的做法",
+    "v": "扁魚、蒜酥"
+   }
+  ],
+  "way": [
+   {
+    "k": "satay",
+    "t": "南洋的烤肉串，配花生做的濃醬。"
+   },
+   {
+    "k": "沙茶 sa-te",
+    "t": "「茶」的台語念 te，所以用這個字來寫，裡面沒有茶。"
+   },
+   {
+    "k": "沙茶醬",
+    "t": "戰後潮汕移民把做法帶來，在台灣變成現在的味道。"
+   }
+  ],
+  "see": [
+   "台灣的沙茶醬用扁魚提味，比較鹹香，也不加花生。",
+   "用國語念「沙茶」，就聽不出跟沙嗲的關係了。",
+   "沙嗲、沙爹、沙茶，都是同一個字的不同寫法。"
+  ],
+  "now": "吃火鍋時說的沙茶，到了馬來西亞要說 satay，端上來會是一盤肉串。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=沙茶"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/沙茶醬"
+   },
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Satay"
+   }
+  ]
+ },
+ {
+  "slug": "la-mu-neh",
+  "name": "彈珠汽水",
+  "title": [
+   "檸檬水，",
+   "念到變成拉姆內"
+  ],
+  "from": "英語",
+  "lead": "台語叫它 la-mú-neh，追到最前面，是英文的檸檬水。",
+  "art": "crystal",
+  "photo": {
+   "src": "photos/la-mu-neh.jpg",
+   "by": "katorisi",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ramune-lemonade,japan.JPG"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "la-mú-neh"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "英語 lemonade"
+   },
+   {
+    "k": "瓶子發明",
+    "v": "1872 年"
+   }
+  ],
+  "way": [
+   {
+    "k": "lemonade",
+    "t": "英文的檸檬水，當年裝在有彈珠的瓶子裡賣。"
+   },
+   {
+    "k": "ラムネ",
+    "t": "傳到日本，越念越短，成了 ramune。"
+   },
+   {
+    "k": "la-mú-neh",
+    "t": "台語照著日語念，國語則看瓶子叫彈珠汽水。"
+   }
+  ],
+  "see": [
+   "彈珠是瓶蓋。氣泡往上頂，把彈珠緊緊壓在瓶口。",
+   "英國小孩為了拿彈珠，常把瓶子打破，老瓶子很難找。",
+   "金屬瓶蓋出現以後，這種瓶子在英國就不見了。"
+  ],
+  "now": "日本和印度還在用這種瓶子裝汽水。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=彈珠汽水"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/ラムネ_(清涼飲料)"
+   },
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Codd-neck_bottle"
+   }
+  ]
+ },
+ {
+  "slug": "tianpula",
+  "name": "甜不辣",
+  "title": [
+   "不甜也不辣，",
+   "為什麼這樣叫"
+  ],
+  "from": "葡萄牙語",
+  "lead": "名字跟味道一點關係都沒有，它是日文「天婦羅」的聲音。",
+  "art": "fan",
+  "photo": {
+   "src": "photos/tianpula.jpg",
+   "by": "Sakurai Midori",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Satsuma_age_Kagoshima.JPG",
+   "note": "日本鹿兒島的薩摩揚，甜不辣的親戚"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "thia̋n-pú-lah"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "日語 テンプラ"
+   },
+   {
+    "k": "其實是",
+    "v": "炸過的魚漿"
+   }
+  ],
+  "way": [
+   {
+    "k": "葡萄牙",
+    "t": "16 世紀，傳教士把裹粉油炸的做法帶到日本。"
+   },
+   {
+    "k": "テンプラ",
+    "t": "關東指炸蝦炸菜，關西連炸魚漿也這樣叫。"
+   },
+   {
+    "k": "甜不辣",
+    "t": "日本時代傳來台灣的，就是關西的那種魚漿。"
+   }
+  ],
+  "see": [
+   "想吃裹粉的炸蝦，在台灣要說「天婦羅」才對。",
+   "日本鹿兒島叫它薩摩揚，是同一類的東西。",
+   "「天婦羅」三個字也是照聲音選的，字本身沒意思。"
+  ],
+  "now": "同一個詞在台灣分成兩道菜：夜市的是甜不辣，日本料理店的是天婦羅。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=甜不辣"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/天婦羅"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/天ぷら"
+   }
+  ]
+ },
+ {
+  "slug": "oo-lian",
+  "name": "黑輪",
+  "title": [
+   "既不是黑的，",
+   "也不是輪子"
+  ],
+  "from": "日語",
+  "lead": "黑輪這兩個字要用台語念，才聽得出來它是日文的おでん。",
+  "art": "lantern",
+  "photo": {
+   "src": "photos/oo-lian.jpg",
+   "by": "Mori Chan",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oden_by_Mori_Chan.jpg",
+   "note": "日本的おでん"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "oo-lián"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "日語 おでん"
+   },
+   {
+    "k": "日本的原意",
+    "v": "豆腐串味噌燒"
+   }
+  ],
+  "way": [
+   {
+    "k": "田樂",
+    "t": "日本的老點心，豆腐或蒟蒻串起來抹味噌。"
+   },
+   {
+    "k": "おでん",
+    "t": "前面加上客氣的「お」，後來改成用湯煮。"
+   },
+   {
+    "k": "黑輪 oo-lián",
+    "t": "台語「黑」念 oo，兩個字湊起來就是這個音。"
+   }
+  ],
+  "see": [
+   "說「黑輪」指的多半是魚漿，說「關東煮」才是整鍋。",
+   "關東煮也是日本名字，是關西人對它的叫法。",
+   "日本便利商店多半秋冬才賣，台灣整年都有。"
+  ],
+  "now": "用國語念「黑輪」也通，只是聲音就跟おでん連不起來了。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=黑輪"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/黑輪"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/おでん"
+   }
+  ]
+ },
+ {
+  "slug": "mi-sin",
+  "name": "縫紉機",
+  "title": [
+   "阿嬤的裁縫車，",
+   "原本叫「機器」"
+  ],
+  "from": "英語",
+  "lead": "台語的 mi-sín，就是英文的 machine，前面的「縫紉」被省掉了。",
+  "art": "gears",
+  "photo": {
+   "src": "photos/mi-sin.jpg",
+   "by": "（缺）",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Singer_sewing_machine_table.jpg"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "mi-sín"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "英語 machine"
+   },
+   {
+    "k": "中間經過",
+    "v": "日語"
+   }
+  ],
+  "way": [
+   {
+    "k": "sewing machine",
+    "t": "英文的縫紉機，兩個字。"
+   },
+   {
+    "k": "ミシン",
+    "t": "日本人只留下後面那個字，還把音念短了。"
+   },
+   {
+    "k": "mi-sín",
+    "t": "台語跟著日語，叫到現在。"
+   }
+  ],
+  "see": [
+   "照字面看，叫它 mi-sín 等於只說「機器」。",
+   "老式的用腳踩，不用插電，停電也能做衣服。",
+   "日本兄弟牌就是從修縫紉機起家的。"
+  ],
+  "now": "照片裡是老式的腳踏款。台語也有人叫「針車」，兩個說法都通。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=縫紉機"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/ミシン"
+   }
+  ]
+ },
+ {
+  "slug": "li-a-khah",
+  "name": "力阿卡",
+  "title": [
+   "聽起來是英文，",
+   "外國人聽不懂"
+  ],
+  "from": "日式英語",
+  "lead": "rear 是後面，car 是車。可是這個字，是日本人自己發明的。",
+  "art": "car",
+  "photo": {
+   "src": "photos/li-a-khah.jpg",
+   "by": "Lombroso",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Rear-Car.jpg"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "li-á-khah"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "日語 リヤカー"
+   },
+   {
+    "k": "意思",
+    "v": "兩輪的拖車"
+   }
+  ],
+  "way": [
+   {
+    "k": "side car",
+    "t": "機車旁邊掛的座位叫邊車，日本人從這裡得到靈感。"
+   },
+   {
+    "k": "リヤカー",
+    "t": "裝在後面的，就照樣造句叫「後車」。"
+   },
+   {
+    "k": "li-á-khah",
+    "t": "台灣人也這樣叫，掛在腳踏車後面或用手拉。"
+   }
+  ],
+  "see": [
+   "對美國人說 rear car，他們不會想到這種車。",
+   "英文只叫它 cart，就是推車。",
+   "辭典寫的是拼音，「力阿卡」是大家照聲音寫的。"
+  ],
+  "now": "資源回收、菜市場搬貨的時候，還常看到這種兩輪拖車。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=拖車"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/リヤカー"
+   }
+  ]
+ },
+ {
+  "slug": "se-bi-looh",
+  "name": "西米羅",
+  "title": [
+   "西裝的名字，",
+   "日本人也吵不完"
+  ],
+  "from": "日語",
+  "lead": "西裝的台語叫 se-bí-looh，來自日文「背広」。可是背広又從哪裡來？",
+  "art": "briefcase",
+  "photo": {
+   "src": "photos/se-bi-looh.jpg",
+   "by": "Haidacutlet",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:1930ssuitsinJapan.jpg",
+   "note": "1930 年代日本穿西裝的人"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "se-bí-looh"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "日語 背広"
+   },
+   {
+    "k": "日本開始用",
+    "v": "約 1887 年"
+   }
+  ],
+  "way": [
+   {
+    "k": "？",
+    "t": "有人說是某個外國字的聲音，這個說法比較多人信。"
+   },
+   {
+    "k": "背広",
+    "t": "也有人說，因為背後沒有縫線，布特別寬。"
+   },
+   {
+    "k": "se-bí-looh",
+    "t": "傳到台語時，來源早就沒人說得清了。"
+   }
+  ],
+  "see": [
+   "「背広」兩個漢字很可能只是拿來記聲音。",
+   "那時候的西裝，是從膝蓋長的大衣剪短來的。",
+   "台語也說「西裝 se-tsong」，兩個詞都有人用。"
+  ],
+  "now": "日本現在多半直接說スーツ（suit），台語倒是把舊名字留了下來。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=西裝"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/背広"
+   }
+  ]
+ },
+ {
+  "slug": "phah-tsiau-bo",
+  "name": "拍鳥帽",
+  "title": [
+   "戴這頂帽子，",
+   "不一定要打鳥"
+  ],
+  "from": "日語",
+  "lead": "台語叫「打鳥的帽子」，因為它真的是英國人打獵戴的。",
+  "art": "target",
+  "photo": {
+   "src": "photos/phah-tsiau-bo.jpg",
+   "by": "Heron",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Flat-cap.jpg"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "phah-tsiáu-bō"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "日語 鳥打帽"
+   },
+   {
+    "k": "意思",
+    "v": "扁扁的鴨舌帽"
+   }
+  ],
+  "way": [
+   {
+    "k": "hunting cap",
+    "t": "19 世紀的英國，打獵時戴的帽子。"
+   },
+   {
+    "k": "鳥打帽",
+    "t": "日本人照著用途翻譯，叫打鳥帽。"
+   },
+   {
+    "k": "拍鳥帽",
+    "t": "日本時代傳來台灣，把「打」換成台語的「拍」。"
+   }
+  ],
+  "see": [
+   "這個字借的是意思，不是聲音。",
+   "「拍」在台語就是打，拍球、拍電話都用它。",
+   "日本時代曾經很流行，走在街上處處看得到。"
+  ],
+  "now": "現在多半叫它鴨舌帽或狩獵帽，樣子一百多年沒怎麼變。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=拍鳥帽"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/鳥打帽"
+   }
+  ]
+ },
+ {
+  "slug": "hue-lian-tau",
+  "name": "荷蘭豆",
+  "title": [
+   "四百年前的船，",
+   "留在菜市場裡"
+  ],
+  "from": "地名",
+  "lead": "荷蘭人早就離開台灣了，他們帶來的豆子，名字還留著。",
+  "art": "windmill",
+  "photo": {
+   "src": "photos/hue-lian-tau.jpg",
+   "by": "Renee Comet (Photographer) / National Cancer Institute",
+   "license": "公有領域",
+   "page": "https://commons.wikimedia.org/wiki/File:Snow_peas.jpg"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "huê-liân-tāu"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "荷蘭"
+   },
+   {
+    "k": "也叫",
+    "v": "豌豆"
+   }
+  ],
+  "way": [
+   {
+    "k": "荷蘭人",
+    "t": "17 世紀來到台灣，帶來這種豆子。"
+   },
+   {
+    "k": "荷蘭豆",
+    "t": "大家就用帶來的人，當作豆子的名字。"
+   },
+   {
+    "k": "豌豆",
+    "t": "國語的說法，吃豆仁時多半這樣叫。"
+   }
+  ],
+  "see": [
+   "英文叫 snow pea，雪豆，可是它並沒有比別的豆子早種。",
+   "台語「荷蘭」念 huê-liân，說快了很多人聽不出來。",
+   "和荷蘭有關的名字，蓮霧也是荷蘭人帶來的。"
+  ],
+  "now": "到市場說要買 huê-liân-tāu，老闆馬上就懂。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=荷蘭豆"
+   },
+   {
+    "name": "維基百科（英文）",
+    "url": "https://en.wikipedia.org/wiki/Snow_pea"
+   }
+  ]
+ },
+ {
+  "slug": "coffin-bread",
+  "name": "棺材板",
+  "title": [
+   "名字很嚇人，",
+   "點的人卻很多"
+  ],
+  "from": "台南",
+  "lead": "厚吐司挖空、蓋上蓋子，有人說了一句像棺材，就再也改不掉了。",
+  "art": "chest",
+  "photo": {
+   "src": "photos/coffin-bread.jpg",
+   "by": "Sengkang",
+   "license": "自由使用",
+   "page": "https://commons.wikimedia.org/wiki/File:Coffin_sandwich,_Dec_06.JPG",
+   "note": "台北士林夜市的棺材板"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "kuann-tshâ-pang"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "台南康樂市場"
+   },
+   {
+    "k": "本來叫",
+    "v": "雞肝板"
+   }
+  ],
+  "way": [
+   {
+    "k": "雞肝板",
+    "t": "1940 年代，許六一用當時很高級的雞肝做餡。"
+   },
+   {
+    "k": "像棺材",
+    "t": "據說一位教授邊吃邊開玩笑，說它像棺材。"
+   },
+   {
+    "k": "棺材板",
+    "t": "老闆就拿來當招牌，名氣一下子傳開。"
+   }
+  ],
+  "see": [
+   "也有人說，名字是老闆自己想出來的。",
+   "台語不說「板」，辭典寫的是「棺柴枋」。",
+   "台南以外，花蓮夜市的也很有名。"
+  ],
+  "now": "台南和花蓮都吃得到，餡料早就不只有雞肝了。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=棺柴枋"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/棺材板"
+   }
+  ]
+ },
+ {
+  "slug": "karaoke",
+  "name": "卡拉OK",
+  "title": [
+   "空空的樂團，",
+   "讓你當主角"
+  ],
+  "from": "日語加英語",
+  "lead": "「卡拉」是空的，「OK」不是沒問題，是管弦樂團的縮寫。",
+  "art": "mic",
+  "photo": {
+   "src": "photos/karaoke.jpg",
+   "by": "FoxLad",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Karaoke_Booth.jpg"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "kha-lá-óo-khe"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "日語 カラオケ"
+   },
+   {
+    "k": "意思",
+    "v": "沒有人的樂團"
+   }
+  ],
+  "way": [
+   {
+    "k": "orchestra",
+    "t": "英文的管弦樂團，日本人縮短成オケ。"
+   },
+   {
+    "k": "カラオケ",
+    "t": "前面加上「空」，就是樂團沒來、只放音樂。"
+   },
+   {
+    "k": "卡拉OK",
+    "t": "聲音剛好像 OK，中文就直接這樣寫。"
+   }
+  ],
+  "see": [
+   "真的請樂團來伴奏，日本人叫「生オケ」。",
+   "台灣人把它搬進包廂，再加上影片，就成了 KTV。",
+   "「空」這個字，空手道（karate）裡也有。"
+  ],
+  "now": "全世界都說 karaoke，法國人只在最後加一撇。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=卡拉OK"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/卡拉OK"
+   },
+   {
+    "name": "維基百科（日文）",
+    "url": "https://ja.wikipedia.org/wiki/カラオケ"
+   }
+  ]
+ },
+ {
+  "slug": "tatami",
+  "name": "榻榻米",
+  "title": [
+   "你家幾坪，",
+   "是用它量的"
+  ],
+  "from": "日語",
+  "lead": "台灣人算房子大小用的「坪」，一坪剛好是兩張榻榻米。",
+  "art": "house",
+  "photo": {
+   "src": "photos/tatami.jpg",
+   "by": "寺人孟子",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:佳山旅館客房疊蓆.jpg",
+   "note": "北投一間老旅館的榻榻米客房"
+  },
+  "fact": [
+   {
+    "k": "台語怎麼說",
+    "v": "tha-thá-mih"
+   },
+   {
+    "k": "從哪裡來",
+    "v": "日語 たたみ"
+   },
+   {
+    "k": "一坪等於",
+    "v": "兩張榻榻米"
+   }
+  ],
+  "way": [
+   {
+    "k": "畳",
+    "t": "日本和室鋪在地上的草蓆，念 tatami。"
+   },
+   {
+    "k": "tha-thá-mih",
+    "t": "日本時代傳來台灣，台語照聲音念。"
+   },
+   {
+    "k": "榻榻米",
+    "t": "國語也照聲音寫，剛好用了「榻」這個床的字。"
+   }
+  ],
+  "see": [
+   "一坪大約 3.3 平方公尺，台灣到現在還用。",
+   "中文本來也有「疊蓆」這個詞，只是很少人說。",
+   "做榻榻米的老店，現在常接修老房子的工作。"
+  ],
+  "now": "住的房子換成磁磚和木地板了，量房子還是用它。",
+  "sources": [
+   {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=hua_su&tsha=疊蓆"
+   },
+   {
+    "name": "維基百科",
+    "url": "https://zh.wikipedia.org/zh-tw/榻榻米"
+   }
+  ]
+ }
+]
