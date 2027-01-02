@@ -157,17 +157,19 @@
   addEventListener('pageshow', e => { if (e.persisted) { busy = false; off(); doc.getElementById('rack')?.getAnimations().forEach(a => a.cancel()) } });
 }
 
-// 手機常把整頁存起來，打開還是舊的。打開頁面或切回來時和網站上的比對，內容不同就自動換上
+// 手機裡存著一份（sw.js），打開先用存好的。打開頁面或切回來時和網站上的比對，網頁、樣式、程式有一個不同就整組換上
 {
-  const path = location.pathname, get = cache => fetch(path, { cache }).then(r => r.ok ? r.text() : ''), key = 'fresh' + path;
-  const mine = (window === top || window.HOST) && /^http/.test(location.protocol) ? get('force-cache').catch(() => '') : null; let at = 0;
+  const UP = document.querySelector('script[src*="columns.js"]').src.replace(/[^/]*$/, ''), path = location.pathname, SW = navigator.serviceWorker, key = 'fresh' + path;
+  const set = [path, ...(SW && SW.controller ? ['look.css', 'page.css', 'columns.js', 'book.js', 'pack.js'].map(f => UP + f) : [])], get = cache => Promise.all(set.map(u => fetch(u, { cache }).then(r => r.ok ? r.text() : '')));
+  const mine = (window === top || window.HOST) && /^http/.test(location.protocol) ? get('force-cache').catch(() => null) : null; let at = 0;
   const fresh = async () => {
     if (!mine || Date.now() - at < 6e4 || (window.GlideHost && GlideHost.open)) return; at = Date.now();
     try {
       const a = await mine, b = await get('no-cache');
-      if (!a || !b || a === b || Date.now() - (sessionStorage.getItem(key) || 0) < 6e4) return;
+      if (!a || a.every((t, i) => !t || !b[i] || t === b[i]) || Date.now() - (sessionStorage.getItem(key) || 0) < 6e4 || (window.GlideHost && GlideHost.open)) return;
       sessionStorage.setItem(key, Date.now()); if (Glide.swap) Glide.swap(() => location.reload()); else location.reload();
     } catch { }
   };
   fresh(); addEventListener('pageshow', e => e.persisted && fresh()); document.addEventListener('visibilitychange', () => { if (!document.hidden) fresh() });
+  if (SW && window === top) addEventListener('load', () => SW.register(UP + 'sw.js', { updateViaCache: 'none' }).catch(() => { }));
 }
