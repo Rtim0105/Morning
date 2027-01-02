@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報">
 <meta property="og:description" content="新聞、專輯、料理、解謎、怪生物和遊戲，每天換新，每週五再推薦十本書。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?6">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="icon.png?4">
-<link rel="apple-touch-icon" href="icon.png?4">
+<link rel="icon" href="icon.png?5">
+<link rel="apple-touch-icon" href="icon.png?5">
 <meta name="description" content="每天換新的個人期刊，週讀每週五換新。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&family=Noto+Sans+TC:wght@400;700&display=swap">
 <style>
 :root{--hei:"Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","Noto Serif CJK TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Noto Sans TC","Noto Sans CJK TC",sans-serif;--cream:#f0e8d6;--ink:#1c1816;--red:#b43725}
 *{box-sizing:border-box;min-width:0;min-height:0}
@@ -90,10 +90,9 @@ const load = async c => {
   return { title: h.textContent.split('\n').map(x => x.trim()).filter(Boolean), date: (lead.querySelector('.bar span') || lead.querySelector('.bar')).textContent.trim(), art: /^[a-z]+$/.test(a) ? `${c.dir}/art/${a}.webp` : '' };
 };
 for (const c of COLUMNS) (async () => {
-  const el = rack.querySelector(`[data-dir="${c.dir}"]`), t = await load(c), cv = el.querySelector('.cv'), q = document.createElement('q');
-  q.style.whiteSpace = 'pre-line'; q.textContent = t.title.join(''); q.style.setProperty('--w', Math.max(7, ...t.title.map(x => x.length))); cv.append(q);
+  const el = rack.querySelector(`[data-dir="${c.dir}"]`), t = await load(c), cv = el.querySelector('.cv'); // 標題只給點開時的封面用，首頁不放
   if (t.art) { const m = cv.querySelector('img') || cv.appendChild(new Image()); m.alt = ''; m.src = t.art }
-  if (seen(c.dir) !== t.date) { const p = document.createElement('span'); p.className = 'pin'; p.textContent = '新刊'; el.prepend(p) }
+  if (seen(c.dir) !== t.date) { const p = document.createElement('span'); p.className = 'pin'; p.setAttribute('aria-label', '新刊'); el.prepend(p) }
   el.read = () => seen(c.dir, t.date); el.addEventListener('click', el.read);
   const cs = getComputedStyle(el); el.sheet = { dir: c.dir, name: c.name, tint: c.tint, ink: c.ink, strip: cs.getPropertyValue('--s').trim(), sk: cs.getPropertyValue('--sk').trim(), title: t.title, art: cv.querySelector('img')?.src || '' };
 })().catch(() => {});

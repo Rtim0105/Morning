@@ -9,14 +9,14 @@
 <meta property="og:title" content="昱報《號外》">
 <meta property="og:description" content="每天早上更新，國際大事、AI、電影和動漫新聞。">
 <meta property="og:url" content="https://rtim0105.github.io/Morning/daily/">
-<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?6">
+<meta property="og:image" content="https://rtim0105.github.io/Morning/share.png?7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../icon.png?4">
-<link rel="apple-touch-icon" href="../icon.png?4">
+<link rel="icon" href="../icon.png?5">
+<link rel="apple-touch-icon" href="../icon.png?5">
 <meta name="claude:search" content="號外，每天早上更新的繁體中文電子雜誌，復古舊紙、撕紙拼貼和網點黑白剪貼圖，可以像翻書一樣翻頁，收錄國際大事、AI、電影與動漫新聞。手機左右滑動翻頁，電腦滿版攤開兩頁，每則附原文連結。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&family=Noto+Sans+TC:wght@400;700&display=swap">
 <style>
 :root{--paper:#ece2cb;--ink:#1c1816;--red:#b43725;--blue:#1f4a7c;--gold:#d9a02a;--olive:#4a5231;--hei:"Noto Sans TC","Microsoft JhengHei",sans-serif;--ming:"Noto Serif TC","PMingLiU",serif;--sign:"WDXL Lubrifont TC","Noto Sans TC",sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -446,21 +446,16 @@ const make = (one, W, H, q) => {
   const at = P.length; P.push(null);
   // 頭條
   toc.push(['頭條', split(h1), no()]);
-  add('v1', `<div class="art">${scrap(c2 === 'gold' ? 'red' : c2, '<div></div>')}<div class="sun" style="--a:${off * 5}deg;inset:0 0 calc(7*var(--q))"></div>${cuts(lead, 'lead', 0)}</div><p class="tag">頭條</p>${H_(h1, 14)}<div class="rule"></div><div class="bd">${body($('.panel', lead))}</div>`, '頭條');
-  // 各則新聞：版型輪流，直排只給沒有英數字的標題
-  const V = ['v4', 'v3', 'v2', 'v1']; let n = (turnDay * 3 + 1) % 4, last = 'v1', m = 0;
+  // 每一則都用同一種版型：分類、標題、內文、圖，位置固定才好讀
+  const story = (h, name, a, id, i, bd) => `<p class="tag">${name}</p>${H_(h, 15)}${bd}<div class="art">${cuts(a, id, i, 0)}</div>`;
+  add('nw', story(h1, '頭條', lead, 'lead', 0, `<div class="bd">${body($('.panel', lead))}</div>`), '頭條');
+  let m = 0;
   secs.forEach((s, k) => $$('article', s).forEach((a, i) => {
     const h = i ? $('h3', a) : $('h2', s), name = names[k], id = s.id, bd = `<div class="bd">${body(a)}</div>`, c = tint(m++);
     toc.push([i ? '' : name, split(h), no()]);
-    let v = i && most(h) <= 9 && !/[A-Za-z0-9]/.test(h.textContent) && last !== 'v5' ? 'v5' : V[n++ % 4]; if (v === last) v = V[n++ % 4]; last = v;
-    const tag = `<p class="tag">${name}</p>`;
-    if (v === 'v1') add('v1', `<div class="art">${scrap(c)}<div class="dots" style="--dc:#1c181640;left:${10 + rnd() * 40}%;top:12%;width:calc(44*var(--q));height:calc(44*var(--q))"></div>${cuts(a, id, m)}</div>${tag}${H_(h, 13)}<div class="rule"></div>${bd}`, name);
-    if (v === 'v2') add('v2', `<div class="hd">${tag}</div><div class="art"><div class="side"></div><div class="fr paper" style="--fr:${{ red: '#d08a74', blue: '#8fa6b8', gold: '#dcb566', olive: '#a3a888' }[c]}"></div>${cuts(a, id, m)}<div class="tape" style="right:-3%;top:-4%;transform:rotate(${(24 + rnd() * 14).toFixed(0)}deg)"></div></div>${H_(h, 12.4, 'm')}<div class="rule" style="width:calc(14*var(--q));border-color:var(--red)"></div>${bd}`, name);
-    if (v === 'v3') add('v3', `<div class="arrow paper ${c}">${tag}</div>${H_(h, 12.4, 'm')}<div class="art"><div class="dots" style="--dc:${c === 'gold' ? '#d9a02a' : '#b4372588'};left:50%;top:50%;width:calc(46*var(--q));height:calc(46*var(--q));translate:-50% -50%"></div>${cuts(a, id, m)}</div>${bd}`, name);
-    if (v === 'v4') add('v4 ' + c, `${tag}${H_(h, 14)}<div class="art">${cuts(a, id, m)}</div>${scrap('cream', bd, 'sheet')}`, name);
-    if (v === 'v5') add('v5', `<div class="art">${scrap(c)}${cuts(a, id, m)}<div class="h" role="heading" aria-level="2" style="--f:${Math.min(13, (H / q - 62) / most(h)).toFixed(2)}">${h.innerHTML}</div></div><div class="hd">${tag}</div>${bd}`, name);
+    add('nw', story(h, name, a, id, m, bd), name);
   }));
-  P[at] = { cls: 'toc', k: '', html: `<div class="hd"><div class="h" style="--f:19">目錄</div><div class="art">${cuts({ dataset: { art: secs.length ? ($('article', secs[0])?.dataset.art || '').split(' ')[0] : '' }, querySelector: () => null }, 'lead', 1)}</div></div><ol>${toc.map(([a, b, c]) => `<li${a ? ' class="n"' : ''}><button data-to="${c}"><b>${a.slice(0, 2)}</b><span>${b}</span><span>${c}</span></button></li>`).join('')}</ol>` };
+  P[at] = { cls: 'toc', k: '', html: `<div class="hd"><div class="h" style="--f:19">目錄</div><div class="art">${cuts({ dataset: { art: secs.length ? ($('article', secs[0])?.dataset.art || '').split(' ')[0] : '' }, querySelector: () => null }, 'lead', 1)}</div></div><ol>${toc.map(([a, b, c]) => `<li${a ? ' class="n"' : ''}><button data-to="${c}"><b>${a === '國際大事' ? '國際' : a}</b><span>${b}</span><span>${c}</span></button></li>`).join('')}</ol>` };
   // 讀完最後一則就結束。電腦一次看兩頁，剛好缺右頁時才補一張圖
   if (!one && P.length % 2) add('end v4 ' + tint(m), `<div class="sun"></div><p class="tag">接著讀${window.Chain?.next?.name || ''}</p><div class="cut k-flower"></div>`);
   return P;

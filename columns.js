@@ -21,7 +21,7 @@
   // 唱盤、開飯、異獸、開機、懸案、遠方：從 2026-12-25 起一天一個，照 JSON 清單的順序；放完就從頭再輪
   const pick = list => { const d = Math.max(0, Math.round((Date.parse(iso) - Date.parse('2026-12-25')) / 864e5)); return { i: d % list.length, d } };
   window.TODAY = { iso, label, dow, WEEK, pick };
-  const PAPER = '#eef0ee', GREEN = '#2c5a48';
+  const PAPER = '#f7f8f6', GREEN = '#1f4a3a';
   window.COLUMNS = [
     { dir: 'daily', name: '號外', when: '每天早上換新', tint: PAPER, ink: GREEN },
     { dir: 'music', name: '唱盤', when: '每天一張專輯', tint: PAPER, ink: GREEN, feed: 'music/albums.json', pick: l => { const x = l[TODAY.pick(l).i]; return { date: x.slug, title: x.title, art: `daily/art/${x.art}.webp` } } },
@@ -49,7 +49,7 @@
   const on = () => doc.getElementById('glide'), off = () => doc.querySelectorAll('#glide').forEach(e => e.remove());
   // 一張和專欄封面同樣排法的紙，封面樣式在 look.css，那邊改了這裡也要跟著改。o：name 刊名、tint 底色、ink 字色、title 標題、art 主圖的完整網址
   const html = o => { const { H, one, q } = box(), n = x => x.toFixed(1) + 'px', F = "'Noto Serif TC','Noto Serif CJK TC',serif", P = 'position:absolute;writing-mode:vertical-rl;white-space:';
-    return `<div style="position:absolute;inset:0;background:${o.tint}"></div><div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:${o.ink}"><div style="${P}nowrap;right:${n(7 * q)};top:${n(.054 * H)};font:700 ${n(21 * q)}/1 ${F};letter-spacing:.1em">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;left:${n(7 * q)};bottom:${n(.065 * H)};width:${n(46 * q)};height:${n(46 * q)};object-fit:contain;object-position:0 100%;filter:grayscale(1) contrast(.86) brightness(1.06);mix-blend-mode:multiply">` : ''}${o.title ? `<div style="${P}pre-line;right:${n(37 * q)};top:${n(.064 * H)};color:#26302c;font:500 ${n(7.4 * q)}/1.55 ${F};letter-spacing:.05em">${esc(o.title.join('\n'))}</div>` : ''}</div>` };
+    return `<div style="position:absolute;inset:0;background:${o.tint}"></div><div style="position:absolute;left:0;top:0;width:${one ? '100%' : '50%'};height:100%;overflow:hidden;color:${o.ink}"><div style="${P}nowrap;right:${n(7 * q)};top:${n(.054 * H)};font:700 ${n(21 * q)}/1 ${F};letter-spacing:.1em">${esc(o.name)}</div>${o.art ? `<img src="${esc(o.art)}" alt="" style="position:absolute;left:${n(7 * q)};bottom:${n(.065 * H)};width:${n(46 * q)};height:${n(46 * q)};object-fit:contain;object-position:0 100%;filter:grayscale(1) contrast(.86) brightness(1.06);mix-blend-mode:multiply">` : ''}${o.title ? `<div style="${P}pre-line;right:${n(37 * q)};top:${n(.064 * H)};color:#161a18;font:700 ${n(7.4 * q)}/1.55 ${F};letter-spacing:.05em">${esc(o.title.join('\n'))}</div>` : ''}</div>` };
   const CSS = 'position:fixed;inset:0;z-index:2147483000;overflow:hidden;transform-origin:0 0;will-change:transform,clip-path,opacity;pointer-events:none';
   const lay = o => { off(); const e = doc.createElement('div'); e.id = 'glide'; e.style.cssText = CSS; e.innerHTML = html(o); doc.documentElement.append(e); return e };
   const pass = e => store('glide', { t: Date.now(), h: e.innerHTML, css: CSS });
