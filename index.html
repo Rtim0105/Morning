@@ -78,8 +78,8 @@ const split = n => n.length > 3 ? [n.slice(0, Math.ceil(n.length / 2)), n.slice(
 const mags = COLUMNS.map((c, i) => { const L = split(c.name), s = c.strip || (c.dir === 'books' ? '#e0a336' : SKIN[i % SKIN.length]); return `<a class="mag" href="${c.dir}/" data-dir="${c.dir}" style="--t:${c.tint};--k:${c.ink};--s:${s};--sk:${/^#[ef]/.test(s) ? '#1c1816' : '#f6eedb'}"><span class="cv paper"><b style="--n:${Math.max(2, ...L.map(x => x.length))};--l:${L.length}">${L.map(t => `<span>${esc(t)}</span>`).join('')}</b>${c.art ? `<img alt="" src="${c.art}">` : ''}</span></a>` });
 // 直的螢幕：刊名佔一格，8 格以內兩欄，15 格以內三欄，再多四欄。橫的螢幕：第一本放大，其他排兩排，超過 9 本排三排
 rack.innerHTML = '<h1 aria-label="昱報"><i aria-hidden="true">昱</i><i aria-hidden="true">報</i>' + '</h1>' + mags.join('');
-// 農曆年：壓紋的羊和一小張春聯紙，到元宵（2027-02-20）為止，隔天自動拿掉
-if (TODAY.iso <= '2027-02-20') rack.insertAdjacentHTML('beforeend', '<div class="ny" aria-hidden="true"><img src="newyear.webp" alt=""><i>春</i></div>');
+// 農曆年：壓紋的羊和一張貼在圓框邊上的斗方，到元宵（2027-02-20）為止，隔天自動拿掉
+if (TODAY.iso <= '2027-02-20') rack.insertAdjacentHTML('beforeend', '<div class="ny" aria-hidden="true"><div><img src="newyear.webp" alt=""><i><b>春</b></i></div></div>');
 const shape = () => { const n = mags.length, wide = innerWidth >= innerHeight, r = n > 9 ? 3 : 2, c = wide ? Math.ceil((n - 1) / r) : n < 8 ? 2 : n < 15 ? 3 : 4, left = (n + 1) % c, last = [...rack.querySelectorAll('.mag')].pop(); rack.style.setProperty('--c', c); rack.style.setProperty('--r', r); last.style.gridColumn = !wide && left ? `span ${c - left + 1}` : '' };
 rack.style.setProperty('--n', mags.length); shape(); addEventListener('resize', shape);
 // 點封面放大、從專欄回來縮回去，動畫都在 columns.js 的 Glide
